@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <network-security-config>
-    <!--
-      Allow cleartext HTTP globally.
-
-      Why: Android network security config can easily whitelist hostnames, but it does not
-      provide a practical way to express all RFC1918/private LAN address ranges that users
-      may run local Ollama servers on (e.g. 192.168.x.x, 10.x.x.x, 172.16-31.x.x), and these
-      addresses can change over time.
-
-      Baymax supports local providers such as Ollama and LM Studio, so permitting cleartext
-      is required for physical devices connecting to user-hosted LAN inference servers.
-    -->
-    <base-config cleartextTrafficPermitted="true">
+    <!-- Baymax is offline-first: block cleartext HTTP globally and trust only system CAs. -->
+    <base-config cleartextTrafficPermitted="false">
         <trust-anchors>
             <certificates src="system"/>
         </trust-anchors>
     </base-config>
+
+    <!-- Permit cleartext strictly for on-device loopback / local emulator development. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">localhost</domain>
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
 </network-security-config>

@@ -46,7 +46,6 @@ ios/build/
 
 # Temporary files
 *.tmp
-.claude-state.md
 oauth.config.json
 
 # Secrets — NEVER COMMIT

@@ -2,6 +2,9 @@ name: Baymax Release APK
 
 on:
   push:
+    branches:
+      - main
+      - master
     tags:
       - 'v*'
   workflow_dispatch:
@@ -174,18 +177,17 @@ jobs:
         env:
           INPUT_VERSION: ${{ inputs.version }}
         run: |
-          if [ "${GITHUB_EVENT_NAME}" = "push" ]; then
+          if [ "${GITHUB_EVENT_NAME}" = "push" ] && [ "${GITHUB_REF_TYPE}" = "tag" ]; then
             TAG="${GITHUB_REF_NAME}"
             VERSION="${GITHUB_REF_NAME#v}"
+          elif [ -n "$INPUT_VERSION" ]; then
+            VERSION="${INPUT_VERSION#v}"
+            TAG="v${VERSION}"
           else
-            if [ -n "$INPUT_VERSION" ]; then
-              VERSION="${INPUT_VERSION#v}"
-              TAG="v${VERSION}"
-            else
-              GRADLE_VER=$(grep -E 'versionName' app/build.gradle | head -n1 | sed -E 's/.*"([^"]+)".*/\1/' || true)
-              VERSION="${GRADLE_VER:-0.2.0}-build.${GITHUB_RUN_NUMBER}"
-              TAG="v${VERSION}"
-            fi
+            GRADLE_VER=$(grep -E 'versionName' app/build.gradle | head -n1 | sed -E 's/.*"([^"]+)".*/\1/' || true)
+            SHORT_SHA=$(git rev-parse --short HEAD || echo "${GITHUB_RUN_NUMBER}")
+            VERSION="${GRADLE_VER:-0.2.0}-build.${GITHUB_RUN_NUMBER}.${SHORT_SHA}"
+            TAG="v${VERSION}"
           fi
 
           APK_SRC="app/build/outputs/apk/release/app-release.apk"
@@ -271,6 +273,7 @@ jobs:
           body_path: release_notes.md
           draft: false
           prerelease: ${{ github.event_name == 'workflow_dispatch' && inputs.prerelease == true }}
+          make_latest: true
           files: |
             artifacts/Baymax-release.apk
         env:

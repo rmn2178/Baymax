@@ -11,8 +11,6 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 
 class IncomingCallReceiver : BroadcastReceiver() {
-    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
-
     override fun onReceive(context: Context, intent: Intent) {
         if (intent.action != TelephonyManager.ACTION_PHONE_STATE_CHANGED) return
 
@@ -24,17 +22,26 @@ class IncomingCallReceiver : BroadcastReceiver() {
         // Emit to legacy bridge (for RN event)
         AndroidAgentToolsModule.emitIncomingCall(context, "ringing", number)
 
-        // Publish to orchestrator message bus so the agent can act on it
+        // Publish to orchestrator message bus safely using goAsync()
         val bus = BaymaxAgentService.messageBus
         if (bus != null) {
-            scope.launch {
-                bus.publish(BusMessage.TriggerEvent(
-                    trigger = "incoming_call",
-                    data = mapOf(
-                        "phone_number" to number,
-                        "state" to "ringing"
+            val pendingResult = goAsync()
+            CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
+                try {
+                    bus.publish(
+                        BusMessage.TriggerEvent(
+                            trigger = "incoming_call",
+                            data = mapOf(
+                                "phone_number" to number,
+                                "state" to "ringing"
+                            )
+                        )
                     )
-                ))
+                } catch (_: Exception) {
+                    // Prevent uncaught exceptions from crashing broadcast dispatch
+                } finally {
+                    pendingResult.finish()
+                }
             }
         }
 
