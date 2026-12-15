@@ -69,8 +69,31 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      - name: Configure Gradle Maven Central CDN mirror (avoid HTTP 429)
+        run: |
+          mkdir -p "$HOME/.gradle/init.d"
+          cat > "$HOME/.gradle/init.d/maven-central-mirror.gradle" <<'EOF'
+          gradle.allprojects {
+            buildscript {
+              repositories {
+                maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }
+              }
+            }
+            repositories {
+              maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }
+            }
+          }
+          EOF
+
       - name: Run Kotlin unit tests
-        run: chmod +x gradlew && ./gradlew testDebugUnitTest
+        run: |
+          chmod +x gradlew
+          for attempt in 1 2 3; do
+            ./gradlew testDebugUnitTest && break
+            if [ "$attempt" -eq 3 ]; then exit 1; fi
+            echo "Gradle attempt $attempt failed (likely transient Maven 429); retrying in 15s..."
+            sleep 15
+          done
 
   # ---- Job 3: Android Debug APK Build ----
   android-apk-build:
@@ -110,6 +133,22 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      - name: Configure Gradle Maven Central CDN mirror (avoid HTTP 429)
+        run: |
+          mkdir -p "$HOME/.gradle/init.d"
+          cat > "$HOME/.gradle/init.d/maven-central-mirror.gradle" <<'EOF'
+          gradle.allprojects {
+            buildscript {
+              repositories {
+                maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }
+              }
+            }
+            repositories {
+              maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }
+            }
+          }
+          EOF
+
       - name: Generate debug keystore if missing
         run: |
           if [ ! -f app/debug.keystore ]; then
@@ -130,10 +169,16 @@ jobs:
         run: |
           chmod +x gradlew
           if [ "$RUN_E2E" = "true" ]; then
-            ./gradlew assembleDebug -PreactNativeArchitectures=arm64-v8a,x86_64
+            ARCHS="arm64-v8a,x86_64"
           else
-            ./gradlew assembleDebug -PreactNativeArchitectures=arm64-v8a
+            ARCHS="arm64-v8a"
           fi
+          for attempt in 1 2 3; do
+            ./gradlew assembleDebug -PreactNativeArchitectures="$ARCHS" && break
+            if [ "$attempt" -eq 3 ]; then exit 1; fi
+            echo "Gradle attempt $attempt failed (likely transient Maven 429); retrying in 15s..."
+            sleep 15
+          done
           cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/Baymax-debug.apk
           ls -lh app/build/outputs/apk/debug/Baymax-debug.apk
 
