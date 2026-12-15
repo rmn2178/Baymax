@@ -1,0 +1,11 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-004: Returning user skips onboarding (app already set up)
+- launchApp
+- waitForAnimationToEnd
+# Should NOT see onboarding
+- assertVisible:
+    id: "floating-dock"

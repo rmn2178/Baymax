@@ -1,0 +1,18 @@
+appId: com.baymax.app
+name: "E2E: gui_start_app — launch Settings app"
+tags:
+  - e2e
+  - gui
+---
+- launchApp
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "new-chat-button"
+- tapOn:
+    id: "chat-input"
+- inputText: "Use gui_start_app tool to launch com.android.settings"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Launched|settings|com.android.settings"
+    timeout: 60000

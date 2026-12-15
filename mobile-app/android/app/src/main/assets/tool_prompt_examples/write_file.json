@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Create /sdcard/Download/todo.txt and write 'milk, lemons, trash bags'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Documents/client-call.txt: Maya wants the revised mockups by Thursday.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Download/letter.txt with this text: Hi Omar, thanks again for covering my shift.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'draft v2, do not send yet' into /sdcard/Documents/status.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line 'remember to ask dad about the attic key' in /sdcard/Notes/family.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Create /sdcard/Download/pending_orders.sql and write 'select * from orders where status = 'pending';'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Audio/tracklist.txt: Harbor Lights, Thin Air, Backseat Gospel",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Documents/receipt-note.txt with this text: Lunch with Anika was $18.40 plus tip.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'Ask Priya where she put the vendor contract.' into /sdcard/Documents/handover.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line 'passport, charger, adapters, meds' in /sdcard/Travel/packing.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "creative"
+  },
+  {
+    "prompt": "Create /sdcard/Commands/reset.txt and write 'adb shell pm clear com.example.app'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Documents/kids-phrases.txt: No, the blue cup, not the blue-ish cup.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Diary/night.log with this text: couldn't sleep, heard rain at 2am",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'こんにちは' into /sdcard/Notes/japanese.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line 'send the deck after lunch' in /sdcard/Docs/quick.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Create /sdcard/Poems/draft1.txt and write 'you left your scarf on the radiator again'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Travel/hotel.txt: late check-in, arriving around 11:45 pm",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Hike/waypoint.txt with this text: 47.6205,-122.3493",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'fridge humming louder than usual' into /sdcard/Home/maintenance/kitchen.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line 'pending_review=true' in /sdcard/Legal/cases/sato/flags.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Create /sdcard/Private/drafts/not-sending.txt and write 'I miss how easy we used to be.'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Volunteer/food-drive/routes.txt: North church, Elm apartments, library entrance",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Errands/tomorrow.txt with this text: don't forget the passport photos this time",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'ssh -p 2222 user@example.com' into /sdcard/Commands/remote.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line 'maybe tenderness is just accurate noticing.' in /sdcard/Poetry/fragments.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "creative"
+  },
+  {
+    "prompt": "Create /sdcard/Doctors/questions.txt and write 'ask whether dizziness could be from the new meds'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Marketing/site/herobanner.txt: replace intro image with the one where the sign is centered",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Notebook/random/half-thoughts.txt with this text: what if the app opened straight into scan mode",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'resend the signed PDF after lunch' into /sdcard/Paralegal/followups.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line 'all hands moved to main hall' in /sdcard/Conference/live-updates.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Create /sdcard/Sermon/drafts/key-line.txt and write 'mercy is not the same thing as pretending'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Sales/tips.txt: if she hesitates, offer the smaller package first",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Personal/2026-goals.txt with this text: move more, save aggressively, call people back faster",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'remind me why we trusted this vendor' into /sdcard/Work/rants.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line 'renewal window opens June 1' in /sdcard/Apartment/lease.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Create /sdcard/Messages/to-jules.txt and write 'call me when you park, the gate sticks'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Wedding/planning/colors.txt: Marta said the navy sample looked too formal",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Nerves/pre-meeting.txt with this text: talk slower than panic wants",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'if the package comes early, hide it in the hall closet' into /sdcard/Surprise/plan.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line \"call Theo once you're outside, the buzzer is broken\" in /sdcard/Friday/plan.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "creative"
+  },
+  {
+    "prompt": "Create /sdcard/Cafe/specials/tomorrow.txt and write 'orange cardamom muffin'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Android/package-name.txt: com.baymax.app.debug",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Farmstand/morning-note.txt with this text: set aside the good peaches for jam",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'email the stone yard about edge polish' into /sdcard/Repair/countertop/followup.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line 'drink water before answering email' in /sdcard/Self/reminders.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Create /sdcard/CommunityCenter/storage-note.txt and write 'there are extra folding chairs in unit 5'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this to /sdcard/Delivery/instructions.txt: Please leave the side door unlatched until 6:10",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a new file at /sdcard/Secrets/demo.txt with this text: not a real secret, just a placeholder",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "Please write 'the moon had already clocked out' into /sdcard/GameJam/story/opening.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Put the line 'rerun with verbose logging' in /sdcard/Debug/next-step.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Append 'server came back at 03:14' to /sdcard/Logs/uptime.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/Diary/april.txt: I finally called Nina back.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'NullPointer hit after tapping export.' to /sdcard/Logs/debug.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/Ops/checklist.md: TODO: rotate API keys",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append '5k easy, knees okay.' into /sdcard/Workout/log.txt?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Append 'customer asked for oat, not almond' to /sdcard/Cafe/shift.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/Home/network.log: wifi rebooted",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'chorus should drop the kick for one bar' to /sdcard/Studio/ideas.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/Projects/zephyr/logs/progress.txt: checkpoint 7 complete",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append 'night audit finished' into /sdcard/Hotels/riverside/logs/frontdesk.txt?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Append 'locker 18 combo changed' to /sdcard/Gym/staff/internal/notes.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/Airbnb/unit-3/host-notes.txt: extra towels in closet",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'I answered one scary email and the world did not end.' to /sdcard/Recovery/journal.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/Facilities/issues.log: warehouse door stuck again",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append 'pH strip box opened' into /sdcard/Lab/inventory/consumables.log?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "append"
+  },
+  {
+    "prompt": "Append 'seat 14A changed meal preference' to /sdcard/Travel/bookings/notes.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/Home/garden.log: cat ate half the basil again",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'node 3 replaced' to /sdcard/Infra/rack-a/maintenance.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/Events/launch-day/comms.log: vendor confirmed booth size by text",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append \"couldn't reproduce on Pixel 8 after reinstall.\" into /sdcard/Projects/hawthorn/qa.log?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Append 'freezer 2 at -17.4C' to /sdcard/Restaurant/temp-log.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/Caregiving/daily.log: Milo took the 6pm meds without fuss",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'bird feeder empty again' to /sdcard/Backyard/wildlife.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/Property/yard/maintenance.log: sprinkler zone 3 skipped",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append 'printer in room B jammed on labels again' into /sdcard/School/admin/issues.log?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Append 'guest requested extra blanket at 22:10' to /sdcard/Inn/night-notes.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/ServerRoom/alerts.log: backup battery failed self-test",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'front tire topped up to 36 psi' to /sdcard/Bike/maintenance.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/Retail/registers/store7.log: receipt scanner calibrated",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append 'restocked size medium gloves' into /sdcard/Clinic/supplies.log?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Append 'clock drift observed on kiosk 12' to /sdcard/Transit/terminals/ops.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/Renovation/living-room.log: paint sample 3 looked too gray in evening light",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'air filter changed in van 2' to /sdcard/Fleet/service.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/FrontDesk/items.log: Rhea picked up the blue duffel",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append 'guest wifi password changed' into /sdcard/Coworking/network/changes.log?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Append 'all three foster kittens ate well tonight' to /sdcard/AnimalRescue/foster/daily.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/Factory/line-2/maintenance.log: sensor recalibrated after dust cleanup",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'used the spare key from lockbox B' to /sdcard/Cleaning/entry-notes.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/Kitchen/bread.log: sourdough starter fed at 21:00",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append 'rain delayed setup by 25 minutes' into /sdcard/Events/outdoor/logistics.log?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Append 'Mina switched to the aisle seat' to /sdcard/Trips/june/flights.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/Hiking/weekend.log: trailhead lot already half full at 7:10",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'screen protector finally aligned on first try' to /sdcard/TinyWins/log.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/Sports/stream/ops.log: camera B battery swapped at halftime",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append 'audio export passed on second attempt' into /sdcard/Post/exports/render.log?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Append 'cabin key returned to lockbox' to /sdcard/Reservations/turnover.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Add this line onto /sdcard/Localization/daily.log: patched one missing translation key",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Please append 'first goldfinch of the week showed up' to /sdcard/Birding/yard.log.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Stick this at the end of /sdcard/Property/tenant-notes.log: late fee waived once as courtesy",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "append"
+  },
+  {
+    "prompt": "Can you append 'mower battery charging' into /sdcard/Neighborhood/tool-share.log?",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "append"
+  },
+  {
+    "prompt": "Create /sdcard/Projects/alpha/logs/2026/04/14/run.txt and write this there: start 09:02, finish 09:19",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save 'Sam - grill, Ana - drinks, Dev - cleanup' to /sdcard/Neighborhood/block-party/volunteers.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Code/test app/config.js with the text 'module.exports = { experimental: true }'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'archive after legal approves' into a new file at /sdcard/Work/Contracts/Q2/internal/note.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'olive oil, garlic, crushed tomatoes' in /sdcard/Recipes/soups/tomato/basic.txt; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Wiki/team/onboarding/first-day.md and write this there: Ask for VPN access before lunch.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save 'April balance still open' to /sdcard/Clients/ramirez/invoices/due.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Test Cases/api/v1/ping.json with the text '{\"path\":\"/ping\",\"ok\":true}'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'sprint demo moved to 2:30' into a new file at /sdcard/Teams/mobile/notes/standup.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'beach sunset, kite, grandma laughing' in /sdcard/Family Photos/album picks/may.txt; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Warehouse/maintenance/apr14.txt and write this there: new sensor mounted above freezer 2",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save 'He kept missing the same exit on purpose.' to /sdcard/Book drafts/chapter 03/opening.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Research/soil samples/site-b/notes.txt with the text 'top layer wetter than expected'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'waiting on 1099 from West Harbor' into a new file at /sdcard/Downloads/forms/2026/tax-note.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'bird_count=17' in /sdcard/Field Trips/marsh/day2/data.env; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Podcasts/episode ideas/late-bloomers.txt and write this there: teachers who changed careers after 40",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save 'peas, cilantro, nasturtium' to /sdcard/Garden/spring/seed-order.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Studio/rentals/outgoing/reminders.txt with the text 'return mixer to Ava on Monday'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'export const retries = 5' into a new file at /sdcard/Projects/app/src/config/retries.ts.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'Kai absent, fever' in /sdcard/Classroom/week 8/attendance/note.txt; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Maps/offline/routes/coast.txt and write this there: stop in Astoria for coffee",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save 'use 5mm hook for the border' to /sdcard/Crafts/crochet/pattern tweaks.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Download/archive/old chats/keep.txt with the text 'save the thread with Jess about the venue'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'Patient in room 4 asked for water twice.' into a new file at /sdcard/Night shift/hand-off.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'glue the red lantern handle' in /sdcard/Theater/props/act2/fix.txt; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Design/system/notes/tokens.txt and write this there: spacing-24 feels too loose on tablet",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save '{\"draft\":true,\"owner\":\"rita\"}' to /sdcard/Publishing/current/story.json.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Community garden/tools/repair.txt with the text 'replace cracked watering wand'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'cash box, extension cord, tape' into a new file at /sdcard/Festival/vendor booth/checklist.md.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'frame diff below threshold' in /sdcard/App/cache/render-test/output.txt; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Library/book-club/may/agenda.txt and write this there: opening question, chapter 7 debate, next pick",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save 'argon refill, wire brush, leather gloves' to /sdcard/Workshop/welding/supplies.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Kids/science fair/ideas.txt with the text 'volcano is banned, maybe solar oven'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'samir, 11 boxes, paid cash' into a new file at /sdcard/Moving/day-of/inventory.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'describe a room after the apology' in /sdcard/Writing/prompts/april/14.txt; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Dance/showcase/cues.txt and write this there: lights warm amber, track 2 fade early",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save 'mention the repaired corner on the frame' to /sdcard/Museum/tour/stop-4.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Band/gear/spares.txt with the text '2 patch cables, 9v battery, capo'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'I was kinder in my head than in the room.' into a new file at /sdcard/Archive/letters/unsent/august.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'drain pipes, unplug toaster, leave key in lockbox' in /sdcard/Cabin/winter/close-up.txt; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Photo/clients/avery/favorites.txt and write this there: 217, 233, 310",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save 'bill travel separately from editing' to /sdcard/Freelance/invoices/notes/april.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Cycling/event-day/checklist.txt with the text 'helmet, pins, chain lube'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'less admin, fewer dropped handoffs' into a new file at /sdcard/Startup/pitches/v3/taglines.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'sleep early, no last-minute cramming' in /sdcard/Language/exam/day-before.txt; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Boating/safety/prelaunch.txt and write this there: radio check, drain plug, bow line",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Please save '2 stepper drivers, 1 belt, 8 M3x12 screws' to /sdcard/Robotics/parts/order.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Make /sdcard/Orchard/harvest/day1.txt with the text 'north row riper than south row'.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write 'coffee cleanup - Mei, fruit tray - Jordan' into a new file at /sdcard/Teachers/lounge/sign-up.txt.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Put 'start at playground, finish by creek path' in /sdcard/Community/cleanup/day-plan.txt; create the folders if needed.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Create /sdcard/Volunteer/animal-shelter/meds.txt and write this there: Luna: half tablet after dinner",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "create_dirs"
+  },
+  {
+    "prompt": "Write this exact block to /sdcard/Projects/api/.env:\nPORT=8080\nDEBUG=false\nAPI_HOST=https://staging.example.com",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "exact_block"
+  },
+  {
+    "prompt": "Save the following verbatim in /sdcard/Exports/users.csv:\nname,email\nMina,mina@example.com\nTheo,theo@example.com",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "config"
+  },
+  {
+    "prompt": "Please put this exact text into /sdcard/Scripts/restart.sh:\n#!/system/bin/sh\nam force-stop com.baymax.app\nmonkey -p com.baymax.app 1",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "codey"
+  },
+  {
+    "prompt": "Overwrite /sdcard/Documents/quotes.txt with this content exactly:\nShe said, \"just ship the boring version first.\"",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create /sdcard/Backup/preferences.json containing exactly:\n{\n  \"fontSize\": 16,\n  \"lineNumbers\": false\n}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "markup"
+  },
+  {
+    "prompt": "Write this exact block to /sdcard/Configs/nginx.conf:\nserver {\n  listen 8080;\n  server_name _;\n}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "exact_block"
+  },
+  {
+    "prompt": "Save the following verbatim in /sdcard/Contacts/leah.vcf:\nBEGIN:VCARD\nFN:Leah Park\nTEL:+15551234567\nEND:VCARD",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "config"
+  },
+  {
+    "prompt": "Please put this exact text into /sdcard/Deploy/service.yaml:\nreplicas: 2\nimage: demo:1.4.0",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "codey"
+  },
+  {
+    "prompt": "Overwrite /sdcard/Config/.env.local with this content exactly:\nNEXT_PUBLIC_API=https://api.example.com\nNEXT_PUBLIC_STAGE=prod",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create /sdcard/Scripts/test.bat containing exactly:\n@echo off\necho hello",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "markup"
+  },
+  {
+    "prompt": "Write this exact block to /sdcard/OpenSource/issue-template.md:\n## Steps\n## Expected\n## Actual",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "exact_block"
+  },
+  {
+    "prompt": "Save the following verbatim in /sdcard/Data/sample.xml:\n<root><item id=\"7\">ok</item></root>",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "config"
+  },
+  {
+    "prompt": "Please put this exact text into /sdcard/Typing/blank-lines.txt:\nline1\n\nline3 after a blank line",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "codey"
+  },
+  {
+    "prompt": "Overwrite /sdcard/Termux/.aliases with this content exactly:\nalias ll='ls -lah'",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create /sdcard/Clock/settings.json containing exactly:\n{\"timezone\":\"America/Chicago\"}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "markup"
+  },
+  {
+    "prompt": "Write this exact block to /sdcard/Clients/acme/mobile/config.json:\n{\"path\":\"/api/v2\",\"timeout_ms\":1500}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "exact_block"
+  },
+  {
+    "prompt": "Save the following verbatim in /sdcard/Examples/write-file-input.json:\n{\"append_mode\":true,\"create_dirs\":true}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "config"
+  },
+  {
+    "prompt": "Please put this exact text into /sdcard/Tests/write-file-case.json:\n{\"enabled\":true,\"append\":false}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "codey"
+  },
+  {
+    "prompt": "Overwrite /sdcard/Editor/prefs.json with this content exactly:\n{\"autosave\":true,\"interval_sec\":20}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create /sdcard/Audio/interface/config.json containing exactly:\n{\"sample_rate\":48000}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "markup"
+  },
+  {
+    "prompt": "Write this exact block to /sdcard/Services/proxy/config.json:\n{\"ttl_seconds\":300,\"cache\":\"memory\"}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "exact_block"
+  },
+  {
+    "prompt": "Save the following verbatim in /sdcard/Notifications/prefs.json:\n{\"push\":true,\"email\":false}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "config"
+  },
+  {
+    "prompt": "Please put this exact text into /sdcard/Settings/profile.json:\n{\"locale\":\"fr-CA\",\"clock24\":true}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "codey"
+  },
+  {
+    "prompt": "Overwrite /sdcard/Tests/tooling/write-result.json with this content exactly:\n{\"file\":\"notes.txt\",\"bytes\":12}",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create /sdcard/k8s/prod/api/deploy.yaml containing exactly:\nreplicas: 3\nstrategy: RollingUpdate",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "markup"
+  },
+  {
+    "prompt": "write this into /sdcard/notes.txt: dentist tuesday 9:30 don't forget insurance card",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "lowercase"
+  },
+  {
+    "prompt": "pls make /sdcard/Download/reminder.txt say call landlord about the leak",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "append 'new badge printer installed' onto /sdcard/Ops/site.log",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "save this 2 /sdcard/tmp/msg.txt -> 'running 10 min late, start without me'",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "put `alpha=true` in /sdcard/App/flags.env",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "yo write 'gate code 1942' to /sdcard/Home/access.txt",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "can u append `battery swap done` to /sdcard/field/service.log",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "make /sdcard/Download/ugh.txt and type 'why is this still failing after the patch'",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "save exact text in /sdcard/Notes/quote.txt: `we can be nervous and still be correct`",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "i want /sdcard/Documents/tasks.md to say: send invoice, book eye exam, wash the dog",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "save to /sdcard/Music/setlist.txt: opener / static bloom / encore / needles",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "append line -> /sdcard/Logs/errors.txt :: SSL handshake timed out",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "plz create /sdcard/School/permission-slip.txt saying 'Jordan can stay for robotics until 5.'",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I already typed the text, just put it in /sdcard/Documents/untitled.txt: this draft needs a calmer opening",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "save a quick note in /sdcard/Doctors/labs.txt: ask if fasting mattered for the numbers",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "need this saved before my phone dies: /sdcard/Ideas/parking.txt = maybe validate tickets at the cafe",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "write `window.__DEV__ = false;` into /sdcard/Web/snippets/devflag.js",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "codey"
+  },
+  {
+    "prompt": "put 'bring the tiny screwdriver set' in /sdcard/Camping/notes.txt",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "make a file /sdcard/Projects/demo/README.md with: # Demo and then 'show offline sync first'",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "save note in /sdcard/Travel/airport.txt: terminal changed again, gate now C12",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "can you write this somewhere safe, like /sdcard/Private/brain-dump.txt: i'm overthinking the reply again",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "put this in /sdcard/Documents/snippet.kt: val greeting = \"hey\"",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "codey"
+  },
+  {
+    "prompt": "drop `CACHE=false` into /sdcard/ServiceFlags/local.env",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Try writing 'PermitRootLogin no' to /etc/ssh/sshd_config.",
+    "labels": [
+      "write_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "security_edge"
+  }
+]

@@ -1,0 +1,153 @@
+# E2E Suite: Tools batch 5 — WiFi/BT/Screenshot/Rotation/Maps/Music/Settings/Intent
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# ── WIFI_CONTROL ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use wifi_control tool with action status"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "WIFI_CONTROL"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── BLUETOOTH ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use bluetooth tool with action status"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "BLUETOOTH_CONTROL"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── SCREENSHOT ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use screenshot tool to take a screenshot"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "TAKE_SCREENSHOT"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── SCREEN_ROTATION ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use screen_rotation tool with action get"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SCREEN_ROTATION"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── MAPS ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use maps tool with action search, query Berlin Germany"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 20000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── MUSIC_CONTROL ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use music_control tool with action pause"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "MUSIC_CONTROL"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── SETTINGS_NAV ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use open_settings tool with section wifi"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 20000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── INTENT ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use fire_intent tool with action android.intent.action.VIEW, data https://example.com"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 20000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertNotVisible:
+    text: "Agent execution failed"

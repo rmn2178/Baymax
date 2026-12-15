@@ -1,0 +1,34 @@
+appId: com.baymax.app
+name: "E2E: Battery Low Trigger — verify battery trigger fires"
+tags:
+  - e2e
+  - hooks
+  - trigger
+  - battery
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Simulate a battery low event
+- runScript:
+    script: |
+      adb shell am broadcast -a android.intent.action.BATTERY_LOW
+
+# Wait for agent to process the trigger
+- extendedWaitUntil:
+    visible: "battery|power|saving|low"
+    timeout: 30000

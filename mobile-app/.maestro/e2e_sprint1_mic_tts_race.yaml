@@ -1,0 +1,34 @@
+appId: com.baymax.app
+name: "Sprint 1: Mic/TTS Race Condition on Tab Switch"
+tags:
+  - voice
+  - tts
+  - mic
+  - sprint1
+
+---
+- launchApp:
+    clearState: false
+
+# Start on voice screen
+- tapOn:
+    id: "dock-tab-voice"
+
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 5000
+
+# Rapidly switch between voice and chat tabs
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "dock-tab-voice"
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "dock-tab-voice"
+
+# After rapid switching, voice screen should still be stable
+- assertVisible:
+    id: "voice-screen"

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Take a photo.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Snap a picture with the back camera.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the camera and capture a shot.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a selfie using the front camera.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Use flash and take a photo.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Capture an image with flash off.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "photo please",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "quick pic",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "I want to document the damage to my car bumper before I call insurance.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Grab a shot of what I'm looking at right now.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you capture this moment for me?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Proof of delivery: take a picture of the package on the porch.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Snap this whiteboard before someone erases it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "My plant looks weird — take a picture so I can show the garden store later.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a photo of the receipt before I lose it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "front cam, smile",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "selfie"
+  },
+  {
+    "prompt": "I need a picture of the serial number on the back of this router.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture the night sky for me with the rear lens.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Before I throw this out, take a photo in case I need to reference it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a picture, no flash.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Use the front camera and snap one fast.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Back camera, flash auto, go.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you shoot a quick photo with the rear camera?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need a selfie for my profile right now.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Take a pic of this cracked screen for the warranty claim.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please photograph the form before I hand it in.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get me an image of the parking spot number.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture this sunset with flash off obviously.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the camera on the back and take it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Front-facing photo so I can compare these glasses frames.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Snap the conference slide before it changes.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a photo of my lunch for the calorie app.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need evidence of the water leak under the sink — picture now.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Shoot this note on the fridge so I remember later.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a picture of the VIN sticker by the door.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "rear cam only please",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "front camera selfie no flash",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "auto flash photo of this room",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a clear shot of the medicine label.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "I should probably photograph this bruise for the doctor.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get a picture of the hotel receipt.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need to send Maya a selfie, use the front cam.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Document this dent in the rental car.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a quick image of the Wi‑Fi password sticker.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you snap the dog before he moves?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pic of the ticket stub, please.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the back camera, flash off, and grab the serial plate.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need a picture of my new haircut with the selfie camera.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Capture this package label for returns.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Could you photograph the chalkboard menu?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Back camera, no flash — baby is sleeping.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Front camera with auto flash if needed.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Take a picture of the broken seal on this box.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a selfie but the room is dark, use flash if it helps.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Need a photo of the product barcode.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take one with the rear lens; I’m comparing paint colors.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "photo the thermostat settings",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture my outfit with the front camera.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Can you take a pic of the classroom whiteboard from here?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a photo of this rash for my telehealth appointment.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need to remember where I parked — picture the row sign.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Shoot the engine warning light on the dash.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a non-flash picture of the sleeping cat.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Use flash on and grab a photo inside this dark cabinet.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you take my picture with the selfie camera?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "selfie"
+  },
+  {
+    "prompt": "I need a shot of the receipt, and hurry because the ink fades.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please capture the damage to the parcel before I open it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a back-camera photo of the moon.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Front-facing shot, just from the shoulders up.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Need a photo for the lost-and-found form: this umbrella.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Snap the business card before I misplace it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you photograph the model number on this appliance?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use the rear camera, auto flash, and capture the closet contents.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get a selfie of me and this terrible airport coffee.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Pic this parking ticket for my records.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you shoot the front of the building for directions later?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need an image of the scratch on the landlord’s floor.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Document the electricity meter reading with a photo.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "back cam, flash on, take it now",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "front cam pls",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "selfie"
+  },
+  {
+    "prompt": "phto of this reciept",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "snpa a pic of the box label",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need a selfie rn lol",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "no flsh, just take the pic",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "rear camera for this, not selfie",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Can u grab a photo of the serial #?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take pic of my homework so I can upload it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "take a pictur of the bruise on my arm",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need to capture the QR poster before the train comes.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Shoot a photo of the lease agreement signature page.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the front camera to see if this hat looks ridiculous.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Take a picture of the cake before we cut it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you photograph this spider so I can ask what it is later?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need a photo of the lock code panel.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "rear lens, flash off, capture the aquarium",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a selfie for the attendance check-in.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Can you take a picture of the ingredients list?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Snap this street sign so I stop forgetting the cross street.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a photo of the damage under the bumper, low angle if possible.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Picture the page in this book for my notes.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need an image of the prescription bottle.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use camera and take one of the rain coming down.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you capture this craft project before the glue dries?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take my passport-style selfie with the front camera.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "I should send support a picture of the blinking modem lights.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Snap the farmer’s market price sign.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get a no-flash photo of the museum plaque.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a back camera shot of the trail marker.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Front cam, auto flash, one photo.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Please take a picture of the prescription receipt for reimbursement.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to show IT the error message on the kiosk — photo it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture the stain on the ceiling for maintenance.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Shoot my mirror selfie with the front camera.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Take a photograph of the handwritten recipe card.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you use the rear camera to capture the bird on the fence?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Front camera selfie, flash off, I’m in decent light.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Take a photo of the classroom projector screen.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need evidence of the smashed taillight — snap it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Photograph the tire tread; I want to ask if it’s worn out.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you get a picture of this menu board from the car?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take an image of the router ports in back.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Use the back camera and flash on because the basement is dark.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Quick selfie before the interview starts.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Capture a photo of the donation receipt.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a picture of the stain remover instructions.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you snap the craft fair booth number?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Photo of this ring so I can compare settings later.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a shot of the package contents after opening, for proof.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need a front-camera pic to verify my face matches this badge.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Could you photograph the wall crack near the window?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Back cam, no flash, capture the candle setup.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a selfie with flash on, it’s super dim in here.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Get a photo of the pest droppings for the landlord.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Shoot the display case label, not the whole shelf.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you take a picture of this completed worksheet?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a picture of the odometer before I return the rental.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Snap the circuit breaker positions.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a photo of this weird rash on my wrist.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use front camera for a quick makeup check picture.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Can you capture the shipping label and tracking barcode?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a rear-camera photo of the snow outside my window.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want to remember this latte art — photograph it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "No flash please, just take a pic of the sleeping baby’s hand.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Picture the ingredients on this snack bag.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a selfie for my gym progress log.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Could you take a photo of the apartment keys before move-out?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Snap this apology note before I give it away.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the camera to capture the loose wire under my desk.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a photo of the ballot drop box location sign.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a clear image of the return authorization page.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Back camera, automatic flash, picture the storage closet.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Front camera please, I need to see how the tie looks.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Photograph the chipped mug before I request a refund.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you get a shot of this tiny text on the adapter?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a picture of the blood pressure reading on the monitor.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Shoot the garden bed so I can track growth.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a no-flash image of the theater seat number.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Capture the lunch receipt and the itemized line.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a selfie with the front cam for my contact photo.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Can you photograph the pantry shelves before I shop?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Back camera only; I’m trying to remember this paint sample.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a fast picture of the bus stop timetable.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use flash off and snap the aquarium fish tank.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need a photo of the exam room paperwork.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a pic of the cereal nutrition label.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Front camera, one shot, that’s it.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Could you capture the scratch on my glasses lens?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Snap the votive candles on the table.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to send Dad a photo of the new shelf I built.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "rear cam auto flash photograph the laundry hookups",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "front camera selfie for badge replacement",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Take a picture of the package before I tape it shut.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you photo the open suitcase so I remember what I packed?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need an image of the fuse box label.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a no-flash back-camera shot of the sleeping puppy.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Quick shot of the seating assignment paper.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the front-facing camera and take my picture in this mirror.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Photograph the airport gate sign before we walk away.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a photo of the bruise healing progress today.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you snap this handwritten phone number?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a picture of the return label after I stick it on.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Back camera, flash on, capture under the sink leak.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a selfie because I actually like my hair for once.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "selfie"
+  },
+  {
+    "prompt": "Get a photo of the thermostat wiring before I touch anything.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can u take a qik pic of the menu",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "frnt cam selfie pls",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "take foto of the whitebord",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need pic of pkg on porch for proof",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "camera back no flash take shot",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "auto flsh pic in closet",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take a picture of the model number sticker inside the battery compartment.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Photograph the sign-in sheet so I remember everyone’s names.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a front-camera shot to check if my collar is straight.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture the fallen tree branch for the insurance app.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a photo of the instruction page before I start assembling this.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Back camera photo of the eclipse glasses warning text.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Snap the shelf tag with the sale price.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a picture of the cat’s paw injury for the vet.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Use the rear lens and get the whole poster in frame.",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you grab a no-flash photo of the concert setlist on the stage?",
+    "labels": [
+      "camera"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  }
+]

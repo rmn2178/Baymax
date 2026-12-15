@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Is my Wi-Fi currently turned on?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "wifi on?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Check whether I'm connected to Wi-Fi right now.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What wireless network am I on?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show my Wi-Fi status.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Wi-Fi settings.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to the Wi-Fi panel so I can switch networks.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Turn off Wi-Fi.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Turn Wi-Fi back on for me.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Toggle Wi-Fi.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "command"
+  },
+  {
+    "prompt": "What's my current SSID?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Which network name is this phone connected to?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Am I on home wifi or did it fall back to mobile data?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Before this update downloads, make sure I'm on Wi-Fi.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need the Wi-Fi details, including signal and speed.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you show the signal level for my wireless connection?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the link speed on this Wi-Fi?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Do I actually have internet over Wi-Fi right now?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "My stream keeps buffering, check the Wi-Fi signal.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Disable wireless to save battery.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Show me info about the Wi-Fi I'm connected to.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open wifi settings so I can join the cafe network downstairs.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I forgot if Wi-Fi is even enabled on this phone.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need my local IP on the current Wi-Fi.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's my phone's IP address on this network?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check if I'm connected to the office guest wifi.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Is the SSID 'Airport_Free_WiFi' the one I'm on right now?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open the wifi page, I want to disconnect for a minute.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show whether Wi-Fi is enabled but not connected to anything.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you tell if my wireless has internet access or it's just connected with no internet?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "wifi status pls",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wfi on or nah",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "lemme see what network i'm on",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open settings for wifi, I need to hop onto the hotel network.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check my RSSI on the current Wi-Fi connection.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "How strong is the wifi signal out here on the porch?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can I see if this phone is connected to anything or just has Wi-Fi turned on?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring up the Wi-Fi controls.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "command"
+  },
+  {
+    "prompt": "Take me to wireless settings.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "command"
+  },
+  {
+    "prompt": "What's the network speed in Mbps for my current Wi-Fi link?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to switch from the neighbor's extender to my main router, open Wi-Fi.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Am I connected to '<unknown ssid>' or a real network?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check whether the current Wi-Fi has internet capability.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I think the router came back online; is my phone on Wi-Fi again?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open the Wi-Fi panel so I can reconnect after the outage.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need wireless info for troubleshooting.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show connected network, signal bars, link speed, all that.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you check if wifi is disabled?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm about to cast to the TV, verify I'm on the house Wi-Fi.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open Wi-Fi settings so I can join 'SmithFamily-5G'.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "what ssid am i using rn",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need to know whether I'm on cellular or wireless before I upload 4 gigs.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Turn wifi off, or at least take me where I can do it.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you open the Android Wi-Fi panel?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me my Wi-Fi connection details like IP and signal level.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is this thing connected to the internet through Wi-Fi or just sitting there?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Bring up Wi-Fi because the coffee shop login page isn't appearing.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How many bars-ish is my Wi-Fi signal right now?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "What's the RSSI value for the current access point?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the wireless network name before I give IT a screenshot.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open wifi so I can forget this network manually.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you tell me if Wi-Fi is enabled and whether it's actually connected?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the current Wi-Fi SSID and local IP.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just landed, open Wi-Fi settings so I can join airport internet.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "wifi details",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "wireless info",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "internet over wifi working?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take me to the page where I can toggle Wi-Fi on Android.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you check whether my phone sees itself as connected to a Wi-Fi network?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need my current wireless connection name for the printer setup.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open Wi-Fi settings; I want to move to the 5 GHz band if that's a separate SSID.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the signal level out of 4 or 5 for this Wi-Fi?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is Wi-Fi disabled entirely or just disconnected?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Check if I'm connected to any access point at all.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to see whether the SSID is hidden/unknown.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you open wifi settings? my phone won't autojoin the train station network.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How fast is the current Wi-Fi link according to Android?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "See if this Wi-Fi has internet before I start the backup.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open wireless settings, please.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "polite"
+  },
+  {
+    "prompt": "Quick check: wifi or no wifi?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I only want to know the network name I'm attached to.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check the wifi signal because calls are glitchy on this floor.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Bring me to Wi-Fi settings so I can join eduroam.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's my connected SSID and IP address?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you confirm whether Wi-Fi is on but not giving internet?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open wifi controls for me",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "command"
+  },
+  {
+    "prompt": "Status of wireless network, please.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need to know if I'm on the guest network before I send this file.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "show wifi rssi and link speed",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Take me to the Wi-Fi screen; I need to toggle it after airplane mode.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is the phone connected to Wi-Fi with a valid local IP, or not?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check the wireless connection details on this device.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to reconnect to 'Library_Public', open the Wi-Fi menu.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Signal strength on my current wifi?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what network am I hooked to",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open the panel to switch Wi-Fi off for a second and back on.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is this device using Wi-Fi internet right now?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you show if wireless is enabled in system settings?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need wifi stats for debugging the smart bulb setup.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open Wi-Fi because the password prompt disappeared and I need to reconnect.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "ssid?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "ip on wifi?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "wifi settngs pls",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "is my internet coming from wifi rn or not",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Could you show me whether the active network over Wi-Fi actually has internet capability?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I moved rooms and want to see if signal dropped.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take me to Wi-Fi settings to join the conference network.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check if my wireless connection is enabled and identify the SSID.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the Wi-Fi link speed, not the broadband plan speed?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the wifi panel so I can disconnect from the office AP after work.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Am I connected to 'PixelGuest' or something else?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Do I have a local IP on Wi-Fi or is it showing none?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show Wi-Fi status and whether internet is reachable through that network.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to verify Wi-Fi before sending a giant WhatsApp backup.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you open wireless settings so I can pick a different SSID?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check if Wi-Fi is disabled to explain why nothing is loading.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I want the name of the router/network this phone is on.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Wi-Fi options, the hotel portal timed out.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How's my Wi-Fi signal level right now exactly?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inspect the current wireless connection for SSID, RSSI, speed, and IP?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take me where I can toggle wifi because Android won't let apps do it directly.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to see if I'm connected to any network named something other than unknown.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is Wi-Fi up?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have wireless right now",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open wifi. trying to join Mom's printer network.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you tell me whether I'm connected, and if so what SSID and signal level?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bring up Wi-Fi settings so I can toggle the radio myself.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Current wifi network + signal please",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Show if the phone has internet on the active Wi-Fi connection.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the Wi-Fi screen; the cafe QR code didn't auto-connect me.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What AP am I attached to?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to know if wireless is enabled before I blame the router.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Could you check my current Wi-Fi status and connected network name?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can u open wifi settings",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wifii status check",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "which ssid tho",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need the wifi IP because the NAS app is asking for local network details.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open Wi-Fi settings so I can jump over to the guest SSID for the projector.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Find out whether this Wi-Fi connection has internet or just LAN.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is my phone connected to wifi but showing no usable network name?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me the wireless network details from Android's side.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bring me to Wi-Fi so I can re-enter the password.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need signal info for the mesh node in the garage.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's the current wireless signal level and Mbps link rate?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open wifi settings; I need to connect to the doctor's office guest net.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Am I online through Wi-Fi or just connected to a dead router?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you check whether Wi-Fi is enabled, connected, and has internet?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want to switch networks, open the Wi-Fi chooser.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "wifi signal weak?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "show me ssid + ip",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "need wifi panel rn",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you pull up Wi-Fi settings so I can join 'Guest-2.4G' for this old camera?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Check whether the wireless radio is on and whether it's attached to any SSID.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "My download is crawling; tell me the current Wi-Fi link speed.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is my wifi connected to internet enough to start a cloud backup?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open wifi settings because I need to disable it before testing mobile hotspot.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What network am I on right this second?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need current Wi-Fi status for troubleshooting with support.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you see if the SSID is unknown or properly reported?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bring up Wi-Fi options; the apartment's 5G and 2.4G have similar names and I need to pick one.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "tell me if wifi enabled and connected",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Are we on wifi rn babe",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open the wireless menu so I can join the museum guest network.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check the connected Wi-Fi name before I print to the Epson.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Do I have an IP address from Wi-Fi or nothing assigned?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to know if Wi-Fi is disabled versus enabled-without-connection.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open wifi settings. The captive portal for the bus station keeps failing.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's the current network SSID, signal level, and local address?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you verify I'm still on the house mesh and not LTE?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show current Wi-Fi info for this handset.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "wifi internet ok?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "go to wifi toggle screen",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "command"
+  },
+  {
+    "prompt": "Need to reconnect after the router reboot, open Wi-Fi.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check signal strength because the backyard camera setup is failing.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you tell what wireless network this Android device thinks it's on?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bring up Wi-Fi settings so I can turn it off during the flight.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Do I have Wi-Fi internet or just an SSID with no real access?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's my current Wi-Fi connection speed in Mbps?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need my SSID for the smart plug onboarding flow.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open wireless settings, I need to join a hidden-ish network manually.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check if the current Wi-Fi reports signal level 0-ish because I'm far from the router.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is wifi enabled on this thing yes or no",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what's the local ip over wifi",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open Wi-Fi so I can switch from office guest to office secure.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please show whether I'm connected to a Wi-Fi network and what it's called.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the Wi-Fi panel; my phone won't roam to the stronger node.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check my wireless connection quality before I upload a 2 GB video.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show me whether the active connection has internet capability over Wi-Fi.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you open Wi-Fi settings so I can toggle off the radio to save battery at night?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Current wifi details please, especially SSID and signal.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take me to Wi-Fi; need to join the Airbnb network from the sticker on the fridge.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How strong is the wireless signal and what's the link speed?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just want to know if Wi-Fi is disabled, enabled, or actually connected.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open the Wi-Fi settings page because the conference QR join failed?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "what wifi am i on and do i have internet",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Check the SSID before I cast Spotify to the speaker.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open Wi-Fi so I can move this phone onto the IoT network.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need Android's current wifi status object basically.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you inspect whether the Wi-Fi manager says it's enabled?",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me the current connected network, if any, and whether Wi-Fi has internet.",
+    "labels": [
+      "wifi_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Swipe up.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll down one screen.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Swipe left to go to the next page.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Flick right to dismiss this card.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drag from the bottom of the screen to the top.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pan the view leftward.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do a fling up.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Scroll the feed down a bit.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe from 200,1500 to 200,500.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Drag slowly from the center to the bottom.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull the notification shade down.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe down from the top to reveal notifications.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dismiss this item by swiping right.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scroll the horizontal carousel to the left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Move the content up so more shows below.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Perform a swipe gesture up.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Swipe left on the current screen.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a drag gesture from 500,1000 to 500,200 over 400ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe up to scroll, I just need a single page flick.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Drag the element with a 2-second press-and-move.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you scroll this chat upward a little?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Push the page down so I can see the top again.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Nudge the screen to the right.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I need a left swipe here, not a tap.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Drag from the middle toward the top edge.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fling the list downward fast.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Slide the carousel right one card.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scroll up just a tiny bit.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Do a slow downward drag for about 1200 ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe from the center to the left edge.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull down from near the status bar.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe the screen right to left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Move the feed down, I overscrolled.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Scroll back toward the beginning.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Drag upward starting around the lower half.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please swipe down once.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Go ahead and swipe right on this row.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Quick flick up.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Long press and drag from 540,1500 to 540,600 for 1800ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe 300,900 to 900,900.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you drag from x 820 y 1400 up to x 820 y 400?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scroll the photo strip left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull the sheet down to close it.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Push the bottom sheet upward.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe down from 540,300 to 540,1300.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you swipe from 100 to 900 horizontally across the center?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Move this panel off to the left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "One more swipe up, please.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want a gentle drag downward, not a fast fling.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Scroll the timeline lower so newer posts appear.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring the notification drawer down from the top.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe up from 540,1700 to 540,700 in 300ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Do a 2 second drag from 400,1200 to 400,300.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Slide left through the onboarding cards.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Flick the map a bit to the west.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scroll the article so I can read further down.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull to the right like I'm dismissing a mail item.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe down enough to refresh if needed.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Drag from near the top to the bottom slowly.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "shwip up",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "scroll dn a lil",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "swpie left on this screen",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "drg from 250,1400 to 250,500",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "pull notif shade dwn",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "flick rite to dismiss",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u move the page up some",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "draggg slowly from center to bottom",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Need the view shifted left a touch.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send the content upward so the comments below show.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Throw the list upward quickly.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Drag this card down offscreen.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe from 50,960 to 1030,960.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe from 1030,960 back to 50,960.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Move from 540,1100 to 540,800 very slightly.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Do a long hold then drag upward about half a screen.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open notifications with a downward swipe.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scroll the feed upward one page.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Shift the gallery to the next image on the left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you pan right across this canvas?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I missed it, swipe down and bring that section back.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Slow drag from 600,1600 to 600,200 over 2500 milliseconds.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe up from the bottom center.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a downward gesture starting near the notch.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scroll left on the stories row.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Move the screen rightward a bit.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe 540 1500 540 500.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you do a right swipe around the middle of the display?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Drag from x1=700 y1=1400 to x2=200 y2=1400.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give me a short upward flick.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Keep it pressed and slide down for 1500 ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe to the previous panel on the right.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scroll until the next chunk of comments is visible.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Move the drawer down from the top edge.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "From the screen center, drag left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you swipe from bottom to top in one motion?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Do a rightward pan across the center line.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need a downward swipe, medium speed.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please scroll the page toward the footer.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Pull the screen content lower so the header reappears.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Slide this horizontally to the left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "swipe up pls",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "go left one page kinda quick",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "drag frm botom to top",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "need notif drawer open, swipe dwn from top",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Move from 540,1800 to 540,400 in 280ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Drag from 540,400 to 540,1800 in 600ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe from 800,960 to 280,960 over 350ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Use a slow swipe right, around one second.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scroll up enough to reveal the search bar again.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Push the list down, I want older messages above.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Fling left through these product photos.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe down to collapse whatever is expanded here.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Drag this from center to bottom edge over 2.4 seconds.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you move the screen content west a little?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "I need the viewport nudged south.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Do the gesture that reveals Android notifications.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "One horizontal swipe to the right should do it.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll back up, but not all the way.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take the carousel left by one item.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Dismiss the banner with a rightward swipe.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe from 540,960 to 540,710, just a small nudge.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Drag downward from 540,250 to 540,1550 to open the shade.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you do a long press drag from 300,1300 to 900,1300?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Push left across the midline.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Flick up through the feed like a normal scroll.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Make the content slide down so I can see the top cards again.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I want to drag from the bottom-right toward center.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe toward the east.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Swipe toward the west.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Toward the north please, one quick gesture.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Toward the south, slow and deliberate.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Scroll the Reels tray sideways to the left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull the mini player down.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send a swipe from 920,1700 down to 920,700.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Do a press-and-drag from 540,960 to 540,1460 for 2000 ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe right across the card stack.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you scroll down just enough to expose the button?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Move the sheet upward until it snaps open.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring the page lower; I need the top nav back.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Swipe from mid screen to the left edge, medium pace.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "go up a screen",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "slide it down some",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "drag right from center",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "left swipe on the carousel pls",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "pan it downward a little bit",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you drag from 480,1500 to 480,300 for about 3 seconds?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Move from the lower center to the upper center slowly.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Swipe down from the very top bezel area.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Shift the content up; more stuff is below the fold.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Take me to the next screenshot by swiping left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Swipe right so the previous photo appears.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please do a drag gesture from 100,1700 to 100,300.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Drag 900,500 to 200,500.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scroll lower on this long recipe page.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring the conversation downward; I need earlier messages.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I want the panel closed by dragging it down.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Hit it with a quick swipe left.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Do an upward swipe from around y 1500 to y 900.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull from 540,200 to 540,900, slowly.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Use coordinates 250,250 to 850,250 with a 300 ms swipe.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you swipe left across the middle in about half a second?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need a long drag down, around two seconds.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Swipe up on this app drawer.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll the home feed farther down.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Move the viewport to the right like I'm browsing a panorama.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Dismiss the toast by swiping it sideways.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you pull the quick settings shade down?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Slide from 540,1500 to 540,1000, just a partial swipe.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "One slow leftward drag, please.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Swipe the gallery strip to the right.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the page advanced downward a little.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Do that Android swipe command from x1 540 y1 1600 to x2 540 y2 600.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Rightward swipe from about the center of the phone.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the notification tray with a top-down gesture.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scroll up enough that the first result is back in view.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Drag the card from center toward the bottom, hold it a bit.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "swipeee right",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "scrll up a page",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "drag 540,1600 -> 540,500 real slow",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "pan left not tap",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "notif shade pls pull dwn",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can you move this sheet northward about half a screen?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Take the list south just a touch.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Swipe from 760,1500 to 760,300 for 900ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Drag 540,1100 to 900,1100 over 700 ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Fling down to reveal the hidden header.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull the compose panel lower.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you slide the pager over to the left-hand page?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Move to the next onboarding screen with a left swipe.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use a downward swipe from near the top center.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please drag from 540,960 to 540,1560 and keep it held for 2200 ms.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need a swipe from 120,1200 to 960,1200.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you make the feed go up so newer posts disappear and older ones show?",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Shift this horizontally toward the previous tab.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scroll the article back toward the headline.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do a small downward swipe, then stop.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Glide from center toward the right edge.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Swipe down from 540,120 to 540,900 to open the tray.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Drag up from the dock area into the screen.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please scroll lower so the checkout button comes into view.",
+    "labels": [
+      "gui_swipe"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  }
+]

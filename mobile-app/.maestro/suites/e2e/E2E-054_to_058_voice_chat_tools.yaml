@@ -1,0 +1,30 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+  - voice
+---
+# E2E-054 to E2E-058: Voice ↔ Chat ↔ Tools integration
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Voice
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+# E2E-057: Switch Voice → Chat mid-session
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+# Return to Voice
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"

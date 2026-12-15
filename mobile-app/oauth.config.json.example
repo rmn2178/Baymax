@@ -1,0 +1,28 @@
+{
+  "_comment": "Copy to oauth.config.json and fill in your registered OAuth client IDs. Never commit oauth.config.json.",
+  "google": {
+    "clientId": "YOUR_GOOGLE_OAUTH_CLIENT_ID",
+    "clientSecret": "YOUR_GOOGLE_OAUTH_CLIENT_SECRET",
+    "redirectUri": "http://localhost:8085/oauth2callback",
+    "_howToGet": "console.cloud.google.com -> Credentials -> Android / Desktop OAuth client"
+  },
+  "anthropic": {
+    "clientId": "YOUR_ANTHROPIC_CLIENT_UUID",
+    "redirectUri": "https://console.anthropic.com/oauth/code/callback",
+    "_howToGet": "console.anthropic.com/oauth -> Create OAuth Application"
+  },
+  "openai": {
+    "clientId": "YOUR_OPENAI_CLIENT_ID",
+    "redirectUri": "http://localhost:1455/auth/callback",
+    "_howToGet": "OpenAI OAuth partner program"
+  },
+  "_fallback": {
+    "_comment": "Optional development fallback placeholders — configure via BuildConfig or local oauth.config.json",
+    "google": {
+      "clientId": "YOUR_GOOGLE_OAUTH_CLIENT_ID",
+      "clientSecret": "YOUR_GOOGLE_OAUTH_CLIENT_SECRET"
+    },
+    "anthropic": { "clientId": "YOUR_ANTHROPIC_CLIENT_UUID" },
+    "openai": { "clientId": "YOUR_OPENAI_CLIENT_ID" }
+  }
+}

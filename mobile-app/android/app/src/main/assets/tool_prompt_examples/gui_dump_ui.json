@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Dump the current UI hierarchy.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the full view tree of this screen.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "uiautomator dump the active window.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "toolish"
+  },
+  {
+    "prompt": "What's the entire layout XML for what's visible right now?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read every node on screen, not just interactable ones.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List all views on screen with their bounds and resource IDs.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the raw accessibility tree.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need everything on this screen — text labels, containers, the lot.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show me the app's full UI hierarchy so I can see how everything is nested.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Pull the complete UI structure so I can debug layout.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the XML of the current window.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Inspect every node the system knows about on this screen.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dump the full screen hierarchy so I can see which resource IDs are on this page.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Dump the view hierarchy including non-clickable text.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me coordinates and class names for everything visible.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a full hierarchy snapshot of this activity's screen.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Export the uiautomator dump so I can grep it.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "toolish"
+  },
+  {
+    "prompt": "Return all elements, interactable or not.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Capture the accessibility layout for analysis.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the widget tree before choosing an action.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you dump this screen's UI?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the full node tree for what I'm looking at.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Before we tap anything, enumerate every visible element.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Please read the whole screen, including labels that aren't buttons.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What does the app expose in the hierarchy right now?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Grab the current UI dump.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I want the screen's XML, not a summary.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Fetch the active window hierarchy and include bounds.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the page like uiautomator would.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can I see the full tree of visible controls and text?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Dump all visible nodes from the foreground app.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me every element on screen with clickability info.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Output the UI hierarchy for the screen that's open now.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the current view hierarchy to debug selectors.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Print the accessibility node tree for this page.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What are all the visible widgets right now?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me a full dump of the present screen.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List text, ids, bounds, and whether each thing is clickable.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read out the complete UI layout from the device.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the raw node dump before I script the next step.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Get me the onscreen hierarchy.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Show every visible element even if it's just static text.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pull the full XML tree for the active app screen.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What is actually visible in the hierarchy right now?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Inspect the foreground window and return all nodes.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a UI dump of this exact moment.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Dump the screen tree so I can match resource-id values.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Can you capture the view hierarchy with coordinates?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show the full layout tree of the current activity.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get every node from the visible interface, not just actionable ones.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I only want the current UI hierarchy, nothing else.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need a uiautomator-style dump of whatever screen is in front.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "toolish"
+  },
+  {
+    "prompt": "Return the whole accessibility hierarchy for this app state.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's on screen in a full UI hierarchy, not just a summary?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Collect the current widget tree.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Give me all visible nodes with their bounds rectangles.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want to inspect the page structure before interacting.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Dump UI pls.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "ui tree rn",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "need full screen xml asap",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "show all elems visible now",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "uiauto dump this page for me",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u dump every node on the scren",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "gimme the hierarchy for w/e app is open",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "raw ui dump, don't filter buttons only",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "can you dump the full hierarchy and show which resource ids are on this screen atm",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "grab the current accesibility tree",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "need the full ui dump w/ bounds + text + rid for everythng visible",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "pls export the active window xml",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "screen dump please, all nodes, all attrs you can see",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "before I click sign in, show me the complete widget hierarchy.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I'm stuck choosing a selector; dump the whole UI tree for this login page.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "What does Android think is visible here? give me the nodes.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you inspect this screen and enumerate every visible view?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need a machine-readable dump of the current interface hierarchy.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please capture the layout hierarchy for the app's current state.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Show me every text label and container currently rendered.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want the active screen's full UI hierarchy so I can analyze it offline.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analysis"
+  },
+  {
+    "prompt": "Return the current screen contents as a hierarchy, not a screenshot.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Give me the view dump for the page that's open after checkout.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "We need the full screen tree before deciding where to tap.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you capture all visible nodes from this settings screen?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull the hierarchy for the open modal too, if it's part of the current window.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Read all visible elements from the current app, including disabled controls.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "List every node with its text and screen bounds on this page.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Get me the tree of this Android screen for locator debugging.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "I need to know what the accessibility layer can see right now.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fetch the current hierarchy so I can inspect non-clickable labels.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please dump the entire page structure from the foreground window.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What does the widget hierarchy look like at this moment?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Capture all visible UI elements on the current screen.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need every element with ids, text, and interaction flags.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Dump the active layout tree and include leaf nodes.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Get the raw XML hierarchy from the device UI.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the full node tree of whatever screen is showing.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you expose the current interface as a full structured hierarchy?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I don't need a screenshot; I need the underlying UI hierarchy.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Take a hierarchy snapshot of this app screen.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Return the visible view tree for the current activity state.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to inspect every UI node before automating the next step.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "What nodes are present on screen, with coordinates?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Dump all visible elements so I can search for the right resource-id.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Give me a complete parseable tree of the current Android UI.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please surface the whole accessibility hierarchy for analysis.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analysis"
+  },
+  {
+    "prompt": "I need the foreground screen's XML dump right now.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open app is weird; show me the full hierarchy instead of guessing.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you return every currently visible node and its properties?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the active window into a structured UI dump.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the hierarchy of this splash-like screen too.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Dump the visible control tree from top to bottom.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the screen's XML tree including textless containers.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you pull all widgets on screen, even if they can't be tapped?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Tell me everything in the current UI hierarchy.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Full ui automator tree for this page, please.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "toolish"
+  },
+  {
+    "prompt": "Need the current screen hierarchy as JSON-ish structured data.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "analysis"
+  },
+  {
+    "prompt": "Extract all visible nodes from the current window for me.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inspect the current screen and dump the hierarchy with every resource-id present?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want the element tree for the app screen that's open after tapping profile.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Return the full page hierarchy so I can compare bounds between elements.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "debugging"
+  },
+  {
+    "prompt": "show ui hierarchy after this popup appeared",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need a dump of all visible nodes in the foreground app right now.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "current screen tree pls incl non clickable stuff",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "all onscreen elements with bounds + clickability, thanks",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what's the raw xml behind this screen",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "dump the page structure before the animation changes it again",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "grab every visible thing in the hierarchy, even empty containers",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the widget tree from the active window for a bug report.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please return a full UI dump of the current page in the app.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Map out the current screen's nodes and bounds.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me what's in the hierarchy after the bottom sheet opened.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "List every visible element and whether it's clickable, checkable, or enabled.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need to inspect the entire screen tree for hidden selector issues.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Pull the accessibility-visible layout for this exact state.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analysis"
+  },
+  {
+    "prompt": "What can uiautomator see on this screen right now?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the node hierarchy that Android automation would read.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a structured dump of the current UI before running assertions.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "testing"
+  },
+  {
+    "prompt": "Please capture all elements on this page so I can sanity-check IDs.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "full tree of current app window, not just buttons",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "screen xml with ids/text/bounds pls",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "ui hierarchy dump for the active app pls",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "enumerate every visible node from this window",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "read the current layout hierarchy into a dump",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the full UI element list for the current screen.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Could you expose all screen elements for the current activity?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Dump the interface tree so I can see labels that aren't tappable.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the active view hierarchy after the keyboard popped up.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Show me every node currently rendered in the foreground window.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the app's current full UI hierarchy with element metadata.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analysis"
+  },
+  {
+    "prompt": "Capture the visible hierarchy of this screen for later analysis.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analysis"
+  },
+  {
+    "prompt": "Please inspect and dump all present UI nodes.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to know the exact bounds of every visible element right now.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Return the screen hierarchy including static text and layout containers.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the current accessibility node dump for this dialog.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What's the complete hierarchy of the screen after search results loaded?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Give me a raw dump of all views in the active Android window.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please list the visible classes, text, ids, and bounds on this page.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the exact UI tree because selector guessing keeps failing.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Show me everything visible to automation on the current screen.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you dump the current screen's xml hierarchy for debugging?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the full accessibility tree from the app as it is now.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analysis"
+  },
+  {
+    "prompt": "Get me all current UI nodes, including non-interactive ones.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What elements are actually in the active window at the moment?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "full tree for this dialog",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "xml dump of this page",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "read every node here",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "need hierarchy for this state",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "show tree for the foreground screen",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "all visible nodes after this step",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "dump nodes for this screen please",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "ui dump after navigation drawer opened",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you get the hierarchy for the screen under this loading overlay?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "I need the current page structure from Android's point of view.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Output every visible UI element on this screen with metadata.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please fetch the widget hierarchy that corresponds to what's currently displayed.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Dump the current interface so I can inspect container nesting.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "debugging"
+  },
+  {
+    "prompt": "What does the rendered screen look like as a node tree?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Capture the active window's full XML and element list.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to parse the current UI tree, so first dump it all.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Could you list every visible node after the permission dialog showed up?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "grab ui dump now before i lose the state",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "pls show the whole page hierarchy incl labels",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what can the automation layer inspect on this screen?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want the hierarchy of this app screen, complete with resource IDs and bounds.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the entire current layout tree from the device and return all elements.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need every visible element from the current screen for test authoring.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "testing"
+  },
+  {
+    "prompt": "Can you surface the UI structure that's currently on screen?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Dump the current screen's tree, including nodes with no text.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show me the present UI hierarchy so I can choose the next action intelligently.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "ui dump for this weird half-loaded page",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need raw accessibility/layout dump of active screen",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you return the visible node hierarchy for this in-app browser page?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take the current Android UI and dump every visible node in it.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the exact screen hierarchy after the toast disappeared.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Get all elements from the current window so I can inspect bounds overlap.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Please dump whatever is visible right now into a full UI tree.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "show me screen structure after login error banner appeared",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need full uiautomator hierarchy from the current app state.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "toolish"
+  },
+  {
+    "prompt": "What is the complete element tree for the foreground screen?",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Capture all current nodes with their properties for a layout debug session.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Dump the visible UI hierarchy from this Android screen, including containers and static text.",
+    "labels": [
+      "gui_dump_ui"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  }
+]

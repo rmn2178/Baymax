@@ -1,0 +1,17 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-017: Neural swarm background renders on all screens
+- launchApp
+- assertVisible:
+    id: "neural-swarm"
+- tapOn:
+    id: "dock-tab-chat"
+- assertVisible:
+    id: "neural-swarm"
+- tapOn:
+    id: "dock-tab-command"
+- assertVisible:
+    id: "neural-swarm"

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Get detailed info about com.spotify.music.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the version of WhatsApp installed.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How big is the Chrome APK on my phone?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "When was Instagram last updated?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What permissions does TikTok request?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is this a system app or user-installed? Check com.android.settings.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "package info com.google.android.gm",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "apk size of facebook",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me the target SDK for com.android.chrome.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the install date for YouTube?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many activities and services does com.whatsapp have?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Inspect com.whatsapp and give me the installed app details.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "inspection"
+  },
+  {
+    "prompt": "Check if the browser app is debuggable.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to see UID and data dir for the Gmail package.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dig into the details of com.android.settings.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dump metadata about this installed package: org.thoughtcrime.securesms.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the APK path and version code for Signal.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Full breakdown of com.microsoft.office.outlook please.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "When did I first install this app: com.google.android.youtube?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Inventory of permissions the camera app declares.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me the version name and version code for com.android.vending?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need package details for com.google.android.apps.maps, especially the process name.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up whether com.discord is enabled and where its data directory lives.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me package metadata for com.snapchat.android.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just need the APK file path for com.netflix.mediaclient.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What is the package size in MB for com.amazon.mShop.android.shopping?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check the min SDK and target SDK of com.zhiliaoapp.musically.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many broadcast receivers are in com.google.android.calendar?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Count the content providers in com.dropbox.android.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is com.google.android.apps.photos running as a system app?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Does com.android.chrome request location permission?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List every declared permission for com.instagram.android.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the package info for com.reddit.frontpage and include whether it's debuggable.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need install and update timestamps for com.microsoft.skydrive.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which UID is assigned to com.google.android.contacts?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the app label and package name for com.google.android.keep.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull package details for org.mozilla.firefox.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is org.videolan.vlc installed as an external-storage app?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me whether com.adobe.reader uses largeHeap.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the data dir, sourceDir, and process name for com.google.android.apps.docs.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "My bank app keeps crashing after an update; when exactly was it last updated? It's com.chase.sig.android.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trying to see if my old Kindle app is ancient or not — what's its target sdk? package is com.amazon.kindle.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you inspect Spotify on this phone and tell me the version plus install date?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Before I troubleshoot Signal, I want the full package breakdown for org.thoughtcrime.securesms.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is the settings app part of the system image here or something user-installed?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to compare the size of Telegram's APK with another build later, give me the current APK size for org.telegram.messenger.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the data directory path for the Slack app? I mainly need the location. package com.Slack.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I'm auditing permissions. Start with Facebook and show what permissions it declares.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you check whether the Gmail app on this device is debuggable or not?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trying to identify a weird package: com.google.android.webview. Give me the full installed-app metadata.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "For Discord, how many services does the installed app expose?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the first install date for Uber on this phone, package com.ubercab.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What version of Maps do I actually have installed right now?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do we know if YouTube is enabled and what UID it runs under?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm cleaning storage. How large is the APK for Dropbox?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you inspect com.duolingo and tell me min sdk, target sdk, and version?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find out whether TikTok is flagged as a large heap app.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How many app components does Outlook have in total? I'm interested in activities, services, receivers, providers.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a quick readout of the package info for the Play Store app.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What process name does Google Photos use on this device?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "pkg info signal",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "gmail package details",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "chrome apk path",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "youtube install time",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "tiktok perms",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "discord version code",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "maps target sdk?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "outlook uid",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "facebook data dir",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "is vlc system app",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "telegram component counts",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "snapchat last update",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "reddit apk mb",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "firefox min sdk",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "kindle debuggable?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "dropbox providers count",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "photos process name",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "webview package dump",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "calendar receivers",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "slack enabled or disabled",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pakage info for com.whatsapp plz",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wht version is com.spotify.music on this phone",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "how bigs the apk for chrome",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "instal date of youtube app",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "does tiktok ask for camra permisions",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is com.android.settings a sysem app",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need uid + datadir for gmail asap",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "shw me apk path n ver code for signal",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "full brakedown of com.microsoft.office.outlook",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wen did i first instal instagram",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "count activites n servises in whatsapp",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is browser app debugable",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "com.google.android.gm pkg meta",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "whatz the target sdk of maps app",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need perm inventory for camra app",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "how meny recievers in calendar",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is vlc extarnal storage installed",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "dropbox pakage providers??",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "duolingo min sdk pls",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "play store last updatd when",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Check whether com.android.shell is marked debuggable and report its UID.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I need to know if com.google.android.permissioncontroller is a system package and what target SDK it declares.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Inspect com.android.bluetooth: install time, update time, permissions count, component counts.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Show me the APK path for com.google.android.overlay.modules.ext.services if it exists.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "For com.google.android.modulemetadata, tell me version code and whether the app is enabled.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Does com.android.providers.media request any permissions, and how many providers does it expose?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Get package details for com.google.android.packageinstaller, including process name and data dir.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "How many services are declared by com.android.systemui on this device?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Tell me whether com.google.android.apps.nexuslauncher is a large-heap app.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need the min/target sdk and apk size for com.google.android.inputmethod.latin.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Dump metadata for com.android.printspooler.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Which package path is backing com.android.documentsui?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you inspect com.google.android.cellbroadcastreceiver and count its receivers?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "What's the first install date for com.android.providers.downloads?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Show version, UID, and enabled state for com.android.dialer.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Is com.android.camera2 external-storage installed or internal?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "What permissions are requested by com.android.nfc?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need full package info on com.google.android.ext.services.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "How many activities does com.android.settings.intelligence expose?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Tell me the process name for com.google.android.as.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I'm about to file a bug and they asked for the exact app build. Can you pull the version name and code for Instagram?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "My coworker says our Teams app might be side-loaded. Check package info for com.microsoft.teams and tell me if it's a system app, external, or debuggable.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you look at Firefox for Android and list the permissions it declares?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the APK path because I'm comparing installs across devices. Please fetch it for WhatsApp.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Just sanity-checking: when did Telegram get installed on this phone, and when was it last updated?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For the Play Services package, I want the full metadata dump, not just the version. package com.google.android.gms.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you inspect Drive and tell me the source APK path, data dir, and process name?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Trying to shrink memory issues: does Chrome declare large heap?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I suspect this package is disabled. Show me whether com.google.android.googlequicksearchbox is enabled.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the component counts for the Pixel launcher package.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Before we migrate devices, grab package details for Adobe Acrobat Reader on this phone.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you tell if the carrier services app is installed as a system package? package com.google.android.ims",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the UID for Spotify and is it enabled?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me the package metadata for Zoom, package us.zoom.videomeetings.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Do a package inspection on Google Keep and include permissions plus apk size.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I forgot whether I installed VLC from the store or it came with the ROM. Check if it's a system app and when it was first installed.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For Snapchat, I only care about version, update date, and the APK size.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open package details for Reddit and tell me how many activities and services it has.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to know whether the YouTube Music app uses external storage. package com.google.android.apps.youtube.music.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please inspect com.google.android.apps.messaging and tell me version, UID, and permissions count.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show installed-app details for WhatsApp package com.whatsapp.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Package summary for com.instagram.android please.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you inspect org.mozilla.focus and tell me min sdk plus target sdk?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How many permissions does com.brave.browser request?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's the APK size in bytes and MB for com.google.android.apps.tachyon?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the data directory for the Google Home app, package com.google.android.apps.chromecast.app.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me the version of the Google Files app installed here. package com.google.android.apps.nbu.files.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Is com.google.android.calculator a system app?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Give me full package info for com.transsion.phonemaster if it's installed.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Check whether com.skype.raider is debuggable.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How many services and receivers belong to com.pinterest?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What process name does Amazon Shopping use? package com.amazon.mShop.android.shopping.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show package info for Shazam: com.shazam.android.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need target sdk, min sdk, and version code for CapCut, package com.lemon.lvoverseas.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Is com.ss.android.ugc.instagram.trill a large-heap app?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What was the first install time for com.tencent.mm?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pull the permissions list for com.paypal.android.p2pmobile.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How many providers are declared by com.google.android.apps.translate?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Where is the APK located for the LinkedIn app? package com.linkedin.android.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show me whether com.todoist is enabled and what UID it uses.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I found package name com.evernote in a log. Can you tell me what app it is, what version it is, and where its APK lives?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need a clean metadata readout for com.google.android.apps.walletnfcrel before I reset this phone.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you check if com.microsoft.emmx is installed on external storage and how large the APK is?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Does the installed Disney+ app request notification-related permissions? package com.disney.disneyplus.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "For com.fitbit.FitbitMobile, when was it updated last and how many activities does it have?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Inspect the Google app package and tell me the process name plus permission count.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I want the package details for com.android.dialer, especially whether it's enabled and system-level.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you look up com.google.android.apps.subscriptions.red and give me version info?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need APK path + data dir for Pocket Casts, package au.com.shiftyjelly.pocketcasts.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "How many receivers and providers are inside the Google Calendar app package?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Show me if com.adobe.lrmobile is debuggable and what its target sdk is.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Check package info for the Microsoft Authenticator app.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What's the UID and install date for the Google Meet app? package com.google.android.apps.meetings.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Do a full installed-package dump for com.nordstrom.app.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need to know if com.google.android.apps.magazines is still enabled on this device.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please inspect the package org.kman.AquaMail and list its permissions.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Give me the version, apk path, and component counts for the Etsy app.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "How big is the APK for the Google News app? package com.google.android.apps.magazines.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Tell me whether com.google.android.apps.docs.editors.sheets runs in a custom process.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Package report for com.bukalapak.android, including min sdk and first install date.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I'm reconciling an app inventory spreadsheet and one row just says 'Chrome on Alice's phone'. I need the installed package details for Chrome here — version name, version code, APK size, install date, update date, and whether it's debuggable.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "We have a security checklist asking whether a few messaging apps are system packages or regular user apps. Start with Signal and give me the full package metadata so I can copy it into the ticket.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Something about Gmail feels off after migration from my old phone. Could you inspect the installed Gmail package and show the UID, data directory, APK path, permissions count, and target SDK?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "I'm testing backup behavior and need to know exactly where the app package lives plus whether it stores data in the normal app dir. Please inspect Dropbox on this device.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Before I uninstall TikTok, I'd like a quick package summary with install time, last update, permission list, and component counts.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "For troubleshooting Android Auto, can you pull the installed package information for com.google.android.projection.gearhead, especially version, enabled state, and process name?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Need a concise but complete package report for Microsoft Outlook: version, sdk levels, APK size, permissions count, UID, and whether it's on external storage.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "I can't tell whether this launcher came from the ROM or the Play Store. Inspect com.google.android.apps.nexuslauncher and tell me if it's a system app, when it was installed, and how many activities it has.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "The MDM team wants proof of what package is actually installed for YouTube Music. Please retrieve app label, package name, version, apk path, and first install date.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Can you audit the installed package info for Google Photos and include permissions, services count, providers count, and the process name?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Need installed package details for com.google.android.apps.maps.beta.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "request"
+  },
+  {
+    "prompt": "What app label corresponds to package com.google.android.contacts, and what's its version?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Can you fetch installed metadata for io.homeassistant.companion.android?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Show permissions and UID for org.schabi.newpipe.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "How many services does com.google.ar.core have?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Need the APK path for com.termux.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Is com.wire debuggable?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "What's the last updated date for com.google.android.apps.youtube.kids?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "Give me min sdk / target sdk for com.duckduckgo.mobile.android.",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "How many providers does com.mxtech.videoplayer.ad expose?",
+    "labels": [
+      "package_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  }
+]

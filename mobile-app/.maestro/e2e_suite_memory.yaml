@@ -1,0 +1,117 @@
+# E2E Suite: Test memory features via chat
+# Covers: fact extraction, recall, long-term memory, context optimization, self-learning
+
+appId: com.baymax.app
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── M1: Fact Storage — tell agent a personal fact ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "My name is TestUser and I live in Munich. Remember this."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# ── M2: Fact Recall — ask agent to recall ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "What is my name and where do I live?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "TestUser"
+    timeout: 60000
+
+# ── M3: Multiple facts — store more ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "I prefer dark mode, I drink green tea every morning, and my dog is named Luna."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# ── M4: Cross-session recall ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "What is my dog's name?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "Luna"
+    timeout: 60000
+
+# ── M5: Context coherence — long conversation ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Tell me briefly about the history of computing in 2 sentences."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# Follow-up to test context maintained
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "What did I just ask you about?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "computing"
+    timeout: 60000
+
+# ── M6: Self-learning preference ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "I prefer very short and concise answers from now on. Just a few words."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# ── M7: Context budget — verify context is still coherent after many messages ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Summarize everything you know about me in one sentence."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "TestUser"
+    timeout: 60000
+
+# No errors
+- assertNotVisible:
+    text: "Agent execution failed"

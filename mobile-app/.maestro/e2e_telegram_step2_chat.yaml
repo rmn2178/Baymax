@@ -1,0 +1,28 @@
+appId: com.baymax.app
+---
+# Step 2: Ask agent to create an incoming_call trigger via chat
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# Navigate to Chat
+- tapOn:
+    id: dock-tab-chat
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# New chat
+- tapOn:
+    id: new-chat-button
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 2000
+
+# Type and send message
+- tapOn:
+    id: chat-input
+- inputText: "When somebody calls me, send me a notification message to Telegram with the caller phone number. Use the manage_trigger tool to create an incoming_call trigger."
+- tapOn:
+    id: chat-send-button

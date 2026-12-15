@@ -1,0 +1,22 @@
+appId: com.baymax.app
+tags:
+  - lifecycle
+  - P4
+---
+# LIF-014: App handles missing permissions gracefully
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Config → Permissions
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Permissions"
+    direction: DOWN
+- tapOn: "Permissions"
+- waitForAnimationToEnd
+
+# Verify permissions section loads
+- assertVisible:
+    id: "config-screen"

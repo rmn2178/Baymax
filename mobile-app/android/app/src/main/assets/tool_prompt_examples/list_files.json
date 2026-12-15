@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "List the files in /sdcard/Download.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me what's inside /sdcard/Documents.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's in the DCIM folder on my phone?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "ls /sdcard/Music",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me a directory listing for /sdcard/Movies.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to see everything in /storage/emulated/0/Download.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show files under /sdcard/Pictures.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Browse the contents of /sdcard/WhatsApp/Media.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What files are in /sdcard/Documents right now?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a quick inventory of /sdcard/Telegram.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you list the entries in /sdcard/Books?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the folder contents for /sdcard/Podcasts.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dump everything in /sdcard/Recordings.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Peek inside /storage/emulated/0/Documents.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Enumerate the files and folders in /sdcard/Android.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's sitting in /sdcard/Bluetooth?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the top-level stuff in /sdcard/Movies.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a non-recursive listing of /sdcard/Documents.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me what's inside /storage/emulated/0/Pictures.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Walk through /sdcard/Pictures recursively to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Recursively list everything under /sdcard/Documents to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show all files and subfolders below /sdcard/Download up to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do a recursive file listing for /sdcard/Music to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a tree of /sdcard up to 2 levels deep.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List /sdcard/WhatsApp/Media recursively, max depth 4.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me a recursive directory dump of /sdcard/Movies with depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show everything nested inside /sdcard/Android/data up to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Map out /sdcard/Documents recursively but stop after 5 levels.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tree view for /sdcard/Download, depth 2 please.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Recursively browse /sdcard/Telegram/Telegram Documents to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List every file under /sdcard/Books with subfolders included, max depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Go through /storage/emulated/0/Music recursively to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the folder tree for /sdcard/Pictures, max depth 6.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Walk the directory /sdcard/Movies and include nested folders up to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scan through /sdcard/Download recursively to depth 3?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the contents of /sdcard/DCIM with subdirectories up to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List everything under /storage/emulated/0/WhatsApp recursively to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List only the *.pdf files in /sdcard/Download.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me every *.jpg in /sdcard/Pictures.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Find *.mp3 files inside /sdcard/Music.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "I just want *.txt entries from /sdcard/Documents.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "List *.zip in /storage/emulated/0/Download.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Show only *.png under /sdcard/DCIM/Screenshots.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Can you browse /sdcard/Movies and keep only *.mkv?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "List the *.docx files in /sdcard/Documents.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Give me every *.apk inside /sdcard/Download.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Show *.wav files from /sdcard/Recordings.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Recursively list *.jpg under /sdcard/Pictures.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Walk /sdcard/Documents and show only *.pdf matches.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Show me all *.heic files in /storage/emulated/0/DCIM.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "List *.csv from /sdcard/Download, including subfolders.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Find *.log files under /sdcard/Android/data.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "I need only *.srt files in /sdcard/Movies.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Display *.epub inside /sdcard/Books.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "List *.json files in /sdcard/Download recursively.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Show me every *.webp in /sdcard/Pictures/Memes.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Can you list *.nomedia files under /sdcard recursively?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Give me a directory listing of /sdcard/Download with modification dates.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Show the files in /sdcard/Documents along with size and last modified time.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "I want the contents of /sdcard/Music including file sizes.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "List /sdcard/Movies and include timestamps.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "What is in /sdcard/Pictures, with names and modified dates?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Need an inventory of /sdcard/Books with dates.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Show me /sdcard/DCIM entries with file/folder status and size.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "List the contents of /sdcard/Telegram with metadata.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Can I get a directory listing for /sdcard/Recordings with modification times?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "What's in /sdcard/WhatsApp/Media? include names and sizes.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Show me every entry in /sdcard/Documents and when it was last changed.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Directory listing of /sdcard/Movies with sizes please.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Give me the contents of /sdcard/Download and the last modified date for each.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "List items in /storage/emulated/0/Pictures with file size info.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Show /sdcard/Documents with names, sizes, and modified dates.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "what files do i have in /sdcard/Documents",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Show folder /sdcard/Music",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Inside /sdcard/Movies?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "/sdcard/Download ls",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Need contents of /storage/emulated/0/DCIM",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Quick look at /sdcard/Pictures",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Files in /sdcard/Documents pls",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "List dir /sdcard/Books",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can u show /sdcard/Telegram",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "what's in /sdcard/WhatsApp/Media rn",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "see files /sdcard/Recordings",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "need /sdcard/Bluetooth contents",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "check folder /sdcard/Android/data",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "inventory /sdcard/Download",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Hey, can you tell me what's sitting in /sdcard/Download before I delete anything?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I'm trying to remember whether my tax PDFs are in /sdcard/Documents, can you list that folder?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Before I send screenshots to Maya, show me what's in /sdcard/DCIM/Screenshots.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I saved a bunch of songs earlier; what does /sdcard/Music look like now?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you open /storage/emulated/0/Download and show the files there so I know what got transferred?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "My phone says storage is full, list the contents of /sdcard/Movies for me.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I think WhatsApp dumped media into a weird place, show me /sdcard/WhatsApp/Media.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please browse /sdcard/Documents; I'm looking for a file but first I need to see everything there.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me the entries in /sdcard/Telegram/Telegram Images, I want to see what arrived today.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you list /sdcard/Books? I downloaded a few epubs last night.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I forgot what is inside /sdcard/Podcasts, can you check?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a look in /sdcard/Recordings and list whatever is there.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me the folder contents for /sdcard/Bluetooth because a transfer may have finished.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What exactly is under /storage/emulated/0/Documents right now?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'd like to browse /sdcard/Pictures before backing it up.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look in /sdcard/Movies and tell me what files and folders are there.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you pull up a listing of /sdcard/Android/media?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show me all the nested stuff in /sdcard/Download but don't go crazy, maybe depth 3",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a tree for /sdcard/Documents, just a couple levels so I can understand the layout.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you recursively list /sdcard/Pictures and stop at max depth 2?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please walk /storage/emulated/0/Movies up to 4 folders deep.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want everything under /sdcard/Music including subfolders, but cap the depth at 5.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search through /sdcard/WhatsApp/Media recursively and show the structure.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Give me a recursive listing of /sdcard/Android/data with max depth 2.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Do a tree view of /sdcard/Telegram to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "List /sdcard/Documents recursively with a depth limit of 6.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Walk the Downloads directory on my phone and include nested folders up to level 4.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Recursively browse /storage/emulated/0/Pictures/Memes, depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "I need a recursive listing of /sdcard/Books and its subdirectories, depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Traverse /sdcard/Movies recursively; don't exceed depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Show /sdcard/Music as a tree with subfolders.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Please enumerate /sdcard/Download recursively to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "list only pdfs in /sdcard/Documents and include subfolders",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "I need every jpg under /sdcard/DCIM, recursive.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Can you show only *.mp4 files in /sdcard/Movies?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Browse /sdcard/Download for *.apk and nothing else.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "List only *.opus in /sdcard/WhatsApp/Media/WhatsApp Audio.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recursive"
+  },
+  {
+    "prompt": "Find all *.gif files in /sdcard/Pictures recursively.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Show me just the *.vcf files in /sdcard/Download.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Can you list *.sqlite under /sdcard/Android/data?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Need *.aac in /sdcard/Recordings.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Display only *.jpeg from /storage/emulated/0/DCIM/Camera.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "List *.md files in /sdcard/Documents/notes.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Please show only *.torrent files in /sdcard/Download.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Find *.rar in /sdcard/Download recursively.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Could you list *.mp3 under /sdcard/Music/Podcasts?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "I only want *.ini files from /sdcard/Android/data, recursive please.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Show all *.7z files in /sdcard/Download.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "My Downloads folder is chaos; list it with sizes and dates so I can see what's huge.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Can you show /sdcard/Movies with file names, sizes, and when each was modified?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "I need a detailed view of /sdcard/Documents with timestamps.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "List the contents of /sdcard/Pictures and include metadata like modified date.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filtered"
+  },
+  {
+    "prompt": "Give me /sdcard/Recordings with file sizes so I can clean up old audio.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Show the entries in /sdcard/Download with last updated times.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Could you list /storage/emulated/0/Music with names and byte sizes?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Need a directory listing of /sdcard/DCIM/Screenshots with size info.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Please display /sdcard/Telegram files with modified timestamps.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Show me /sdcard/Movies like a file manager list, with names and dates.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "List /sdcard/Documents and include enough metadata to spot recent files.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "What is inside /sdcard/WhatsApp/Media, plus size for each file?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Can I see /sdcard/Bluetooth with file details?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Give me a listing of /sdcard/Android/media with modified times.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "Open /sdcard/Download and show the entries with sizes.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "lits files in /sdcard/Downlod",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "pls show whats insde /sdcard/Documnts",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "recursivly list /sdcard/Picturs depth 3",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "need only *.pdf in /sdcard/Downlaod",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "metadata"
+  },
+  {
+    "prompt": "whts in /sdcard/DCMI",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show me evry jpg under /sdcard/Pictures",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "/sdcard/Music tree 2 lvls",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "ls /sdcard/Movies with mod dates pls",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "cn u list /sdcard/WhatsApp/Media recursive",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need dir inventry for /storage/emulated/0/Download",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show /sdcard/Recodings *.wav",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what files r in /sdcard/Bluetoth",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "list /sdcard/Documents non recusive",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "gimme /sdcard/Android/data *.log",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "dump /sdcard/Telegrm contents",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I moved some lecture notes earlier; show me what's in /sdcard/Documents/College.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please check whether /sdcard/Download/Receipts has any files in it.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open /sdcard/Pictures/Vacation2024 and list the contents.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I'd like a listing for /storage/emulated/0/Movies/Screenrecords.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Browse /sdcard/Android/media/com.whatsapp/WhatsApp/Media.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you show me what's inside /sdcard/Download/Compressed?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "List the contents of /sdcard/Documents/Scans.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What files are under /sdcard/Music/VoiceNotes?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Take a look inside /sdcard/Books/Kindle.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show me /sdcard/DCIM/Camera.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the entries in /sdcard/Pictures/Screenshots.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you browse /sdcard/Movies/Telegram?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me what's in /sdcard/Download/WhatsApp Documents.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "List /sdcard/Documents/Invoices with sizes.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you recursively show /sdcard/Documents/Projects up to depth 4?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Find *.pdf in /sdcard/Documents/Receipts recursively.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "List every file under /sdcard/Pictures/Wallpapers.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show me a tree for /sdcard/Music/Podcasts to depth 2.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you enumerate /sdcard/Android/data/com.spotify.music/files?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's inside /storage/emulated/0/Android/media/com.telegram.messenger?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please list /sdcard/Download/backup_2025 with modification dates.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the contents of /sdcard/Documents/Legal and only *.doc files.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Walk /sdcard/DCIM/Camera recursively and show only *.mp4.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show /sdcard/Recordings/Calls with file sizes.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you list /sdcard/Movies/Kids recursively up to 3 levels?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to see /sdcard/Documents/Notes like a normal folder listing.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "List /sdcard/Download/roms and filter to *.zip.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please show me what is in /sdcard/Books/Comics right now.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What does /sdcard/Pictures/Edited look like?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Quick tree of /sdcard/Documents/work depth 2.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show only *.png in /sdcard/Pictures/Screenshots.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Recursively list /sdcard/Android/media/com.whatsapp up to depth 3.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you inspect /sdcard/Movies/Clips and list the files there?",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need every *.txt under /sdcard/Documents/notes recursively.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Browse /sdcard/Download/Gmail and show me the folder contents.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "List /sdcard/Music/Playlists with names and modified dates.",
+    "labels": [
+      "list_files"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  }
+]

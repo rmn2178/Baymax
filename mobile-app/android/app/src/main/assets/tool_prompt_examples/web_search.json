@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Search the web for the latest Android 15 features.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Google \"best pizza in Brooklyn\".",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up who won the match last night.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find information about the Voyager 2 probe.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search online for tomorrow's weather in Tokyo.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Web search: symptoms of vitamin D deficiency.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What is the capital of Burkina Faso? Search it.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find me a recipe for chicken tikka masala.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up the meaning of perspicacious.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the current exchange rate for USD to EUR, search for it.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "google it",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "search: python list comprehension tutorial",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Who is the current CEO of Anthropic? Search the web.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find news about the latest AI breakthroughs.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up showtimes for the new Marvel movie.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search for nearby electric vehicle charging stations.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I forgot what year the Berlin Wall fell, search please.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you search the internet and find a good book about stoicism?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "find online",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Quick search: how tall is Mount Kilimanjaro?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you look up whether there are any train strikes in Italy this week?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Search the web for brunch spots in Austin that open before 9am.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the latest Nvidia stock news right now.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What are people saying about the Pixel 10 camera so far? check online",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find out if the Louvre is open on Tuesday.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search for the CDC page about tetanus booster timing.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you google a decent mechanic near Palo Alto that handles Subarus?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need current wildfire updates for New Mexico.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search the web for how to reset a Bosch Serie 6 dishwasher.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "look up jfk airport terminal 4 parking rates",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Who wrote the song Fast Car? search it",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find me reviews of the Garmin Forerunner 265 from the last month.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you search for a beginner friendly Muay Thai gym in Queens?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "What's the latest on the Boeing FAA investigation?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search for bus timetable from Oxford to Heathrow today.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a web search for symptoms of strep throat in adults.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find out if the Nintendo Direct happened already",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search online for cheap same day flower delivery in Chicago.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can u google when daylight saving ends in germany",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Search the internet for Kotlin coroutine cancellation examples.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up whether matcha has more caffeine than green tea.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the Braves score from tonight's game.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search for 3 results on best carry on backpacks for Ryanair.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Only give me 2 web results for local election polling in Arizona.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find 5 search results for prenatal yoga classes in Seattle.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you search for no more than 4 links about Brave Search API pricing?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Search the web and return 6 results for duckduckgo html endpoint.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "give me 1 result for the official IRS mileage rate",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Search for 7 results about Tokyo cherry blossom forecast 2027.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need just a handful of results on Android 14 battery drain fixes.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you look up the Supreme Court decision in the NetChoice cases?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search for the nearest 24 hour pharmacy to Santa Monica pier.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need current visa requirements for Brazilians visiting Japan.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What restaurants near Wrigley Field take reservations after 10pm? search that",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "look up arxiv paper about retrieval augmented generation benchmark",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Search online for cat friendly hotels in Portland Maine.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you find the current mayor of Medellin?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search the web for whether Costco sells hearing aid batteries in store.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need info on the ESA Hera mission launch timeline.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What time does the Apple Store at Grand Central open tomorrow?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "find a good explainer on zod schema refinement",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Google whether dogs can eat persimmons safely.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search the web for Marfa Texas weather this weekend.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a quick internet search on average MRI cost in Dallas.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you look up if there was an earthquake near Lima today",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "search for official docs on okhttp connectTimeout and readTimeout",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Find current reviews of the Nothing Phone 3 battery life.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the going rate for freelance motion designers in Berlin? check online",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search for pediatric urgent care open now in Jersey City.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the official TSA rule on power banks in checked luggage.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Look up whether the Blue Jays game got postponed.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you search the web for a side by side of eSIM plans in Portugal?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Search online for low histamine dinner ideas.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to know if there are delays on the Elizabeth line right now.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "look up the python requests docs for timeout behavior",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Find the latest population estimate for Lagos.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search for a translation of mens sana in corpore sano.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you google a summary of the latest ECB rate decision?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I want current ticket prices for the Uffizi Gallery.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "search official postgres jsonb indexing guide",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Find a reputable article on how melatonin affects jet lag.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the newest trailer for GTA VI? search it up",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need internet info on cork yoga blocks vs foam.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "please search for brunch reservation apps that work in madrid",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Search the web for how to appeal a denied insurance claim in California.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up the ISS location live map.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find if there are any ferry cancellations from Athens to Naxos today.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you search online for a locksmith open now near Tempe?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need to know whether gua sha is evidence based for jaw pain.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "google nearest place to print passport photos downtown denver",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Search for the official Django docs on async views.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Who won Eurovision in 2016? do a quick web search",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find me decent ramen around Shinjuku station that's still open late.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Search internet for Android secure shared preferences deprecation news.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "I need current pollen count in Atlanta.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "look up whether there is a scam warning for ticketresale247.com",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "safety"
+  },
+  {
+    "prompt": "Search for examples of Kotlin suspendCancellableCoroutine usage.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "What does the abbreviation IATA stand for? search that",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find a current article comparing HEPA air purifiers for allergies.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search online for moonrise time in Reykjavik tonight.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you look up if Blue Bottle has oat milk now?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need the official npm page for react-hook-form.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Search for current customs allowance when entering the UK from France.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What are the side effects of terbinafine tablets? please search",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Could you google if there are jellyfish warnings in Valencia this week?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "lookup nearest urgent passport office chicago",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Search the web for best practices on parsing JSON with org.json in Kotlin.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "I need to find out whether the Tacoma Narrows bridge toll is still cashless.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search online for community gardens with open plots in Oakland.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you web search who painted The Garden of Earthly Delights?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find latest patch notes for helldivers 2",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "gaming"
+  },
+  {
+    "prompt": "What's the best way to get from Fiumicino to Trastevere late at night? search the web",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Search for any recalls involving the Ninja Creami this year.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need current info on the SAG-AFTRA video game strike.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "google: why is my monstera leaf turning yellow",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Find the official Stripe docs for idempotency keys.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Search for a reputable explainer on the Tsiolkovsky rocket equation.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "academic"
+  },
+  {
+    "prompt": "Look up whether there are any Michelin Bib Gourmand spots in Osaka.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Can you search for toddler friendly museums in Boston that are open Mondays?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need internet results on HTTP 429 retry-after header semantics.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Search for nearby laundromats with drop off service in Hoboken.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "local"
+  },
+  {
+    "prompt": "What happened with the OpenAI board drama again? look it up",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "find me the federal reserve meeting calendar",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "finance"
+  },
+  {
+    "prompt": "Search the web for if magnesium glycinate helps with sleep.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "Can you google current road closures near Yosemite valley?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Look up the official Android docs for WorkManager constraints.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "I need current information on rent stabilization rules in NYC.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "search web for brave api subscription token docs",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Can you find out whether Alhambra tickets are sold out this Friday?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Search for who discovered the cosmic microwave background.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "educational"
+  },
+  {
+    "prompt": "Find online if there is a burn ban in Travis County right now.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "safety"
+  },
+  {
+    "prompt": "Need a quick search on how to remove turmeric stains from quartz.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "household"
+  },
+  {
+    "prompt": "Google prices for checked baggage on Icelandair.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Search the internet for a plain English guide to SEC 10-K filings.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "finance"
+  },
+  {
+    "prompt": "I want the latest updates on the James Webb telescope exoplanet results.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "science"
+  },
+  {
+    "prompt": "look up if there are direct ferries from split to hvar in october",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Search for reviews of the Sony WH-1000XM6 from reputable sites.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "Can you web search the pronunciation of Szymborska?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "language"
+  },
+  {
+    "prompt": "Need the latest list of countries in the Visa Waiver Program.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Search online for lessons learned from the Knight Capital incident.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "finance"
+  },
+  {
+    "prompt": "Find me the official docs for OkHttp Request.Builder headers.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "What's a good source on the history of the Taiping Rebellion? look it up",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "history"
+  },
+  {
+    "prompt": "Search for current surf conditions at Praia do Amado.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "I need to know if CVS MinuteClinic does tetanus shots.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "google latest canva pricing for teams plan",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Search the web for the source of the quote compare yourself to who you were yesterday.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quote"
+  },
+  {
+    "prompt": "Can you look up whether the MTA OMNY card works on PATH yet?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "local"
+  },
+  {
+    "prompt": "Need a web search for infant ibuprofen dosing chart by weight.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "Search for current information on the Darien Gap migration route.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "news"
+  },
+  {
+    "prompt": "find official expo router docs for modal screens",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Look up if there are any outages on T-Mobile in Phoenix today.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "Search online for a comparison between oat milk and soy milk protein.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "nutrition"
+  },
+  {
+    "prompt": "I need results for cheap hostels near Gare du Nord with lockers.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Can you search what the red weather warning means in Spain?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "safety"
+  },
+  {
+    "prompt": "web search current prices for broadway rush tickets",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Find the current deadline for FAFSA corrections.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "education"
+  },
+  {
+    "prompt": "Search for the nearest place in Brussels to buy an eSIM in person.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Can you look up whether there is a recall on Similac right now?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "safety"
+  },
+  {
+    "prompt": "Need search results for Pydantic v2 field serializer docs.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Search the web for examples of Kotlin Regex DOT_MATCHES_ALL.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "What's the story behind the Antikythera mechanism? find something reliable",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "history"
+  },
+  {
+    "prompt": "Find me the current menu for Din Tai Fung in Seattle.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "food"
+  },
+  {
+    "prompt": "Search online for whether creatine causes water retention in the face.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "Could you google a florist in Dublin that delivers lilies today?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need info on the BRICS expansion countries list.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "news"
+  },
+  {
+    "prompt": "look up nearest place to replace iphone battery in pasadena",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "local"
+  },
+  {
+    "prompt": "Search for current zoning rules on ADUs in San Jose.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "housing"
+  },
+  {
+    "prompt": "Can you search what happened to the OceanGate hearings?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "news"
+  },
+  {
+    "prompt": "Find the official React Native docs for deep linking.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Search the web for how much caffeine is in a venti cold brew.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "food"
+  },
+  {
+    "prompt": "I need to know if there is an aurora forecast visible from Duluth tonight.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "science"
+  },
+  {
+    "prompt": "google where to watch the copa libertadores final in the us",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "sports"
+  },
+  {
+    "prompt": "Search for a reliable explainer of the Basel III endgame proposal.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "finance"
+  },
+  {
+    "prompt": "Look up whether Trader Joe's has frozen ube waffles this season.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "Find current data on dengue cases in Bali.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "Search online for OpenStreetMap Nominatim usage policy.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "can u search if the ac in penn station is broken again lol",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need web results on whether pfas are in dental floss brands.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "consumer"
+  },
+  {
+    "prompt": "Find me updates on the Sudan ceasefire talks.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "news"
+  },
+  {
+    "prompt": "Search the internet for instructions to descale a Breville Barista Express.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "household"
+  },
+  {
+    "prompt": "Could you google if there are any discount codes for the Museo del Prado audio guide?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Look up current admission prices for the Monterey Bay Aquarium.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Search for the latest Formula 1 constructor standings.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "sports"
+  },
+  {
+    "prompt": "find docs for java net URLDecoder decode utf-8 kotlin",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "I need to know whether oat fiber is the same thing as oatmeal.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "nutrition"
+  },
+  {
+    "prompt": "Search online for why the sea was called the Wine-Dark Sea in Homer.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "literary"
+  },
+  {
+    "prompt": "Can you find current apartment listings in Ann Arbor under 1600 that allow cats?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "housing"
+  },
+  {
+    "prompt": "Need a search for the official SQLite docs on WAL mode.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Search for whether there are direct buses from Krakow airport to Zakopane.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "look up what the heck a haboob is",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Find the latest official guidance on masking in hospitals in Ontario.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "Search for current ranking of women's tennis players.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "sports"
+  },
+  {
+    "prompt": "Can you web search the phrase in girum imus nocte et consumimur igni?",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need the official pgvector install docs for Postgres 16.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Search online for whether TSA PreCheck works with Aer Lingus flights.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Find current reviews on the Kobo Libra Colour screen quality.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "googl teh score for inter miami rn",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Search for how to renew an Indian passport in Toronto.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "What is the current exchange rate from JPY to MXN? look it up",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "finance"
+  },
+  {
+    "prompt": "Need info on whether finasteride sheds get worse before better.",
+    "labels": [
+      "web_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  }
+]

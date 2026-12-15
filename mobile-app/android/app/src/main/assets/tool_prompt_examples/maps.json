@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Navigate me to 221B Baker Street.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me driving directions to SFO.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How do I get to Central Park by foot?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Take me home.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Find a coffee shop near me.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Open Google Maps to Times Square.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "navigate to work",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "directions to mom's house",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the route by bike to the library.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fastest route to 500 Market St please, I'm late.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look up Luigi's Pizzeria on the map.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "What's the best way to reach Mass General by public transport?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start turn-by-turn nav to the nearest gas station.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you pull up a map of downtown Seattle?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find sushi restaurants in this area.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "I need to drive to Boston tomorrow, plot the route.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Walk me to the nearest ATM.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search for parking garages around the stadium.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Get me transit directions to the museum.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "route to gym",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Bike directions from Union Square to the Golden Gate Bridge.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show directions from JFK Airport to Midtown Manhattan.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Map out a walking route to the train station.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you navigate to 1600 Amphitheatre Parkway?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find a pharmacy near downtown Austin.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Show me where Pike Place Market is.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Need directions from my hotel to the convention center.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search maps for vegan food around Brooklyn.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Take me to the closest urgent care.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How do I bike to Santa Monica Pier from here?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open a map for the Louvre.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Transit directions from Penn Station to LaGuardia.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you search for EV chargers nearby?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get me to Gate B12 at O'Hare.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Plot a driving route from Palo Alto to San Jose Airport.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Where's the nearest post office? show it on the map",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "walking route from my location to 8th and Main",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Navigate to the Apple Store in SoHo.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find brunch spots near Wrigley Field.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Directions to 10 Downing Street.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you map a route from Newark to Princeton by train?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take me to the beach.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Show me bike directions to the river trail.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search maps for dog parks around me.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "I just need the map for Shibuya Crossing.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How do I get from Union Station to the Smithsonian by metro?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open navigation to 742 Evergreen Terrace.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "nearest parking deck",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Find Target near me on the map.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Can you route me to Children's Hospital?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "take me to 5th ave and 59th",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show route from hotel to airport driving",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "looking for tacos near the venue",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "map the route to grandma's place",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Walk directions to the ferry terminal.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bicycle route from campus to the coffee roaster.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you search the map for bookstores in Portland?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to get to Red Rocks Amphitheatre.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Directions from 1 Infinite Loop to Stanford Hospital.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open maps for Camden Market.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Find a laundromat close by.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "search_like"
+  },
+  {
+    "prompt": "best way to reach the zoo on transit",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please navigate to 4059 Mt Lee Dr, Hollywood.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Map me to the nearest charger for my car.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "search for halal restaurants near me",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "How do I walk to Bryant Park from here?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show driving directions to Fenway Park.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to Terminal 4 at Heathrow.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Route from Toronto Union to Pearson by transit.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the map at Machu Picchu.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find late-night pizza around campus.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Navigate to my dentist appointment at 23 King St.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you get directions to Yosemite Valley?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "bike me over to the farmers market",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Map directions from Utrecht Centraal to the Van Gogh Museum.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me nearby hospitals.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How do I get to the office without driving?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Directions to 4 Privet Drive by car.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a map for the CN Tower.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find bubble tea near the mall.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Drive me to the nearest IKEA.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Walking route from the hostel to the cathedral.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search Google Maps for hardware stores around me.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Can you open navigation to the Alamo?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Transit route to the airport from downtown.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Where is the nearest Costco?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please find parking near Madison Square Garden.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me the route to 30 Rockefeller Plaza.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need directions from my current location to Napa Valley.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open maps and search for hiking trails nearby.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Take me to King's Cross Station.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bike directions to the nearest REI.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "how do i get to 500 w 34th st",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Map out transit from Berkeley to Embarcadero.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find a notary near me.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Open a map of Reykjavik city center.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Can you show directions to the nearest gas station?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Navigate to the courthouse downtown.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search maps for ramen in Japantown.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "walking directions from gate 22 to baggage claim",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Route me from Brooklyn to Coney Island by subway.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me where the Space Needle is.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Take me to 11 Wall Street.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you find a Walgreens around here?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "directions frm my hotel to disneyland",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "nav to 1 microsoft way redmond",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "map pls for little italy san diego",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "coffee near me open now",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "bike route 2 the park",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "how get to pier 39",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "show me where union sq is",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "wlkng directions to city hall",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "transit to lga from here",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find korean bbq nearby",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "route from sfo to santa clara caltrain",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "take me to st marys hospital not the clinic",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "need map for 200 broadway asap",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "nearest ev charger pls",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "go to trader joes",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "dirctions to 350 5th ave",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "search maps for thai food around capitol hill",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "get me to the amtrak station",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "how do i bike from venice beach to santa monica pier",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "show driving route from sacramento to lake tahoe",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find parking near wrigley field",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "search_like"
+  },
+  {
+    "prompt": "open map to the eiffel tower",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "find petco near me",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "take me from paddington to heathrow on transit",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show route to 1 dr carlton b goodlett pl",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "navigate to the nearest whole foods",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find brunch near prospect park",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "walk me to millennium park",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I have a dinner reservation at Nobu Malibu, can you get me there?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "We're at the Airbnb on Rue de Rivoli, what's the walking route to Notre-Dame?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you put Kyoto Station on the map for me?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need directions from my office in Canary Wharf to Wembley Stadium.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find a pharmacy around my current area.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Take us to the trailhead for Angels Landing.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "How do I get to the MoMA if I'm taking the subway?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show bicycle directions from the hotel to Fisherman's Wharf.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open maps to Changi Airport Terminal 3.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Search for breakfast burritos near the convention center.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Can you route from LAX to Anaheim Convention Center?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Map a drive from Phoenix to Sedona.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to see where Abbey Road Studios is.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get walking directions to the nearest Blue Bottle Coffee.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find playgrounds near Astoria Park.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Need transit directions from Shinjuku to Asakusa.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Navigate to 233 S Wacker Dr.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me a map of Old Quebec.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you find dentists near me?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take me to the UPS Store on Market Street.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the route from Munich Hbf to Marienplatz on foot?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search maps for rooftop bars in downtown LA.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Please open directions to Banff Gondola.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Bike route from the dorms to the engineering building.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Where's the nearest 7-Eleven?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the map for the Roman Forum.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get me to my gate at DFW Terminal D.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Directions from Brussels Midi to Grand Place.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open navigation for Mount Sinai Hospital.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find parking garages near Pike Place.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "search_like"
+  },
+  {
+    "prompt": "How do I drive to Carmel-by-the-Sea from San Jose?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "take me to the closest fedex drop box",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "search for boba around uc berkeley",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "show transit route from queens to jfk",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "map route from union station dc to georgetown",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "walk to the nearest subway entrance",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "open map of rota vicentina trail",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "search_like"
+  },
+  {
+    "prompt": "need directions to the apple park visitor center",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find an atm around here",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "search_like"
+  },
+  {
+    "prompt": "bike directions from central park to chelsea market",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show me how to get to the Getty Center?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull up a map for Table Mountain.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Navigate to 700 Exposition Park Dr.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find gluten-free bakeries near me.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Directions from my hotel to the cruise terminal.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me where Osaka Castle is.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Can you map a route to the nearest Sam's Club?",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to get from South Station to Harvard Square.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open maps and search for urgent care near Dallas Love Field.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Walking route to the hostel from Roma Termini.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please take me to the nearest Buc-ee's.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Transit directions from Brooklyn Museum to Barclays Center.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find scenic overlooks around Lake Tahoe.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Map out a drive to Mount Rushmore.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "how do i get to granville island",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "show me the nearest charging station for a tesla",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "route to seattle childrens hospital",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "search maps for speakeasies nearby",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "search_like"
+  },
+  {
+    "prompt": "open directions to the blue lagoon iceland",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "walk me over to the convention center",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "bike to golden gardens park",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "where is borough market on the map",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "take me from orly to the louvre",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find grocery stores close to this hotel",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_like"
+  },
+  {
+    "prompt": "nav to 1601 willow rd menlo park",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "directions from gare du nord to montmartre",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show map for uluru",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need the fastest driving route from Irvine to LAX right now.",
+    "labels": [
+      "maps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

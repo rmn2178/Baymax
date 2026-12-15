@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Take a screenshot of the whole device display.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the current phone screen.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture what's on the display right now.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save the visible device screen as an image.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you screenshot the full display for me?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need a screencap of whatever is showing on the phone right now.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a plain full-screen screenshot, no markup.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save exactly what is on the phone screen right now.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a screenshot of the display for me.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "screencap this",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "screenie pls",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you save a screenshot of the phone display?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want an image of the whole display.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture the phone screen and save it.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me a screenshot of the current device state.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save the current phone display as a screenshot.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make an image of what's visible on the device.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture the full display without any annotations.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please capture the phone screen exactly as it looks.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a screenshot of the phone right now for my notes.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you save the current display to a file?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need the visible device UI saved as an image.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Store an image of the device display for me.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab a full-device screenshot.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do a clean screencap of the whole phone display.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save what's on screen as evidence.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture this moment on the phone display.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me a snapshot of the current screen.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you capture the exact display the phone is on?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take a screenshot and keep it in a file I can access later.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please save the current display state as an image.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture the phone display in its current state.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a screenshot before I tap anything else.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you screencap the device display for me?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Get a visual record of this screen.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a full screen snapshot with no annotations.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Snap the display exactly as-is.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a screenshot of the current frame.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Screenshot the display.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save the phone screen as a picture.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a screenshot of the lock screen for reference.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Grab the home screen as it looks right now.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the notification shade while it's open.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Screenshot quick settings exactly as shown.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need the recents screen captured.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the launcher page I'm on.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the whole display with the status bar visible.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save the screen showing the battery warning banner.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Grab the display with the volume slider still showing.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot while the incoming call banner is up.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the phone screen with the keyboard visible.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Screenshot the permission dialog and the status bar together.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save the screen showing the hotspot icon in the top bar.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Get a screenshot of the lockscreen clock and notifications.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the display with the low-storage warning on it.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the quick settings tiles as they are now.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Grab the screen showing the system share sheet.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Screenshot the notification panel before I dismiss it.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save the screen with the media controls in the shade.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the home screen with the widget overlap bug.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the split-screen layout.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Grab the screen while picture-in-picture is visible.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the display with the rotation prompt on it.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Screenshot the app switcher before it updates.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save the phone screen with the VPN icon showing.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the Bluetooth pairing popup.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the screen with the brightness slider pulled down.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Get a screenshot of the emergency alert banner.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Screenshot the lock screen before it wakes fully.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save the display with the USB connection prompt visible.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the wallpaper and icon layout.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the phone screen while Do Not Disturb is enabled.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Grab the display showing the casting icon in the status bar.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Screenshot the quick settings page with Wi‑Fi toggled off.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save the current display with the alarm notification expanded.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the current recents cards.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the display with the permission chip showing at the top.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Get the whole screen, including the nav bar.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save a screenshot of the lock screen notifications before they disappear.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the phone display with the hotspot tile enabled.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Screenshot the current screen so I can attach it to a bug.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need proof of what this error dialog says, take a screenshot.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the screen before it refreshes.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save an image of the display for debugging.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Grab the display right now so I can send it to Maya.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please screenshot the QR code screen before it expires.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need a screenshot of this weird popup asap.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need an image of this state before the spinner disappears.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the display so I can compare it later.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot for the release notes.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need the error banner on this page captured.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the payment confirmation page.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the map screen with the missing marker.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Screenshot this loading spinner that never ends.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the OTP screen before the code expires.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the camera permission prompt for support.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save the screen showing the 500 error.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a shot of the calendar event details screen.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Capture the current article page in the reader app.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Screenshot the cart page with the wrong total.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please save the screen where the button is cut off.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Grab the screen showing the red toast message.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot of the phone display just as it is now, I need to send it to QA.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Could you capture this display so I can show support what happened?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I'm about to lose this state when the app reloads, please screenshot it first.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Before I close this dialog, save a screenshot of the entire display.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need an untouched screenshot of the current UI for the design review.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please grab a raw image of the screen so I can attach it in Slack.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I want a saved image of this screen because the issue is hard to reproduce.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Save a screenshot now; the countdown is about to end.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please preserve what's on screen before navigation changes it.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Get me a screenshot I can hand to the Android team.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take the screenshot now so we have evidence of the overlap bug.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a screenshot while the confirmation sheet is still visible.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "This exact screen is the bug - please capture it before I lose it.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you grab a screenshot of this step in the flow for documentation?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Before I dismiss this banner, take a screenshot of the whole screen.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please capture the current screen state for regression tracking.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need a screen image of this page before the app times out.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you save the whole display right now for later review?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "ss the whole display rn",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "sc of this",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "grab screen pls",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "save pic of screen",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need screengrab",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "take ss before it moves",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "quick screenshot plz",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "save the screen as a png real quick",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo just capture the display",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "screencap current ui asap",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "ss this bug",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "save whats showing",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "cap this exact page",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "take screenshot no doodles",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "raw ss only",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need a screen pic kthx",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "grab current frame pls",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "screen grab the full display rn",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls take screencap of lockscreen",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u screenshot this real quick",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I don't need analysis, just a screenshot of the current display.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "No edits or markup - simply capture the phone screen and save it.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a device screenshot.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please do a full-display screencap and save the image.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the current screen captured to a file, that's all.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you create a screenshot from what's showing on the device?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Save the current display as an image I can reference later.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please make a screen capture of the device state and keep the file.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you save the visible phone screen into an image for me?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Grab the present UI as an image.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please capture the whole device screen, not just the app viewport.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a full-screen still image from the phone right now.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Save an image of the active screen.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot so I can attach it in Jira.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you make an image snapshot of the screen?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Store a screenshot of the current device view.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screen capture for me and save the result.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I mean the whole phone display - can you screenshot it now?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please capture whatever is currently rendered on the phone and save the image.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "The app is in a strange state and I mostly just need a raw screencap before touching anything else.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need a screenshot of the whole display for a compliance note.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Grab the screen right this second; the transient message will disappear.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you save the current phone screen as a screenshot?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take a screenshot of the phone's display exactly as shown at this moment.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need a saved screencap of this page, mostly to prove the layout broke again.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please capture the display state after login but before the redirect fires.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Save an untouched screenshot of the current screen for the engineering channel.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you screenshot this weird half-rendered screen and keep it for me?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the device display captured as-is for an audit trail.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot before the toast fades; I need the text later.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get me a full-device screen image I can attach to the issue.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please save a raw image of what the user would see right now.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you do a quick screencap of this state so I can compare against the next build?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need this screen frozen into an image because reproducing it is annoying.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot of the display now, not after the next animation.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need a no-frills capture of the screen exactly as the phone is showing it.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please preserve this display as a still image before I continue the flow.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Grab a screenshot now so we have a before-state to compare with the retry.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need an image of the device display as seen by the user right now.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Save the phone screen as it currently appears, untouched.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want a saved image of the current display so I can reference the wording later.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot of whatever is on the phone display this instant.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you save the current screen exactly as shown so I can share it with the PM?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need a clean screenshot of the device display, just the raw screen.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Grab the visible phone screen and save it before the app navigates away.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot of this screen for a support case I'm writing up.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please capture the screen as it looks after the failed payment attempt.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the whole display into an image before the modal dismisses.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you preserve the phone display as a screenshot for the support thread?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I just need a still image of the current display, nothing fancy.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please capture the entire phone screen as it appears to the user.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot with the full display visible, including bars and overlays.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the actual device display saved, not a cropped app-only image.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Grab a full-screen image of the phone exactly as shown.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you save the present display as a screenshot before the toast disappears again?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take a screenshot of the entire phone display in this state.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please capture the complete display with all on-screen system chrome.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want the whole phone screen preserved as an image before I continue.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you save a screenshot of the current device display for troubleshooting?",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Get me a screenshot of the full phone UI in its current state.",
+    "labels": [
+      "gui_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  }
+]

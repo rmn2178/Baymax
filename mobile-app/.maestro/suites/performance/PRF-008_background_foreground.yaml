@@ -1,0 +1,26 @@
+appId: com.baymax.app
+tags:
+  - performance
+  - P4
+---
+# PRF-008: Background to foreground — state preserved
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Type something
+- tapOn:
+    id: "chat-input"
+- inputText: "remember this"
+- hideKeyboard
+
+# Background and return
+- pressKey: home
+- launchApp
+- waitForAnimationToEnd
+
+# Verify state
+- assertVisible:
+    id: "chat-screen"

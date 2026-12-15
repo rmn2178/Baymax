@@ -1,0 +1,122 @@
+# E2E Setup: Configure openrouter/healer-alpha
+
+appId: com.baymax.app
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+
+- tapOn:
+    id: "dock-tab-config"
+- extendedWaitUntil:
+    visible: "Configuration"
+    timeout: 10000
+
+# Scroll to very top
+- swipe:
+    start: "50%,30%"
+    end: "50%,90%"
+    duration: 300
+- swipe:
+    start: "50%,30%"
+    end: "50%,90%"
+    duration: 300
+- swipe:
+    start: "50%,30%"
+    end: "50%,90%"
+    duration: 300
+
+# Tap "How BAYMAX Thinks" to expand
+- tapOn:
+    text: "How BAYMAX Thinks"
+- waitForAnimationToEnd:
+    timeout: 2000
+
+# If not expanded, tap again
+- runFlow:
+    when:
+      notVisible: "Provider"
+    commands:
+      - tapOn:
+          text: "How BAYMAX Thinks"
+      - waitForAnimationToEnd:
+          timeout: 2000
+
+# Now Provider is visible. The Model control is below it.
+# Scroll down just a little to reveal Model field
+- swipe:
+    start: "50%,60%"
+    end: "50%,40%"
+    duration: 300
+
+- takeScreenshot: screenshots/config_model_area
+
+# Try input field (shown when provider models not loaded from API)
+- runFlow:
+    when:
+      visible:
+        id: "config-model-input"
+    commands:
+      - tapOn:
+          id: "config-model-input"
+      - eraseText: 100
+      - inputText: "openrouter/healer-alpha"
+      - hideKeyboard
+
+# If dropdown visible, use that instead
+- runFlow:
+    when:
+      visible:
+        id: "config-model-dropdown"
+    commands:
+      - tapOn:
+          id: "config-model-dropdown"
+      - waitForAnimationToEnd:
+          timeout: 5000
+      - runFlow:
+          when:
+            visible:
+              id: "model-search-input"
+          commands:
+            - tapOn:
+                id: "model-search-input"
+            - eraseText: 100
+            - inputText: "healer-alpha"
+            - waitForAnimationToEnd:
+                timeout: 5000
+      - tapOn:
+          text: "openrouter/healer-alpha"
+      - waitForAnimationToEnd
+
+# Scroll down to Apply
+- scrollUntilVisible:
+    element:
+      id: "config-apply-button"
+    direction: DOWN
+    timeout: 15000
+
+- tapOn:
+    id: "config-apply-button"
+- extendedWaitUntil:
+    visible:
+      id: "config-applied-button"
+    timeout: 30000
+
+# Verify model was set — navigate to chat and test
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Reply with exactly: HEALER_OK"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "HEALER_OK"
+    timeout: 60000

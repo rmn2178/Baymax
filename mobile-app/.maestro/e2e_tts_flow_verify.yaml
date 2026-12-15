@@ -1,0 +1,87 @@
+# E2E: TTS Flow Verification
+#
+# Verifies that TTS infrastructure is properly set up:
+#   1. Voice engine initializes (STT + TTS ready)
+#   2. STT connects and starts sending audio (VAD bypass active)
+#   3. Debug panel shows proper state transitions
+#   4. Tap interaction works (stop/restart)
+#   5. No crashes during TTS initialization
+#
+# On emulator: verifies TTS engine initialization without real speech.
+# On real device: full STT→Agent→TTS loop would be observed.
+
+appId: com.baymax.app
+name: "E2E: TTS Flow Verify"
+tags:
+  - e2e
+  - tts
+  - voice
+
+---
+
+- launchApp:
+    clearState: false
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+# Wait for app to fully load
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-voice"
+    timeout: 30000
+
+# Navigate to Voice screen
+- tapOn:
+    id: "dock-tab-voice"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 10000
+
+# Verify voice engine ready
+- extendedWaitUntil:
+    visible:
+      text: ".*Voice engine ready.*"
+    timeout: 15000
+
+# Verify STT starts
+- extendedWaitUntil:
+    visible:
+      text: ".*Mic ON.*"
+    timeout: 15000
+
+# Wait for VAD bypass to activate and audio to be sent
+- extendedWaitUntil:
+    visible:
+      text: ".*sent:[1-9].*|.*WS OPEN.*"
+    timeout: 10000
+
+# Debug panel should be visible
+- assertVisible:
+    id: "voice-transcript-area"
+
+# State should be "Listening"
+- assertVisible:
+    text: ".*Listening.*"
+
+# Tap to interact — should not crash
+- tapOn:
+    id: "mic-button"
+- waitForAnimationToEnd
+
+# Screen should still be functional
+- assertVisible:
+    id: "voice-screen"
+
+# Tap again to restart
+- tapOn:
+    id: "mic-button"
+- waitForAnimationToEnd
+
+- assertVisible:
+    id: "voice-screen"

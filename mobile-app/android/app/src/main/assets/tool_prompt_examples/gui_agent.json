@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Open Instagram and post this exact caption on my latest beach photo: finally took a real day off",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you go into my Slack app and send Priya \"running 10 min late\"",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "In Uber Eats, reorder the tofu pad see ew from last week if it's still there",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "launch com.spotify.music and like the song that's playing right now",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_package"
+  },
+  {
+    "prompt": "Book me a haircut in the Fresha app for next Thursday after 6 if my usual salon shows up",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_oriented"
+  },
+  {
+    "prompt": "Open WhatsApp, find Mom, and send \"landed safe, call you after baggage claim\"",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need you to navigate the Gmail app and archive the top promotional email",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_mention"
+  },
+  {
+    "prompt": "switch to Google Maps and start navigation home",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Please open the Starbucks app and add a grande iced latte with oat milk to the cart",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "in Notion mobile, create a page called Packing List and type toothbrush, charger, passport",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the phone UI to turn on dark mode from settings",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "go into my calendar app and create an event tomorrow 3pm dentist on Elm Street",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open YouTube and subscribe to the channel on the video I'm watching",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set a timer for 17 minutes in the Clock app",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "start a new note in Google Keep that says remember to cancel gym trial on friday",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you get into my banking app and check if there's a transfer button? stop before confirming anything",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "safety_conscious"
+  },
+  {
+    "prompt": "open Telegram and message Alex: I'm downstairs",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I want the wifi hotspot turned on from Android settings",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "find the unread DM in Discord from Nora and reply \"yep that works\"",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open Chrome on my phone, go to the tabs screen, and close all tabs",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_step"
+  },
+  {
+    "prompt": "Please navigate to Bluetooth settings and pair if you see my headphones QuietComfort 45",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "in Duolingo, continue my lesson until the next question appears then stop",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "workflow"
+  },
+  {
+    "prompt": "add \"paper towels\" to my Bring shopping list app",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "launch the Target app and search for humidifier filters",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search_task"
+  },
+  {
+    "prompt": "Tap through to my camera settings and enable grid lines",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "on the lock screen? if it's there, snooze the current alarm",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "messy"
+  },
+  {
+    "prompt": "Open LinkedIn and save the first job in my feed",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Navigate Spotify and put the current song in my Road Trip playlist",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_oriented"
+  },
+  {
+    "prompt": "go to android settings > apps > permissions and tell me if microphone is enabled for Meet",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "deep_navigation"
+  },
+  {
+    "prompt": "I need this phone put into airplane mode",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you open Revolut and show me the exchange rates screen, but don't execute any trade",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "safety_conscious"
+  },
+  {
+    "prompt": "send a 👍 reaction to the latest message in our family group on WhatsApp",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific_action"
+  },
+  {
+    "prompt": "In the Amazon app, add AA batteries 24 pack to cart",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "open photos and favorite the screenshot I just took",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Search my settings for NFC and turn it on if it's off",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "could you navigate to the app info screen for TikTok and clear its cache",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "maintenance"
+  },
+  {
+    "prompt": "post \"boarding now\" to my private story on Snapchat",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "social"
+  },
+  {
+    "prompt": "Open the Todoist app and mark the overdue task about rent as complete",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need directions to the nearest gas station in Maps",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "go into X and mute notifications from this thread I'm viewing",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Type \"hey, can we move lunch to 1?\" into the currently focused text box and send it if possible",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "focused_input"
+  },
+  {
+    "prompt": "Find the package tracking email in Gmail and star it",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "search_like"
+  },
+  {
+    "prompt": "Open Android settings and reduce screen timeout to 30 seconds",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "settings"
+  },
+  {
+    "prompt": "in Pinterest, save this pin to my kitchen ideas board",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "pls open maps n save this cafe to favorites",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "gooo to settings and make text bigger, my eyes are dying",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy_emotional"
+  },
+  {
+    "prompt": "Open PayPal and request $12 from Jordan for pizza, but don't send if there's a final confirm button",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "cautious"
+  },
+  {
+    "prompt": "start a Strava walk activity",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I need to switch Slack workspace to the Acme one and open the #design channel",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "multi_step"
+  },
+  {
+    "prompt": "in the Reddit app, hide this post and join r/espresso",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Open Kindle and jump back to the book I was reading last night",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "set an alarm for 6:15 tomorrow morning labeled airport",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "navigate to battery settings and turn on battery saver",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you use the GUI agent to tap through the airline app and pull up my boarding pass",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "tool_mention"
+  },
+  {
+    "prompt": "Open Messenger and send Sam \"outside whenever you're ready\"",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the latest voice note in Telegram from Lena and play it",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "go into settings, storage, and tell me what's using the most space",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "inspect"
+  },
+  {
+    "prompt": "in Google Drive app, create a folder called Receipts 2026",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "please open the weather app and add Kyoto to saved cities",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "navigate my phone to the accessibility settings and enable captions if they're off",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "find the nearest open pharmacy in maps and start route",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_oriented"
+  },
+  {
+    "prompt": "Open the Domino's app and customize my usual order with no olives",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "shopping"
+  },
+  {
+    "prompt": "change my default browser to Firefox in Android settings",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "settings_deep"
+  },
+  {
+    "prompt": "switch YouTube playback speed to 1.25x on the video that's already open",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "open my expense tracker and add coffee 4.80 from this morning",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Need you to navigate Photos, make a new album called Cabin Trip, and add the last 8 pictures",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "multi_step"
+  },
+  {
+    "prompt": "Open Venmo and find the charge request from Mia; just show it to me, don't approve anything",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "cautious"
+  },
+  {
+    "prompt": "Turn off vibrate for alarms if that's a setting in Clock",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "go to settings and forget the wifi network called Hotel_Conference_5G",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you get to my saved posts in Instagram",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "open the Play Store and update Signal if an update button is there",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "In Pocket Casts, download the newest episode of The Daily",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "dm Casey on Instagram \"check your email when you can\"",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I need the QR code screen in my airline app, probably under check-in or boarding",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "vague_but_specific"
+  },
+  {
+    "prompt": "Open the contacts app and create a contact for Dr. Mendez 555-0142",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "search settings for private dns and set it to off",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find my grocery list app and uncheck eggs and milk",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please go to the app permissions page for Instagram and disable contacts access",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "permissions"
+  },
+  {
+    "prompt": "in Gmail mobile, open the email from HR about benefits and download the PDF",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Open Waze and report police if that button is visible",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "I need you to scroll this page and tap \"show more replies\" until the hidden replies appear",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "iterative"
+  },
+  {
+    "prompt": "get me to the hotspot password screen",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Use Android UI to enable auto-rotate again",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "order a Lyft to 500 Howard St but stop before the final ride confirmation",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "safety_conscious"
+  },
+  {
+    "prompt": "Open Fitbit and start a breathing session",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "go into my notes app and pin the grocery note",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "simple"
+  },
+  {
+    "prompt": "please navigate Chrome settings and clear browsing data for cached images only if that option exists",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "reply to the latest Teams message from Anika with \"reviewed, looks good\"",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "business_chat"
+  },
+  {
+    "prompt": "open settings and show me which app is the default SMS app",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "inspect"
+  },
+  {
+    "prompt": "In Etsy, favorite this item and message the seller asking if it comes in navy",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Add a recurring reminder every Monday at 8am: send status update",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "productivity"
+  },
+  {
+    "prompt": "Can you navigate to developer options and toggle show taps",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical_settings"
+  },
+  {
+    "prompt": "switch my phone keyboard back to Gboard if it got changed",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fixup"
+  },
+  {
+    "prompt": "open Tripadvisor and save this restaurant",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "In Google Home, turn off the bedroom lamp if the control tile appears",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Go to Settings > Display and disable adaptive brightness",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "settings"
+  },
+  {
+    "prompt": "i need the boarding pass thingy in delta app asap",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy_urgent"
+  },
+  {
+    "prompt": "Open Signal and send \"using Signal now\" to the contact named Ben",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Navigate the phone UI to check if Do Not Disturb is scheduled tonight",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "inspect"
+  },
+  {
+    "prompt": "like the top comment on this TikTok video",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open my habit tracker and mark water as done",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "go to settings and switch preferred network type to LTE if it's not already",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find the Adobe Scan app and scan a document if the camera opens immediately",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "mute this conversation in Messages for 8 hours if that option exists",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "pls turn on flashlight then open camera",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy_compound"
+  },
+  {
+    "prompt": "Use the app UI to save the article I'm reading to reading list",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open Booking.com and save this hotel to my wishlist",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "I need to share my live location in WhatsApp with Emma for one hour",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific_action"
+  },
+  {
+    "prompt": "go into Android settings and rename this device to Pixel-Workshop",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "device_config"
+  },
+  {
+    "prompt": "Open the calculator app and switch it to scientific mode if there is one",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "bring up my Starbucks barcode",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Set the screen brightness lower, like around a quarter",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "vague"
+  },
+  {
+    "prompt": "in the app drawer find Canva and duplicate the most recent design if possible",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "creative_app"
+  },
+  {
+    "prompt": "Can you open my email app and move the latest invoice from Acme to the Finance folder",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "workflow"
+  },
+  {
+    "prompt": "toggle off read receipts in Messages settings",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "settings_deep"
+  },
+  {
+    "prompt": "Open Strava and give kudos to the newest activity from Maya",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "social_fitness"
+  },
+  {
+    "prompt": "go to system update and check for updates",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "device_maintenance"
+  },
+  {
+    "prompt": "find the screen recording control and start recording",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "action"
+  },
+  {
+    "prompt": "In Spotify, queue up the album Discovery by Daft Punk after the current song",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "media"
+  },
+  {
+    "prompt": "send myself the current location from Google Maps via Messages",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "cross_appish"
+  },
+  {
+    "prompt": "I want voice typing turned off on the keyboard settings",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "settings_deep"
+  },
+  {
+    "prompt": "Open Trello mobile and move the card \"launch checklist\" to Done",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "work_app"
+  },
+  {
+    "prompt": "take me to notification history",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "find the hidden apps setting if my launcher has one",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Turn on bedtime mode or whatever Android calls it now",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "Open the Sonos app and group the kitchen speaker with living room if available",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "smart_home"
+  },
+  {
+    "prompt": "reply in Slack thread \"I pushed the fix\" under the message from Daniel in #mobile",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "business_chat"
+  },
+  {
+    "prompt": "go to settings > language and add Spanish keyboard",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "settings"
+  },
+  {
+    "prompt": "Open the camera app and switch to 0.5x lens",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "need the qr code for my gym checkin app",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "in Google Photos, hide this picture in Locked Folder if that option exists",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "Open Audible and download the next chapter or the whole book if that's the button",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "media"
+  },
+  {
+    "prompt": "please remove the city Oslo from my weather app saved list",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "can u open signal settings and turn disappearing messages on for this chat maybe 1 day",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy_specific"
+  },
+  {
+    "prompt": "Navigate to app battery usage for YouTube and set it to restricted if Android offers that",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "power_user"
+  },
+  {
+    "prompt": "Use the phone UI to open split screen with Chrome and Notes",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "advanced_android"
+  },
+  {
+    "prompt": "find the alarm volume slider and increase it a bit",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "vague"
+  },
+  {
+    "prompt": "Open Cash App and request $40 from Leo for concert tickets, but stop before any final approval",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "cautious"
+  },
+  {
+    "prompt": "go to Discord and leave the server called NFT Alpha if it's in my list",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "favorite the current location in Waze as Home if it isn't set yet",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Open Microsoft Authenticator and show me the code for GitHub",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "secure_view"
+  },
+  {
+    "prompt": "I need to start a new chat with support inside the airline app",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "support_flow"
+  },
+  {
+    "prompt": "turn battery percentage on in the status bar",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Find the setting that stops apps from auto-adding icons to the home screen",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open VLC and turn on subtitles for the video that's paused",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "In the Walmart app, switch pickup store to the Mountain View location",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "shopping"
+  },
+  {
+    "prompt": "go to photos, share the newest image to Signal contact Nora",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "share_flow"
+  },
+  {
+    "prompt": "change ringtone to something quieter if the list appears",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Open Reddit and save the comment I just opened",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need to block this number from the dialer history screen",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "telephony"
+  },
+  {
+    "prompt": "navigate through settings and disable app suggestions on home screen if my launcher exposes that",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "launcher_setting"
+  },
+  {
+    "prompt": "on spotify mobile, turn off shuffle for the current queue",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "go find the emergency contact settings",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "safety"
+  },
+  {
+    "prompt": "Use Instagram to unsend my most recent DM to Chris if that's still possible",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific_action"
+  },
+  {
+    "prompt": "Open Google One and run a device backup if there's a button for it",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "plz open maps and share eta to home with jen",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "show me the page where I can clear downloads in Spotify",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "inspect"
+  },
+  {
+    "prompt": "Open the Philips Hue app and set the living room scene to Relax",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "smart_home"
+  },
+  {
+    "prompt": "find my package in Amazon orders and open the tracking details",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "shopping_flow"
+  },
+  {
+    "prompt": "can you reach the permissions manager screen for location access",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "permissions"
+  },
+  {
+    "prompt": "switch the current YouTube video to full screen and enable captions",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open the Files app and create a folder named Taxes inside Documents",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "file_management"
+  },
+  {
+    "prompt": "In WhatsApp settings, turn off media auto-download on mobile data",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "settings_deep"
+  },
+  {
+    "prompt": "I need to open the hidden Wi-Fi advanced options page",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "go into the app called Transit and save the nearest station as favorite",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "transport"
+  },
+  {
+    "prompt": "Open Threads and mute this account",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "turn on one-handed mode if my phone has it",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Find the Bedtime alarm screen and set wake-up at 7:40",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "clock_flow"
+  },
+  {
+    "prompt": "Use the mobile UI to upload the last photo to a new Instagram post, but don't publish it",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "cautious_social"
+  },
+  {
+    "prompt": "Open Google Docs app and rename the current document to Q2 draft",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "go to system navigation settings and switch from gesture nav to 3-button",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "deep_settings"
+  },
+  {
+    "prompt": "Need the scan QR option inside WhatsApp settings",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "feature_hunt"
+  },
+  {
+    "prompt": "in my podcast app, mark the current episode as played",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open Lyft and add a stop on the way to SFO if the ride editor is open",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "show me where app cloning / dual apps lives on this phone",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "find and tap the control for nearby share or quick share",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "feature_hunt"
+  },
+  {
+    "prompt": "Can you switch Telegram to dark theme",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the health app and log that I drank 500 ml water",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "health"
+  },
+  {
+    "prompt": "go to camera settings and turn off shutter sound if allowed",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "regional_setting"
+  },
+  {
+    "prompt": "Search settings for DNS, VPN, or whatever page lets me disable the active VPN",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "messy_technical"
+  },
+  {
+    "prompt": "Open Facebook and unlike the page I just viewed",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "start navigation to SJC and avoid tolls if the option pops up",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "travel"
+  },
+  {
+    "prompt": "in the clock app, delete the timer preset called laundry",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "please open the package installer permission screen for Chrome and allow installs from this source if it's currently blocked",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "advanced_android"
+  },
+  {
+    "prompt": "Open Google Translate and switch the conversation mode on",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "need to save this reel to a collection named recipes",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you go into my launcher settings and lock the home screen layout",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "launcher_setting"
+  },
+  {
+    "prompt": "open the app for my robot vacuum and start a cleaning run in the kitchen only if map controls are visible",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "smart_home"
+  },
+  {
+    "prompt": "swipe through to the notification log and tell me if I dismissed an OTP message",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "inspect"
+  },
+  {
+    "prompt": "Turn the phone font back to default",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fixup"
+  },
+  {
+    "prompt": "in Gmail, snooze the top email until tomorrow morning",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Open BlueSky and follow the account currently on screen",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you set my default payment app to Google Wallet if that setting exists",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "nfc_setting"
+  },
+  {
+    "prompt": "bring up the cast menu in YouTube Music",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "feature_hunt"
+  },
+  {
+    "prompt": "Open the DMV app or website shortcut I have and pull up my digital insurance card",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "vague_but_specific"
+  },
+  {
+    "prompt": "Turn off lock screen notification content previews",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "go to accessibility and enable color correction",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "settings"
+  },
+  {
+    "prompt": "Find the QR scanner in the banking app login screen if there is one",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "secure_feature"
+  },
+  {
+    "prompt": "Open Android settings and revoke notification permission for Temu",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "permissions"
+  },
+  {
+    "prompt": "can u pls add \"call plumber\" to my reminders for saturday 9am",
+    "labels": [
+      "gui_agent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy_polite"
+  }
+]

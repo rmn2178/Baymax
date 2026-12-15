@@ -1,0 +1,113 @@
+appId: com.baymax.app
+---
+# Test: Granular permissions are displayed correctly on onboarding and settings
+
+# 1. Verify onboarding permissions screen has all groups and split media
+- clearState
+- launchApp
+- waitForAnimationToEnd:
+    timeout: 10000
+- assertVisible: "Get Started"
+- tapOn: "Get Started"
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    text: "Skip for now"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    text: "Skip for now"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 3000
+- assertVisible: "Permissions BAYMAX needs"
+
+# Verify groups exist
+- assertVisible: "ESSENTIAL"
+- assertVisible: "COMMUNICATION"
+
+# Verify essential items
+- assertVisible: "Microphone"
+- assertVisible: "Notifications"
+- assertVisible: "Phone State"
+
+# Verify communication items
+- assertVisible: "Contacts"
+- assertVisible: "Make Calls"
+
+# Scroll to see more
+- scrollUntilVisible:
+    element: "PRODUCTIVITY"
+    direction: DOWN
+    timeout: 10000
+- assertVisible: "Calendar"
+- assertVisible: "Photos & Images"
+- assertVisible: "Videos"
+- assertVisible: "Music & Audio"
+
+- scrollUntilVisible:
+    element: "Camera"
+    direction: DOWN
+    timeout: 10000
+- assertVisible: "Camera"
+- scrollUntilVisible:
+    element: "Location"
+    direction: DOWN
+    timeout: 10000
+- assertVisible: "Location"
+- scrollUntilVisible:
+    element: "Bluetooth"
+    direction: DOWN
+    timeout: 10000
+- assertVisible: "Bluetooth"
+- scrollUntilVisible:
+    element: "Physical Activity"
+    direction: DOWN
+    timeout: 10000
+- assertVisible: "Physical Activity"
+
+# Verify Grant All and Continue buttons
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+    timeout: 10000
+- assertVisible: "Continue"
+
+# 2. Complete onboarding, go to settings and verify same permissions
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 8000
+
+# Navigate to config
+- tapOn:
+    id: "dock-tab-config"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# Open Permissions section
+- scrollUntilVisible:
+    element: "Permissions"
+    direction: DOWN
+    timeout: 15000
+- tapOn: "Permissions"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Verify settings has the same split permissions
+- assertVisible: "Allow All Permissions"
+- scrollUntilVisible:
+    element: "Photos & Images"
+    direction: DOWN
+    timeout: 10000
+- assertVisible: "Photos & Images"
+- assertVisible: "Videos"
+- assertVisible: "Music & Audio"
+
+- scrollUntilVisible:
+    element: "Physical Activity"
+    direction: DOWN
+    timeout: 15000
+    speed: 60
+- assertVisible: "Physical Activity"

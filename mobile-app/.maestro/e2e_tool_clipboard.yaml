@@ -1,0 +1,31 @@
+appId: com.baymax.app
+name: "E2E: Clipboard Tool — verify clipboard read/write"
+tags:
+  - e2e
+  - tools
+  - clipboard
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Copy the text 'Hello from Baymax' to clipboard and then read clipboard back"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Hello from Baymax|clipboard|copied"
+    timeout: 30000

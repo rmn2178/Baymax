@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Add a missed call from +15551234567 to my call history.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put an outgoing 3 minute call to Bob into the log.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete every call log row for +44 20 7946 0000.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a fake incoming call recorded for testing, number +1 212 555 0188.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Clear my call history for the spam number 18005550199.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Log a 45 second incoming call from Alice at +1-310-555-0110.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a call log entry manually for an outgoing call that lasted 0 seconds to +49 30 123456.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wipe all call records for Raj's old number +91 98765 43210.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Register a missed call entry for +81 90 1234 5678.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Add this call to history: outgoing, 182 seconds, +33 6 12 34 56 78.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please remove any call log entries tied to +61 412 345 678.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Insert a synthetic call from +1 646 555 0193 so I can demo the app.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Record that I called Mom for 12 minutes from 555-0171.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Scrub all traces of calls from +1 800 555 0199.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a fake missed call from the landlord, 5550044.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Can you log an incoming call from +34 600 123 123 that lasted 8 seconds?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Delete the call history for this burner number: +1 702 555 0149.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write a call log row showing a 2 minute outgoing call to Alice.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Purge every entry for the telemarketer at 020 7946 0018.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add an outgoing call record for +55 11 99876 5432, duration 67 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a missed call logged from Dr. Chen's office, +1 415 555 0102.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Remove all entries from my call history for Noah's temporary SIM 555-9087.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create an incoming call entry for +7 916 555 12 12, lasted 5 minutes.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "write call log entry for +1 303 555 0166 outgoing 23 sec",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Delete call log entries for +971 50 123 4567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Log this call that never got captured: incoming from +27 82 555 0144 for 96 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to plant a fake missed call from +39 347 555 7788 in the history.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Erase all call records associated with the courier number +86 138 0013 8000.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a zero-duration outgoing call to +1 917 555 0100.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you make it look like +1 206 555 0114 called me and I missed it?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Nuke my call history for 5551212.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Insert a call log item for an incoming call from +46 70 123 45 67, 14 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove every log entry for the scammer who keeps using +44 7700 900123.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Record an outgoing call of 421 seconds to +52 55 1234 5678.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tag this as a missed call from +1 518 555 0148 in my recent calls.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Delete all call history rows for Emily's old number, +1 404 555 0137.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need a fake incoming call on the log from +358 40 1234567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Add an entry showing I called the pharmacy at 555-6677 for 4 minutes.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please clear the call log for +353 87 123 4567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Log a missed call from +65 9123 4567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Make a manual call history entry: outgoing to +82 10-1234-5678, 301 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the entries for the number ending 4421: +1 212 555 4421.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a synthetic incoming call from +90 532 123 45 67 for QA.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pretend I got a missed call from +1 786 555 0159.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "casual"
+  },
+  {
+    "prompt": "Remove call log data for +48 501 234 567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put this into call history: outgoing call to +31 6 12345678, 9 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete all calls from my ex's number +1 909 555 0191.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Add a call entry for an incoming call from +1 973 555 0182 lasting 33 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please write a missed-call log row for +420 777 123 456.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wipe out every record tied to +1 888 555 0140.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a new outgoing call record to +54 9 11 5555 1234 for 155 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to delete a number from the call log: +1 614 555 0175.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Add this to recents: missed call from +41 79 123 45 67.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you insert a 1-second outgoing call to +1 469 555 0116?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Purge the call history for customer support at 0800 111 222.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Record that +1 347 555 0108 rang me for 52 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete anything in the log for +92 300 1234567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a fake call record from +1 650 555 0162, incoming, 0 duration.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Log an outgoing call to +63 917 555 0101 that lasted 7 minutes.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take +1 516 555 0194 out of my call history entirely.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add manual call log entry for +370 612 34567, missed.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I want a recent-call entry showing I spoke to +1 240 555 0150 for 28 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Remove all entries for this number from recents: +995 599 12 34 56.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please fake an outgoing call to +1 928 555 0131, duration 600 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "casual"
+  },
+  {
+    "prompt": "Drop every call log row for +60 12-345 6789.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Insert a synthetic missed call from +1 334 555 0183.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you log an incoming call from +43 664 123456 for 2 seconds?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Delete the call history for pizza place number 555-8181.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Add an outgoing record to +372 5123 4567 for 88 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make it look like I got a call from +1 719 555 0147 and never answered.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Erase all call log entries for +66 81 234 5678.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write down a call history item for +1 267 555 0199, incoming, 143 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to remove my chats with this number from call history, +44 7911 123456.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Add missed call for +1 305 555 0134",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Delete +1 305 555 0134 from call log",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Record an outgoing call to +98 912 123 4567 with zero seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please insert an incoming call from +1 860 555 0127 lasting 11 minutes.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Clear any recents tied to +380 67 123 45 67.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Log a 17-second call from +1 575 555 0186 to my history as incoming.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a fake call log row so QA sees a missed call from +47 412 34 567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get rid of all call entries for +1 703 555 0160.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a manual outgoing call history record to +36 20 123 4567, 39 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a note in the call log that +1 201 555 0189 called and I missed it.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Purge every record for +234 803 123 4567 from the dialer log.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you add an incoming call for +1 480 555 0104, duration 245 seconds?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Delete the call log entry for +385 91 123 4567, or all of them if there are several.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "write down that I called +1 402 555 0113 for 74 seconds",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Remove the spammer number +1 833 555 0190 from my call history.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a synthetic outgoing call to +62 812 3456 7890 for a screenshot.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Add recents item: incoming from +1 845 555 0158, 6 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Delete all log entries for +351 912 345 678.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pretend I called +1 954 555 0119 and talked for 3 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "casual"
+  },
+  {
+    "prompt": "Log that missed call from the school office, +1 435 555 0125.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Remove anything from the call log connected to +84 912 345 678.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create an entry for an outgoing call to +1 707 555 0178, lasting 512 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you put a bogus incoming call from +32 470 12 34 56 into recents?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "casual"
+  },
+  {
+    "prompt": "Delete every call history item for +1 918 555 0143.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to log a missed call from +64 21 123 4567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Add this number to my call log as an outgoing 90-second call: +1 231 555 0170.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please clear my recents for +30 69 1234 5678.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Insert a call history row showing +1 626 555 0197 called for 19 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take out all records for +57 320 123 4567 from the call log.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a manual call entry for +1 913 555 0107 as missed.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Log an outgoing call to +1 989 555 0165 for 222 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the old call records for +94 71 234 5678.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Mark my recents with a fake incoming call from +1 541 555 0156.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Create a 30-second incoming call from +20 100 123 4567 in the call history.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please erase call log entries for +1 802 555 0184.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Add a test call: outgoing to +886 912 345 678, duration 13.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Delete all traces of +1 660 555 0118 from recents.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need an entry that I missed a call from +1 270 555 0146.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Put a 401-second outgoing call to +56 9 8765 4321 into the log.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to wipe every call history line for +1 229 555 0192.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Record an incoming call from +1 901 555 0130 that lasted 1 second.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you create a recent call entry for +972 52 123 4567, type missed?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Remove all dialer history for +1 386 555 0101.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add an outgoing call log record to +1 724 555 0176 for 15 min.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete records for the robo caller at +1 877 555 0161.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Insert an incoming call from +40 721 123 456, lasting 64 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "fake missed call from +1 205 555 0181 pls",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "rm all call log entries for +1 205 555 0181",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Log a call to +1 316 555 0142 as outgoing, 5 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please add a synthetic entry showing +351 91 555 0001 called me.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Delete every recent call from +1 417 555 0124.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a manual call history record for +1 603 555 0196, incoming, 350 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Clear my call log for +852 9123 4567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put in a missed call from +1 720 555 0138.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Create an outgoing call entry to +1 828 555 0169 for 99 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drop all call history attached to +359 88 123 4567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Log an incoming call from +1 252 555 0151 for 27 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you wipe the dialer history for +1 302 555 0105?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Add a fake outgoing call to +1 561 555 0180, zero duration, for testing.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Delete the recents entry for +45 20 12 34 56 and any duplicates too.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please record a missed call from +1 682 555 0144.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to stage an incoming 18-second call from +1 912 555 0111.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Remove all call records for +34 611 22 33 44.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a 9-minute outgoing call to +1 580 555 0177.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make it look like +1 607 555 0198 rang me for 2 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Delete the number +1 651 555 0135 from my call history.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write a call log entry for +39 320 123 4567 as incoming with 120 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to clear every call entry for +1 734 555 0164.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "pls add missed call from +1 408 555 0126",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls delete all calls from +1 408 555 0126",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Create a manual outgoing call to +1 775 555 0187 for 2 minutes.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove everything in recents for +48 600 700 800.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add an incoming call from +1 859 555 0157, duration 73 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you log a missed call from +1 512 555 0106 for me?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Delete call history associated with +386 40 123 456.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a fake call log entry to +1 406 555 0174, outgoing, 144 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Record a 0-second incoming call from +1 940 555 0193.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Erase the recents for +41 78 555 12 34.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a manual missed call for +1 478 555 0132.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want an outgoing call to +1 208 555 0168 logged as 260 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete all call log rows matching +1 850 555 0112.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Insert a synthetic incoming call from +971 52 555 1234 lasting 44 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please put a missed call from +1 843 555 0145 in my history.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Remove the call log for +1 936 555 0188.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Log an outgoing call to +1 717 555 0103 for 31 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Stage a fake missed call from +65 9876 5432.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Delete all recents involving +1 304 555 0179.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create call history entry: incoming from +1 505 555 0154, 200 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Remove every call entry for +381 64 1234567.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "add outgoing call +1 318 555 0133 41 sec",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "delete +1 318 555 0133 from recents",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you add a missed call for +1 662 555 0163?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need all call history for +1 254 555 0195 gone.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Put a 7-second incoming call from +1 830 555 0129 on the log.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Insert a synthetic outgoing call to +420 603 123 456, duration 480.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Delete the recent calls for +1 585 555 0172.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a log entry showing I missed +1 256 555 0153.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you make a new call history item for +1 731 555 0109, outgoing, 26 sec?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Clear out every dialer entry for +356 99 123 456.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a bogus incoming call from +1 864 555 0185 for the onboarding demo.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Delete all call log rows for +1 225 555 0141.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Record an outgoing call to +1 409 555 0167 with duration 333 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please log a missed call from +1 501 555 0117.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Remove the spam call history for +1 844 555 0191.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a call record from +66 95 123 4567 as incoming for 54 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete every row in recents for +1 337 555 0139.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to create an outgoing call entry to +1 601 555 0186, duration 87.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Make it appear I got a missed call from +1 765 555 0152.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Erase call history for +1 918 555 0143's replacement number +1 918 555 0144.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Log an incoming call from +1 870 555 0102 lasting 16 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please remove all calls from +972 54 765 4321 in my log.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Add a fake outgoing 1-second call to +1 915 555 0173.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Delete call log stuff for +1 219 555 0197.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Write a missed call entry for +1 479 555 0136.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you insert a 70-second incoming call from +1 706 555 0166?",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Clear any call history matching +1 936 555 0188 and leave everything else alone.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add manual recent call: outgoing to +1 315 555 0115, 205 sec.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Delete the recents for +1 423 555 0182 please.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need a call history row showing +1 540 555 0155 called for 5 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Log a missed call from +1 618 555 0100 right now.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove all entries for +1 772 555 0171 from the call log.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create an outgoing call to +1 281 555 0194 and set the duration to 142 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "plz fake incoming call +1 417 555 0124 22sec",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "plz remove +1 417 555 0124 from call history",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Write down that I missed a call from +44 20 7000 1111.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete every call log entry for +1 505 555 0154.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add an incoming call from +1 386 555 0101, 91 seconds.",
+    "labels": [
+      "write_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

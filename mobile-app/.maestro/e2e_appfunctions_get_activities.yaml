@@ -1,0 +1,32 @@
+appId: com.baymax.app
+name: "E2E: AppFunctions — get activities for an app"
+tags:
+  - e2e
+  - tools
+  - app_functions
+  - activities
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Use app_functions to list all activities in com.android.settings"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "activities|Settings|activity"
+    timeout: 30000

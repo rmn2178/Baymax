@@ -1,0 +1,120 @@
+# E2E Suite: Tools batch 5b — Web/Data/Misc tools
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# ── UNINSTALL_APP ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use uninstall_app tool with package com.nonexistent.app"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "UNINSTALL_APP"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── CLEAR_APP_DATA ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use clear_app_data tool with package com.nonexistent.app"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "CLEAR_APP_DATA"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── APP_NOTIFICATIONS ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use app_notifications tool to list active notifications"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 90000
+
+# ── WEB_SCRAPE ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use web_scrape tool with url https://example.com"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 90000
+
+# ── WEB_API ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use web_api tool with method GET, url https://httpbin.org/status/200"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "WEB_API"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── RSS_READ ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use rss_read tool with url https://feeds.bbci.co.uk/news/rss.xml and limit 2"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 90000
+
+# ── SUMMARIZE ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use summarize tool to summarize: The quick brown fox jumped over the lazy dog multiple times"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SUMMARIZE"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── WEB_SEARCH ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use web_search tool to search for weather in Berlin"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 90000
+
+- assertNotVisible:
+    text: "Agent execution failed"

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Can you see if I have a contact for John Rivera?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need Alice's number from my saved contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check my phonebook for Sarah Ahmed.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my contacts for somebody named April Monroe.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the number I have saved for my cousin Tasha.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the phone number I have for Bob Martin?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List 20 contacts from my address book.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the entry for Coach Ramirez.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my contacts for Devin Walsh.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have anybody saved with work in the contact name?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm trying to reach Kayla, pull up her contact.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "See whether I ever saved Martin Osei.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Look up Chris from my saved contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the number I saved for the dry cleaner.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show contacts with an M somewhere in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull Cameron's contact details from my phonebook.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check whether Pops is saved as a contact.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the concierge number from my contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find contacts that match Velasquez.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my address book for Tori.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you search my contacts for Daniel?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need Nina's number from my phonebook.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "See if I ever saved somebody named Omar.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the contact for Aunt Lisa.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find contacts with Patel in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the first 10 people in my contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Do I have a contact called landlord?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Look up Dr Hernandez in my contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find Mike and show his phone numbers.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search for anyone named Zoe in my address book.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I forgot Sam's number, can you pull his contact?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the contact info for my dentist.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who do I have saved as Jenny from work?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me contacts with ann in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my contacts for names containing ann.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show contacts with the letter A in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull up the entry for Uncle Rob.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search contacts for Chen.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Is there a saved contact for Maria Elena?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the person I saved as Pizza Place.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the number for Kev asap.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Do I have anyone named Noor?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search my phone for Coach Miller.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look through contacts and find Luis.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the first 5 contacts alphabetically.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get me Riley's contact details.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find anyone with hospital in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you check if Tanya is in my contacts?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search the address book for O'Connor.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up Ben's number.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Who is saved under Megan?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find contact: Dad.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Show the top 30 contacts from my list.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need the entry for Pastor Kim.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look up Sabrina Torres.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Any contacts matching devon?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Search for the mechanic in my contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get contacts with Lee in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the contact named Eli.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull up my saved contact for daycare?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find Monique's phone number in my contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have Jae saved anywhere?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search contacts for someone called Harpreet.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List the first hundred contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show me Nana's contact details.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the number for the vet I saved?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find anyone named Carlos in my phonebook.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my contacts for St. Mary's.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get me the first 12 contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "See whether I have Greta saved.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to call Aaron, find his contact.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look up my contact named building manager.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find contacts with Kim in their name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you retrieve Chloe's number?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search saved contacts for Ibrahim.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me contacts matching 'RJ'.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have a contact for the pharmacy?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull the phone number for Ms Patel.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the first 8 contacts on my phone.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Look for anyone named Fatima.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get contact info for Uncle Joe.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my people for Vanessa.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who do I have saved as tutor?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find contacts containing park.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up Leah's contact info.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you list my contacts, limit 15?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Search for Dr. Anita Rao in my address book.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find me the number for the babysitter.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is Mateo in my contacts?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up someone named Blake.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me 25 contacts from my phonebook.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the contact for Auntie May.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my contacts for anyone with Green in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get Oliver's saved number.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Do I have a contact called front desk?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you find Yasmin in my contact list?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the number I stored for the locksmith.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull up contacts matching Jo.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find contacts for people named Singh.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show my first 40 contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Search phone contacts for Elena.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the entry named church office.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me Mason's contact details.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Anybody in my contacts named Phoebe?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search for Abby from my phone book.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you get the number for Coach D?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find contacts with market in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List the first 3 contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Look up the contact saved as HR.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find Norah's phone number.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Check my contacts for Quentin.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my address book for Rivera family.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up the contact for the dog walker.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who do I have saved as Uncle T?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find contacts that match Mari.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the first 60 contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need Janelle's number right now.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look through my contacts for Ahmed.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the saved info for pediatrician.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have Emily Rose in my phone?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search the contacts list for Igor.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find contacts with Mar in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List contacts for surname Nguyen.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the first 18 saved contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull Rohan's entry?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to see if barber is saved in my contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Look up contact for Principal Lopez.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my contacts for Brianna.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get phone numbers for the contact named Marco.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find anyone with studio in the contact name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have someone saved as Aunt Bev?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the first 7 contacts from my address book.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Search for contact 'Mia Chen'.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find my saved contact for apartment office.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you check contacts for Darius?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull up number for Gloria.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show all contacts up to 100.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Look for a contact named Felicity.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the number for the school nurse.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "See if there's anyone named Pavel in my contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search my contacts for a name with Stone.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the person I saved as cousin Nia.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me 9 contacts from the top of the list.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Search phone book for Mallory.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who is my contact named Ramon?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up the entry for eye doctor.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find Naomi and show her number.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List contacts matching De La Cruz.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Do I have Gabe saved?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull my contact for conference room tech.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find contacts containing 'lab'.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Show first 22 contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Look up Trevor in my contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you search for someone called Hyejin?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need my brother Evan's number.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Is there a contact for urgent care?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find names with al in my contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me the contact entry for Rosa Parks PTA.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show the first 14 contacts on this phone.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Search my saved contacts for Nikhil.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the number for Ms. Gomez.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have Kira in my address book?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring up anyone named Benson.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search contacts for the word office.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List 35 contacts from my phonebook.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull up contact for Tariq.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the person saved as yoga studio.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you retrieve Helena's phone number?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my phonebook for people named Ali.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the contact details for my accountant.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me contacts matching Lu.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up Erin McCarthy.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Find the first 2 contacts only.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Do I have a saved contact for mom cell?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search for contact named Teresa.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my phonebook for Ali.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the contact info for my landlord asap.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull the number for Jordan S.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search contacts for Whitney.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Find contacts with Diaz in the name.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look for an entry called auto shop.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find my contact named Rev. Thompson.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you see whether Celeste is saved?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show contacts with the name part 'son'.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me Dylan's number from contacts.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my contacts for the cleaning service.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List the first 90 contacts if I have that many.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need contact details for Priyanka.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find somebody named Tomás in my phone.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have the embassy saved as a contact?",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look up people with Khan in their names.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Pull up Adeline's contact.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show me 11 contacts from the address book.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Search my phone for the contact named dentist office.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find contact info for Sergio.",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is jen in my contacts",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "find sarahh number in my contacts",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "phnebook search for jon",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "got a contact called nana??",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show 6 contacts pls",
+    "labels": [
+      "get_contacts"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  }
+]

@@ -1,0 +1,114 @@
+appId: com.baymax.app
+name: "Local Qwen3.5-0.8B — tools batch 2 (timer, alarm, flash, clipboard, brightness, files, contacts)"
+---
+- launchApp:
+    clearState: false
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# ═══ 1. Timer ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "Set a 30 second timer"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 2. Flashlight ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "Turn on the flashlight"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 3. Clipboard ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What is copied in my clipboard?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 4. Brightness ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "How bright is my screen?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 5. List files ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "List files in my downloads folder"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 6. Network info ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What is my IP address?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 7. Calculator ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What is 256 divided by 8?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ No garbage ═══
+- assertNotVisible:
+    text: "<|tool_call_end|>"
+- assertNotVisible:
+    text: "[{'type'"
+- assertNotVisible:
+    text: "<tool_call>"

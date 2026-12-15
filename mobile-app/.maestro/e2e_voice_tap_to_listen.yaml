@@ -1,0 +1,37 @@
+appId: com.baymax.app
+---
+# Voice Mode: Screen Navigation + State Test
+
+# Ensure app is in foreground  
+- launchApp:
+    appId: "com.baymax.app"
+
+# Navigate to Voice tab
+- tapOn:
+    point: "12%,94%"
+
+# Small delay for screen transition
+- swipe:
+    start: "50%, 50%"
+    end: "50%, 50%"
+    duration: 2000
+
+# Take screenshot to verify voice screen
+- takeScreenshot: /tmp/voice_tap_01_screen
+
+# Navigate to chat and back to verify transitions
+- tapOn:
+    point: "30%,94%"
+- swipe:
+    start: "50%, 50%"
+    end: "50%, 50%"
+    duration: 1000
+- takeScreenshot: /tmp/voice_tap_02_chat
+
+- tapOn:
+    point: "12%,94%"
+- swipe:
+    start: "50%, 50%"
+    end: "50%, 50%"
+    duration: 1000
+- takeScreenshot: /tmp/voice_tap_03_returned

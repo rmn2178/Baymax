@@ -1,0 +1,84 @@
+appId: com.baymax.app
+---
+# Comprehensive E2E test for 2026-03-20 fixes:
+# 1. No NVIDIA provider in onboarding/settings
+# 2. No Background Location in permissions
+# 3. Android STT/TTS as default
+# 4. OpenRouter model list from API (no hardcoded)
+# 5. Settings screen works
+
+# ── Fresh onboarding ──
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+- assertVisible: "Get Started"
+- tapOn: "Get Started"
+- waitForAnimationToEnd
+
+# ── Step 1: Provider Setup ──
+# Verify "How BAYMAX Thinks" heading visible
+- assertVisible: "How BAYMAX Thinks"
+# Verify provider dropdown exists
+- assertVisible:
+    id: "wizard-provider-dropdown"
+# Verify NVIDIA is NOT in the provider options
+- assertNotVisible: "NVIDIA"
+
+# Skip provider setup
+- scrollUntilVisible:
+    element:
+      id: "onboarding-skip"
+    direction: DOWN
+    timeout: 5000
+- tapOn:
+    id: "onboarding-skip"
+- waitForAnimationToEnd
+
+# ── Step 2: Voice Setup ──
+- assertVisible: "How BAYMAX Listens & Speaks"
+# Verify Android Built-in is selected by default for STT
+- assertVisible:
+    id: "wizard-stt-dropdown"
+- assertVisible:
+    text: ".*Android Built-in.*"
+# Verify Android Built-in is selected by default for TTS
+- assertVisible:
+    id: "wizard-tts-dropdown"
+
+# Skip voice setup
+- scrollUntilVisible:
+    element:
+      id: "onboarding-skip-voice"
+    direction: DOWN
+    timeout: 5000
+- tapOn:
+    id: "onboarding-skip-voice"
+- waitForAnimationToEnd
+
+# ── Step 3: Permissions ──
+- assertVisible: "Permissions BAYMAX needs"
+# Verify Background Location is NOT listed
+- assertNotVisible: "Background Location"
+
+# Complete onboarding
+- scrollUntilVisible:
+    element:
+      id: "onboarding-continue"
+    direction: DOWN
+    timeout: 10000
+- tapOn:
+    id: "onboarding-continue"
+- waitForAnimationToEnd
+
+# ── Main app: Verify Config screen ──
+- tapOn:
+    point: "80%,94%"
+- waitForAnimationToEnd
+- assertVisible: "Configuration"
+
+# ── Navigate to Voice Screen ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"

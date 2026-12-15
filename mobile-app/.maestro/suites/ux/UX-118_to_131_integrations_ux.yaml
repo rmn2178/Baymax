@@ -1,0 +1,32 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+  - integrations
+---
+# UX-118 to UX-131: IntegrationsScreen UX
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# Navigate to Connects section
+- scrollUntilVisible:
+    element: "How BAYMAX Connects"
+    direction: DOWN
+- tapOn: "How BAYMAX Connects"
+- waitForAnimationToEnd
+
+# UX-118: Integration cards visible
+- assertVisible: "Telegram"
+  optional: true
+- assertVisible: "Discord"
+  optional: true
+- assertVisible: "Slack"
+  optional: true
+
+# UX-075: Channel status dots
+# Verify tiles render
+- assertVisible:
+    id: "config-screen"

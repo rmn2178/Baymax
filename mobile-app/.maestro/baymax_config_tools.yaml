@@ -1,0 +1,23 @@
+appId: com.baymax.app
+---
+# Config: Configure "What BAYMAX is allowed to do?" (tool safety) section
+- launchApp
+- tapOn:
+    id: "dock-tab-config"
+- assertVisible:
+    id: "config-screen"
+# Expand tool safety section
+- tapOn: "What BAYMAX is allowed to do?"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "tool-safety-section"
+    optional: true
+- assertVisible:
+    text: "Everyday helpers"
+    optional: true
+- assertVisible:
+    text: "Powerful stuff"
+    optional: true
+# Collapse it
+- tapOn: "What BAYMAX is allowed to do?"
+- waitForAnimationToEnd

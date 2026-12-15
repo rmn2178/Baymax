@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Read the latest items from this RSS feed URL.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch the BBC News atom feed and show me what's new.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Parse https://news.ycombinator.com/rss and list the current stories.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull the latest 5 posts from this blog feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me new entries from my RSS subscription link.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the Atom feed for this site and summarize the items.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "rss feed",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "latest feed items",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "parse rss",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "subscribe preview",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Check my favorite blog's feed for anything new today.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What are the newest headlines in this news RSS?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want a summary of the top 10 items in this XML feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull the titles and links from the feed at this URL.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me posts published in the last 24 hours from that Atom source.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to see articles in chronological order from the publisher's syndication feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the syndicated news feed and list each story with its date.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Parse this podcast RSS and give me the episode list.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch and decode the XML feed from this webmaster's blog.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Extract items out of the feed URL I'm about to paste.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me what's new on this site via its feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you open this RSS URL and show the newest entries?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the latest 3 posts from my company's Atom feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Read this feed and give me titles, links, and publish dates.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Preview the contents of this RSS before I add it to my reader.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is this XML actually a valid blog feed? If so, show the entries.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Look at this podcast feed and tell me the most recent episodes.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you pull headlines from the Reuters world feed URL?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I only need the first 2 items from this feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch up to 50 entries from this Atom feed, not more.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read my feed link and return the post descriptions too.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show what's in https://xkcd.com/atom.xml",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Grab the RSS for this subreddit mirror and list the newest posts.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Parse the feed behind this URL and tell me if there are any fresh entries.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open this feed and give me a quick subscription preview.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the latest changelog entries from that release feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Read the feed from my school news page.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you fetch the feed XML and pull out every item title?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "See if this site publishes an Atom feed and read it.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the newest posts from the WordPress feed I pasted.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please parse this RSS and keep the output compact.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What's in this feed right now?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a clean list of entries from this XML syndication link.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read this news feed like an RSS reader would.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch the site feed and tell me the article titles only.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull the latest items from this channel feed for me.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inspect this Atom URL and show the entries?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take this feed link and turn it into a readable list of posts.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check whether my favorite newsletter has an RSS update today.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I pasted a feed URL, can you parse it and show what came back?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "feed reader this pls",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show rss from this",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "atom xml latest posts??",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "parse feed plz",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo can u read this rss link",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "need the newest posts off this feed asap",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you skim this RSS and tell me if anything new dropped overnight?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "My commute app won't preview this feed, can you read it instead?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile"
+  },
+  {
+    "prompt": "Before I subscribe, show me the last few entries in that Atom feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I have a raw feed URL from a blog footer; parse it.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the XML feed and keep HTML tags out of the descriptions.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open this RSS endpoint and list item titles with links.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you get the publication dates from this podcast feed?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What's the latest on the company's engineering blog via its feed?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fetch this feed and cap it at 8 results.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the most recent entry from the Atom URL I send next.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull stories from the RSS for https://www.theverge.com/rss/index.xml",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read this feed URL even if it redirects.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you parse a standard RSS 2.0 feed for me?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the latest entries from an Atom syndication feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please fetch this news XML and show the first 6 items.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Tell me whether this feed is empty or has posts.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want the titles, summaries, and dates from this feed, nothing fancy.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull a quick preview from my podcast's XML feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read this RSS from my self-hosted Ghost blog.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you decode the atom.xml from my Hugo site?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Grab the latest from the release notes feed for Home Assistant.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "What's new in the NASA news RSS feed?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read this feed and stop after 4 items.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the top entries from a feed URL on my clipboard.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile"
+  },
+  {
+    "prompt": "Show me whether this XML URL is a podcast feed or a blog feed by reading the items.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull the newest posts from this feed; I'm mainly looking for links and dates.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you parse this Atom source and return structured entries?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to inspect an RSS URL from a customer report.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Check this feed for updates from the last few days.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you show me a feed preview for blog.example.com/feed",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "blog feed preview",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "read atom pls",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "xml feed headlines",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "new posts from rss??",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Look through this feed and tell me if today's article is there.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "My friend sent me an RSS link for a local paper; what's in it?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you pull entries from this feed URL without me opening it in a browser?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read this site feed and summarize each item's description briefly.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the Atom feed for the project changelog and list recent releases.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Need a machine-readable-looking feed turned into something human-readable.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you fetch this XML syndication source and parse out the posts?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just need a clean list from this RSS endpoint.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the latest from this Medium publication feed?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the feed URL from this indie podcast and show the newest episode titles.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please pull ten items from the Atom feed and include summaries.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "take this rss and make sense of it",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "preview this syndication link",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you read a feed if I only have the site's /feed URL?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want to know what this RSS source is publishing lately.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Grab the latest headlines from the feed, not the webpage.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This XML looks like a feed export; parse the entries for me.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pull article titles from the Atom URL in my notes app.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile"
+  },
+  {
+    "prompt": "Can you inspect this feed and show publication timestamps too?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read this feed from my university department site.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the newest entry on the Rust blog feed?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me the first page worth of items from this RSS, maybe around 10.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Parse this feed and return the items as a structured list.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the latest from a press release feed URL.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Can you open this Atom feed from a Mastodon instance and show recent posts?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Please read the RSS for my town's emergency alerts.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "See what's in the feed behind this redirecting https link.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is there anything new in this developer blog's feed since yesterday?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I pasted an XML feed from a Joomla site; can you pull the posts?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Latest episodes from this podcast rss",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "news atom feed summary",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "parse this feed url",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "pull items from xml",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Could you read this RSS even though the domain is just typed without https?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "I only care about the five newest items in the feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need latest entries from feed, with links, while I'm on mobile.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile"
+  },
+  {
+    "prompt": "Can you parse a Blogger feed URL for me?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the newest posts from this Substack's RSS.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the feed from my favorite Linux distro news site.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take this Atom link and tell me whether there are release notes in it.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fetch the feed and include descriptions but trim them if they're too long.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a quick glance at this feed before my train gets here.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile"
+  },
+  {
+    "prompt": "What did this blog publish lately according to its RSS?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you read the XML syndication file from this CMS?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open this feed URL and return the items in order.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I have an Atom endpoint from a docs site; show me recent updates.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Check this feed for any new episodes from today.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you turn this raw RSS into a readable bulletin?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the latest 7 entries from this feed URL.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the latest items from the Android Developers blog feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "My podcast app is choking on this RSS, can you parse it manually?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me the feed items from this URL, including publish date if present.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inspect this Atom XML for post titles and links?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "feed from this site maybe? read it",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wuts new on this rss",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "atom link latest pls",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need feed parsed ty",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you parse the RSS from a Discourse forum announcements page?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me recent entries from this feed for my research notes.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Read this feed and tell me the title of the newest item only.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the latest posts from this XML source, not the website HTML.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pull items from the feed and include summaries stripped of markup.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check my saved feed URL for blog updates while I finish coffee.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you read this atom.xml and show maybe 3 entries?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need to verify that this customer's feed URL actually returns articles.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "work"
+  },
+  {
+    "prompt": "What's inside this RSS endpoint from the help center?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open the feed from this newsroom and list the latest headlines.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a feed preview for an XML URL someone emailed me.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Can you parse this feed from a Squarespace blog?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the Atom feed for the release blog and show updates chronologically.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Give me the recent feed items so I can decide whether to subscribe.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you fetch that RSS link and tell me if it has item descriptions?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want the newest 12 entries from this feed if it has that many.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read this XML feed for my local weather alerts.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show site updates via feed",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "rss headlines with dates",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "parse atom and list entries",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "blog xml recent posts",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you look at this feed and tell me whether it's active lately?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take the feed URL from my clipboard and show me the latest posts.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile"
+  },
+  {
+    "prompt": "Need to read an RSS from a site that just says /rss.xml.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you parse this Atom feed for a package registry changelog?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Show what's new on this museum's events feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the latest updates from the nonprofit's news RSS.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please fetch this feed and show titles, links, and short descriptions.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need the last few entries from this feed URL before a meeting.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Can you inspect this XML and see if it's an RSS or Atom feed, then read it?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull recent articles from this publication's syndication endpoint.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read this feed from a static site generator output.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the latest in the feed for the Python Insider blog?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you open this podcast feed and list episodes with publish dates?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the entries from my favorite recipe site's RSS.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the newest posts from this atom feed URL and keep it under 10 items.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you parse this feed and return the summary text for each item?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read a feed URL from a support knowledge base and tell me recent updates.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Can you check this RSS for any posts mentioning Android 16?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the feed from this journal site and list the newest entries.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I have a URL that ends in .xml; if it's a feed, show me the items.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a subscription preview from this Atom source before I share it.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "read latest from feed link i pasted above",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls parse rss url and show items",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "feed checker, what's new here",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "atom feed from this blog, recent stuff?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you fetch this RSS and list only the item titles for now?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me recent entries from this company's careers blog feed.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read this feed from a self-hosted forum announcement channel.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the newest stories from the RSS for a niche security blog.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Can you parse a feed URL I got from an old OPML export?",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Look at this Atom feed and tell me the latest update in plain English.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the XML feed from this church bulletin site and show recent posts.",
+    "labels": [
+      "rss_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

@@ -1,0 +1,248 @@
+name: Baymax Release APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version tag (e.g. 0.2.0; optional, defaults to build.gradle versionName)'
+        required: false
+        type: string
+        default: ''
+      prerelease:
+        description: 'Mark GitHub Release as a prerelease'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  JAVA_VERSION: '17'
+  NODE_VERSION: '20'
+
+jobs:
+  build-release:
+    name: Build Release APK
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobile-app/android
+
+    steps:
+      - name: Free disk space
+        working-directory: /
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/share/swift \
+            /usr/local/share/powershell /usr/local/share/chromium \
+            /usr/local/lib/node_modules
+          sudo docker image prune -af 2>/dev/null || true
+          sudo apt-get clean
+          df -h
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: mobile-app/package-lock.json
+
+      - name: Install JS dependencies
+        working-directory: mobile-app
+        run: npm ci || npm install
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # ---- Unit Tests ----
+      - name: Run Kotlin unit tests
+        run: chmod +x gradlew && ./gradlew testDebugUnitTest
+
+      # ---- Signing (Release Secrets or Clean Debug-Signed Fallback) ----
+      - name: Configure release signing
+        id: signing
+        env:
+          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          # Ensure debug keystore exists if referenced by any Gradle task
+          if [ ! -f app/debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore app/debug.keystore \
+              -alias androiddebugkey \
+              -keyalg RSA -keysize 2048 \
+              -validity 10000 \
+              -storepass android \
+              -keypass android \
+              -dname "CN=Android Debug,O=Android,C=US" \
+              -storetype PKCS12
+          fi
+
+          STORE_PASS="${KEYSTORE_PASSWORD:-baymax2026}"
+          ALIAS="${KEY_ALIAS:-baymax-release}"
+          KEY_PASS="${KEY_PASSWORD:-$STORE_PASS}"
+
+          if [ -n "$RELEASE_KEYSTORE_BASE64" ]; then
+            echo "Using configured release signing keystore."
+            printf '%s' "$RELEASE_KEYSTORE_BASE64" | tr -d '[:space:]' | base64 -d > app/release_orig.keystore
+            # Convert to standard PKCS12 for JDK 17 compatibility; fall back to decoded file if already PKCS12
+            keytool -importkeystore \
+              -srckeystore app/release_orig.keystore \
+              -destkeystore app/release.keystore \
+              -deststoretype PKCS12 \
+              -srcstorepass "$STORE_PASS" \
+              -deststorepass "$STORE_PASS" \
+              -srcalias "$ALIAS" \
+              -destalias "$ALIAS" \
+              -noprompt || cp app/release_orig.keystore app/release.keystore
+            rm -f app/release_orig.keystore
+            echo "mode=release" >> "$GITHUB_OUTPUT"
+          else
+            echo "RELEASE_KEYSTORE_BASE64 not configured; generating fallback debug-signed release keystore."
+            keytool -genkeypair -v \
+              -keystore app/release.keystore \
+              -alias baymax-release \
+              -keyalg RSA -keysize 2048 \
+              -validity 10000 \
+              -storepass baymax2026 \
+              -keypass baymax2026 \
+              -dname "CN=Baymax Debug Release,O=Baymax,C=US" \
+              -storetype PKCS12
+            STORE_PASS="baymax2026"
+            ALIAS="baymax-release"
+            KEY_PASS="baymax2026"
+            echo "mode=debug-signed" >> "$GITHUB_OUTPUT"
+          fi
+
+          cat > app/keystore.properties <<EOF
+          storeFile=release.keystore
+          storePassword=${STORE_PASS}
+          keyAlias=${ALIAS}
+          keyPassword=${KEY_PASS}
+          EOF
+
+      # ---- Build Release APK ----
+      - name: Build release APK (arm64-v8a)
+        run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a
+
+      # ---- Prepare Artifact ----
+      - name: Prepare release artifact
+        id: artifacts
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          if [ "${GITHUB_EVENT_NAME}" = "push" ]; then
+            TAG="${GITHUB_REF_NAME}"
+            VERSION="${GITHUB_REF_NAME#v}"
+          else
+            if [ -n "$INPUT_VERSION" ]; then
+              VERSION="${INPUT_VERSION#v}"
+              TAG="v${VERSION}"
+            else
+              GRADLE_VER=$(grep -E 'versionName' app/build.gradle | head -n1 | sed -E 's/.*"([^"]+)".*/\1/' || true)
+              VERSION="${GRADLE_VER:-0.2.0}-build.${GITHUB_RUN_NUMBER}"
+              TAG="v${VERSION}"
+            fi
+          fi
+
+          APK_SRC="app/build/outputs/apk/release/app-release.apk"
+          APK_DST="app/build/outputs/Baymax-release.apk"
+          cp "$APK_SRC" "$APK_DST"
+
+          APK_SIZE=$(du -h "$APK_DST" | cut -f1)
+          echo "apk=$APK_DST" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "apk_size=$APK_SIZE" >> "$GITHUB_OUTPUT"
+          ls -lh "$APK_DST"
+
+      - name: Upload Baymax-release.apk
+        uses: actions/upload-artifact@v4
+        with:
+          name: Baymax-release.apk
+          path: mobile-app/android/${{ steps.artifacts.outputs.apk }}
+          retention-days: 90
+          if-no-files-found: error
+
+    outputs:
+      tag: ${{ steps.artifacts.outputs.tag }}
+      version: ${{ steps.artifacts.outputs.version }}
+      apk_size: ${{ steps.artifacts.outputs.apk_size }}
+      signing_mode: ${{ steps.signing.outputs.mode }}
+
+  create-release:
+    name: Create GitHub Release
+    runs-on: ubuntu-latest
+    needs: [build-release]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: Baymax-release.apk
+          path: artifacts/
+
+      - name: Generate release notes
+        env:
+          VERSION: ${{ needs.build-release.outputs.version }}
+          APK_SIZE: ${{ needs.build-release.outputs.apk_size }}
+          SIGNING_MODE: ${{ needs.build-release.outputs.signing_mode }}
+        run: |
+          if [ "$SIGNING_MODE" = "release" ]; then
+            SIGNING_NOTE="Signed with repository release keystore."
+          else
+            SIGNING_NOTE="Built with fallback debug-release signing key (configure \`RELEASE_KEYSTORE_BASE64\` in repository secrets for a persistent production signing key)."
+          fi
+
+          cat > release_notes.md <<EOF
+          ## Baymax v${VERSION}
+
+          ### Downloads
+
+          | Artifact | Architecture | Size | Signing |
+          |----------|--------------|------|---------|
+          | \`Baymax-release.apk\` | \`arm64-v8a\` | ${APK_SIZE} | ${SIGNING_MODE} |
+
+          > ${SIGNING_NOTE}
+
+          ### Install APK
+
+          1. Download \`Baymax-release.apk\` from the Assets section below.
+          2. Transfer it to your Android device (or download directly on your phone).
+          3. Tap the APK and allow installation from unknown sources if prompted.
+          4. Launch **Baymax** and complete onboarding.
+
+          ### Requirements
+
+          - Android 9+ (API 28+), 64-bit (\`arm64-v8a\`)
+          - 4 GB RAM minimum (8 GB+ recommended for on-device LLM inference)
+          - 100% offline-first — no cloud API keys required
+          EOF
+
+      - name: Attach Baymax-release.apk to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ needs.build-release.outputs.tag }}
+          name: "Baymax ${{ needs.build-release.outputs.tag }}"
+          body_path: release_notes.md
+          draft: false
+          prerelease: ${{ github.event_name == 'workflow_dispatch' && inputs.prerelease == true }}
+          files: |
+            artifacts/Baymax-release.apk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

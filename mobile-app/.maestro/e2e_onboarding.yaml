@@ -1,0 +1,43 @@
+appId: com.baymax.app
+---
+- launchApp
+- waitForAnimationToEnd:
+    timeout: 8000
+
+# Step 1: Welcome
+- tapOn:
+    text: "Get Started"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Step 2: Provider
+- tapOn:
+    text: "Continue"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Step 3: Voice
+- tapOn:
+    text: "Continue"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Step 4: Permissions — swipe up to scroll the list and reveal Continue button
+- swipe:
+    direction: UP
+    duration: 1000
+- swipe:
+    direction: UP
+    duration: 1000
+- swipe:
+    direction: UP
+    duration: 1000
+- swipe:
+    direction: UP
+    duration: 1000
+- waitForAnimationToEnd:
+    timeout: 2000
+- tapOn:
+    id: onboarding-continue
+- waitForAnimationToEnd:
+    timeout: 8000

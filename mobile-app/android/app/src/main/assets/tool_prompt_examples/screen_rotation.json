@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Lock screen rotation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn on auto-rotate.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Disable auto rotate.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is auto rotation on?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Enable landscape mode switching.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Stop the screen from flipping.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "rotation lock",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "auto rotate off",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "turn auto rotate on",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I'm reading in bed and the screen keeps flipping, lock it.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "My phone won't turn landscape when I watch a video, fix it.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Prevent the display from rotating while I'm cooking and the phone is sideways.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Turn off the orientation lock so the YouTube player can go fullscreen horizontal.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Check whether auto rotation is currently enabled.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Lock the phone so it stops auto-rotating.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Re-enable automatic screen rotation please.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Make the screen stop spinning around when I move the phone.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Toggle the orientation lock off.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Allow the UI to flip to landscape when I turn the device.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set accelerometer rotation to enabled.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you see if rotation is locked right now?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Keep the display rotation-locked for now.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Let the phone rotate again.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Don't let the screen swivel when I roll over.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need auto-rotate back on for Maps.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Is orientation lock enabled or not?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "unlock screen orientation",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Why won't this app go sideways? enable rotation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Disable the accelerometer-based screen rotation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Allow portrait and landscape switching again.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you stop the phone from changing orientation every time I tilt it?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Turn the rotation lock on.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make auto rotate active.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check screen rotation status.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "The display keeps going landscape in the car mount, lock it.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need the Kindle app to stay upright, no flipping.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Reopen rotation so Netflix can switch when I turn the phone.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Is the accelerometer rotation setting disabled?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Turn rotation sensing off.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "screen keeps rotating pls stop",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "auto rottate on",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "autorotate??",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "dont let it rotate",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can it rotate rn",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Enable screen orientation changes.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Switch off rotation lock.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Switch on rotation lock.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me if the phone is allowed to rotate automatically.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I'm lying down; please enable rotation lock.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Let the browser rotate into landscape.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Lock the UI orientation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Unlock the UI orientation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Freeze orientation where it is.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check if orientation changes are enabled in system settings.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "My recipe app keeps turning sideways when I pick up the phone with wet hands. Lock rotation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need the screen to stay vertical during a video call.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Turn auto-rotate back on after I disabled it yesterday.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "is rotation lock on",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "allow auto-rotate",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "turn automatic rotation off",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I want the display to respond to device tilt again.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Stop honoring tilt for screen orientation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you query whether accelerometer rotation equals 1 right now?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Set accelerometer_rotation to 0.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Set accelerometer_rotation to 1.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "No more accidental landscape when I'm in bed.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Lock rotation before I open TikTok.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Enable rotating for Photos so I can view panoramas properly.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Do I currently have auto rotate disabled?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please check the rotation lock state before I change it.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "rotate screen automatically again",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "keep screen from turning sideways",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "orientation lock status",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I turned my phone and nothing happened, can you enable auto rotate?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Stop the phone from auto-rotating everywhere.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you make screen rotation manual by locking it?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Allow the sensor to drive screen orientation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Disable sensor-driven orientation changes.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "pls turn off orientation lock",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "plz lock rotation im on the train",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "hey is auto rotate enabled atm",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "stop rotateing the screen",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "unfreeze orientation",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "freeze orientation",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Keep Chrome in portrait; the page reflows every time I tilt.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Let VLC rotate with the phone again.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you lock orientation because the gym bike mount keeps jiggling?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the current auto-rotation setting.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Write the auto-rotation setting to enabled.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Write the auto-rotation setting to disabled.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is the rotation lock active on this device?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want the screen fixed upright when I'm walking.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Let the tablet rotate freely again.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Shut off auto turning of the display.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can the interface rotate between portrait and landscape right now?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "turn autorotation back on for gallery",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "check if screen lock for rotation is disabled",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I need fullscreen video in landscape, remove the lock.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Don't rotate the screen when the phone is sideways on my desk.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you turn on rotation lock?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Allow screen pivoting.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Disallow screen pivoting.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Is the phone respecting tilt for orientation changes?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "I'm on a stand and the display keeps dancing around, please lock rotation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Re-enable gyroscope/accelerometer-based rotate behavior.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Disable gyroscope-style auto rotation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "The phone should stay in one orientation only.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Let it switch orientations automatically again.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show me whether auto-rotate is off",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I can't get Google Sheets to go landscape, turn orientation lock off.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Keep WhatsApp from rotating when I hand the phone to someone.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Check if the screen is locked against rotation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the system rotation setting enabled before I open Photos.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set the system to rotation locked mode.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Set the system to auto-rotate mode.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Do not allow automatic orientation changes.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Allow automatic orientation changes.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "my screen flips every time i breathe lol lock it",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "phone wont rotate sideways anymore, can u un-lock it",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is the rotate lock thingy on",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "turn the spinny screen feature off",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "turn the spinny screen feature back on",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Keep rotation locked while I practice Duolingo.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Actually, just turn auto rotate on.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "chatty"
+  },
+  {
+    "prompt": "While I'm in the kitchen, keep the phone from flipping with every stir.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you see whether the current setting is auto-rotate enabled versus rotation locked?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "enable orientation sensor",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "disable orientation sensor",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need to know if accelerometer-based rotation is currently off.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Stop switching between landscape and portrait.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Permit switching between landscape and portrait.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Lock the display orientation before I put the phone on the tripod.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Unlock display orientation so the camera app can rotate controls.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "quick check: auto rotate on or off?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "chatty"
+  },
+  {
+    "prompt": "let it rotate",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I need the orientation fixed because the hammock angle keeps confusing the phone.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "The UI should stop obeying device rotation events.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "The UI should obey device rotation events again.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the current value of the screen auto-rotation setting?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Enable auto rotate in Android system settings.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Disable auto rotate in Android system settings.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you lock orientation for me while I read this PDF?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you unlock orientation so the PDF viewer can go landscape?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "this thing keeps going landscape when i'm laying sideways, stop that",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "phone stuck portrait? no wait I want it to rotate again",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "orientation lock off for Samsung Internet",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "orientation lock on for bedtime scrolling",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Check whether the display is rotation-locked.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make the display rotation-locked.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make the display auto-rotating.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Landscape switching won't engage unless rotation lock is off, so turn it off.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I keep accidentally rotating the app while charging in bed; lock the orientation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please enable free rotation before the presentation starts.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Please disable free rotation before I mount the phone on the stroller.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Auto-rotate status please.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "landscape not working maybe rotation lock??",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need the screen not to twist around",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "ok now let it twist around again",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Switch the device from locked orientation to automatic rotation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Switch the device from automatic rotation to locked orientation.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can I rotate the screen automatically at the moment?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Keep the phone from changing orientation during FaceTime-style calls.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Allow the display to rotate during a Zoom meeting when I tilt the phone.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Turn off the setting that makes the screen follow how I hold the phone.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Turn on the setting that makes the screen follow how I hold the phone.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check the orientation auto-switch setting.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the current rotation mode, locked or auto.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "stop auto-flip",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "resume auto-flip",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "The display shouldn't reorient when the accelerometer changes.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "The display should reorient when the accelerometer changes.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "rotation locked?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "auto rotate enabled?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "lock orientation bc im in a hammock",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "unlock orientation bc netflix fullscreen",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you stop the page from jumping to landscape every time I shift on the couch?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Re-enable Android auto-rotate.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Disable Android auto-rotate.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I want rotation locked until I say otherwise.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want automatic rotation restored now.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inspect whether screen rotation is automatic or locked?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "The phone is in a gimbal and the interface keeps turning; lock it down.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take off the rotation lock before I open the drone app map.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Block tilt-based screen rotation, please.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Let tilt-based screen rotation work again, please.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Enable screen rotation lock right away.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Disable screen rotation lock right away.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to verify whether auto-rotate is currently permitted.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you lock the screen so it won't roll into landscape while I'm side-sleeping?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Could you unlock rotation so the browser can show a wide spreadsheet?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Keep rotation locked while I use my banking app.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Let the calculator app turn sideways again for the scientific layout.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "autorotate setting status rn",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "set rotation lock false",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "set rotation lock true",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need auto rotate enabled, the controls in the flight app are sideways otherwise.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need auto rotate disabled, the flight app keeps spinning when turbulence bumps me.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Is the screen currently free to rotate or pinned?",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Turn on the screen rotation lock.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn off the screen rotation lock.",
+    "labels": [
+      "screen_rotation"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

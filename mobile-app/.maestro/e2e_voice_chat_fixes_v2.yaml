@@ -1,0 +1,55 @@
+appId: com.baymax.app
+tags:
+  - voice
+  - chat
+  - regression
+name: "Voice & Chat Fixes v2: No debug, no UID, input expand"
+---
+
+# Validates:
+#   1. Voice screen: no debug log, no test button, no UUID
+#   2. Chat screen: input visible, send button, no UUID
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+# ── VOICE SCREEN ──
+
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+
+- assertVisible:
+    id: "voice-screen"
+
+# No test button
+- assertNotVisible:
+    id: "test-tts-button"
+
+# No debug log text
+- assertNotVisible:
+    text: "ws:OPEN"
+
+- assertNotVisible:
+    text: "Mic ON"
+
+# No UUID displayed
+- assertNotVisible:
+    text: ".*[0-9a-f]{8}-[0-9a-f]{4}-.*"
+
+# ── CHAT SCREEN ──
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- assertVisible:
+    id: "chat-screen"
+
+- assertVisible:
+    id: "chat-input"
+
+# No UUID in chat history
+- assertNotVisible:
+    text: ".*[0-9a-f]{8}-[0-9a-f]{4}-.*"

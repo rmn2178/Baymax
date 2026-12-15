@@ -1,0 +1,137 @@
+# E2E: Chat Screen Fixes Validation
+#
+# Validates all chat screen defect fixes:
+#   1. No animations on message bubbles (instant render)
+#   2. Thinking/reasoning tokens visible in chat
+#   3. Input field visible above keyboard
+#   4. Enter key sends message (not new line)
+#   5. No "(empty response)" messages displayed
+#   6. Agent response appears for tool-calling queries
+#
+# Prerequisites:
+#   - App configured with valid AI provider + API key
+#   - Internet connectivity
+
+appId: com.baymax.app
+name: "E2E: Chat Screen Fixes Validation"
+tags:
+  - e2e
+  - chat
+  - regression
+
+---
+
+- launchApp:
+    clearState: false
+
+# Skip onboarding if present
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+# ── Navigate to Chat Screen ──
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 10000
+
+# ── Clear chat state ──
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+
+# ══════════════════════════════════════════
+# TEST 1: Input field visible when keyboard opens
+# ══════════════════════════════════════════
+
+- tapOn:
+    id: "chat-input"
+- waitForAnimationToEnd
+
+# Input should be visible (not hidden by keyboard)
+- assertVisible:
+    id: "chat-input"
+
+# Send button should be visible after typing
+- inputText: "test"
+- assertVisible:
+    id: "chat-send-button"
+
+# Clear the test text
+- eraseText: 4
+
+# ══════════════════════════════════════════
+# TEST 2: Send message (Enter works on real keyboard via onSubmitEditing)
+# ══════════════════════════════════════════
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Say exactly: ping"
+- tapOn:
+    id: "chat-send-button"
+
+# Message should appear in chat (was sent, not new-lined)
+- extendedWaitUntil:
+    visible: "Say exactly: ping"
+    timeout: 5000
+
+# ══════════════════════════════════════════
+# TEST 3: Agent response appears (no empty response)
+# ══════════════════════════════════════════
+
+# Wait for agent response
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 60000
+
+# Verify no "(empty response)" is shown
+- assertNotVisible:
+    text: "(empty response)"
+
+# ══════════════════════════════════════════
+# TEST 4: Messages render without animation delay
+# ══════════════════════════════════════════
+
+# Send another message — it should appear instantly
+- tapOn:
+    id: "chat-input"
+- inputText: "Say exactly: hello world"
+- tapOn:
+    id: "chat-send-button"
+
+# User bubble should be visible immediately (no animation delay)
+- waitForAnimationToEnd
+- assertVisible:
+    text: "Say exactly: hello world"
+
+# Wait for response
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# ══════════════════════════════════════════
+# TEST 5: No "(empty response)" for tool queries
+# ══════════════════════════════════════════
+
+- tapOn:
+    id: "chat-input"
+- inputText: "What time is it right now?"
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for response (may involve tool call)
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# Verify no empty response
+- assertNotVisible:
+    text: "(empty response)"

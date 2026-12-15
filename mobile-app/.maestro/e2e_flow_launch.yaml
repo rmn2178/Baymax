@@ -1,0 +1,8 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 15000

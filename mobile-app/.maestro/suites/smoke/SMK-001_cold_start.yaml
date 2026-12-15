@@ -1,0 +1,10 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-001: App launches successfully
+- launchApp
+- waitForAnimationToEnd
+- assertVisible:
+    id: "floating-dock"

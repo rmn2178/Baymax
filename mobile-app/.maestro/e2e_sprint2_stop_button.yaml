@@ -1,0 +1,53 @@
+appId: com.baymax.app
+name: "Sprint 2: Stop Button & Chat UX"
+tags:
+  - chat
+  - stop-button
+  - sprint2
+
+---
+# Test: Send message and verify stop button appears
+- launchApp:
+    clearState: false
+
+# Navigate to chat
+- tapOn:
+    id: "dock-tab-chat"
+
+- waitForAnimationToEnd
+
+# Verify chat screen
+- assertVisible:
+    id: "chat-screen"
+
+# Type a message that will trigger agent processing
+- tapOn:
+    id: "chat-input"
+
+- inputText: "What is 2+2? Take your time."
+
+# Tap send
+- tapOn:
+    id: "chat-send-button"
+
+# During thinking, stop button should appear
+- assertVisible:
+    id: "chat-stop-button"
+    optional: true
+
+# Wait for agent to finish or tap stop
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 30000
+    optional: true
+
+# After completion, verify we can type new messages
+- tapOn:
+    id: "chat-input"
+
+- inputText: "test"
+
+# Send button should be visible again
+- assertVisible:
+    id: "chat-send-button"

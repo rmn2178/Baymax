@@ -1,0 +1,31 @@
+appId: com.baymax.app
+name: "E2E: Storage Info Tool — verify storage status"
+tags:
+  - e2e
+  - tools
+  - storage
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "How much storage space is available on this device?"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "GB|MB|storage|free|used"
+    timeout: 30000

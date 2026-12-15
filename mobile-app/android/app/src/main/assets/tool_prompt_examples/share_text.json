@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "I need to get this wording into another app before I forget it: 'Potential podcast title: The Quiet Cost of Convenience.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "open share for this long one please: 'Hi all, the rehearsal venue changed last minute because the school gym lost power after the storm, so we're at St. Agnes parish hall instead; same start time, enter through the side door by the dumpsters.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Open sharing for this URL and comment together as plain text: 'https://cityrail.example/timetable — last train is earlier on Sundays'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Let me pass this long book-club text into another app: 'I know the novel is bleak, but I don't think it's cynical; the tenderness is just buried under all the administrative violence.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Share this protest meetup text: 'Masks encouraged, water station by the library steps, legal aid number pinned above.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "civic"
+  },
+  {
+    "prompt": "I need to share this apology exactly: 'I made the room colder when what you needed was gentleness.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "I wrote a birthday message; bring up sharing for it: 'Happy 70th, Nana. Thanks for teaching me patience and pie crust.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send this quote somewhere else, I'll pick the app: 'Luck is what happens when preparation meets opportunity.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Pass this note to the chooser so I can send it wherever I need: 'UPC numbers for reimbursement: 041631000564 and 041631000571.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "shareee this text: 'ask jon if he locked the studio'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Bring up Android's chooser for this accessibility note: 'ASL seating section is left of center, row H onward.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "accessibility"
+  },
+  {
+    "prompt": "Open Android share for this soccer parent note: 'Orange slices covered, but we still need two rides back from Carson.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Put this paleontology museum copy in the share sheet: 'Cast of a juvenile hadrosaur femur, recovered from the Two Medicine Formation.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Make it easy for me to distribute this text: 'Auditions begin at 6:30, monologues under 90 seconds please.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the share dialog for this observatory update: 'Dome rotation is sticking near azimuth 130°, use manual assist.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Share this trail condition report: 'Boardwalk near the marsh is slick with alder pollen by 8 am.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "outdoors"
+  },
+  {
+    "prompt": "put this in share pls 'room 814, ask for Elena'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Open the chooser for this legal clinic reminder: 'Bring every notice you've received, even the ones you think are duplicates.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "professional"
+  },
+  {
+    "prompt": "Open Android share for body 'Please don't forget the cat meds' and set the subject to 'house stuff'.",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Bring up the share dialog with this grocery list: eggs, scallions, oat milk, limes.",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share this beekeeper log text: 'Queen sighted on frame 4, calm temperament, capped brood solid.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Share this paragraph and let me choose the destination app. 'The landlord said the plumber is coming between 1 and 3.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "send out this lil caption: 'late monsoon light over church street'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "Share this church bulletin text: 'Choir rehearsal moved to the fellowship hall due to floor waxing in the nave.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you share this? 'mtg moved lol, same ppl, diff room: B-204'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open Android share with this tabletop RPG line: 'The gate sigil only responds if spoken in the old river dialect.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "playful"
+  },
+  {
+    "prompt": "need to forward this text somewhere, typo and all: 'srry brain fried, can we resched to fri?'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Let me send this across apps: 'Professor Ionescu moved office hours to Tuesday 14:00–16:00 in Room B-17.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "academic"
+  },
+  {
+    "prompt": "Pop open the share chooser for this message to Maya: 'made it home, call you when I charge my phone'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you send this long draft through the share picker: 'Attached nowhere, because it's just text: the revised oath keeps the original cadence but removes the line about conquest, which several elders found hurtful.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "lemme send this txt somewhere: 'vendor finally replied yes'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Use the Android share dialog for this breakup text draft: 'I care about you, but I can't keep doing this in half-truths.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "Open the universal share menu with this status update: 'Train stalled outside Shinagawa, might miss the meeting.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "open shre menu w this: 'on my way, 12 mins'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Share this to another app with subject 'estate sale' and body 'Cash preferred; furniture pickup window is 2–5 pm Sunday.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Take this note and open whatever Android uses for sharing text: 'Ferry leaves from pier 4, not pier 2.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the system share sheet for this review snippet so I can send it to Reddit: 'Surprisingly good noodles, but the broth needed more depth.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "I need to share this very plain sentence with no formatting changes: 'The dentist can squeeze you in tomorrow at 08:40 if you reply within the hour.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Can you launch the share dialog with subject 'quote request' and text 'Need pricing for 400 matte postcards by next Thursday.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "I want to forward this text exactly: 'Room tone captured at -18 dBFS; fridge hum still in the left channel.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "audio"
+  },
+  {
+    "prompt": "Share this baseball scorekeeping tip: 'Mark the fielder's choice even if the out would have happened at another base.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "sports"
+  },
+  {
+    "prompt": "I want to forward this code through the share sheet, maybe to Signal: 'TEMP ACCESS PIN 114802'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Share this text via any app that handles plain text: 'Parcel locker code 992184.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open sharing for this tattoo aftercare note: 'Wash gently, pat dry, then a thin layer only—don't smother it.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "Bring up the chooser for this marine forecast note: 'Wind veers southwest after dusk; barometer has been falling since noon.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I want to post this text into Discord through the chooser: 'Looking for one more healer for tonight's raid at 9.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Can you make the share picker appear for this neighborhood update: 'Power's back on for blocks 200–500, traffic lights still dark on Pine.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "civic"
+  },
+  {
+    "prompt": "Open Android sharing with this command snippet as text, not code file: 'adb shell pm clear com.baymax.app'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the share interface for this sentence because I may send it to a few people: 'The memorial service starts promptly at 11.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I have some text for the share dialog: 'If you're picking up Amina, she's in the yellow raincoat with the fox patch.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Share this release reminder: 'Cut branch release/2026-04-hotfix after cherry-picking 9f3a1b2.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Share this knitting instruction text somewhere else: 'ssk at row 12, then repeat the lace chart from stitch marker B.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "niche"
+  },
+  {
+    "prompt": "I want to send this package name and note somewhere: 'org.signal.beta still asks for contacts after denying once'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can I share this clinic reminder? 'Fast for 8 hours before the blood draw, water is okay.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "open the android share doohickey with 'meeting moved to 3:40'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "Share this note with another app: 'I left the charger on your desk.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to send this ceramics firing note somewhere: 'Cone 6 oxidation, hold 10 min, cool slow to avoid pinholing.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "niche"
+  },
+  {
+    "prompt": "Share this long logistics note: 'Saturday's cleanup starts at 7 because the city closes the transfer station at noon; bring work gloves, refillable water, and if you have one, a square shovel.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "open the share menu for this copy: 'Order #A4419 was left with the concierge.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Share this exact text, including the weird punctuation: 'no worries—just pls don't mention it to dad yet'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Take this chunk of text to the share picker: 'com.example.beta crashed after login when battery saver was on'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "share sheet for 'blue bin pickup moved to thursday'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you open the chooser with subject 'class reminder' and body 'Final critique starts exactly at 9:00, not 9:15.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Share this note from the community fridge volunteers: 'Please date every item and avoid glass containers on the top shelf.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "community"
+  },
+  {
+    "prompt": "Share this as plain text please: 'Nearest accessible entrance is on the east side by the murals.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "accessibility"
+  },
+  {
+    "prompt": "I need the phone's sharing UI for: 'Please invoice under Rivera Family Dental, not RFD Holdings.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Share this hostel recommendation blurb: 'Quiet courtyard, decent breakfast, terrible pillows, unbeatable location.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Bring up Android share for this string: 'Meet me by the fountain near the west gate.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Help me send this text outward, not as a file, just text: 'Wi‑Fi password for cabin is mossycreek24'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Open the system share for this tiny reassurance: 'Take your time. I'm not going anywhere tonight.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "Use the share dialog for this therapy journaling prompt: 'What would feeling safe look like in my body today?'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "wellness"
+  },
+  {
+    "prompt": "Use the Android chooser for this confession draft: 'I said I was busy, but honestly I just needed quiet.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "I've got a paragraph I want to send out from my phone; open the share options with: 'The babysitter left the permission slips on the counter.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to send this resignation draft to another app: 'After much reflection, I've decided to step down effective May 31.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "professional"
+  },
+  {
+    "prompt": "I need to share this violin repair update: 'Soundpost adjusted slightly north; wolf tone around F-sharp is calmer now.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "bring up share for this maybe to telegram idk: 'market closes early today'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Bring up the share sheet for this bug repro text: 'Open cart, rotate phone, tap pay, app freezes on spinner.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch text sharing on Android with this phrase: 'Coffee machine leaks if the water tank isn't seated all the way.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put this text into the Android share flow so I can hand it off to Signal: 'Use side entrance; front bell is broken.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Open the chooser and preserve the line break in this text: 'Packing list:\nheadlamp\nwater filter\nwool socks'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Pop up sharing for this condolence message: 'Thinking of you and your family today. No need to reply.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "Share this text because I want to send it to my contractor: 'Please confirm whether the estimate includes haul-away and primer.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "home"
+  },
+  {
+    "prompt": "Can you open the share UI with this reminder for my cousins: 'Please wear soft colors for family photos, no big logos.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "I want the share sheet with this DM draft: 'No pressure, but if you still have that lemon cake recipe I'd love it.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Share this setlist note: 'Capo 2 on the first two songs, then switch to open tuning for the closer.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "music"
+  },
+  {
+    "prompt": "I need to share some text with subject 'lecture notes': 'Entropy is a count of microstates, not a vibe.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Open the share chooser for this text and I'll pick the app: 'Subject ideas for keynote: Calm Systems, Loud Results'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Open the share sheet for this donation message: 'If you can't give, sharing the fundraiser would still help a lot.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "charity"
+  },
+  {
+    "prompt": "Open the share menu with this flirty caption: 'still thinking about your laugh in the ramen place'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Bring up the chooser with this archive label text: 'Box 12 contains correspondence, 1978–1981, arranged by sender.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can I share this text to Facebook Messenger? 'We got the apartment on Linden Street!'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Can you share this tiny poem through the chooser? 'Your voicemail lingered / like steam on the ramen shop glass.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Open share with subject 'invoice wording' and text 'Please remit within 14 days to avoid a service interruption.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Share this text to another app exactly as written: 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIExampleOnlyNotRealKey user@phone'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Pass this along through the share menu with subject 'meal train' and text 'No peanuts please; soft foods are best this week.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Can you make this text sharable right now: 'Found: silver key on blue ribbon near court 3.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want to share this text with subject 'draft bio' and choose the destination app: 'Nora builds community health programs across rural counties.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Bring up the chooser for: 'Invoice should be under Maple Street Studios LLC.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Open the chooser for this union note: 'Tentative agreement summary drops tonight after bargaining wraps.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "civic"
+  },
+  {
+    "prompt": "Open the share sheet so I can send this to Messages: 'Mom's MRI was clear.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Can you let me share this subtitle correction? 'Speaker is off-screen here, so use italics, not a dash.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to forward this text to someone through another app: 'Gate changed to C12.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring up the chooser with subject 'reunion plans' and text 'Lake house is booked for July 12–14.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Let me share this sentence: 'Please don't use the eucalyptus oil diffuser around the baby.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I need the share dialog for this line in a zine draft: 'We learned to call burnout professionalism when the invoices were due.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Put this fermentation log into the share sheet: 'Starter doubled in 5h 40m at 24C, smelled mildly of green apple.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Share this text draft with another app: 'Can we keep tonight low-key? My social battery is on fumes.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share this line to wherever I choose: 'The quince jam finally set and now I feel invincible.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Bring up Android share for this unicode-heavy text: 'Meet at Café Nørrebro after Chloé's set ☕🎻'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Open sharing for this tenant-group notice: 'Water shutdown affects units 3A through 5D from 10 to 2.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "civic"
+  },
+  {
+    "prompt": "I want to send this text with the share menu: 'Your package is hidden behind the fern because it started raining.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up the chooser with this school pickup message: 'Ben is with drama club today, not soccer.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Pass this to the share sheet, subject 'thank-you note', body 'Your recommendation meant a lot and helped more than you know.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "open the share thing w/ 'parking spot is behind the bakery'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Put this rowing practice text into the share dialog: 'Ratio stays long on the recovery; don't rush the slide.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "sports"
+  },
+  {
+    "prompt": "Pop the share dialog for this copy deck line: 'Now with quieter haptics and less clutter on the home screen.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "marketing"
+  },
+  {
+    "prompt": "Share this plain-text note with subject 'house manual': 'Hot water takes about 45 seconds in the upstairs shower.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Could you surface the share options for this line: 'The peonies finally opened after that strange week of cold rain.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open Android share for this ham radio note: 'Net control shifts to 146.520 simplex after the repeater maintenance window.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open the share sheet with subject 'apology draft' and body 'I'm sorry I snapped earlier. You didn't deserve that.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "I copied a verse and want to send it somewhere: 'Be still, and know that I am God.' Open sharing.",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "religious"
+  },
+  {
+    "prompt": "Open a chooser for this little PSA: 'Coyotes spotted near the trailhead at dawn.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open share for this note so I can send it to WhatsApp? 'Dinner at ours Friday, 8ish.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Open the share sheet with this haiku: 'Night bus windows blur / convenience stores becoming / temporary stars'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Can you put this mushroom foraging note in the share sheet: 'Bruises saffron at the cut edge; spore print still pending.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Can you pop open the share sheet with this childcare note: 'Naptime blanket is in the outer pouch of her backpack.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "I need to send this museum caption somewhere: 'Terracotta figure, Eastern Han dynasty, 25–220 CE.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Let me choose where to send this thought: 'Maybe the issue isn't motivation; maybe it's unclear next steps.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reflective"
+  },
+  {
+    "prompt": "Open the share sheet for this caption and I'll decide where it goes: 'First mangoes of the season and they actually tasted like summer.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Use the chooser for this field note: 'At 14:22 the kestrel returned to the same fencepost facing east.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Bring up the share menu for this game-night rule clarification: 'Wild cards can break color, but not sequence, in the final round.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "niche"
+  },
+  {
+    "prompt": "shre this quote maybe? 'we are all apprentices in a craft where no one ever becomes a master'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "I want to distribute this birding note: 'Heard three descending whistles, likely varied thrush, before sunrise near mile marker 11.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open sharing with this translation note: 'In this context, 'sobremesa' is closer to lingering-after-a-meal than dessert.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I want to pass this multilingual note to another app: 'Llegué bien. Не жди меня к ужину. Back tomorrow.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Need to share this weirdly specific note: 'The tiny brass key opens the meter box, not the basement door.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Could you open sharing for this note with subject 'PTA reminder'? Text: 'Bake sale drop-off is at 8:15 outside the gym.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Pop open sharing for this hostel WhatsApp draft: 'Running late from the night bus, please keep my bunk.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Make the text shareable with subject 'clinic follow-up' and body 'The rash started after the second antibiotic dose, not the first.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "I'd like to send this wording out through some app, your regular share thing is fine: 'Checking in after yesterday—how are you holding up?'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make the share menu appear with this text so I can toss it into Notes or Keep: 'Gift ideas: fountain pen, wool scarf, local coffee beans.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Open the share sheet with subject 'summer camp' and text 'Label swimsuits and sunscreen with your child's name.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Fire the share chooser with this memo: 'Please review the revised nondisclosure clause before noon.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "share this msg 'cant talk rn in dentist chair'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Open Android share with this historical snippet: 'The 1918 map labels this road as County Route 7, not Hollow Lane.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Give me the app picker for this note: 'Please use the back elevator; the front one is out again.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need to send this through the system share flow: 'New rehearsal cut starts at bar 53, not 49—my mistake.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "music"
+  },
+  {
+    "prompt": "Share this note and include the subject 'meeting notes'. Text is: 'Action items: Priya—vendor call, Leo—budget sheet, me—deck cleanup.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Open the chooser with this astronomy club message: 'Jupiter should clear the apartment block around 21:10 if the haze behaves.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Share this as text with subject 'press blurb': 'Award-winning ceramicist based in Santa Fe.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Let me export this note into another app: 'The caption should credit Marta K. for the photo, not the agency.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Let me pass this memo to another app: 'Use cedar mulch around the hydrangeas, not the dyed black stuff.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "home"
+  },
+  {
+    "prompt": "Throw this little writeup into the share dialog, destination undecided: 'Volunteer shift starts at 6, bring gloves.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Could you help me pass this text along externally? 'If the landlord asks, the leak started on Sunday, not today.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open share for this patch-note blurb: 'v2.8 fixes duplicate reminders, improves widget refresh, and trims battery use.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Share this line from my lab notebook: 'Sample B turned violet after 0.5 mL iodine; Sample A remained amber.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Share text intent with subject 'book quote' and text 'A room without books is like a body without a soul.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you share this geocache hint text? 'Not magnetic, knee height, west side of the second rail.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "niche"
+  },
+  {
+    "prompt": "Open the share dialog for: 'The spare key is taped under the red planter, left side.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Open Android share for this long announcement: 'We finally have occupancy approval for the studio, but only the front room for now, so classes stay capped at 8 until the second inspection clears.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Bring up the share dialog for this wedding RSVP note: 'So sorry, we'll be out of town that weekend but are celebrating you from afar.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Share this text somewhere: 'Remember to soak the rice noodles, don't boil them.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "yo can u pop the share thing for this note 'dont start the movie yet'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Bring up sharing for this avalanche class note: 'Persistent slab problem remains on northeast aspects above treeline.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "Share this sermon excerpt with another app: 'Mercy is not the absence of justice; it is justice restored to relationship.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need to send this somewhere: 'if u see dad first pls dont mention the estimate yet'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need this in the chooser asap: 'backup code 55-81-23'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Open the Android share sheet for this paragraph: 'Running 10 min late, start without me.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please surface the chooser with this announcement: 'Studio closed Saturday for floor repairs.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the chooser for text 'Rehearsal recording is in the drive now' with subject 'band update'.",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Please bring up Android share for this travel note: 'Cash-only bus from Ohrid departs behind the market at 07:15.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "I need this text available to whatever app I pick, probably X or Threads: 'Launching our tiny ceramics drop at noon ET.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Make the chooser appear for this support reply draft: 'Could you try signing out, restarting, and signing back in on Wi‑Fi?'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "support"
+  },
+  {
+    "prompt": "Bring up the share sheet with this long apology: 'I've been answering everyone like a project manager and not like a friend, and I can hear how cold it's sounded. I'm sorry. You mattered the whole time.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Open the chooser for this climbing beta note: 'Crux is the high left foot after the undercling, not the mantle.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "niche"
+  },
+  {
+    "prompt": "Can you let me share this to Slack: 'QA signed off on build 2184, release at 5 if support is ready.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Bring up the chooser for this choir text: 'Altos enter on the second measure after the piano pickup.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "music"
+  },
+  {
+    "prompt": "Share this markdown-ish text as plain text: '* bring tarp\n* bring rope\n* don't trust the weather app'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Launch sharing for this text, subject 'board agenda': 'Vote on treasurer, roof bid review, playground resurfacing.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "I want to send this fiddly sewing note somewhere else: 'Bias binding is cut 1 3/8 in., join on the diagonal to reduce bulk.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "niche"
+  },
+  {
+    "prompt": "Share this plain-text prayer request to our church group app: 'Please keep Omar's surgery in your prayers tomorrow morning.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Bring up the chooser for this note to copy into Teams: 'Client wants revised mocks before the Thursday check-in.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "I need the share dialog for this message, subject 'follow-up': 'Circling back on the proposal we discussed Tuesday.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Share sheet please for this tiny caption: 'sunset over Bandra sea link'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Push this snippet into Android's share menu: '2FA backup code: 8731-4402'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need to forward this plain text recipe headnote: 'Best eaten warm with yogurt and a little orange blossom honey.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring up Android share for this body 'Please use my legal name on the certificate' and subject 'registration request'.",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Send this text through the share sheet with subject 'trip checklist': passports, chargers, adapters, meds.",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Can you share this customer reply draft: 'Refund issued; depending on your bank it may take 3–5 business days to appear.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "support"
+  },
+  {
+    "prompt": "Open the share sheet for this podcast edit note: 'Clip the false start at 03:14 and leave a half-beat before the ad read.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "audio"
+  },
+  {
+    "prompt": "Use the share menu for this plain-text receipt summary. Subject 'expense log', body 'Taxi from SFO to hotel: $46.20.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "I need the chooser with this long family update: 'Quick update before rumors get weird: Uncle Dev is okay, he fainted from dehydration, not a stroke, and they're keeping him overnight mostly for observation.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "share this pls: 'gate code is 4417#'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open sharing for this blurb so I can send it to LinkedIn: 'Hiring a senior Android engineer in Nairobi, hybrid preferred.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Bring up share for this update for WeChat: 'Landing in Guangzhou at 18:20, immigration might take a while.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "I want the standard share popup for this recipe tweak: 'Double the ginger, halve the sugar, add lime zest at the end.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Share this long travel text: 'For anyone landing after midnight, the airport train stops running, but the N82 bus still goes downtown; buy the ticket from the yellow machine, not onboard.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Let me share this block of text out: 'Draft agenda: budget, hiring, launch timeline.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share this message with subject 'reading list': 'Octavia Butler, Ursula Le Guin, Ted Chiang.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subject"
+  },
+  {
+    "prompt": "Share this LARP logistics text: 'Check-in moved from tavern facade to the barn due to rain.'",
+    "labels": [
+      "share_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "niche"
+  }
+]

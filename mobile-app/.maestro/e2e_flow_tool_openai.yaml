@@ -1,0 +1,24 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- tapOn:
+    point: "30%,94%"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+- tapOn:
+    id: "chat-input"
+- clearText
+- typeText: "Use the calculator tool: what is 144 divided by 12?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "calculator"
+    timeout: 30000
+- extendedWaitUntil:
+    visible:
+      text: "12"
+    timeout: 30000

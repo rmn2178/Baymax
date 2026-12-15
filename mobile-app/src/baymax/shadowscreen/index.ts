@@ -1,0 +1,60 @@
+export {
+  ShadowScreenManager,
+  shadowScreenManager,
+  inspectTreeForSafetyStop,
+  type VirtualDisplayBackend,
+  type ShadowScreenState,
+  type ShadowJobType,
+  type ShadowJobPriority,
+  type SafetyStopCategory,
+  type VirtualDisplayConfig,
+  type NodeBounds,
+  type AccessibilitySemanticNode,
+  type AccessibilityTreeSnapshot,
+  type ShadowScreenJob,
+  type ShadowScreenEvent,
+  type ShadowScreenListener,
+} from './shadowScreenManager';
+
+export {
+  PipHandoffController,
+  pipHandoffController,
+  type PipWindowMode,
+  type PipCornerAnchor,
+  type PipWindowState,
+  type HandoffAuditEvent,
+  type PipStateListener,
+} from './pipHandoffController';
+
+export {
+  ThermalGuardian,
+  thermalGuardian,
+  isKnownGamingPackage,
+  MAX_IDLE_RAM_MB,
+  TARGET_GAMING_FPS,
+  type ThermalStatus,
+  type Tier2SlmState,
+  type NotificationRouteMode,
+  type DeviceTelemetry,
+  type GuardianStatus,
+  type IncomingWhatsAppPing,
+  type SilentRouteDecision,
+  type GuardianListener,
+} from './thermalGuardian';
+
+export {
+  VoiceAutomationCompiler,
+  voiceAutomationCompiler,
+  compileVoiceRule,
+  validateAutomationRule,
+  VOICE_AUTOMATIONS_STORAGE_KEY,
+  type AutomationTriggerType,
+  type AutomationConditionType,
+  type AutomationActionType,
+  type AutomationTrigger,
+  type AutomationCondition,
+  type AutomationAction,
+  type RuleValidationResult,
+  type VoiceAutomationRule,
+  type KeyValueStorageAdapter,
+} from './voiceAutomationCompiler';

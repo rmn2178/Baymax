@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Play the music.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "pause",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "next track",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "previous song",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Turn the volume up.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Lower the music volume.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Resume playback.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Skip this song.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Go back one track.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make it louder.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring the volume down a bit.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pause whatever is playing right now.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pick the music back up where it left off.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Keep the music going.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you pause Spotify for a second?",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Hit play on my music.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bump the sound up.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "Knock the volume down.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "I don't like this one, go to the next song.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Take me back to the song before this.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please resume the song.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you pause the track?",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Skip ahead.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Back up to the previous track.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Play music again now that I'm done talking.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Pause the player, I'm on a call.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Next song please.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Previous track please.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Turn it up for the chorus.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Turn it down, it's too loud in here.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Resume audio.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pause audio.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep the podcast playing.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pause the podcast for a minute.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Jump to the next episode or track.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Go to the last thing that was playing before this one.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you turn the song up one notch?",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you turn the song down one notch?",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Continue playback.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Stop the music for now.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Unpause my music.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Skip to something else.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Replay the previous song.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "The music can start again.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need silence, pause it.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Give me the next track in the queue.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "queue"
+  },
+  {
+    "prompt": "Go back in the queue one song.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "queue"
+  },
+  {
+    "prompt": "Increase the player volume.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Decrease the player volume.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Wake the music back up.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Shut the song up for a sec.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Push me to the next jam.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "Roll back to the last tune.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "Crank it.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Ease the volume off a little.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Fire the music back up.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Hold the music.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Advance to the next song playing on YouTube Music.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Back to the previous track on Spotify.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Make Apple Music louder.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Lower the sound in VLC.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Resume my audiobook.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Pause Audible.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Skip this chapter or song, whichever is active.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Go to the one before this chapter.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you make the song louder in my headphones?",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Bring the song down a notch in here.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Start playback on whatever media app was last active.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pause the currently playing media app.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Send a play command to the player.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send a pause command to the player.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Volume up on the music stream.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Volume down on the music stream.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Resume the song, the commercial just ended.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Pause this while I answer the door.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Skip this depressing song.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "Go back, the last one was better.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "Blast this track louder.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "Please make this less loud.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Start the music back up, thanks.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you stop playback for a minute?",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Move to the next song in my workout playlist.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take me back to the last song in the workout playlist.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Turn the media up while I'm cooking.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Turn the music down, the baby is sleeping.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "resume spotify pls",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "paus the music",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "nxt song",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "prev trak",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "volum up",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "turn musc down",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "play my tunes agian",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "skip dis one",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "go bak a song",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "louder pls lol",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "too loud rn lower it",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "can we keep this song going",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "yo pause that",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "yo next one",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "yo go back one",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "make it stupid loud",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "bring it way down",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "resume the car playlist",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "pause my car music",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "skip to the next track before the bridge hits",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "go back to that song that was on 10 seconds ago",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "nudge the media volume up a step",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "nudge the media volume down a step",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "restart playback after being paused",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "temporarily halt playback",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "advance playback to the next item",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "return playback to the previous item",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "sube la música un poco",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "multilingual"
+  },
+  {
+    "prompt": "bájale tantito a la música",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "multilingual"
+  },
+  {
+    "prompt": "uh play the music again",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "disfluent"
+  },
+  {
+    "prompt": "wait no sorry pause it",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "self_correction"
+  },
+  {
+    "prompt": "send KEYCODE_MEDIA_NEXT",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "code_like"
+  },
+  {
+    "prompt": "send KEYCODE_MEDIA_PREVIOUS",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "code_like"
+  },
+  {
+    "prompt": "music louder for this reel",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "mute vibe a bit... okay not mute, just lower the song",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "self_correction"
+  },
+  {
+    "prompt": "keep the tunes rolling",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "freeze the music for a second",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "hop to the following track",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "return to the prior track",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "increase playback loudness",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "decrease playback loudness",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "my hands are wet, just pause the song",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I'm back, resume the podcast.",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "this track ain't it, next",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "nah go back",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "up the volume for this part",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "down a notch on the volume",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "continue the media session",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "suspend the media session",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "forward one song",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "back one song",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "make the player a little louder without touching call volume",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "make the player a little quieter without affecting notifications",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "resume whatever was playing in the background",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "pause the background audio",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "skip this track in the gym mix",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "go to the previous track in the gym mix",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "raise the sound because the vacuum is on",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "lower the sound because someone is sleeping",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "can u play the music again",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "plz pause spotify rn",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "nextt song please",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "previuos track",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "turn it uppp",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "bring volume dowwn",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "resume the music, I'm done texting",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "pause the song, I'm typing",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "play the song again from pause",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "pause the song instead of closing the app",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "move ahead to the next item that's playing",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "take me back to the item before the current one",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "give the music stream more volume",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "take some volume off the music stream",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "let the soundtrack continue",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "cut the soundtrack for now",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "queue up the next track by skipping this one",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "return me to the last track that played",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "boost the chorus a little",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "soften the chorus a little",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "press play on the active player",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "press pause on the active player",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "skip this one from the lock screen controls",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "go back one track from the lock screen",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "give the song a little more volume",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "give the song a little less volume",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "resume audio, voicemail's over",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "pause audio while I record a voice note",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "switch to the next song, this one is dragging",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "take me back, the earlier song had the better beat",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "can you make playback louder in the kitchen",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "can you make playback quieter in the office",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "resume media playback on Android Auto",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "pause media playback on Android Auto",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "skip ahead in the player",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "go to the song before",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "put the volume up a touch",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "put the volume down a touch",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "one song forward",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "one song back",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "sound up",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "sound down",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "resume my lo-fi stream",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "pause my lo-fi stream",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "skip the current lo-fi track",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "go back to the prior lo-fi track",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "more volume on the lo-fi stream",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "less volume on the lo-fi stream",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "i need the song back on asap",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "hey can you kill the music for a bit",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "throw on the next track already",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "bring back the previous track already",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "can u make it louder im outside",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u make it lower im in a meeting",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "resume what I was listening to before Maps started talking",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "pause the music because the GPS directions are hard to hear",
+    "labels": [
+      "music_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  }
+]

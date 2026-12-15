@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "turn on the flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "flashlight on please",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "torch on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "switch the torch on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "enable the LED torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "turn on the rear flash on my phone",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you turn my phone light on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need the flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "phone flashlight please",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "it's dark, put the flashlight on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "power's out, turn on the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "help me see under the couch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I dropped an earring under the sofa, give me some light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "shine the phone light so I can read this label",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "can you use the phone flashlight for a second",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "switch on the camera flash as a steady light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make the back of my phone glow",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "oblique"
+  },
+  {
+    "prompt": "need some light to unlock the front door",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "walking the dog and it's pitch black, torch please",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "camping and I forgot my lantern, use the phone light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "turn the flashlight off",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "torch off",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "turn off the phone flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "switch the torch off now",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "okay you can turn the flashlight back off",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "that's enough light, shut it off",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "disable the LED torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "stop shining the flash",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "turn off the back light on my phone",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "please cut the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "toggle the flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "toggle the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "flip the flashlight state",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "switch the phone light to the opposite of whatever it is now",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "if the torch is on turn it off, otherwise turn it on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "just toggle the LED light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "flick the phone torch on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "oblique"
+  },
+  {
+    "prompt": "can you toggle the camera flash",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "swap the torch state",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "invert the flashlight status",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to check behind the fridge",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "my cat ran under the bed, shine some light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "there's something in the cupboard and I can't see it",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "help me find my charger behind the nightstand",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "give me enough light to read the breaker panel",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need to inspect the fuse box in the hallway",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "can you help me see the serial number on this router",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "light up the trunk for me",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need to look in my backpack, it's too dark",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "please shine the phone lamp into the closet",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "turn on the torch while I look for the contact lens",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need a little light to plug this cable in",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make some light so I can check the tire tread",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "can you illuminate the keyhole",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "use the flashlight so I can sign this receipt",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "switch on a steady beam from the camera flash",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "give me light for a minute",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "phone torch, now",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "rear flash on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "camera torch on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "start the flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "activate flashlight mode",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "bring up the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "phone lamp on please",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "put some light on back here",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "make it brighter with the flash",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "can I get the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "yo, flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "need the LED in the back turned on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "fire up the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "let there be phone light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "playful"
+  },
+  {
+    "prompt": "it's spooky in this basement, use the flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "the elevator stopped and it's dark, turn on the phone flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I heard something in the garage, give me the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "power outage here, use the phone torch so I can see",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "walking from the station and my street has no lamps, flashlight please",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "use the phone as a torch while I unlock the bike",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "shine the flashlight so I can check if this pill bottle says 5 mg or 50 mg",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "put the torch on so I can read the medicine label",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "can you light up the engine bay",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I want the camera flash to stay on like a flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "keep the flash on continuously",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "use the phone flash as a lamp",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "steady torch on please",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "turn the torch on, not for photos, just as a light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "no picture, just use the flash LED as a torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "back camera light on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "light from the rear LED please",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "can you turn off the phone torch now",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "lights out, literally turn the flashlight off",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "stop the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "back LED off",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "turn off the rear flash on my phone",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "oblique"
+  },
+  {
+    "prompt": "I don't need the flashlight anymore",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "you can kill the torch now",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "switch off that steady flash",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "please turn off the rear phone light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "oblique"
+  },
+  {
+    "prompt": "turn off the lamp thing on the phone",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "drop the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "can you cut the flash lamp",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "toggle the phone lamp",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "change the torch status",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "whatever the flashlight is doing, do the opposite",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "switch the rear LED to the other state",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "flip the phone torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "alternate the flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "reverse the torch setting",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "torch toggle pls",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "flashlite on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "flshlight on plz",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "turn on the flaslight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "trun off flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "toggel the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "phon lite on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need lite under couch asap",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "camra flash on steady",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "kill tha light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls use ur torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "back led plz off",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "torch onnn",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "flash light offf",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "flip flashlite state",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "i cant see in here turn on ur light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "phone lamp?? on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "shne some light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "turn torch of",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "rear led togl",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "while I crawl under the sink, keep the torch on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need a quick beam to find the circuit breaker",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "help me see the dog tag that fell between the seats",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "could you illuminate inside the mailbox",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "make enough light for me to read the water meter",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "my porch bulb is dead, use the phone flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need to peer into the attic hatch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "shine some light in the crawl space",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "let me inspect this splinter in my hand with the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "switch on the flashlight so I can check the baby's breathing",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "give me a beam for the map in the tent",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "torch on so I can find the zipper inside this bag",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need the phone light while I reset the router behind the cabinet",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "use the flashlight so I can see the stairwell",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "turn on some light without opening the camera app",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "use the flashlight feature",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "open the torch",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "switch on phone flash",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "enable torch mode",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "activate the camera LED",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the phone's light right now",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "can the phone be my flashlight right now",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "use smartphone light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "throw some phone light over here",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "playful"
+  },
+  {
+    "prompt": "make the phone act like a flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "use the flash as a lamp until I'm done",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "okay, turn the phone flashlight off again",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "you can stop lighting things up",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "disable torch mode",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "close the flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "deactivate the camera LED",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "shut the phone lamp down",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "switch off phone flash",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the torch gone",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "cancel the flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "no more light from the back of the phone",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "toggle flashlight mode please",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you switch the torch either way",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "change whether the camera light is on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "put the rear flash in the opposite state",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "alternate phone torch state",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "toggle the continuous flash",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "just toggle the phone flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "opposite for the flashlight",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "toggle the torch state",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "toggle the rear flash",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "my hands are full, just give me some light already",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "can you help me see the lock on storage unit B14",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need to read the Wi-Fi password sticker behind the modem",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "shine the torch at the parking meter, I can't read the screen",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "turn on the flashlight before I step over this puddle",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "it's dark in row G at the theater, can I get a little phone light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "need the torch in the stairwell for like two seconds",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "give me a beam to check if this package says apartment 3B",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "use the rear LED while I swap the SIM tray",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need light to see the tiny reset pinhole on the speaker",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "turn the flash on so I can pull a splinter with tweezers",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "please make the phone's flashlamp glow",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "engage the torch function",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "cease the torch function",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "toggle the torch function",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "phone lantern on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "phone lantern off",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "flip the lantern thing on my phone",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "I need a quick light under the hood",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "light up the campsite table",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "turn off the phone flashlight I was using at the campsite",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "put the phone torch on",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "turn the phone torch off",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "toggle the rear phone light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "turn on the rear phone light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "turn off the rear phone light",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "it's midnight and I need to find Leo's pacifier under the crib",
+    "labels": [
+      "flashlight"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  }
+]

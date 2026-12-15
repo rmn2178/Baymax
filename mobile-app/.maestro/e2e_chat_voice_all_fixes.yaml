@@ -1,0 +1,187 @@
+# E2E: Complete Chat & Voice Fixes Validation
+#
+# Master test covering ALL defect fixes:
+#   1. No animations on chat message bubbles
+#   2. Thinking bubbles visible (if thinking model)
+#   3. Input field visible above keyboard
+#   4. Send button works (Enter works on real keyboards)
+#   5. No "(empty response)" messages
+#   6. STT VAD bypass works (audio sent to Deepgram)
+#   7. Voice screen initializes TTS engine
+
+appId: com.baymax.app
+name: "E2E: All Chat & Voice Fixes"
+tags:
+  - e2e
+  - chat
+  - voice
+  - regression
+  - master
+
+---
+
+- launchApp:
+    clearState: false
+
+# Skip onboarding
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+# Wait for app to fully load (JS bundle from Metro)
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 30000
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# PHASE 1: CHAT SCREEN FIXES
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 10000
+
+# Clear chat
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+
+# ── FIX 3: Input visible ──
+- tapOn:
+    id: "chat-input"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-input"
+- assertVisible:
+    id: "chat-pick-image"
+
+# ── FIX 1+4: Send message, instant render ──
+- inputText: "Say alpha"
+- tapOn:
+    id: "chat-send-button"
+
+# Message should appear immediately (FIX 1: no animation delay)
+- extendedWaitUntil:
+    visible: "Say alpha"
+    timeout: 3000
+
+# Wait for agent response
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ── FIX 5: No empty response ──
+- assertNotVisible:
+    text: "(empty response)"
+
+# ── FIX 5: Tool-calling query ──
+- tapOn:
+    id: "chat-input"
+- inputText: "What time is it?"
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for full response
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 120000
+
+# No empty response
+- assertNotVisible:
+    text: "(empty response)"
+
+# ── FIX 1: Rapid second message ──
+- tapOn:
+    id: "chat-input"
+- inputText: "Say bravo"
+- tapOn:
+    id: "chat-send-button"
+
+# Instant render
+- extendedWaitUntil:
+    visible: "Say bravo"
+    timeout: 3000
+
+# Wait for response
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 120000
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# PHASE 2: VOICE SCREEN FIXES
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- tapOn:
+    id: "dock-tab-voice"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 10000
+
+# ── FIX 6/7: Voice engine initializes ──
+- extendedWaitUntil:
+    visible:
+      text: ".*Voice engine ready.*"
+    timeout: 15000
+
+# ── FIX 6: STT starts ──
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*|.*Mic ON.*"
+    timeout: 10000
+
+# ── FIX 6: Debug panel visible ──
+- assertVisible:
+    id: "voice-transcript-area"
+
+# ── FIX 7: Tap to interact ──
+- tapOn:
+    id: "mic-button"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# PHASE 3: RETURN TO CHAT — STABILITY
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 5000
+
+# Chat history persists
+- assertVisible:
+    text: "Say alpha"
+
+# Can still send
+- tapOn:
+    id: "chat-input"
+- inputText: "Say charlie"
+- tapOn:
+    id: "chat-send-button"
+
+- extendedWaitUntil:
+    visible: "Say charlie"
+    timeout: 3000
+
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 120000
+
+# Final: no empty responses in entire chat
+- assertNotVisible:
+    text: "(empty response)"

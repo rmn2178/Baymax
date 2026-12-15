@@ -1,0 +1,22 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+---
+# E2E-003: Onboarding → Config validation
+# After onboarding, config screen shows correct state
+- launchApp
+- waitForAnimationToEnd
+- assertVisible:
+    id: "floating-dock"
+
+# Navigate to Config and verify sections load
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+- assertVisible: "How BAYMAX Thinks"
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- assertVisible: "PROVIDER"

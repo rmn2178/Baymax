@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "where was this photo taken?",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "read the GPS data from this image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "does this picture have location metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "pull the geotag from /sdcard/DCIM/IMG_001.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "show me the lat lon for this jpeg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "extract EXIF location from content://media/external/images/media/42",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "uri"
+  },
+  {
+    "prompt": "check if IMG_20240218_173355.jpg has coordinates baked in",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "tell me where this media file was captured",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "photo location?",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "check exif gps",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "is there a geotag in /storage/emulated/0/Pictures/beachsunset.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "read location info from this camera shot",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you pull the coordinates out of this image file",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "where did I shoot DSC_8841.JPG",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the GPS point embedded in this photo",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "look for latitude and longitude in /sdcard/Download/old_trip_scan.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "does this screenshot have EXIF location or no",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "read the image geotag from /storage/self/primary/DCIM/Camera/PXL_20250104_071122.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "get coords from this pic",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "can you see if the jpeg has a location stamp",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "scan my most recent 5 photos and say which ones have GPS tags",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "where did I take my last 10 pics",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "read geotags from my recent camera roll",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "for each of the recent 8 images, report whether they have coordinates",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "check the last 3 photos for embedded location data",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "which of my latest 12 camera photos are geotagged",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "I want the location metadata from my newest 6 photos",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "go through recent photos, limit 4, and tell me which have lat lon",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "on my last 9 images, show has_location plus any coordinates",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "scan recent, 15 max, for GPS info",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "which of the latest 7 shots actually include EXIF GPS",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "check my newest 2 photos for location metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "recent 20 photos: who has coords and who doesn't",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pull location info from the most recent 11 pictures in my library",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "I’m rebuilding my travel log, start with my last 14 photos and read their geotags",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "use_case"
+  },
+  {
+    "prompt": "tell me whether any of my newest 5 images still have GPS attached",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "read EXIF lat/lon from recent photos, maybe 13 of them",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "check recent photos limit 1",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "for my latest 16 pictures, list which ones have location metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "can you inspect the newest 18 photos for GPS data",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "what city was this snapped in? start by reading the GPS from the photo",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I found an old vacation photo, can you figure out where I took it from the metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "story"
+  },
+  {
+    "prompt": "help me tell if this image still contains the place it was taken",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "there should be EXIF coords in this file if my camera saved them, can you check",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "need the capture location for this one picture, not the whole album",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "before I send this, see whether the photo exposes my location",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "is there hidden GPS metadata in /sdcard/Pictures/for_sale_item.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "privacy"
+  },
+  {
+    "prompt": "my friend texted me a jpg, can you see if it still has geodata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "does this image reveal where it was taken",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "privacy"
+  },
+  {
+    "prompt": "check whether the original location is stored in this photo",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "read latitude/longitude from /sdcard/DCIM/Camera/2024-11-03 09.14.22.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "pull GPS from /storage/emulated/0/WhatsApp/Media/WhatsApp Images/IMG-20250107-WA0003.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "extract the geotag from /sdcard/Telegram/Telegram Images/photo_2025-02-01_18-44-11.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "is there location data in /storage/emulated/0/Pictures/Screenshots/Screenshot_2025-03-02-10-22-48.png",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "path"
+  },
+  {
+    "prompt": "read the EXIF location from /sdcard/Download/IMG_4490.jpeg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "check this file for GPS: /storage/9016-4EF8/DCIM/Camera/IMG_0301.JPG",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "sdcard_path"
+  },
+  {
+    "prompt": "content://media/external/images/media/1033 — does it have coords",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "uri"
+  },
+  {
+    "prompt": "get location metadata from content://com.google.android.apps.photos.content/0/1/mediakey%3Aabc123/original",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "uri"
+  },
+  {
+    "prompt": "find the lat lon inside file:///storage/emulated/0/DCIM/Camera/IMG_7001.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "uri_like"
+  },
+  {
+    "prompt": "pull photo GPS from /mnt/sdcard/DCIM/Camera/IMG_20180614_201122.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "path"
+  },
+  {
+    "prompt": "show me if /sdcard/DCIM/Camera/.pending-1729931.jpg has location tags",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "extract exif gps from /storage/emulated/0/Pictures/Maps/receipts/not_a_map_photo.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "can you inspect /sdcard/DCIM/Camera/IMG_αθήνα.jpg for coordinates",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "unicode_path"
+  },
+  {
+    "prompt": "read location from /storage/emulated/0/DCIM/Camera/IMG_2025-01-09 at 6.44.19 PM.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "spaced_path"
+  },
+  {
+    "prompt": "does /sdcard/Pictures/北海道-trip-01.jpg contain a geotag",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "unicode_path"
+  },
+  {
+    "prompt": "check /storage/emulated/0/DCIM/Camera/IMG_0001.JPG for GPS altitude too if present",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "what are the coordinates in /sdcard/DCIM/Camera/IMG_1045.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "path"
+  },
+  {
+    "prompt": "grab geodata from /sdcard/Pictures/roadtrip/fuelstop.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path"
+  },
+  {
+    "prompt": "read this image's EXIF datetime and location if it has one",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "metadata"
+  },
+  {
+    "prompt": "is there any GPS in /storage/emulated/0/Camera/edited_final_v2.jpg or was it stripped",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "show has_location for /sdcard/DCIM/Camera/IMG_9088.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I only need to know if this file has coordinates: /sdcard/Download/listing_photo.jpg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "binary_check"
+  },
+  {
+    "prompt": "can you tell whether /storage/emulated/0/Pictures/Signal/2025-04-11-090111.jpg still contains location metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "path"
+  },
+  {
+    "prompt": "read GPS off this photo from Google Photos export IMG_2019.JPG",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "see if this old DSLR image has a geotag: /sdcard/Import/Nikon/D750/_DSC4312.JPG",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the exact lat/lon from a jpeg my realtor sent",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "use_case"
+  },
+  {
+    "prompt": "can you recover where this picture was taken from its EXIF",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "was this beach photo geotagged",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "did my camera save location on this shot",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "figure out the capture coordinates for this image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "read the hidden location from the file",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "privacy"
+  },
+  {
+    "prompt": "does the photo metadata include latitude and longitude",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "I want to know if this picture can give away where I live",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "check whether this image contains GPS before I upload it to Marketplace",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "pull whatever location tags exist from this photo please",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "if there’s EXIF GPS in here, show it to me",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "what location is embedded in this image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "can this pic tell us where it was shot",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I’m cataloging evidence photos and need the coordinate stamp from this one",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "use_case"
+  },
+  {
+    "prompt": "please inspect the image metadata for a geolocation entry",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "read where this photo was captured from its metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "is there gps info baked into this jpg or not",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "geotag check on this image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "photo geodata pls",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "need exif location",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "where's this pic from based on metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "was location services on when I took this picture",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "find the map coordinates stored in the photo headers",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "read the EXIF GPS block from this image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "extract only the location metadata from this photo file",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I don’t care about camera model, just the geotag",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show me the photo's latitude and longitude if present",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "see whether this image has any location stamp left after editing",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "did editing remove the geotag from this picture",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "pull the embedded coords from my passport-office parking-lot photo",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "story"
+  },
+  {
+    "prompt": "I’m trying to remember which overlook this was — can you read the GPS from the image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "story"
+  },
+  {
+    "prompt": "find the geodata in that lake pic I saved yesterday",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "does this old backup photo still have location info attached",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "what lat lon is stored in the photo metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "pull coordinates plus altitude if the image has it",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "metadata"
+  },
+  {
+    "prompt": "can you inspect the EXIF GPS altitude and lat/lon for this shot",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "read the place data from this jpeg",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "which of my recent photos have coordinates embedded",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "scan my last 5 photos and tell me which have GPS tags",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "check the newest 25 images for geotags; I’m cleaning up privacy settings",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "look through my recent 30 pics and mark the ones with location metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "I need a quick pass on the last 6 photos to see whether any are geotagged",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "show lat/lon for each of my newest 4 geotagged photos",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "recent photos, limit 10: which ones have has_location=true",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "can you read GPS tags from the most recent 17 images on this phone",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "go over the latest 21 photos and tell me how many still have coordinates",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "check my camera roll for the last 8 shots with location turned on",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "I just came back from a trip; inspect the newest 19 photos for location metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "story"
+  },
+  {
+    "prompt": "compare my latest 3 photos and say which ones include GPS",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "for the last 24 images, return whether each has location data",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "scan recent photos for geotags, use a limit of 12",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "my newest 5 pics — any GPS in them?",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "check the most recent 40 photos for embedded coordinates",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "I need to audit the last 7 images in my gallery for privacy leaks",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "read GPS from recent photos because I forgot which ones were taken at the cabin",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "story"
+  },
+  {
+    "prompt": "which of the newest 9 images have location metadata and what are the coords",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "recent=14, can you inspect for EXIF GPS",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "try my last 2 photos first and see if either has a geotag",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "show me location info for the latest 26 images if available",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "where was this taken from EXIF data, not from image recognition",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "don’t guess from landmarks, just read the GPS metadata in the photo",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "I want the embedded coordinates only, no map lookup",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "check whether the file itself contains capture location",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "can you read the geotag straight from EXIF",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "just inspect metadata and tell me the coordinates",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "read the original photo location, not where the file is stored",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "can this image’s metadata tell me the shooting spot",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need to know if the camera embedded a GPS point",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "did the phone write location into this photo’s EXIF",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "parse the image headers for latitude and longitude",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "open the photo metadata and pull out any GPS tags",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what are the embedded capture coordinates for this file",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "extract the geolocation from the image metadata block",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "see whether there’s a location stamp in the original photo",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "privacy"
+  },
+  {
+    "prompt": "I’m about to post this online; verify whether GPS metadata is present",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "could this image dox the place it was taken? check the EXIF coords",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "please tell me if the original photo still exposes lat/lon",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "I scrubbed metadata in Lightroom, but can you confirm if location is gone",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "check whether this edited export retained the geotag",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "did AirDrop preserve the GPS data on this image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_context"
+  },
+  {
+    "prompt": "does this iMessage-saved photo still have location metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_context"
+  },
+  {
+    "prompt": "check if the Instagram draft image still carries EXIF location",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_context"
+  },
+  {
+    "prompt": "see whether the photo I saved from Signal kept its geotag",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_context"
+  },
+  {
+    "prompt": "my landlord wants proof where the inspection photo was taken; read the coordinates",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "use_case"
+  },
+  {
+    "prompt": "I’m sorting birding photos and need the GPS from this one image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "use_case"
+  },
+  {
+    "prompt": "pull the location metadata so I can match this shot to my hike route",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "use_case"
+  },
+  {
+    "prompt": "can you get the geotag from the trailhead photo",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "use_case"
+  },
+  {
+    "prompt": "I use geotagging for fieldwork — check whether this sample photo has coords",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "use_case"
+  },
+  {
+    "prompt": "need to know where this inspection pic was captured based on EXIF",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "use_case"
+  },
+  {
+    "prompt": "where did my phone think I was when this picture was taken",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show the GPS coordinates recorded by the camera for this shot",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "extract the latitude and longitude saved in the image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I’m trying to prove this wasn't taken at home; can you read any embedded location",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "story"
+  },
+  {
+    "prompt": "find out whether this attachment has geolocation metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "see if this media file includes EXIF GPS fields",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "read geotag from attached image",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "attached pic location pls",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "can you check where this photo was snapped using its metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "gps on this image?",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "coords from pic",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "lat lon from photo exif",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "check if there’s any location metadata in this meme I downloaded",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "is this forwarded photo still geotagged",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "tell me if the original camera location survived the export",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "read the GPS coordinates in this jpeg before I send it to the group chat",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "can you inspect this image for a hidden location leak",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "show me whether the file has has_location true or false",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "return the picture's coordinates if any exist",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just need to know yes/no: is there GPS metadata in this photo",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "binary_check"
+  },
+  {
+    "prompt": "which exact spot is encoded in the photo metadata",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "read the location tags from this media attachment",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find the EXIF geotag inside this image for me",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "check geodata on the last 5 photos from my camera roll",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "look at my most recent 6 pics and flag the ones with coordinates",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "I need the newest 10 photos checked for EXIF GPS",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "which of my recent 4 images have location data, and what is it",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "run a geotag audit on the latest 13 photos",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "please inspect the last 22 images for embedded GPS info",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "newest 5 photos, do any include latitude/longitude",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "can you scan my recent pictures for geotags because I’m posting them publicly",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "read location metadata from my latest gallery items, maybe 8 of them",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "find which recent photos are geotagged so I can remove them",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "privacy"
+  },
+  {
+    "prompt": "check my last 12 photos for location traces",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recent_batch"
+  },
+  {
+    "prompt": "for recent images, tell me name, has location, and coords when present",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "inspect the newest 18 gallery photos for EXIF geolocation",
+    "labels": [
+      "media_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "recent_batch"
+  }
+]

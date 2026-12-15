@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "What's my battery percentage right now?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "battery?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "How much juice do I have left on this phone?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Is the phone plugged in right now or not?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check my battery charge.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Am I charging at the moment?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What percent am I on?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Do I need to find an outlet soon?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me if I can make it through a two hour movie on this charge.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Before I head out for a run, check whether my phone has enough battery.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is my battery low?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Am I on wireless charging or wired?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Quick power check.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Battery status please.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "How much longer can I keep scrolling before this thing dies?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "How hot is the battery getting?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the battery sensor.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "command"
+  },
+  {
+    "prompt": "I'm about to go on a hike, is my phone charged enough?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show current power level.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Is the phone still topping up or already done charging?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Charging status and percent please.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need a battery check before I leave the house.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you see the current charge level?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "How full is my battery right now?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Is it drawing power from USB?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Check if MagSafe-ish wireless charging is active.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "Battery temp and charge level.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What's the battery sitting at, percentage-wise?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can I survive the commute with this battery?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Did I actually plug this in or is it not charging?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "phone battery rn",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "batt % pls",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "am i chraging",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "how much batt lefttt",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "yo what's my power level",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Give me the battery percentage and whether it's charging.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is the charger connected through AC or USB?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to know if I'm on wireless charging.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Check the battery temperature in celsius.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How warm is my phone battery right now?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Current battery stats?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Battery check before boarding the flight.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Will this make it till midnight, based on current percentage?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's left in the tank?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "metaphor"
+  },
+  {
+    "prompt": "power remaining?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Is it charging via wall power?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Did the wireless pad kick in?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me the charge source and the battery level.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only need the battery percent, nothing fancy.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Actually no, include whether it's plugged in too.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How cooked is the battery temp-wise?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "slang"
+  },
+  {
+    "prompt": "What's my current battery reading from the system?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please read battery percentage, charging status, and temperature.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Check if the phone is full yet.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Has it hit 100 and stopped, or is it still charging?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you tell whether I'm connected to USB power?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "How much battery do I have before I start navigation?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open a quick battery status readout.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "command"
+  },
+  {
+    "prompt": "Need a power sanity check.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "See if my battery is dangerously low.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "What charge percent am I rocking right now?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "charger on or off?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Phone charging y/n",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Need battery %, charging source, and temp all together.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I think the cable is bad. Is the phone actually charging?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Was the wireless charger aligned right?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check battery before my Zoom call.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Am I okay for another hour of hotspot use?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the phone battery at after that gaming session?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How close am I to dead?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read current battery level from Android.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the battery status from the OS, not a guess.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me if the battery is charging and by what method.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is it plugged into AC, USB, wireless, or nothing?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pull battery info.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Power check real quick before I order the ride.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Would you mind checking my battery?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you peek at the battery sensor temperature?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "How hot is the battery pack in Celsius?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need battery telemetry.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "what's my battery at and is it juicing up",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "am i on the charger or nah",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "battery checkkk",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "btry percantage",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "show batt lvl",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "abbrev"
+  },
+  {
+    "prompt": "Phone says charging but I don't trust it. Verify.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I'm leaving in 10 minutes, do I have enough battery to head out?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check my remaining battery before I start recording video.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "If it's on wireless charging, tell me that specifically.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to know whether the charger source is USB or wall.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's the battery percentage and temperature right this second?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is the battery currently full/charging/not charging?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How much charge is left on-device?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the phone's battery broadcast info.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you inspect current battery extras from the system intent?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check BATTERY_CHANGED style info for me.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need level, scale-derived percent, charging state, and temp.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What percent is left before this dies during maps?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Heading to the gym, am I topped off enough?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Any idea if the phone is still drawing current?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is the battery already full?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "How much battery remains in percentage?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Can you tell me the battery percent without opening settings?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a battery read before I unplug.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Should I bring a power bank, based on current charge?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How warm's the battery running after charging all night?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Did it stop charging at full, or is it still in a charging state?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "Quickly tell me battery %, temp, and whether it's plugged.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Battery level and source?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "How much power is remaining on my handset?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Check the battery before I call mom.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need to know if this cable is giving USB power or nothing at all.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show if the phone is charging via AC adapter.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read whether wireless charging is active right now.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What temperature is the battery reporting?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Do a battery health-ish check, mainly percent and temp.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How much battery left before my train ride?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is my phone sipping power from the charger?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "metaphor"
+  },
+  {
+    "prompt": "Can I make it through a podcast walk with this charge?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need battery details, I'm troubleshooting a charger issue.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "This charging pad is flaky. Did it connect wirelessly?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "USB or wall brick? what's charging source",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tell me batt %, temp, source",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "abbrev"
+  },
+  {
+    "prompt": "Battery readout now now now",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Current charge status on the device, please.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "How low am I, percentage only is fine.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much battery have I burned today? just check current percent actually",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "self-correction"
+  },
+  {
+    "prompt": "Do I have enough juice for a long Uber ride?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you see whether it's charging through the USB port?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What's my battery temp after that fast charge?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check if the battery is hot and still charging.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Power situation?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "status of battery plz",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need charge info asap",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "How close is the battery to full?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm at the airport gate. Quick battery + charging check.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Before I start screen recording, what's my battery at?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you read out the battery percentage from the device?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "How much charge remains and is it plugged in?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Figure out whether the phone is charging or just connected to a dead cable.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's the battery percentage and charging source on this Android?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tell me if it's full, charging, or not charging.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "show me current battery details from system",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "How hot is the battery cell reporting?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the battery temperature in °C.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you check battery before I go live on Instagram?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Will this survive another hour of GPS? Just read the battery first.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "What does the phone think the battery level is?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Battery percentage, charging yes/no, and whether it's USB/AC/wireless.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I dropped it on the charger, did it start charging?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How much battery do I have left for photos at the museum?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please tell me if I should plug in before bed.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you check whether it's charging from a wireless stand?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Is the battery sitting at 100 yet?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Battery percentage and temp after gaming, please.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need to verify the battery isn't overheating.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How warm is the battery in numbers?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What power source is charging me right now?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "Battery percent check before I head underground.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I'm in a cab with 12% anxiety. What's the actual battery?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "my phone might die lol check battery",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "is it charging wirelessly rn",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read batt sensor temp",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "abbrev"
+  },
+  {
+    "prompt": "need current battery broadcast values",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you inspect the device's battery level and plugged state?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tell me whether I'm charging and what the source is.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What % battery is left before I join the meet?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How much charge do I have remaining for the bus ride home?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need battery stats while I troubleshoot this USB-C cable.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check if the battery is both full and still considered charging.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "Have I got enough battery to finish this audiobook?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Battery level check, kind of urgent.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "What's the temp reading on the battery sensor, not room temp?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How much battery is left on my handset before sunset?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check battery before I tether my laptop.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need the remaining charge before I start downloading offline maps.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Does the system report the phone as charging?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the reported battery percentage from Android right now?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show charge percentage and whether power is connected.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Battery rn and if charging thanks",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "low battery or am i fine?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Need to know if the battery is cool enough and how full it is.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "read current charge source",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Is it on a charger, and if so which kind?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I just set it on the dock. Did charging start?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How much battery remains before my presentation starts?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Let's do a quick battery diagnostic: percent, charging, source, temp.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need a power readout before I leave the charger at home.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's my exact-ish battery percentage?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "battery level + charging src + temp pls",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "abbrev"
+  },
+  {
+    "prompt": "how hots the battery",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "isit charging or just connected",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "read battery, k?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Need the battery number before I start a video call with Priya.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check whether the phone is charging from the wall outlet.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How much battery is left for streaming music on the drive?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me the current battery level like Android sees it.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you tell if the charger source is none right now?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "Did plugging into the laptop start USB charging?",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I want the battery percentage and whether it's hot.",
+    "labels": [
+      "get_battery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

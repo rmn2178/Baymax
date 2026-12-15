@@ -1,0 +1,93 @@
+# E2E Suite: Test hooks/triggers via chat + adb simulation
+# Pre-req: App configured, emulator running
+
+appId: com.baymax.app
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── H1: Cron Job Scheduling ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use cron_job tool to schedule a job named test_cron_e2e that runs every hour with action check_battery. Confirm it was scheduled."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "schedule"
+    timeout: 60000
+
+# ── H2: Set Reminder ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use set_reminder tool to create a reminder in 1 hour with message test_reminder_e2e. Confirm."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "reminder"
+    timeout: 60000
+
+# ── H3: Set Alarm ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use set_alarm tool to set an alarm for 07:30 with label test_alarm_e2e. Confirm."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "alarm"
+    timeout: 60000
+
+# ── H4: Set Timer ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use set_timer tool to set a 5 minute timer. Confirm."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "timer"
+    timeout: 60000
+
+# ── H5: Geofence ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use geofence tool to create a geofence at latitude 52.52 longitude 13.405 with radius 500 meters named Berlin_Center. Confirm."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "geofence"
+    timeout: 60000
+
+# ── H6: Auto Reply ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use auto_reply tool to set an auto-reply for SMS with message I am busy right now. Confirm."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "auto"
+    timeout: 60000
+
+# No errors
+- assertNotVisible:
+    text: "Agent execution failed"

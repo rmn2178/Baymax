@@ -1,0 +1,48 @@
+appId: com.baymax.app
+name: "Sprint 2: Tool Parameters Visible in Chat"
+tags:
+  - chat
+  - tools
+  - sprint2
+
+---
+# Test: Tool calls show parameters and results
+- launchApp:
+    clearState: false
+
+# Navigate to chat
+- tapOn:
+    id: "dock-tab-chat"
+
+# Start fresh chat
+- tapOn:
+    id: "new-chat-button"
+
+# Send a message that triggers tool use
+- tapOn:
+    id: "chat-input"
+
+- inputText: "What is the current date and time?"
+
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for response
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 30000
+
+# Tool call bubble should show tool name
+- assertVisible:
+    id: "chat-bubble-tool"
+    optional: true
+
+# After completion, tool calls should be in a collapsible group
+- assertVisible:
+    id: "tool-group-toggle"
+    optional: true
+
+# Verify agent response is visible
+- assertVisible:
+    id: "chat-bubble-agent"

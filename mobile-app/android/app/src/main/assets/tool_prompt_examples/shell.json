@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Use ls to show what's in /sdcard/Download for me.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "run ls in the current folder",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you use the restricted shell to show files under /sdcard/DCIM?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I just need an ls-style directory listing of /storage/emulated/0/Music.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "ls /sdcard/Documents please",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "commandish"
+  },
+  {
+    "prompt": "what files are sitting in my app's cache dir right now if you check with ls",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "show hidden-ish looking stuff if ls would reveal it in /data/local/tmp",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use the safe shell and inspect /sdcard/WhatsApp/Media.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I forgot what landed in Downloads after the APK install, can you list that folder",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "dir check on /sdcard/Pictures with ls",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "cat version.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "commandish"
+  },
+  {
+    "prompt": "Read /sdcard/notes/todo.txt from the command line.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you print the contents of build-info.txt with cat?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "open readme.md via cat, not an editor",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "show me what's inside /sdcard/config/app.conf with cat",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the whole contents of crash_marker.txt via cat",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "use cat on /proc/version",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "read the file called latest_session_id.txt for me with cat",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "from the whitelisted shell, dump /sdcard/Download/checksum.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "cat this weird file name please: /sdcard/My Files/seen list.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Show the first 20 lines of /sdcard/logs/app.log.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "head -n 5 on the hosts file",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "I only need the beginning of server.log, not the whole thing",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "peek at the top 50 lines of /sdcard/debug/output.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "first few lines from /proc/meminfo please",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Use head on /sdcard/Download/big.csv so I can sanity-check it.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show just the start of latest_trace.txt?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "grab the opening lines of /storage/emulated/0/Movies/index.m3u",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "head that log, maybe 10 lines is enough",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "need the header rows from export_2026_04_14.csv",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Tail the last 50 lines of app.log.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "tail -n 200 /sdcard/logs/sync.log",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "What's at the end of the install log?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "show me the latest lines from /data/local/tmp/agent.out",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you check the bottom of crash.txt for the final error?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "need the tail of logcat_saved.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Just the last few lines from payments.log please",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "tail /sdcard/Download/transfer_history.log so I can see the newest entry",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "look at the end of nginx_error.log",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "final 25 lines of tombstone.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "grep for error inside /sdcard/logs",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "Use grep recursively for 'timeout' in the logs folder.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you use grep to look for the string AUTH_FAILED in these text files?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need every mention of com.baymax.app in /sdcard/reports using grep",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "find lines containing 'fatal' in app.log",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "grep this folder for todo",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Use grep to see whether versionName appears in build.gradle.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "search for my email address inside the exported txt files with grep",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "does any file under /sdcard/notes mention 'passport' if you grep through them?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "grep -R for okhttp across the source dump",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "commandish"
+  },
+  {
+    "prompt": "Use find to locate all .jpg files under DCIM.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "search recursively with find for files named todo",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "can you find every .apk under /sdcard/Download",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I misplaced a file called receipts-2025.pdf somewhere under Documents, use find",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "find me all the mp3s in /storage/emulated/0/Music",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Use find to locate .nomedia files in DCIM.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "where are the sqlite db files living under my app folder",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "use find to look for anything named backup.tar.gz under /sdcard",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Find folders called cache below /data/data if the safe shell allows it.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "cautious"
+  },
+  {
+    "prompt": "need every jpg and png under Pictures",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "du on the Pictures folder to see its size.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How big is /sdcard/Movies on disk if you run du?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "run du for Downloads",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you estimate the size of the backups folder with du?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "which subfolder in /sdcard/Music is taking space according to du",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use the shell to check disk usage for /storage/emulated/0/Android/data.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "du -sh /sdcard/Documents maybe?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "I need a quick du size check on Telegram's media folder",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "how huge is that screenshots directory now according to du",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "figure out whether /sdcard/Download exploded in size with du",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run uptime and tell me how long this device has been up.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "whoami — which user am I running as?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "df to see disk free space",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "what's today's device date from the shell",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "need current system time, just use date",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you tell me how long this phone has been up from the uptime command?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "which unix user is the process running as right now",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "show filesystem free/used numbers with df",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "run df so I can see if storage is nearly full",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "please ask the safe shell for the current date",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "what account does this app shell think it is",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "device uptime pls",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Ping google.com four times.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you ping 8.8.8.8 to check connectivity?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "network feels dead, try a quick ping to example.com",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "use ping on api.openai.com",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "check if github.com responds from here",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I just want a few ICMP pings to cloudflare.com",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "ping my router at 192.168.1.1",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "can the sandboxed shell reach 1.1.1.1",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Do a simple ping test against google dns.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "net okay? maybe ping reddit.com",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Word count on this text file with wc.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Count the lines in the CSV using wc.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "wc /sdcard/notes/journal.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "How many lines are in users_export.csv if you run wc?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "need a byte/word/line count for readme.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you run wc on app.log?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "count words in this markdown file from the shell",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "how long is /sdcard/books/quotes.txt in lines",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "wc -l on transactions_2026_04.csv please",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "file seems huge, get counts on it with wc",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Use ls to explore /sdcard.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "broad"
+  },
+  {
+    "prompt": "Give me a safe shell — just run ls on /sdcard, nothing dangerous.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Use the sandboxed shell to run ls on that directory.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Read this file from the command line with cat in the whitelisted shell.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "From the restricted shell, cat README.txt please.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Please stick to the allowed shell commands and show me /sdcard/Download.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cautious"
+  },
+  {
+    "prompt": "Don't do anything fancy, just a plain shell listing of this folder",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cautious"
+  },
+  {
+    "prompt": "Need a harmless command-line peek at the log directory",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use cat on /proc/version from the safe terminal.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "within the sandbox only, can you see what's in Documents",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "help me inspect storage with the restricted unix commands",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "ls /sdcard/Download/Invoices/2026",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "cat /sdcard/Download/Invoices/2026/april.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "head -n 3 /sdcard/Download/Invoices/2026/april.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "tail -n 3 /sdcard/Download/Invoices/2026/april.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "grep invoice /sdcard/Download/Invoices/2026/april.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "find /sdcard/Download -name '*.csv'",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "du /sdcard/Download",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "what does the date command say right now",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "just run uptime",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "run whoami for me",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "run df for the mounted filesystems",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "ping -c 4 google.com",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "wc -l /sdcard/Download/list.csv",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "Need to inspect /sdcard but only with ls.",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Could you use find to search my Downloads for any file ending in .keystore?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show me whether /sdcard/Movies contains any .srt subtitle files using find",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "find all folders named Screenshots below Pictures",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "grep for 'Exception' in yesterday.log and don't do anything else",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cautious"
+  },
+  {
+    "prompt": "tail the crash log because the last lines usually matter most",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Need a quick cat of token.txt before it expires",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "how much space does /sdcard/Android/media/com.whatsapp take",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "ls the files under /storage/emulated/0/Android/data/com.baymax.app/files",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the current date on the device, like literally from the shell command",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "is this thing low on disk space? run df",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I want to know the current user before I debug permissions, run whoami",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "can you check uptime first so I know if the phone rebooted",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "use cat on /sdcard/Download/.nomedia",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "commandish"
+  },
+  {
+    "prompt": "find every file called config.json below /sdcard",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "grep recursively for the word beta in /sdcard/Documents/projects",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "run du on the DCIM folder and tell me if it's absurdly large",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "wc on a txt export would be nice, I need the counts",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "ls the folder where screenshots normally land",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "show me the tail of /sdcard/Download/install-session.log",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "head the csv so I can check column names",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "can u ping openai.com real quick",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wanna know if internet is alive, maybe ping 1.1.1.1?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "plz grep 'panic' in the logs dir",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "ls /sdcard/Downlod",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "cat versoin.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "head -n 20 app.loge",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "taill the last 30 lines from sync.log",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "grpe for fatal in /sdcard/logs",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "fnd all .jpg under dcim",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "duu /sdcard/Pictures maybe",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "datee command for current time",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "uptmie pls",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "who am i from shell",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "dff for storage?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "pingg google.com 4 times",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "wcc line count on notes.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo_intent"
+  },
+  {
+    "prompt": "show file list... no pipes or weird shell tricks, just the safe thing",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cautious"
+  },
+  {
+    "prompt": "use plain args only and cat /sdcard/config.ini",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "cautious"
+  },
+  {
+    "prompt": "I know the shell is sandboxed; just inspect Downloads with allowed commands",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Please don't try redirects or anything, simply grep for 'token' in auth.log",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "cautious"
+  },
+  {
+    "prompt": "Need a boring old ls, not a script",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "restricted shell request: find all .log files under /sdcard/Logs",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Could you use tail on /sdcard/logs/worker.log so I can inspect the end?",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compoundish"
+  },
+  {
+    "prompt": "I want to ls this folder from a unix-ish shell on Android",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "check whether there are any jpgs in Camera using find",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "broad_shell"
+  },
+  {
+    "prompt": "Need shell access but only the approved commands list, start with df",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "show me free space details with df from the whitelisted shell",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "cat /sdcard/Alarms/alarm_notes.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compoundish"
+  },
+  {
+    "prompt": "find every epub under Books because Moon+ Reader isn't seeing them",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "grep for 'BEGIN CERTIFICATE' inside the exported pem folder",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "tail the VPN log; the disconnect happened a minute ago",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "head the sqlite dump just enough to verify it's text",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "du the podcast folder; it feels way too big after yesterday's downloads",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "can the shell tell me the exact date/time with the date command without opening settings",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "whoami, because permission errors are getting weird",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "uptime check before I blame a reboot",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "df please, storage warning keeps popping up",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "ping the NAS at 192.168.0.20",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find all files named .env under my project checkout",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "grep recursively for 'staging' in config files under /sdcard/projects",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "wc -w on script_notes.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "use cat on /sdcard/Download/2026-04-release-notes.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "ls the folder from yesterday's export, I think it's under /sdcard/Download/share_me",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "tail /sdcard/Android/media/com.whatsapp/WhatsApp/Media/log.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "commandish"
+  },
+  {
+    "prompt": "head /proc/cpuinfo please",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "commandish"
+  },
+  {
+    "prompt": "grep 'model name' in /proc/cpuinfo",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "commandish"
+  },
+  {
+    "prompt": "find every .m3u playlist under Music",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "du /storage/emulated/0/DCIM/Camera",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "commandish"
+  },
+  {
+    "prompt": "wc the subtitles file to see how long it is",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "safe shell pls show files in tmp",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u cat /sdcard/Download/url.txt",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need last 100 lines from updater.log asap",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "grep for 'retrying' anywhere under logs",
+    "labels": [
+      "shell"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  }
+]

@@ -1,0 +1,35 @@
+appId: com.baymax.app
+tags:
+  - negative
+  - P3
+---
+# NEG-014 to NEG-022: Empty/missing state handling
+- launchApp
+- waitForAnimationToEnd
+
+# NEG-014: Empty message — can't send
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-input"
+# Send button should be hidden/disabled when input is empty
+
+# NEG-015: Whitespace-only message
+- tapOn:
+    id: "chat-input"
+- inputText: "   "
+- hideKeyboard
+
+# NEG-021: Command screen with no native data
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+# Expand all sections — should show empty states
+- tapOn: "Active Tasks"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "tasks-empty-state"
+    optional: true

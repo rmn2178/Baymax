@@ -1,0 +1,29 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- tapOn:
+    point: "80%,94%"
+- extendedWaitUntil:
+    visible:
+      text: "Configuration"
+    timeout: 8000
+- assertVisible: "PROVIDER"
+
+# Open provider dropdown
+- tapOn:
+    id: "provider-dropdown"
+
+# Select OpenAI
+- extendedWaitUntil:
+    visible:
+      text: "OpenAI"
+    timeout: 5000
+- tapOn: "OpenAI"
+
+# Verify OpenAI selected and auto-saved
+- assertVisible: "OpenAI"
+- extendedWaitUntil:
+    visible:
+      text: "Saved"
+    timeout: 8000

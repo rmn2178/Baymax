@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Send \"running 15 min late, start without me\" to +14155550119 on WhatsApp.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "WhatsApp +44 7700 900123: landed, meet you outside terminal 3.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "wa msg to +919876543210 saying the parcel is with the doorman",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Open WhatsApp with a message to +33142685300 that says bonjour, I'll call after lunch.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send this address to +61491570156 in WhatsApp: 18 Mariner Ave, Apt 4B, buzz Patel?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Message +5511987654321 on WA: rehearsal moved to 7:30 tonight.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Shoot a WhatsApp to +2348031234567 saying I found your charger.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send this through WhatsApp to +819012345678: here's the Zoom link https://meet.example.com/r/442",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a WA message sent to +4915112345678: gate code is 2048#",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Text +27821234567 on WhatsApp \"I parked behind the bakery\".",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "whatsapp +393331234567 happy birthdayyy!!",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Send on WhatsApp to +34699111222: the invoice PDF is named april_final_v3.pdf",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you ping +12025550188 on WhatsApp and say the dog has been fed?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "WA to +971501234567: table for 4 confirmed under Maya.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Please compose a WhatsApp to +6581234567 telling them I am downstairs in the lobby.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "send a whatsapp to +352621123456 saying merci, got the documents",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drop a WhatsApp note to +358401234567: sauna plans are off, too tired.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Message this number in WhatsApp, +46701234567, with \"train delayed again\"",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "WA +64211234567 'bring the blue folder not the red one'",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I need to tell +353851234567 via WhatsApp that the locksmith is coming at 2.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open a WhatsApp deep link for +18095550123 with the text I'm outside your building.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send to +441632960321 on WhatsApp: don't forget Ella's inhaler.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please WhatsApp +6281234567890 and ask if the villa has airport pickup.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "wa to +27711234567: yes, cash is fine",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Could you message +5215512345678 on WhatsApp saying the mariachi starts at 8?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use WhatsApp to text +972541234567: package arrived, left with security.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a prefilled WhatsApp message to +37061234567 that says lab results came back normal.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need WhatsApp for +639171234567, text: ferry cancelled because of weather.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Message +8801712345678 on WA: your OTP is 441992",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "WhatsApp this to +254712345678 please: we can switch to mpesa tomorrow.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you open WhatsApp for +37121234567 with \"stuck in traffic near Akropole\" already filled in?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "wa msg +995599123456 'picked up the meds'",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Tell +420601123456 on WhatsApp that the keys are under the third flowerpot.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send \"boarding now, talk when I land\" to +994501234567 in WhatsApp.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "WhatsApp number +38640123456 with the Wi‑Fi password: maple_guest_24",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you message +50761234567 on WA that I left the sample in fridge B?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please send a WhatsApp to +96551234567 saying the contractor can access unit 14B.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open WhatsApp and draft to +21620123456: Ramadan kareem to your family.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "send via wa to +85512345678 'met you at booth C7, call me later'",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need a quick WhatsApp out to +590690123456 saying snorkeling is postponed.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Put \"I transferred the deposit\" into a WhatsApp message for +233241234567.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "WA +5977412345: can u send the IBAN again",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Message +35699123456 on WhatsApp: I'll join after my dentist appointment.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please use WhatsApp for +6737123456 and say customs cleared the shipment.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "whatsapp +212612345678 j'arrive dans 10 min",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Text +593991234567 on WA that the surfboards are strapped to the roof.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you send +243991234567 a WhatsApp saying generator is back on?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to reach +2250712345678 on WhatsApp with \"wrong apartment, it's building D\"",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open a WA chat to +50370123456 and prefill: abuela is awake now if you want to visit.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send a WhatsApp note to +97455123456: your badge is at reception.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "wa +96599887766 hey, flight got moved to tomorrow morning",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please ping +38761123456 on WhatsApp with the Airbnb door code 7813.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Message +299221234 on WhatsApp saying the dogsitter can leave after 9.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "WhatsApp +261320123456: we found your scarf in row 12.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send this to +9607712345 in WhatsApp: dive shop says meet at jetty 6:45 sharp.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a deep link that opens WhatsApp to +59171234567 with text prewritten: bring copies of the permit.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send a WA message to +231770123456 saying no fish today, market was empty.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "wa to +2693212345 'dr forgot to sign page 2'",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Open WhatsApp for +856201234567 with \"bus broke down outside Vang Vieng\"",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send on WhatsApp to +18685550177: check the breaker by the laundry room?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Message +85291234567 on WA saying the dim sum place needs a reservation after all.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please WhatsApp +3546112345: northern lights tour got refunded.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Send \"left your tote bag in my trunk\" to +50934123456 through WhatsApp.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "WA +250781234567 room 204 is finally ready",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Use WhatsApp to tell +67571234567 the mechanic wants cash only.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a WhatsApp draft for +13455550111 saying snorkeling photos are uploading now.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you message +998901234567 on WhatsApp: our guide is named Aziz and wears a green cap.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "whatsap +595971123456 pls wait 5 more mins at the north gate",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Send a prefilled WhatsApp to +23052512345: the cat took her pill already.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message +37494123456 on WA with \"taxi took the long route, sorry\"",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open WA chat to +38970123456 and put: there's soup in the freezer labeled Tuesday.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send a WhatsApp to +963944123456 that says cousin Nabil arrives Thursday at dawn.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need to WhatsApp +996700123456: horse trek starts from Kochkor, not Bishkek.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "wa +355691234567 i left the stroller at your mom's",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Send on WhatsApp to +249912345678: if the clinic calls, tell them I'm in radiology.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you use WA for +96171123456 and say the mezze is enough for six people?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need +96550001122 messaged on WhatsApp: don't use the old entrance, it's blocked.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "WhatsApp +421901234567 with \"printer jam fixed, try again\".",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a WhatsApp note to +38267123456 saying the border crossing line is short today.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please message +96512344321 on WA: nurse said no food after midnight.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "open whatsapp send to +685721234 the taro is in the back seat",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Drop \"we switched villas, new pin coming next\" to +2482512345 in WhatsApp.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need to tell +377612345678 on WhatsApp that valet has the charger adapter.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "WA +5016101234: rain check on the cave tubing",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Could you send +23276123456 a WhatsApp with \"the donor visit ran long\"?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "WhatsApp this number +26658123456 and say the blanket is in locker 9.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send via WhatsApp to +6806201234: reef trip leaves at 5:20 and not 6.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "wa msg +85366123456 'casino shuttle left already, grab a cab'",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I want to message +97333123456 on WhatsApp: our table is under Farah, terrace side.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Prefill a WhatsApp for +967711234567 saying fuel line is huge, I'll be late.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send 'the registrar needs your passport scan again' to +97517123456 in WhatsApp.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you WhatsApp +265881234567 with the note that the maize mill is closed today?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open WA to +25779123456: your nephew's at clinic 3, nothing serious.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "whatsapp +2203012345 where did you leave the green bucket?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Message +994551112233 on WA saying the rehearsal dinner is business casual, not black tie.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please use WhatsApp to send +2455512345: ferry dock changed to the east pier.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "WA to +213551234567 'I sent the olive oil with Hamid'",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you send +998971234567 a WhatsApp saying the yurt camp has power tonight?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open WhatsApp and message +85589999111: tuk-tuk driver has our suitcase.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send to +962791234567 on WA: imam said after maghrib is better.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "wa +67077123456 pls bring insect spray too",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Could you WhatsApp +500551234 and say the sheep got through the lower fence again?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text +298211234 on WhatsApp: cod stew is still warm if you want some.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a WA message to +22376123456: customs wants the chassis number photo.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "WhatsApp +22236123456 with \"meeting moved to the ministry annex\".",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send a WhatsApp to +50581123456 saying the mangoes are under the sink ripening.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "wa send +211921234567 'generator off again, save your work'",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open a WhatsApp link to +882161234567 with text: cabin 4 has the spare life jackets.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to message +97699123456 on WhatsApp that the horse is the gray one named Storm.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "WhatsApp +35054012345: border cleared, coming through now.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send a WA to +299551234 saying the halibut is in cooler B?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please message +2917123456 on WhatsApp: bring smaller bills, nobody has change.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "WA +26876123456 we left grandma's cane by the church bench",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Send this via WhatsApp to +252612345678: convoy delayed at checkpoint two.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "whatsapp +681721234 your parcel is with the harbor office",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you prefill a WhatsApp for +97470001234 that says use the service elevator, not the front one?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need WhatsApp to +420777888999: I put the notarized copy in envelope C.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Message +43 664 1234567 on WhatsApp saying the ski locker code is 4242.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a WA message to +7 916 555 11 22: babushka's medicine is in the top drawer.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please WhatsApp +34 611 22 33 44 with \"the tapas place only takes walk-ins before 8\".",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "wa msg to +39 347 123 4567 i got seats in car 5 near the quiet zone",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open WhatsApp for +48 501 234 567 and fill in: leave the package with pani Ewa downstairs.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you send to +65 8123 4567 on WhatsApp: use the side gate by block C?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "WhatsApp +27 82 111 2222 saying the braai starts after sunset.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a prewritten WhatsApp to +81 90 1111 2222: sorry, wrong Shinjuku exit.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to WA +86 13800138000: the parcel locker expired, I had to collect it.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "whats app +90 532 123 45 67 annem says bring bread too",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Message +30 691 234 5678 on WhatsApp with \"the ferry is boarding from gate E2\"",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send +31 6 12345678 a WhatsApp saying your bike light is charging in my kitchen.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "wa to +46 70 765 43 21: dentist says no coffee for 24h",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Open a WhatsApp chat to +52 1 55 2345 6789 and prefill: the mariachi already knows your address.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you WhatsApp +54 9 11 2345 6789 that the empanadas are in the freezer labeled beef?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send on WA to +57 310 123 4567: porter says room won't be ready till three.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a WhatsApp message sent to +56 9 8765 4321: I left your mate thermos on the balcony.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please message +351 912 345 678 on WhatsApp saying the azulejo sample didn't crack.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "WA +32 470 12 34 56 'your badge still works at the back entrance'",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Text +41 79 123 45 67 in WhatsApp: the fondue place doesn't take cards.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "whatsapp +47 901 23 456 can u grab my beanie from the tram stop",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Could you send +45 20 12 34 56 a WhatsApp saying daycare closes early today?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open WA to +1 (415) 555-0186 with the message: package is hidden behind the fern.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send 'we got campsite 27 near the lake' to +1-202-555-0147 on WhatsApp.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "WhatsApp +1 646 555 0199 that the super let me into the boiler room.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "wa +1 917 555 0110 pls dont ring bell baby's asleep",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please message +1 305 555 0133 on WhatsApp: Cuban place says 40-minute wait.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need to tell +1 808 555 0172 via WA that the snorkel fins are size M.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send a WhatsApp to +1 284 555 0108 saying customs stamped page 4 only.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open WhatsApp and draft for +1 868 555 0154: doubles vendor moved to the next corner.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "whatsapp +1 876 555 0122 yuh can come now, rain done ease up",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you send +1 242 555 0166 a WA that the marina fuel dock closes at 5?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Message +1 246 555 0188 on WhatsApp with \"crop over tickets are in my email\"",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please WhatsApp +1 345 555 0197: the dive computer is charging by the TV.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "wa send to +1 473 555 0114 the nutmeg syrup's in the checked bag",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Send on WhatsApp to +1 664 555 0131: the goat water is topped up.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you open a WhatsApp link for +1 721 555 0144 saying the bridge is open now?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a WA message to +1 758 555 0179: fish fry starts later because of rain.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please message +1 767 555 0102 on WhatsApp that the river hike guide is named Sean.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "WhatsApp +1 784 555 0126 with \"I left the breadfruit on your porch\".",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "wa to +1 787 555 0163 meds are in the little blue cooler",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Open WA chat for +1 939 555 0181 and prefill: abuelo's appointment got moved to jueves.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a WhatsApp note to +1 869 555 0117: sea moss guy is at the market already.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you WhatsApp +1 829 555 0148 saying the salon only had a 6:15 slot?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please use WA for +1 849 555 0190 and say the motoconcho is outside.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "whatsapp +1 809 555 0128 toy car battery is charging under the counter",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Message +1 684 555 0135 on WhatsApp: church picnic moved to the hall because of wind.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to send +1 671 555 0157 a WA: the red spam musubi box is yours.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please WhatsApp +1 670 555 0189 with \"ferry to Saipan is sold out this morning\".",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open WhatsApp to +1 340 555 0106 and put: iguana got into the hibiscus again.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "wa +1 441 555 0161 left your blazer at the regatta tent",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you send a WhatsApp to +1 246 555 0105 saying the flying fish cutter is wrapped in foil?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Message +44 7911 123456 on WA that I put the Oyster card in your coat pocket.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send +44 7700 111222 a WhatsApp: plumber says the leak is from upstairs.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "wa +49 1512 3456789 ubahn stalled, grab coffee without me",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open a WhatsApp chat to +33 6 12 34 56 78 with \"boulangerie was out of croissants\"",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you message +39 320 123 4567 on WhatsApp saying nonna's glasses are by the sink?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need WA for +34 612 345 678: landlord left the spare key with Paco downstairs.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send via WhatsApp to +31 6 87654321: stroopwafels are in the top cupboard.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please WhatsApp +32 486 12 34 56 that the badge reader at Dock 3 is down.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "wa msg +353 85 123 4567 mam says don't forget the Tayto",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open WhatsApp for +358 40 987 6543 and prefill: sauna slot moved to 19:00.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send +46 73 111 22 33 a WA saying the parcel's in the barn mailbox?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text +47 480 12 345 in WhatsApp: cabin road is icy, use chains.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "whatsapp +45 31 22 33 44 smorrebrod place closes at 2 btw",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Send a WhatsApp to +48 600 111 222 saying the pierogi filling is mushroom, not meat.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to message +420 777 123 456 on WA: caretaker left shovel behind shed.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please use WhatsApp for +36 20 123 4567 and say thermal bath locker 214 is ours.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "wa +40 721 123 456 train to Brasov leaves from line 8",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Could you send +385 91 123 4567 a WhatsApp with \"olive oil can is in the trunk\"?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open WA chat to +386 31 234 567 and put: beehive frames are drying in the garage.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send on WhatsApp to +421 905 123 456: grandma's soup is on the stove, low heat.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please WhatsApp +370 612 34567 with \"the amber bracelet clasp was repaired\".",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Message +371 29 123 456 on WA saying the rye bread's still warm.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "whatsap +372 55 123 456 package locker pin is 8814",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can you send a WhatsApp to +373 69 123 456 that the trolleybus is packed, coming later?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open WhatsApp for +374 77 123456 and prefill: apricot jam jars are in the cellar.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need WA to +375 29 123 45 67: dacha gate sticks, lift then push.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please message +380 67 123 45 67 on WhatsApp saying the power bank is in camo backpack.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "wa +381 64 1234567 kafana's full, put our name down for 9",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Send a WhatsApp note to +382 69 123 456: left figs on the kitchen counter.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you WhatsApp +383 44 123 456 with \"the passport photos are finally printed\"?",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open WA to +387 62 123 456 and type: ćevapi spot only takes cash.",
+    "labels": [
+      "whatsapp_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  }
+]

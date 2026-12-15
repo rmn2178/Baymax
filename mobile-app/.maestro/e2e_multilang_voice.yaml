@@ -1,0 +1,105 @@
+appId: com.baymax.app
+name: "E2E: Multilanguage voice — auto-detect locale, STT/TTS stability"
+tags:
+  - e2e
+  - voice
+  - multilang
+  - android-stt
+
+---
+# Validates multilanguage voice support:
+#   - Android STT uses device locale (auto-detect) instead of hardcoded en-US
+#   - Deepgram uses language=multi for non-English locales
+#   - Whisper uses auto-detect (language=undefined) for non-English
+#   - Voice screen listening + chat agent roundtrip + tab stability
+#
+# NOTE: Emulator locale is English, so this tests the "auto → en-US" path.
+# On a device with non-English locale, Android STT would detect that language.
+
+# ── Phase 1: Voice screen — verify listening auto-starts ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertVisible:
+    id: "voice-screen"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: multilang_01_listening
+
+# ── Phase 2: Chat agent works (verifies STT→agent pipeline) ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Say exactly: MULTI_OK"
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 5000
+- tapOn:
+    id: "chat-send-button"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*MULTI_OK.*"
+    timeout: 60000
+
+- takeScreenshot: multilang_02_chat_response
+
+# ── Phase 3: Voice resumes after chat ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: multilang_03_voice_resumed
+
+# ── Phase 4: Rapid tab switching ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 1500
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 1500
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 1500
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 1500
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: multilang_04_stable_after_switch
+
+# ── Phase 5: Chat history preserved ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertVisible:
+    text: ".*MULTI_OK.*"
+
+- takeScreenshot: multilang_05_history_ok

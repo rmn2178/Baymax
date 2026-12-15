@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Wait until the login screen text \"Sign in\" appears before doing anything else.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hang on until the \"Continue\" button shows up.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Don't move yet, wait until the dashboard heading \"Overview\" is actually visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Poll for the text \"Success\" and only continue once it's on screen.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you wait until the search bar with content description \"Search\" appears?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Block until the inbox title \"Inbox\" is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait for a view with content description \"Send\" to appear.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pause until resource id com.baymax.app:id/profile_header exists.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give this page up to 10 seconds to render the \"Done\" button.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hold here until \"Welcome\" pops up after sign in.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Wait for the next screen; I need to see \"Step 2\" first.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let the splash finish and don't continue until the main view text \"Home\" is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait until the OK button becomes available on screen.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Stall until the dialog appears; it should say \"Message sent\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need you to keep polling until the homepage label \"For you\" is rendered.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Don't tap yet — wait for text matching \"Loading complete\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for the profile avatar area by resource id com.baymax.app:id/profile_avatar if possible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please wait until I can see the notification permission text \"Allow notifications\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Just sit tight until the app shows the main feed label \"Latest posts\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Wait until there's any element with content-desc \"More options\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Block until \"Try again\" appears, or time out after 8 seconds.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need to wait until the \"Checkout\" button shows up.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "After I submit this, wait until the toast text includes \"Saved\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pause execution until com.example.shop:id/cart_total is present.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Hold until the screen reader label \"Back\" exists on the toolbar.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Wait for the login field with resource id com.auth:id/email_input to finally show up.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Don't continue till the \"Next\" button appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Could you wait for \"Verifying code\" to come on screen?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Stay on this step until the bank selection list with id com.bank:id/bank_list is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait until the receipt screen text \"Receipt\" is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Poll for resource id com.baymax.app:id/qr_image for up to 15s.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you hold off until content description \"Play\" shows up?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for a partial text match on \"Order #\" before continuing.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Block until \"Face ID failed\" appears if it appears at all.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want you to wait for the account picker sheet text \"Choose an account\" to appear first.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Keep checking every moment until the transfer confirmation text \"Transfer sent\" is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait until com.bank.app:id/confirm_button exists, max 30000 ms.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pause until the visible text contains \"2 new messages\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Hang here until the map screen loads and I can see \"Use this location\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Wait for the hidden menu trigger with content-desc \"Open navigation drawer\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the \"Retry\" action to show up before we do anything else.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Watch for the password reset success text \"Password updated\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait for the text \"Allow notifications\" to appear on screen.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please wait until resource_id com.todo:id/add_task_fab is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Don't proceed until the camera shutter button with content description \"Take picture\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give the weather screen a few seconds; wait for \"Feels like\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Hold until content description \"Search\" exists in the top bar.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for any matching element with text \"Continue as guest\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Block until the coupon error banner shows \"Invalid code\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait for the app to finish booting until the timeline tab text \"Following\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "dont go yet, wait til i can see \"login\"",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "waait for the \"Done\" btn pls",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "hold up until content desc send appears",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wait 12 sec max for com.chat:id/message_box",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need the text 'sync complete' before next step",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "poll till \"welcome\" text pops",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "don't tap nothin until retry shows",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u wait for resource id profile_header",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wait for \"one-time code\" maybe partial text is fine",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "give it 30s and see when content-desc \"Map pin\" appears",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "stay put till content-desc back is there",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "lemme know when \"upload complete\" is on screen",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wait for the app to show somethin like \"Payment received\"",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "keep polling til com.app:id/primary_cta exists",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need the 'Skip ad' text to appear first",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Don't continue until text \"Session expired\" appears so I can capture it.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Wait for the screen with the resource id com.reader:id/article_title.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pause until content description \"Navigate up\" is present.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Block until the OTP entry label \"Enter code\" shows up.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I clicked pay; wait until the success message \"Payment received\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Wait for \"Use current location\" before opening the next panel.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hold on until the playlist view is visible by id com.music:id/recycler.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you wait for the text \"Scanning for devices\"?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Stay here until the Bluetooth permission text \"Allow Bluetooth access\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait until the app surfaces the snackbar saying \"Copied\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Block until there is an element whose content description is \"Pause\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give the checkout screen 20 seconds max to show \"Place order\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for the page title area to include \"Security settings\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pause execution until com.mail:id/compose_fab is found.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for the bottom sheet with \"Delete draft\" to appear.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Don't continue till I can see the QR scanner hint text \"Align code inside frame\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Poll until the text \"3 items\" is visible in the cart.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for content-desc \"Close\" because this dialog is slow.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need you to wait until the route preview text \"Start navigation\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Block until the app shows \"You're all caught up\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait until resource id com.fit:id/start_workout_button appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Sit tight till the verification banner text \"Code verified\" arrives.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Watch for the tiny \"Skip\" label on the intro carousel.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Wait for a matching element with text \"Move to trash\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Hold here until the call screen displays content description \"Mute\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please wait for com.travel:id/search_input and nothing else.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Block until the app's accessibility label \"Refresh\" exists.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Wait for the popup that asks \"Enable location?\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the word \"Connected\" to appear before we proceed.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pause until the resource id com.wallet:id/balance_amount is available.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait till there is content description \"Open camera\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you just wait for the shipping options text \"Standard delivery\" to load?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Stop here until the text \"Invite sent\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait for the lesson player to finish loading and show \"Resume\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Hang on until com.shop:id/filter_button appears in the toolbar.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait until the app renders a button with text \"Try free\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need to catch the toast/snackbar that says \"Draft saved\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Don't move on until the rider card text \"Driver arriving\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait up to 7000 ms for \"Connecting...\" to appear.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please poll for content_desc \"Attach\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Hold until the confirmation modal comes up with \"Log out\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait for text containing \"new follower\" after I refresh notifications.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Keep waiting until the gallery title \"Photos\" actually appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Stay put until resource_id com.cam:id/capture_button is found.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Don't proceed until the title \"Choose plan\" is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait for the kebab menu icon by content description \"More options\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "The next view is slow; block until \"Estimated arrival\" shows up.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Pause until the promo banner text includes \"50% off\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for com.calendar:id/month_view to exist.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you wait until the home tab label \"Home\" is visible?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the share sheet text \"Share via\" to appear before anything else.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait until I can see a content-desc of \"Collapse\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Block until the screen says \"No internet connection\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait for the password field by id com.auth:id/password_input.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Hold here until the video control with content description \"Pause\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Poll for partial text \"checking for updates\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for the article headline resource id com.news:id/headline_title to become visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Don't continue until there is an element labeled \"Record\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait until the package installer shows the \"Install\" button.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you block until com.notes:id/editor is present?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Stay on this screen until \"Verification complete\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait for content description \"Open menu\" in case the nav hasn't mounted yet.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "The app is lagging, give it up to 25 seconds for \"Continue\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need to wait for the visible text \"Tap to retry\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pause until resource id com.social:id/story_ring exists.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Don't do the next action until the printer list text \"Select printer\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait for the consent checkbox text \"I agree to the terms\" to come up.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hold until the top app bar has content-desc \"Search\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Let me know when \"No results\" shows so I know search finished.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Wait for the floating action button with id com.tasks:id/fab.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Block until the promo page text \"Limited-time offer\" appears after the deep link opens.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait until an element with text \"Accept all\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Stay here until the order tracking text \"Track package\" is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please wait for content description \"Voice search\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I only want to continue once the contacts list title \"Contacts\" is on screen.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Wait for com.bank:id/amount_input after the transfer form opens.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Poll until the banner reads \"Subscription canceled\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hold until the AR camera hint text \"Move phone slowly\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you wait for the label \"Today\" in the calendar?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Don't continue until I can see the screen title \"Privacy\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait for the accessibility description \"Show password\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Pause until resource id com.stream:id/live_badge appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give this wizard time; wait for \"Step 3 of 4\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need to wait until the email composer is ready and content description \"Send\" exists.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Block until there is text \"Account created\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait until the \"Start\" button shows up.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Hold for com.photos:id/selection_toolbar.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "terse"
+  },
+  {
+    "prompt": "Wait till the text contains \"uploaded 1 file\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Don't move forward until content-desc \"Bookmark\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you wait for the mini player control with content description \"Play\" to appear at the bottom?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Wait for the coupon field by id com.shop:id/promo_code_input.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pause until \"Checking credentials\" is on the screen.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep polling for resource id com.chat:id/unread_badge.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait until the sheet with \"Discard changes\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the search results text \"Results\" to finally render.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Hold until content description \"Edit\" exists on the profile page.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for a partial text match on \"Arrives by\" in the order card.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Don't continue until the biometric prompt text \"Use fingerprint\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait for the toolbar title by id com.docs:id/title.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please pause until \"Listening...\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Stay put till the call permission text \"Allow phone access\" comes up.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Wait for any element labeled \"Expand\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Block until the invoice PDF preview text \"Open with\" is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Wait up to 18000 ms for com.pay:id/success_checkmark.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need to see \"Turn on notifications\" before the next step.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hold until the progress screen changes and the word \"Complete\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait for content-desc \"Share\" on the article toolbar.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you poll for the resource id com.maps:id/search_omnibox?",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Don't do anything till the text \"Pairing successful\" shows.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait until the onboarding pager displays \"Get started\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Stay here until the ride request text \"Accept trip\" appears.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the app to show a \"Resend code\" action first.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wait for partial text \"expires in\" on the OTP screen.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pause until com.reader:id/font_menu exists.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Hold on until the profile editor loads and content description \"Save\" is visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Wait for the confirmation banner \"Address updated\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please wait until content description \"Navigate up\" appears on that settings page.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Block until the app shows the empty-state text \"No saved items\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for the team picker list by id com.work:id/team_list.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "don't continue til 'checking...' is visible",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wait for res id com.mail:id/inbox_list pls",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need content desc more options before next tap",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "watch for text 'payment failed'",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "give it like 9s for \"Sign in\" to show",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wait till the app finally shows \"Overview\" lol",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "hold until content-desc \"Open menu\" is there",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u poll for \"sent\" after i hit share",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "stay here til com.shop:id/buy_button appears",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wait 30sec max for content-desc search",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need you to wait for the screen title \"Linked devices\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pause until the element text contains \"Sunday, Apr\" on the booking calendar.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Block until resource id com.news:id/headline_image is present.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait for the pin entry text \"Enter PIN\" to become visible.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Hold until the snackbar says \"Comment posted\".",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Wait for content description \"Mute microphone\" on the meeting screen.",
+    "labels": [
+      "gui_wait_for"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  }
+]

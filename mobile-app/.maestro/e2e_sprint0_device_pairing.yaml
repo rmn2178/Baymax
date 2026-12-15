@@ -1,0 +1,63 @@
+appId: com.baymax.app
+name: "Sprint 0: Device Pairing Security"
+tags:
+  - security
+  - pairing
+  - sprint0
+
+---
+- launchApp:
+    clearState: false
+
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# Expand "How BAYMAX Connects"
+- scrollUntilVisible:
+    element:
+      text: "How BAYMAX Connects"
+    direction: DOWN
+    timeout: 20000
+    speed: 40
+- tapOn:
+    text: "How BAYMAX Connects"
+- waitForAnimationToEnd
+
+# Scroll down and expand Telegram
+- swipe:
+    direction: UP
+    duration: 500
+- waitForAnimationToEnd
+- tapOn:
+    text: "Telegram"
+- waitForAnimationToEnd
+
+# Scroll to reveal pairing section (search by resource-id)
+- scrollUntilVisible:
+    element:
+      id: "device-pairing-section"
+    direction: DOWN
+    timeout: 15000
+    speed: 15
+
+# Verify pairing section
+- assertVisible:
+    id: "device-pairing-section"
+
+# Verify pairing code (6-digit number displayed)
+- assertVisible:
+    id: "pairing-code-display"
+
+# Verify New Code button
+- assertVisible:
+    text: "New Code"
+
+# Generate new code
+- tapOn:
+    text: "New Code"
+- waitForAnimationToEnd
+
+# Code should still be visible
+- assertVisible:
+    id: "pairing-code-display"

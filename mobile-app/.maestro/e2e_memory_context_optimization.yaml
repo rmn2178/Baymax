@@ -1,0 +1,52 @@
+appId: com.baymax.app
+name: "E2E: Context Optimization — verify structured context assembly"
+tags:
+  - e2e
+  - memory
+  - context_optimization
+
+---
+
+# Test: Send multiple messages to fill context, then verify context compaction works
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Send several messages to build up context
+- tapOn:
+    id: "chat-input"
+- inputText: "Tell me about the history of computing"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "computing|computer|history"
+    timeout: 30000
+
+# Ask a follow-up — tests context is maintained
+- tapOn:
+    id: "chat-input"
+- inputText: "What was the first programming language?"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "FORTRAN|Plankalkül|assembly|programming"
+    timeout: 30000
+
+# Verify context budgeting works by checking that the agent still has coherent context
+- tapOn:
+    id: "chat-input"
+- inputText: "Summarize our conversation so far in one sentence"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "computing|programming|history"
+    timeout: 30000

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Fire an ACTION_VIEW intent for https://example.com on my Android phone.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a raw intent with action android.intent.action.DIAL and data tel:5551234.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the share sheet with ACTION_SEND and put this text in the extras: lunch got moved to 1pm.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch android.settings.WIFI_SETTINGS via an intent.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trigger android.settings.APPLICATION_DETAILS_SETTINGS for package:com.spotify.music.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dispatch ACTION_VIEW with geo:37.7749,-122.4194 so maps opens there.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start an intent for smsto:5558675309 with action android.intent.action.SENDTO.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you fire an ACTION_SENDTO intent for mailto:support@example.org?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I know the action string already: android.intent.action.PICK. Just launch it.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the Android intent system to open this content URI for editing: content://com.example.notes/item/42.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "StartActivity this exact intent spec: action=android.intent.action.VIEW, data=https://news.ycombinator.com.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire a BROWSABLE intent for https://m.wikipedia.org/wiki/Android with the browsable category.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the dialer, don't place the call yet, just use the proper dial intent for tel:+14155550199.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Invoke ACTION_WEB_SEARCH with an extra query of \"android intent flags\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch an explicit intent restricted to com.google.android.apps.maps for geo:48.8584,2.2945.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire ACTION_SEND with MIME type text/plain and the text \"here's the Wi‑Fi password\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trigger a custom broadcast-style intent action com.example.sync.NOW to package com.example.sync.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire android.settings.REQUEST_SCHEDULE_EXACT_ALARM so I can jump straight to that special settings page.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send ACTION_VIEW for market://details?id=com.whatsapp.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open navigation with a geo URI using an intent instead of searching manually.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please fire android.intent.action.VIEW on file:///sdcard/Download/report.pdf with type application/pdf.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use ACTION_VIEW for this image URI and set type image/jpeg: content://media/external/images/media/77.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch ACTION_EDIT on content://com.android.contacts/contacts/5.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch ACTION_CREATE_NOTE with extras for title 'ideas' and body 'ask Maya about booth design'.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open Android app settings for Instagram by firing the app details settings intent with package:com.instagram.android.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you send a custom intent to com.example.reader with extras {screen: article, id: 9182}?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Trigger ACTION_SEND with type image/png for this URI: content://com.example.files/exports/chart.png.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the phone to handle a tel: URI through the intent system.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start android.settings.LOCATION_SOURCE_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Fire an intent with action android.intent.action.VIEW and category android.intent.category.BROWSABLE for https://developer.android.com.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire android.intent.action.VIEW for https://openstreetmap.org and let Android resolve the handler.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch ACTION_SENDTO for smsto:5550012 with body \"running 10 mins late\" in extras.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set up an intent for ACTION_SEND, package_name=com.google.android.gm, extras subject/body for an email draft.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Kick off a raw intent for android.provider.Settings.ACTION_IGNORE_BACKGROUND_DATA_RESTRICTIONS_SETTINGS with package:com.netflix.mediaclient.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fire a custom action com.acme.POS.SCAN with extras {mode: qr, torch: true}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open this deep link with ACTION_VIEW: mybank://transfer?to=alex&amount=25.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "startActivity with action android.intent.action.VIEW and data spotify:track:4uLU6hMCjMI75M1A2tKUQC.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please dispatch ACTION_VIEW for geo:0,0?q=coffee+near+union+square.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a raw intent fired for android.settings.NFC_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use an intent to open the package installer page: market://search?q=pub:Signal.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trigger ACTION_PICK against content://contacts/people.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open a PDF through Android's intent resolver, file is content://docs/tree/primary:Download/report-q1.pdf and MIME is application/pdf.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire VIEW for google.navigation:q=1600+Amphitheatre+Parkway.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send ACTION_SEND with type text/plain, package com.slack, and extras text/channel if possible.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you manually launch an intent for android.settings.SECURITY_SETTINGS?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open this link as browsable: https://tickets.example.net/checkin/AB12.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dispatch a custom intent com.example.kiosk.RESET to package com.example.kiosk with extra pin=0420.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to fire ACTION_VIEW on geo:34.0522,-118.2437?z=12.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Fire ACTION_SEND with type text/plain and extra text 'running late, start without me'.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch android.settings.DATE_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Make Android open tel:18005551212 using the dial screen intent.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trigger an intent with action android.intent.action.SEND, type text/plain, and extras text/title.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use ACTION_VIEW plus category BROWSABLE for https://m.youtube.com/watch?v=dQw4w9WgXcQ.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send ACTION_APPLICATION_PREFERENCES to package com.example.reader and let that app open its own preferences screen.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start a custom intent action io.home.auto.ARM with extras {zone: downstairs, delay: 30}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire ACTION_SENDTO for mailto:jobs@example.com with subject \"resume\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please fire com.example.delivery.OPEN_STOP with data deliveryapp://stop/418?fragile=true and package com.example.delivery.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch ACTION_VIEW for https://maps.apple.com just to let Android resolve it however it wants.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send a BROWSABLE VIEW intent to https://checkout.stripe.com/pay/cs_test_123.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the battery settings screen using its intent action.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please fire android.settings.BATTERY_SAVER_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Invoke ACTION_SEND with MIME type application/json for content://com.example.exports/run.json.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Trigger a custom action com.example.OPEN_CHAT in package com.example.messenger with extras {threadId: 8841}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need Android to handle this mailto URI via intent: mailto:teacher@school.edu?subject=Absence.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run android.intent.action.VIEW against https://repo1.maven.org with browsable category.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open a JPEG from Downloads by firing an intent with type image/jpeg and data file:///sdcard/Download/IMG_2001.jpg.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you trigger an explicit package intent to com.payments.app for action com.payments.app.SCAN_QR?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use the intent API to launch android.settings.CAST_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire ACTION_VIEW on content://com.example.provider/items/99 with type text/html.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the chooser for sharing this sentence through ACTION_SEND: \"Reached safely, see you tomorrow\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Just send a raw Android intent, action android.intent.action.DIAL, data tel:*#06#.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trigger ACTION_VIEW for https://wa.me/15551234567.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open rideshare://pickup?lat=37.7764&lng=-122.4171 in package com.example.rideshare only, not the chooser.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fire an intent restricted to com.twitter.android for https://x.com/AndroidDev.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch a BROWSABLE VIEW intent for myapp://reset-password?token=7ab9.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use android.settings.DATA_ROAMING_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you kick off ACTION_PICK so I can choose an image?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start an intent with action android.intent.action.GET_CONTENT and type image/*.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Manual intent time: action=com.example.TIME_TRACKER.CLOCK_IN extras={project: atlas, location: hq}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the Play Store page for package com.duolingo using a VIEW intent.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fire ACTION_VIEW with data market://details?id=com.duolingo and package_name=com.android.vending.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Dispatch android.settings.INTERNAL_STORAGE_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use an Android intent to show this geo search: geo:0,0?q=vegan+ramen+near+me.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch an arbitrary intent with action string only: com.vendor.headset.SHOW_EQ.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need ACTION_SEND text/plain to package com.discord with message \"jump in voice?\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this URI through the browsable category please: https://airtable.com/shrAbC123.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fire ACTION_VIEW for file:///sdcard/Music/demo.mp3 with MIME audio/mpeg.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Trigger the Android intent for accessibility settings.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch android.settings.ACCESSIBILITY_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a custom intent com.evcharger.START with extras {stall: A14, kwh_limit: 20}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you open maps at 51.5007,-0.1246 using a geo intent?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fire ACTION_SENDTO for smsto:+447700900123.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use a VIEW intent on https://calendar.google.com and lock it to com.android.chrome.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open android.settings.APP_LOCALE_SETTINGS for package:com.duolingo so I can change just that app's language.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Dispatch ACTION_EDIT for content://media/external/audio/media/12.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open https://example.net/boarding/ZX81 by issuing the raw action android.intent.action.VIEW.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fier an ndroid intent for tel:555-2000 using DIAL lol",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "plz launch android.settings.WIFI_SETTINGS rn",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need view intent -> https://example.org/docs?ref=app not browser code stuff just fire it",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "send ACTION_SEND txt/plain w/ extra text='omw'",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open geo:0,0?q=atm near me via intent",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "custom actn com.example.DO_THING pkg com.example.app extra user=7",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "launch app detials settings for package com.reddit.frontpage",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u fire ACTION_RINGTONE_PICKER? need the system ringtone picker, not a custom screen",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "fire browsable myapp://invite/ABCD1234",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "android.settings.AIRPLANE_MODE_SETTINGS please",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Use an intent to open the phone's airplane mode settings page.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trigger ACTION_VIEW for https://www.reddit.com/r/androiddev with category BROWSABLE.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch my package-specific deep link in com.example.wallet: walletapp://pay?amount=18.45&to=joe.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you send ACTION_SEND with type text/csv for file:///sdcard/Download/budget.csv?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open this vCard file through Android intents: file:///sdcard/Download/me.vcf with type text/x-vcard.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire VIEW for content://downloads/my_downloads/312 and MIME application/zip.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need an explicit package intent to com.ubercab for geo:0,0?q=SFO+Airport.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start android.settings.SOUND_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Run ACTION_WEB_SEARCH with query \"best dim sum san francisco\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the intent system to kick off a web search for \"kotlin putExtra boolean\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fire a custom action com.example.camera.SCAN_DOC with extras {color: true, dpi: 300}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use an intent to open the per-app notification bubble settings for package com.discord if Android supports it.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please launch ACTION_VIEW for https://meet.google.com/abc-defg-hij using package com.google.android.apps.meetings.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch ACTION_VIEW for content://com.example.scan/output/884 with type application/vnd.ms-excel so Android hands it to a spreadsheet app.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send ACTION_SENDTO to mailto:editor@paper.com with extras for subject \"op-ed pitch\" and body text.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you invoke android.settings.NOTIFICATION_SETTINGS?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Launch a raw intent to open this deeplink: transit://trip/883?seat=14A.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a markdown file via ACTION_VIEW: file:///sdcard/Notes/todo.md type text/markdown.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire com.acme.membership.SHOW_CARD for package com.acme.wallet, extra member_id=44019.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bring up the dial pad for +49 30 123456 via intent.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "ACTION_VIEW https://arxiv.org/abs/1706.03762, that's all.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Please send a browsable intent to https://signin.example.com/magic/abc123?from=mobile.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use ACTION_SEND with package_name=com.google.android.apps.docs to share this text into Docs.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Trigger ACTION_PICK with type image/* if that helps me choose a photo.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open developer options settings by firing the relevant Android settings intent.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch android.settings.APPLICATION_DEVELOPMENT_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send action=com.example.door.UNLOCK extras={door: side, code: 1188} package=com.example.access.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to view this PDF in whatever app handles it: content://com.dropbox.android.FileCache/file123 type application/pdf.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fire ACTION_VIEW on https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch a custom intent string directly, no wrappers: com.sonos.controller.OPEN_ROOM.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use an Android intent to compose an SMS to 5557788.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trigger ACTION_SENDTO with smsto:5557788 and extra body \"arrived downstairs\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you manually fire android.settings.TETHER_SETTINGS? I specifically need the raw intent path.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fire android.settings.TETHER_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this image content URI with MIME image/webp using ACTION_VIEW: content://media/external/images/media/991.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need VIEW intent, category browsable, package Chrome, URL https://console.firebase.google.com.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "pls fire custom intent com.foo.bar.LOGIN magiclink://auth?code=88",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open settings for this app package com.todoist via application details intent",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "android intent for bt settings",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "short"
+  },
+  {
+    "prompt": "Send ACTION_SEND with type text/plain and extras text=\"late but coming\", urgent=true.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch ACTION_VIEW on geo:0,0?q=pharmacy+open+now.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the link https://checkout.example/pay/88 inside the app that registered its browsable deep link.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fire action android.intent.action.VIEW data ftp://speedtest.tele2.net just to see what app claims it.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Dispatch com.reader.app.OPEN_BOOK to package com.reader.app with extras {isbn: 9780143127741}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need an intent with action VIEW and type video/mp4 for file:///sdcard/Movies/clip.mp4.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trigger ACTION_SEND for content://com.example.export/share/53 with MIME text/calendar.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you start android.settings.PRIVACY_SETTINGS?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open https://www.openrailwaymap.org through a raw VIEW intent.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use ACTION_VIEW for geo:0,0?q=221B+Baker+Street+London.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Package-restricted intent please: action=android.intent.action.VIEW package=com.google.android.apps.maps data=geo:0,0?q=hiking+trails.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire a custom intent to com.example.checkin with action com.example.CHECK_IN and extras {reservation: HJ42K}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you trigger android.settings.DISPLAY_SETTINGS with a plain intent fire, not a custom settings helper?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Launch android.settings.DISPLAY_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this URL as a browsable deep link: https://auth.myapp.io/link/device/6f2.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start ACTION_SENDTO mailto:boss@company.com?subject=ETA.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Fire an explicit intent to package com.google.android.calendar for content://com.android.calendar/events/713.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use ACTION_VIEW on market://details?id=org.mozilla.firefox.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire com.example.support.OPEN_TICKET with data helpdesk://ticket/551, package com.example.support, and extras {priority: high, source: widget}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trigger ACTION_SEND with text/plain to share \"gate changed to C12\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do a raw startActivity for android.settings.VPN_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open an epub file via Android intent: file:///sdcard/Books/dune.epub type application/epub+zip.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send com.carrier.app.SHOW_QR to package com.carrier.app with extra line=2.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire ACTION_VIEW for https://guardianproject.info/apps/ with BROWSABLE category.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the intent for android.settings.CHANNEL_NOTIFICATION_SETTINGS with the usual extras for package com.example.chat and channel 'mentions'.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch android.settings.CHANNEL_NOTIFICATION_SETTINGS with the extras an app would pass for a specific channel.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open this contact picker through an intent rather than building UI for it?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Run ACTION_PICK for content://com.android.contacts/contacts.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just need an arbitrary Android intent fired for this custom action string: com.example.REAUTH.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open chrome with https://kotlinlang.org/docs/home.html by setting package_name=com.android.chrome.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire android.intent.action.VIEW on geo:0,0?q=EV+charger.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use an intent to hand off this image/png URI to another app: content://app.cache/share/cover.png.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trigger com.example.medkit.SHOW_RX with extras {rx: 44002, refill: false}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "pls open playstore page market://details?id=com.cashapp via intent",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "fire SENDTO mailto:help@acme.io subj=refund",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need action view file:///sdcard/Download/boardingpass.pkpass type application/vnd.apple.pkpass",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Launch a browsable VIEW intent for https://id.twitch.tv/oauth2/authorize?client_id=abc.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you trigger an ACTION_SEND intent with type text/plain and text https://example.org/invite/9f?",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open a package-specific deep link in com.spotify.music: spotify:playlist:37i9dQZF1DXcBWIGoYBM5M.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Start the intent action android.settings.MANAGE_ALL_APPLICATIONS_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use ACTION_VIEW to open content://com.example.provider/documents/abc123 as application/msword.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Manual Android intent please: action=android.intent.action.SEND type=text/plain extras={text:'table 7 is ready'}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire a custom action com.workchat.OPEN_DM to package com.workchat with extras {user: maya}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send an ACTION_VIEW intent for https://mastodon.social/@android and let whatever browsable app handles it open.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch a geo intent for the Louvre: geo:48.8606,2.3376.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you send ACTION_DIAL with data tel:611? I know it's weird, I just need the dialer to open.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start android.settings.INPUT_METHOD_SETTINGS.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire VIEW for https://docs.gradle.org/current/userguide/userguide.html restricted to Chrome.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need an intent with category BROWSABLE for bankapp://statement/2026-03.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open a VCALENDAR attachment through intent: file:///sdcard/Download/invite.ics type text/calendar.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send ACTION_SEND to package com.whatsapp with type text/plain and text \"here now\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use Android intent plumbing to fire android.settings.WIFI_SETTINGS directly, not some built-in helper screen.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fire an arbitrary intent with action com.vendor.printer.PRINT and extras {copies: 2, duplex: true}.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to open this auth deep link exactly as a browsable VIEW intent: https://login.example.app/callback?state=xy1.",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Launch ACTION_SENDTO for mailto:events@club.org with subject \"RSVP\" and body \"count me in\".",
+    "labels": [
+      "fire_intent"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

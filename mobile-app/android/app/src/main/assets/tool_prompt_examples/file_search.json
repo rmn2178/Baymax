@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Find every .pdf file inside my Downloads folder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search /sdcard for files named resume_*.docx.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look through my Documents for any file mentioning \"invoice 2025\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grep the word TODO across my notes folder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Which files in /sdcard/Download contain the word budget?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Find all jpg files under DCIM.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Locate text files where the word \"password\" appears.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I lost a file that had a recipe in it, search my text docs for \"cinnamon\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search recursively for *.log files in /sdcard.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "find in files: \"API_KEY\"",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Where did I save that note about the meeting with Sarah?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Hunt down any kotlin files containing \"deprecated\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scan my storage for anything matching report_2024_*.csv.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I remember writing a markdown file that mentioned Tokyo, find it.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search through /sdcard/Documents for files ending in .md.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pattern search: *.xlsx inside my spreadsheets folder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Locate every file with \"draft\" in the name across my storage.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Comb through my txt files looking for the phrase \"meeting notes\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "glob *.png under Pictures",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I know I downloaded something called quarterly, go find it for me.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you search /storage/emulated/0/Documents for files named tax_2023_??.pdf?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need all the .csv files in /sdcard/Download that start with sales_",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Look in my notes directory for any markdown mentioning rota swap.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me which files under /sdcard/WorkLogs contain timeout while connecting.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Search my Projects folder for *.kt files with Deprecated( in them.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only remember the phrase \"ceramic mug vendor\" from the file, can you search my docs for it?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find every file named invoice_april* in /sdcard/Download.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Any .json config files under /sdcard/backups mentioning api_base_url?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Dig through /sdcard/Documents/Recipes for txt or md files containing cardamom.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search /sdcard/MusicNotes for files with chorus idea in the text.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the path to every *.sql file in /storage/emulated/0/projects.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Where are my screenshot files from yesterday's bug report, probably named screenshot_*.png?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find files in /sdcard/Download whose names contain boarding_pass.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you look under DCIM for .png and .jpg files called receipt*?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Search my study folder for any .md file mentioning eigenvalues.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I saved a note about Mina's passport renewal somewhere in Documents, please find it.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "grep \"wifi password\" in /sdcard/Notes",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Search across /sdcard for report_final*.docx.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find every .log file inside /sdcard/AppLogs that mentions crash loop.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What files under /sdcard/Documents contain the text landlord receipt?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Go through my coding folder and find *.gradle files with minSdk in them.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need that markdown where I wrote about Osaka cafes.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search /sdcard/Work for files named client-brief-*.md.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Any txt files in /sdcard/Journal that contain \"I felt weird about the meeting\"?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Look for *.env files under /storage/emulated/0/projects.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can u search my docs for \"vet appointment\" i think it was in a note",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find all files called budget_2025* in my Finance folder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search /sdcard/Notes for files containing the phrase bring extension cord.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which kotlin source files mention launchWhenStarted?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Locate *.md under /sdcard/Documents/Travel.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I'm trying to find where I wrote \"sourdough starter feeding\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search my backups folder for any .conf file containing mqtt.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find every file named IMG_????.jpg in DCIM/Camera.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check /sdcard/projects for .properties files with sdk.dir.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "where did i save that file about annual leave carryover",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Search /sdcard/Documents for files whose names start with proposal_ and end with .pdf.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look through my notes for any file mentioning renter's insurance.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find *.yaml files under /storage/emulated/0/devops containing replicaCount.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me files in /sdcard/Download matching statement_2024_*.csv.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to locate a text file with the phrase \"call Dr Nguyen\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Search my scripts folder for .sh files that mention rsync.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "any file w draft in the name anywhere on sdcard",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find markdown docs under /sdcard/Obsidian that contain habit tracker.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I remember a file called maybe agenda-final or agenda_draft, can you search my Work folder?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search /sdcard/Download for every *.apk file.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find notes mentioning \"pink suitcase\" in /sdcard/Documents.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scan my source folder for .java files containing synchronized?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Look under /storage/emulated/0 for files named backup-2024-??-??.zip",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files in my recipes folder contain tamarind?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Search Documents recursively for any .csv with q4 in the filename.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find all .txt files in /sdcard/Logs mentioning fatal exception.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pls find the note where i wrote gate code 1842",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Search /sdcard/School for *.pdf files named lecture_*.pdf.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Locate every .kt file under /sdcard/projects/app/src that contains Flow<.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the file where I wrote \"send Ella the deposit screenshot\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find /sdcard/Documents files with names matching *_receipt_*.jpg.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search in my markdown notes for the phrase weekend packing list.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Any log files under /sdcard/servers mentioning unauthorized?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Look for budget*.xlsx in /storage/emulated/0/Finance.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What file mentions \"tooth sensitivity\" in my health notes?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Search my code backups for .xml files containing uses-permission.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find files under Pictures named receipt_*.png.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "can you search /sdcard/notes for \"moms lasagna\" maybe md maybe txt",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Locate all *.rb files in /sdcard/projects that mention Sidekiq.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I forgot where I saved the airport parking confirmation, maybe a pdf in Downloads.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search /sdcard/Documents/Contracts for files containing renewal clause.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find every .html file under /storage/emulated/0/site-export.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need files matching notes_2024_0?.md in my journaling folder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files in /sdcard/Work contain the text procurement?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Search my app folder for .kt files mentioning rememberCoroutineScope.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find all CSVs in Downloads that mention Acme Logistics.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I think I wrote \"buy blackout curtains\" somewhere in a note, find that file.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search recursively in /sdcard/Notes for *.md.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me any .log files named error-*.log under /sdcard.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find text files in Documents containing passport photo booth.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up files called sprint-review* in my work docs.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you find .ini files under /sdcard/config that contain timezone?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "search for files w \"deposit return\" in them under docs",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find every *.ps1 file in /storage/emulated/0/admin-scripts.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my school notes for markdown files mentioning Laplace transform.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files are named family_budget* across /sdcard?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "I need the text doc where I wrote down the plumber's number.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search /sdcard/Books for .txt files containing chapter 12 outline.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look through /sdcard/dev for .go files with context.WithTimeout.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find files named onboarding-*.pdf under Downloads.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can u hunt for anything mentioning \"simon wedding gift\" in my notes",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Search my config backups for .json files with firebase_url.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Locate *.md files in /sdcard/Obsidian/Daily that contain migraine.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find every .bat file under /storage/emulated/0/tools.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files in /sdcard/Download are named invoice-may*?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "I remember a file that said \"red lentil soup\" somewhere in Recipes.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search /sdcard/Projects for .ts files mentioning createSlice.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find all .csv files under /sdcard/Export with customer_id in the text.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look in Documents for files whose names contain lease.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to locate markdown notes with the phrase \"backup battery\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Search /storage/emulated/0/Notes for *.txt files.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find code files containing lateinit under /sdcard/projects.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "where's that file about our Porto itinerary",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Search my writing folder for files matching chapter_??.md.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Any .log under /sdcard/Termux that mentions permission denied?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Find all files in /sdcard/Documents containing vendor onboarding.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look for *.swift files under /storage/emulated/0/ios-playground.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my notes for \"bring HDMI adapter\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you find .env files containing STRIPE_SECRET_KEY in my project backups?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Locate every markdown file about apartment hunting in /sdcard/Journal.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search /sdcard/Finance for files named receipt_2024_*.pdf.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find txt files that mention \"Yuki birthday ideas\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "i need the file w the phrase \"not happy w the landlord\" lol",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Search across /sdcard/Projects for *.py containing argparse.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find all .xml files named strings*.xml under my Android project.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files in Documents contain emergency contact?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Look in /sdcard/Download for report-final-v*.pdf.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please search my journals for entries mentioning insomnia.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Search /storage/emulated/0 for *.toml files containing workspace.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find every .css file in my exported site folder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the note where I wrote \"replace shower seal\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search my scripts for files containing ffmpeg -i.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Locate all *.java files under /sdcard/src with Parcelable.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What file mentions \"Nara day trip\" in my travel notes?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Find files matching contract_v?.docx in /sdcard/Legal.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "search docs for \"samira reimbursement\" pls",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Search /sdcard/Notes for markdown files with phrase cat vaccine.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find every .properties file under /storage/emulated/0/projects/gradle.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look for *.r files in my analysis folder containing ggplot.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I think my grocery plan with chickpeas is in a text note somewhere.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search /sdcard/Download for files named bank_stmt_*.pdf.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files under /sdcard/Logs contain outofmemory?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Find all .md files in /sdcard/Work that mention stakeholder map.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you search my dev folder for .rs files containing tokio::spawn?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Locate every file with \"draft\" in the name inside /sdcard/Documents/Blog.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find the note abt dentist estimate in my docs",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Search recursively for *.conf in /sdcard/server-config.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look under /sdcard/Courses for files containing binary search tree.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Any markdown files in /sdcard/Obsidian/Projects mentioning greenhouse sensors?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Find files called packing-list*.md in my travel folder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search /storage/emulated/0/projects for .cpp files with std::filesystem.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the file where I wrote \"ask Leo about invoice mismatch\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find all .csv files under /sdcard/Accounting matching expenses_*.csv.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my note archive for the phrase wall paint samples.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files in /sdcard/Documents are named visa_*?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Look for .sql files containing left join in my db-notes folder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search /sdcard/Download for every filename matching IMG-2024-*.jpg.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pls search my school notes for \"gaussian elimination\"",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find *.yaml in /sdcard/k8s that mention imagePullSecrets.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Locate text files with \"medication refill\" in /sdcard/Health.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my workspace for .js files containing useEffect(",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I vaguely remember saving a note about Reykjavik hot springs.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find every .m file under /storage/emulated/0/matlab.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search /sdcard/Receipts for files named grocery_*.jpg.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files contain the phrase team retro in my work notes?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Look in /sdcard/Notes for files with names starting journal_2024_.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scan my Android project for .kt files mentioning mutableStateOf?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need that file where I wrote to compare daycare prices.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search /sdcard/Projects for .gradle files containing signingConfig.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find files matching *_menu_*.pdf under /sdcard/Restaurants.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "search my txt notes for \"refund still missing\"",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Locate all *.lua files in /sdcard/game-mods.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search /sdcard/Documents for content \"quarterly forecast\".",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find every .md file under /sdcard/Ideas mentioning tiny house.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files in my backups folder are called contacts_export*?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Look for .csv files that contain shipment_delay in /sdcard/Reports.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the note about Aya's cake flavors.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search /storage/emulated/0/projects for .h files containing pragma once.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find all *.dart files under /sdcard/flutter-app that mention FutureBuilder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my docs for file names containing appraisal.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can u find anything in notes that says train to sapporo",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Locate every .json file under /sdcard/configs matching prod_*.json.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search /sdcard/Work/Minutes for markdown files containing action items.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find files in Downloads named passport_photo*.jpg.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which text files mention almond flour in my recipe stash?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Search /sdcard/devops for .yml files with serviceAccountName.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to find a file about balcony measurements.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Look under /sdcard/Download for every *.ics file.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my notebook export for files containing annual goals.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find .log files under /sdcard/app-debug that mention sqlite.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show me any files named resume-final* in Documents",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Locate *.conf files in /sdcard/vpn that contain endpoint.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search /storage/emulated/0/notes for markdown containing low histamine meals.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find all .py files named test_*.py under my scripts folder.",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which files in /sdcard/Journal contain the phrase \"too much screen time\"?",
+    "labels": [
+      "file_search"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  }
+]

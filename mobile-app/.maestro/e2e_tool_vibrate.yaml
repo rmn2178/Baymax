@@ -1,0 +1,31 @@
+appId: com.baymax.app
+name: "E2E: Vibrate Tool — verify device vibration"
+tags:
+  - e2e
+  - tools
+  - vibrate
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Vibrate the phone for 500ms"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "vibrat|done|success"
+    timeout: 30000

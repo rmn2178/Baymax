@@ -1,0 +1,53 @@
+appId: com.baymax.app
+---
+# Test: Full STT → Agent → TTS loop via BlackHole virtual audio cable
+# Prerequisites: BlackHole + system output routed + emulator virtual mic ON
+
+- launchApp:
+    appId: "com.baymax.app"
+    clearState: false
+
+# Wait for voice screen
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 15000
+
+# Ensure we're on voice tab
+- tapOn:
+    point: "12%,94%"
+
+# Wait for listening state
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 8000
+- takeScreenshot: /tmp/voice_stt_01_listening
+
+# Play TTS through BlackHole → emulator mic
+- runScript:
+    file: scripts/generate_and_play.py
+    args: ["What is two plus two"]
+
+# Wait for live transcript to show speech
+- extendedWaitUntil:
+    visible: ".*two.*"
+    timeout: 15000
+- takeScreenshot: /tmp/voice_stt_02_transcript
+
+# Wait for processing state
+- extendedWaitUntil:
+    visible: "Thinking"
+    timeout: 10000
+- takeScreenshot: /tmp/voice_stt_03_processing
+
+# Wait for agent response
+- extendedWaitUntil:
+    visible: ".*4.*"
+    timeout: 25000
+- takeScreenshot: /tmp/voice_stt_04_response
+
+# Wait for auto-resume listening
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 30000
+- takeScreenshot: /tmp/voice_stt_05_resumed

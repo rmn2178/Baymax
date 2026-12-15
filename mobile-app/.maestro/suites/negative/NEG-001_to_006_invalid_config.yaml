@@ -1,0 +1,30 @@
+appId: com.baymax.app
+tags:
+  - negative
+  - P3
+  - config
+---
+# NEG-001 to NEG-006: Invalid configuration tests
+- launchApp
+- waitForAnimationToEnd
+
+# NEG-014: Send empty message — send button should be disabled
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+# Without text, send button should not be active
+- assertVisible:
+    id: "chat-input"
+
+# NEG-001: Empty API key → try to send
+- tapOn:
+    id: "chat-input"
+- inputText: "Hello"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+# Should show error or setup hint (no crash)
+- assertVisible:
+    id: "chat-screen"

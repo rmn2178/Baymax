@@ -1,0 +1,46 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+---
+# E2E-001: Fresh install to first AI response
+# Complete onboarding then send first chat message
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+
+# Complete onboarding
+- tapOn: "Get Started"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+- tapOn: "Continue"
+- waitForAnimationToEnd
+
+# Navigate to Chat
+- assertVisible:
+    id: "floating-dock"
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+# Send first message
+- tapOn:
+    id: "chat-input"
+- inputText: "Hello"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd

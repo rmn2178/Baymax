@@ -1,0 +1,34 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-016: Config screen all collapsible sections visible
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+- assertVisible: "How BAYMAX Thinks"
+- assertVisible: "How BAYMAX Sees"
+# "How BAYMAX Speaks & Listens" — the & may cause issues, check partial
+- scrollUntilVisible:
+    element: "How BAYMAX Connects"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "What BAYMAX is allowed to do?"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "What BAYMAX Remembers"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Acts on Her Own"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Local Intelligence"
+    direction: DOWN
+- scrollUntilVisible:
+    element: "Permissions"
+    direction: DOWN

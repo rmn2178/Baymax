@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Scan the barcode in /sdcard/DCIM/Camera/IMG_4821.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this grocery label photo: /sdcard/DCIM/Camera/IMG_4821.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/DCIM/Camera/IMG_4821.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /sdcard/DCIM/Camera/IMG_4821.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /sdcard/DCIM/Camera/IMG_4821.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a grocery label photo at /sdcard/DCIM/Camera/IMG_4821.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/DCIM/Camera/IMG_4821.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the UPC-A payload off /sdcard/DCIM/Camera/IMG_4821.jpg? It's the barcode on the grocery label photo.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the QR code in /storage/emulated/0/Download/menu_qr.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the QR code from this restaurant table card: /storage/emulated/0/Download/menu_qr.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /storage/emulated/0/Download/menu_qr.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read QR code /storage/emulated/0/Download/menu_qr.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the QR code in /storage/emulated/0/Download/menu_qr.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a restaurant table card at /storage/emulated/0/Download/menu_qr.png. I don't need OCR or a description of the image, just the machine-readable QR code contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/storage/emulated/0/Download/menu_qr.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the QR payload off /storage/emulated/0/Download/menu_qr.png? It's the QR code on the restaurant table card.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /data/user/0/com.baymax.app/files/product_front.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this product package: /data/user/0/com.baymax.app/files/product_front.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /data/user/0/com.baymax.app/files/product_front.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /data/user/0/com.baymax.app/files/product_front.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /data/user/0/com.baymax.app/files/product_front.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a product package at /data/user/0/com.baymax.app/files/product_front.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/data/user/0/com.baymax.app/files/product_front.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the EAN-13 payload off /data/user/0/com.baymax.app/files/product_front.jpg? It's the barcode on the product package.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /tmp/boarding_pass.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this boarding pass screenshot: /tmp/boarding_pass.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /tmp/boarding_pass.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /tmp/boarding_pass.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /tmp/boarding_pass.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a boarding pass screenshot at /tmp/boarding_pass.png. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/tmp/boarding_pass.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the PDF417 payload off /tmp/boarding_pass.png? It's the barcode on the boarding pass screenshot.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /sdcard/Pictures/coupon-photo.jpeg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this coupon photo: /sdcard/Pictures/coupon-photo.jpeg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Pictures/coupon-photo.jpeg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /sdcard/Pictures/coupon-photo.jpeg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /sdcard/Pictures/coupon-photo.jpeg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a coupon photo at /sdcard/Pictures/coupon-photo.jpeg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Pictures/coupon-photo.jpeg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the EAN-13 payload off /sdcard/Pictures/coupon-photo.jpeg? It's the barcode on the coupon photo.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the QR code in /storage/emulated/0/Pictures/guest_wifi.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the QR code from this guest wifi sign: /storage/emulated/0/Pictures/guest_wifi.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /storage/emulated/0/Pictures/guest_wifi.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read QR code /storage/emulated/0/Pictures/guest_wifi.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the QR code in /storage/emulated/0/Pictures/guest_wifi.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a guest wifi sign at /storage/emulated/0/Pictures/guest_wifi.jpg. I don't need OCR or a description of the image, just the machine-readable QR code contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/storage/emulated/0/Pictures/guest_wifi.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the QR payload off /storage/emulated/0/Pictures/guest_wifi.jpg? It's the QR code on the guest wifi sign.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /tmp/shipping_label.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this shipping label: /tmp/shipping_label.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /tmp/shipping_label.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /tmp/shipping_label.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /tmp/shipping_label.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a shipping label at /tmp/shipping_label.png. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/tmp/shipping_label.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the CODE_128 payload off /tmp/shipping_label.png? It's the barcode on the shipping label.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /sdcard/Scans/package_label.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this package label: /sdcard/Scans/package_label.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Scans/package_label.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /sdcard/Scans/package_label.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /sdcard/Scans/package_label.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a package label at /sdcard/Scans/package_label.png. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Scans/package_label.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the CODE_128 payload off /sdcard/Scans/package_label.png? It's the barcode on the package label.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the QR code in /tmp/friend_qr.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the QR code from this forwarded screenshot: /tmp/friend_qr.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /tmp/friend_qr.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read QR code /tmp/friend_qr.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the QR code in /tmp/friend_qr.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a forwarded screenshot at /tmp/friend_qr.png. I don't need OCR or a description of the image, just the machine-readable QR code contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/tmp/friend_qr.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the QR payload off /tmp/friend_qr.png? It's the QR code on the forwarded screenshot.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /sdcard/Walmart/item_4431.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this retail item: /sdcard/Walmart/item_4431.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Walmart/item_4431.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /sdcard/Walmart/item_4431.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /sdcard/Walmart/item_4431.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a retail item at /sdcard/Walmart/item_4431.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Walmart/item_4431.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the UPC-A payload off /sdcard/Walmart/item_4431.jpg? It's the barcode on the retail item.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the Data Matrix in /tmp/med_box_dm.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the Data Matrix from this medicine box: /tmp/med_box_dm.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /tmp/med_box_dm.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read Data Matrix /tmp/med_box_dm.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the Data Matrix in /tmp/med_box_dm.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a medicine box at /tmp/med_box_dm.jpg. I don't need OCR or a description of the image, just the machine-readable Data Matrix contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/tmp/med_box_dm.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the DATA_MATRIX payload off /tmp/med_box_dm.jpg? It's the Data Matrix on the medicine box.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /sdcard/Tickets/concert_pass.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this concert pass: /sdcard/Tickets/concert_pass.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Tickets/concert_pass.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /sdcard/Tickets/concert_pass.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /sdcard/Tickets/concert_pass.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a concert pass at /sdcard/Tickets/concert_pass.png. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Tickets/concert_pass.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the PDF417 payload off /sdcard/Tickets/concert_pass.png? It's the barcode on the concert pass.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /storage/emulated/0/Transit/metro_pass.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this transit pass: /storage/emulated/0/Transit/metro_pass.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /storage/emulated/0/Transit/metro_pass.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /storage/emulated/0/Transit/metro_pass.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /storage/emulated/0/Transit/metro_pass.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a transit pass at /storage/emulated/0/Transit/metro_pass.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/storage/emulated/0/Transit/metro_pass.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the AZTEC payload off /storage/emulated/0/Transit/metro_pass.jpg? It's the barcode on the transit pass.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /tmp/toolbox_inventory.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this inventory tag: /tmp/toolbox_inventory.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /tmp/toolbox_inventory.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /tmp/toolbox_inventory.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /tmp/toolbox_inventory.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a inventory tag at /tmp/toolbox_inventory.png. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/tmp/toolbox_inventory.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the CODE_39 payload off /tmp/toolbox_inventory.png? It's the barcode on the inventory tag.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /sdcard/Pictures/book_isbn.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this book back cover: /sdcard/Pictures/book_isbn.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Pictures/book_isbn.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /sdcard/Pictures/book_isbn.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /sdcard/Pictures/book_isbn.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a book back cover at /sdcard/Pictures/book_isbn.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Pictures/book_isbn.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the EAN-13 payload off /sdcard/Pictures/book_isbn.jpg? It's the barcode on the book back cover.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the QR code in /tmp/front_door_wifi.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the QR code from this front door wifi sticker: /tmp/front_door_wifi.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /tmp/front_door_wifi.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read QR code /tmp/front_door_wifi.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the QR code in /tmp/front_door_wifi.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a front door wifi sticker at /tmp/front_door_wifi.jpg. I don't need OCR or a description of the image, just the machine-readable QR code contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/tmp/front_door_wifi.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the QR payload off /tmp/front_door_wifi.jpg? It's the QR code on the front door wifi sticker.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the QR code in /sdcard/Scans/invite_qr.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the QR code from this event invite: /sdcard/Scans/invite_qr.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Scans/invite_qr.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read QR code /sdcard/Scans/invite_qr.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the QR code in /sdcard/Scans/invite_qr.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a event invite at /sdcard/Scans/invite_qr.png. I don't need OCR or a description of the image, just the machine-readable QR code contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Scans/invite_qr.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the QR payload off /sdcard/Scans/invite_qr.png? It's the QR code on the event invite.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /storage/emulated/0/Documents/label_photo.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this mailing label photo: /storage/emulated/0/Documents/label_photo.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /storage/emulated/0/Documents/label_photo.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /storage/emulated/0/Documents/label_photo.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /storage/emulated/0/Documents/label_photo.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a mailing label photo at /storage/emulated/0/Documents/label_photo.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/storage/emulated/0/Documents/label_photo.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the CODE_128 payload off /storage/emulated/0/Documents/label_photo.jpg? It's the barcode on the mailing label photo.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /sdcard/Labels/return_label.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this return label: /sdcard/Labels/return_label.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Labels/return_label.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /sdcard/Labels/return_label.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /sdcard/Labels/return_label.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a return label at /sdcard/Labels/return_label.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Labels/return_label.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the CODE_128 payload off /sdcard/Labels/return_label.jpg? It's the barcode on the return label.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the QR code in /tmp/qr_screenshot_1.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the QR code from this QR screenshot: /tmp/qr_screenshot_1.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /tmp/qr_screenshot_1.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read QR code /tmp/qr_screenshot_1.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the QR code in /tmp/qr_screenshot_1.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a QR screenshot at /tmp/qr_screenshot_1.png. I don't need OCR or a description of the image, just the machine-readable QR code contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/tmp/qr_screenshot_1.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the QR payload off /tmp/qr_screenshot_1.png? It's the QR code on the QR screenshot.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /sdcard/Events/festival_pass.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this festival pass: /sdcard/Events/festival_pass.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Events/festival_pass.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /sdcard/Events/festival_pass.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /sdcard/Events/festival_pass.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a festival pass at /sdcard/Events/festival_pass.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Events/festival_pass.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the AZTEC payload off /sdcard/Events/festival_pass.jpg? It's the barcode on the festival pass.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /sdcard/Store/olive_oil_label.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this olive oil bottle: /sdcard/Store/olive_oil_label.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Store/olive_oil_label.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /sdcard/Store/olive_oil_label.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /sdcard/Store/olive_oil_label.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a olive oil bottle at /sdcard/Store/olive_oil_label.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Store/olive_oil_label.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the EAN-13 payload off /sdcard/Store/olive_oil_label.jpg? It's the barcode on the olive oil bottle.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /tmp/shelf_tag_code128.jpg and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this shelf tag: /tmp/shelf_tag_code128.jpg?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /tmp/shelf_tag_code128.jpg and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /tmp/shelf_tag_code128.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /tmp/shelf_tag_code128.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a shelf tag at /tmp/shelf_tag_code128.jpg. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/tmp/shelf_tag_code128.jpg",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the CODE_128 payload off /tmp/shelf_tag_code128.jpg? It's the barcode on the shelf tag.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the QR code in /sdcard/Family/reunion_invite.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the QR code from this family invite: /sdcard/Family/reunion_invite.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /sdcard/Family/reunion_invite.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read QR code /sdcard/Family/reunion_invite.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the QR code in /sdcard/Family/reunion_invite.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a family invite at /sdcard/Family/reunion_invite.png. I don't need OCR or a description of the image, just the machine-readable QR code contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/sdcard/Family/reunion_invite.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the QR payload off /sdcard/Family/reunion_invite.png? It's the QR code on the family invite.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Scan the barcode in /storage/emulated/0/Work/label_mail.png and give me the value.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded in the barcode from this emailed shipping label screenshot: /storage/emulated/0/Work/label_mail.png?",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode /storage/emulated/0/Work/label_mail.png and report the raw contents plus the barcode format if you can.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "read barcode /storage/emulated/0/Work/label_mail.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "pls decode the barcode in /storage/emulated/0/Work/label_mail.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a emailed shipping label screenshot at /storage/emulated/0/Work/label_mail.png. I don't need OCR or a description of the image, just the machine-readable barcode contents and the symbology name.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "barcode decode, image_path=/storage/emulated/0/Work/label_mail.png",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull the CODE_128 payload off /storage/emulated/0/Work/label_mail.png? It's the barcode on the emailed shipping label screenshot.",
+    "labels": [
+      "barcode_scan"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  }
+]

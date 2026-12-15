@@ -1,0 +1,1802 @@
+[
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate an image of a neon ramen shop in the rain at 2am",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make me a watercolor fox curled up under pine trees",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a picture of a dragon eating ramen with chopsticks",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a robot gardener trimming roses on a tiny balcony",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "design a logo for my coffee cart called Beanbird",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wallpaper",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need a phone wallpaper of a cosmic whale swimming through stars",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a retro arcade cabinet glowing in a dark room",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "cyberpunk samurai in the rain, cinematic, lots of reflections",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "imagine a pastel sunrise over mountains and turn it into art",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "picture this: a corgi astronaut on mars planting a flag",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit_tool",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "ai image: vintage travel poster of kyoto in spring",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "storybook illustration of a sleepy dinosaur hugging a pillow",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "profile_pic",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make some art i can use as a profile pic, neon jellyfish vibe",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "painting-style image of the eiffel tower at dusk with warm lights",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i want a surreal image of a floating library over the ocean",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "produce an image of a steampunk coffee machine on a wooden counter",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "card",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "birthday card art: balloons, cake, pink sky, cheerful but not childish",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "invent visuals for a fantasy tavern scene full of lanterns and maps",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "concept",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw up a concept image of a futuristic electric bike for a pitch deck",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "album_cover",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "new album cover please, purple neon lights and cracked marble statue",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "can you generate cover art for a playlist called late train home",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make an image of a black cat sitting in a laundromat at midnight",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "product",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need a clean app splash illustration of clouds and paper planes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a cozy reading nook with rain on the window and tea steam",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a low-poly island with one lighthouse and rough waves",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please make a logo idea for a bakery named crumb theory",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a moody forest path with bioluminescent mushrooms",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "food",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "photo-real dessert poster: matcha tiramisu on a marble table",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a tiny red scooter parked beside a mediterranean cafe",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "banner",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i want banner art for my gaming channel: phoenix made of code",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create an image of saturn seen from the rings, dreamy and wide",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "storybook",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a children's book illustration of two otters sharing noodles",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need a logo mockup for 'Northline Studio' in minimalist black and white",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wallpaper",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please generate a wallpaper with koi fish circling around the moon",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw an old cassette player covered in wildflowers",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "poster",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a surreal poster of a staircase leading into the clouds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "concept",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "can you create concept art for a desert city powered by wind towers",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a chrome robot holding a sunflower in soft morning light",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "blog_header",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate an image for my blog header: quiet cabin, frozen lake, dawn",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "visualize a moon colony cafeteria during lunch rush",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw me the kind of lighthouse you'd see in a sad indie game",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "poster",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a movie-poster style image of a subway train entering a portal",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "sticker",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create sticker art of a grumpy avocado lifting weights",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "product",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need product-style imagery of a transparent keyboard on dark glass",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "paint a village market at golden hour, lots of baskets and fabric",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "bookish",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a fantasy map cover illustration with sea serpents on the border",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a dreamy image of laundry hanging between rooftops in naples",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a sleek silver train crossing snowy mountains at sunrise",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a spooky-but-cute ghost cafe with strawberry cakes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "tattoo",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need image output for a tattoo reference: moth, moon phases, fine line",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "turn this idea into an image: library inside a whale skeleton",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "icon",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please render a clean icon-style robot face with friendly eyes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "poster",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a poster of a marathon through a neon city, dynamic perspective",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wallpaper",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need a scenic wallpaper of icelandic moss fields under pink clouds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw an astronaut repairing a bicycle on the moon",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "concept",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create concept art for an underwater train station with jellyfish lamps",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a realistic image of a tiny bonsai on a floating rock",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "poster",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make an art nouveau peacock poster in emerald and gold",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "mascot",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "design a mascot image for a fintech app: calm blue octopus with glasses",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a rainy tokyo alley with vending machines and steam",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "profile_pic",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i want profile picture art of a wolf made of constellations",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "book_cover",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a book cover image for a mystery novel set in venice",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "show a field biologist's tent under the aurora, cinematic",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "can you make a logo concept for a podcast called Third Cup",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "whimsical",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a whimsical bakery run by frogs in aprons",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate an image of a glass house in the middle of a thunderstorm",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "social",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need a social post graphic: launch day rocket made of flowers",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "surreal",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create an image of a violin floating above a dark lake",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "game_art",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make splash art for a puzzle game about folding paper cities",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a snow leopard walking through a futuristic temple",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a cozy camper van parked beside a cliff at sunset",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "ad",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please make a high-end perfume ad image with obsidian, smoke, and orchids",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a logo draft for a cycling cafe named Cadence & Crumbs",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "visualize a scientist growing stars in glass jars",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a painted image of lisbon trams after rain",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "product",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need art for a meditation app: still lake, distant mountains, one lantern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "sticker",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a playful sticker of a dumpling wearing headphones",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a gothic greenhouse full of glowing orchids",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "album_cover",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "album art request: lonely motel sign under turquoise night sky",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw an ancient observatory built into a cliff face",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "banner",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make me a banner image of papers swirling into a tornado over an office tower",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "food",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate food illustration of spicy miso ramen with dramatic lighting",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i want a clean monochrome logo for 'Peak Ledger'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a fantasy doorway made from roots and stained glass",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please render a delivery drone landing on a farmhouse porch",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "abstract",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "turn 'quiet ambition' into an abstract image with deep blue tones",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "mood_based",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a wallpaper that feels like winter morning coffee before work",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw an orange tabby as the captain of a tiny fishing boat",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit_tool",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "can you generate image-only art of a sapphire crown in velvet shadows",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "profile_pic",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need a profile avatar: pixel wizard with green cloak and sleepy eyes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "postcard",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a postcard-style illustration of mumbai at monsoon dusk",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a hyperreal strawberry floating in zero gravity",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "poster",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a tourism poster for madeira with cliffs, cable cars, and ocean mist",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a futuristic farmer's market on mars",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "concept",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need concept art for a foldable electric scooter launched in 2030",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate an image of a monastery above the clouds, very serene",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "logo idea for a tiny jazz bar called blue thread",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wallpaper",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a wallpaper of koi and lotus leaves seen from above",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a cluttered inventor's desk with blueprints, gears, and tea rings",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "whimsical",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make an illustration of a bakery menu board guarded by dragons",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "can you draw a spaceship shaped like a paper crane",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "product",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a clean isometric image of solar panels on a mountain cabin",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "invite",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need art for a wedding invite: olive branches, moonlight, cream paper feel",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "paint a cyclist racing through cherry blossoms in windy weather",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "show me an image of a fox librarian stamping overdue books",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a dark fantasy scene with a cathedral grown from black trees",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a logo draft for 'Moss & Metric', modern but earthy",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a tiny sushi bar inside an aquarium tunnel",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wallpaper",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i want a desktop background of comet trails over a desert highway",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "mascot",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw concept art for an app mascot: smiling paper airplane with sneakers",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "product",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please make a clean white-background product image of a handmade ceramic mug",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a noir detective office with one green lamp and city rain outside",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "thumbnail",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make me art for a podcast thumbnail about weird history",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "surreal",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create an image of a floating ramen stand tied to balloons",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a field of sunflowers under a solar eclipse",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "sticker",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need cute sticker art of a penguin carrying groceries",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a brutalist museum lobby with one red chair",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "album_cover",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "album cover with broken halo, motel pool, heat haze",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a painterly image of a train station cafe at 5am",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "concept",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please generate a fantasy armor concept inspired by kingfishers",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need a logo for a community garden app called Plot Twist",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "mural",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a dreamy nursery mural scene with clouds, whales, and stars",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "ad",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a sleek black motorcycle in a wet tunnel, ad style",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "isometric",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw an isometric bookstore with secret basement stairs",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "social",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make an image for a travel reel cover: cappadocia balloons at dawn",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a moonlit harbor with fishing boats and fog bells",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "product",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "visualize a ring made of ice and embers on dark velvet",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "profile_pic",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "can you create pfp art of a raccoon hacker with purple hoodie",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "storytelling",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a wholesome scene of grandparents teaching a kid to make dumplings",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wallpaper",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need a wallpaper that's just giant storm clouds over wheat fields",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "ad",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a photoreal image of iced coffee splashing around a glass bottle",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a minimalist zen courtyard with one maple tree and stone lantern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "abstract",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "turn this into image art: 'hope, but with cracked concrete and weeds'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a logo concept for 'Harbor Signal' cybersecurity",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "whimsical",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a fantasy fish market run by merfolk before sunrise",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a realistic campfire scene viewed from inside a tent",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "poster",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need a dramatic poster of a boxer made of smoke",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a white cat in a samurai outfit eating strawberries",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "explicit_tool",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please make image output for a concept: library card turned into a city skyline",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "event",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a tech conference stage with holographic gardens",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "surreal",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a sea turtle carrying a tiny village on its shell",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "icon",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need icon art for a sleep app: moon tucked into a pillow",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "editorial",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a magazine cover image about future farming in skyscrapers",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a warm kitchen scene with fresh bread and afternoon dust",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "show a volcano observatory at night with red glow on the snow",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please design a simple logo for 'Lumen Parcel'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "surreal",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a dreamy image of paper boats drifting through a subway tunnel",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a mechanical owl perched on a library ladder",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wallpaper",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a smartphone wallpaper of green waves like old japanese prints",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "poster",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i want a poster for a night market with lantern smoke and jazz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "concept",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a concept image of a fold-out tiny home parked in the woods",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "profile_pic",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate art for my profile pic: shy vampire with silver headphones",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "product",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a product hero image of running shoes on reflective black stone",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a desert roadside diner with a giant moon behind it",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "comic",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a comic-style scene of pigeons planning a heist",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need a logo idea for 'Apricot Systems' that feels soft and technical",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make an image of a bioluminescent river winding through jungle ruins",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "editorial",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a cover image for a report on urban heat islands",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "whimsical",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please create a gentle nursery image of a moon swinging like a hammock",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a diver entering an underwater cathedral through a skylight",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "surreal",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a train ticket that opens into a mountain landscape",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "seasonal",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need a festive illustration of mooncakes, tea, and lantern rabbits",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "game_art",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a game card illustration of a thunder priestess with copper armor",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate an image of a narrow alley bookstore in seoul at night",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a logo draft for a vegan burger spot called Side Quest",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "interior",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a calm doctor waiting room redesigned like a forest clearing",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "surreal",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "show a giant jellyfish drifting above apartment blocks at sunset",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "minimal",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make minimalist art of a single pear on cobalt blue",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "whimsical",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a tiny fox mechanic under the hood of a rocket",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wallpaper",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need a wallpaper for ultrawide screen: storm over basalt cliffs",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "sticker",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "please generate a bright sticker of boba tea with roller skates",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a haunting image of empty swings under northern lights",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "interior",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a refined hotel lobby on a space station",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "tarot",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a tarot-card style illustration of the commuter",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i want a logo concept for 'Quiet Ferry' bookshop",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a realistic pomegranate split open on dark fabric",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "mural",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a mural idea with city pigeons, vines, and old brick",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "can you make a rain-soaked football field under one floodlight",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "mood_based",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a visual for 'deadline energy' that's funny, not depressing",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a glass violin shop on a snowy street corner",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "profile_pic",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need profile pic art of a girl with freckles and comet earrings",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "poster",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make poster art for an indie film called Last Ferry Before Winter",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "concept",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a futuristic ramen vending machine for a concept board",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate a calm beach scene seen through the window of a train",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "botanical",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create a dark botanical illustration of carnivorous flowers and gold ink",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "ad",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make an image that looks like a luxury watch ad but for a compass",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "render a secret rooftop cinema with blankets and string lights",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "typo_noisy",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "pls make pic of tiny dragon asleep in a teacup",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "typo_noisy",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "gen img of rainy alley + pink neon noodle sign",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "need wallpaper asap, blue moon over black ocean, no cheesy stuff",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw my cat like a renaissance queen lol",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "branding",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make a logo for 'byte bakery' maybe croissant + circuit traces",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo_noisy",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "could u generate art of a haunted greenhouse wedding",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "casual",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "want image of sneakers hanging from a power line at sunset",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo_noisy",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "create pfp of sleepy robot w/ chipped paint n soft orange eyes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "album_cover",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "make me cover art for a song called static hearts",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "whimsical",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "draw a polar bear running a corner bookstore",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "i need something like a museum poster for ancient moon ruins",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "generate image of a mango sliced like stained glass",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "tattoo",
+    "labels": [
+      "generate_image"
+    ],
+    "prompt": "can you render a tattoo flash sheet of tiny herbs and moons",
+    "split": "single_tool"
+  }
+]

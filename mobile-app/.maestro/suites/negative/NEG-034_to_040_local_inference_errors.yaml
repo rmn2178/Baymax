@@ -1,0 +1,22 @@
+appId: com.baymax.app
+tags:
+  - negative
+  - P3
+  - local
+---
+# NEG-034 to NEG-040: Local inference error handling
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Config → Local Intelligence
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Local Intelligence"
+    direction: DOWN
+- tapOn: "Local Intelligence"
+- waitForAnimationToEnd
+# Verify section opens without crash
+- assertVisible:
+    id: "config-screen"

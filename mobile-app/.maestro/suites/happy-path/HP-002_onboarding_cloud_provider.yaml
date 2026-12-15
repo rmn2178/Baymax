@@ -1,0 +1,48 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - onboarding
+---
+# HP-002: Onboarding — set up cloud provider (OpenRouter)
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+
+# Step 1: Welcome
+- tapOn: "Get Started"
+- waitForAnimationToEnd
+
+# Step 2: Provider Setup — select OpenRouter
+- assertVisible: "How BAYMAX Thinks"
+- tapOn:
+    id: "config-provider-dropdown"
+    optional: true
+- tapOn: "OpenRouter"
+  optional: true
+- waitForAnimationToEnd
+
+# Skip to voice (provider may need API key, skip for now)
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+
+# Step 3: Voice Setup → Skip
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+
+# Step 4: Permissions → Continue
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+- tapOn: "Continue"
+- waitForAnimationToEnd
+
+# Verify main screen
+- assertVisible:
+    id: "floating-dock"

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Set up an SMS auto-reply rule called driving_mode that texts back \"I'm driving, will reply when I park\" to anyone who messages me.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create a text auto-responder with rule id meeting_2pm and message \"In a meeting until 3, I'll get back to you after\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable an incoming SMS auto-reply named gym_time saying \"At the gym right now, can I answer later?\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Make a rule lunch_break that replies \"Out grabbing lunch, back around 1\" when texts come in.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I need an SMS away message for tonight; save it as movie_night and send \"In a movie, phone is silenced\".",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Turn on auto-reply rule sleep_mode with \"Sleeping right now, text again in the morning if urgent\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Add an auto text-back rule called deep_work that says \"Heads down working, will reply later today\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set an SMS autoresponder id vacation_april with reply \"I'm on vacation this week and may answer slowly\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create rule daycare_pickup to auto-answer texts with \"Doing school pickup, I'll call you after\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable a rule named battery_dead_soon replying \"Phone almost dead, message me again tonight\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you set up a text auto-reply rule commute_home with \"On the train home, spotty signal\"?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "New SMS rule pls: dentist_chair -> \"At the dentist, can't talk at the moment\".",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Make an auto-reply called focus_friday and send back \"Offline for focused work until noon\" to incoming texts.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Add rule chapel_service with reply \"At a service right now, I'll respond afterwards\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set up text autoreply airport_security saying \"Going through airport security, give me a bit\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable SMS auto response school_run = \"Doing the morning school run, back soon\".",
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create auto-reply rule doctor_visit that replies \"At a doctor's appointment, can't text much\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please start an SMS auto-response with id nap_time and message \"Taking a nap, I'll reply when I'm up\".",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set an auto-responder named warehouse_shift saying \"On shift right now, breaks are limited\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Need a text rule called jury_duty that sends \"I'm in court / jury duty today, replies will be delayed\".",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Only auto-reply to texts from +14155550199; rule id boss_eta, message \"On my way, about 15 minutes out\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create an SMS rule mom_evening for sender +447700900123 that says \"Can't talk right now, I'll ring you later tonight\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "When +819012345678 texts me, auto-answer with \"Landed safely, just getting my bags\" and save it as tokyo_arrival.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set up sender-specific auto-reply pickup_line for +61491570123 saying \"Driving, will text after pickup\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable a rule named partner_sleep just for +353851234567 with reply \"Already asleep, will answer in the morning\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Make auto-reply id landlord_only, sender +12025550118, message \"At work, please text the apartment issue details\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "For texts from +33161234567 only, send \"In the metro, replies may lag\" and call the rule paris_commute.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create sms rule sister_flight limited to +64211234567 saying \"Boarding now, I'll message when I land\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Auto-respond to +4989123456 with \"In a workshop all afternoon\" under rule id berlin_workshop.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please add text rule daycare_call for number +16175550144 with \"In a meeting, is this urgent?\".",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create an auto-reply rule urgent_ping that only triggers when the text contains urgent, replying \"Saw your urgent text, I'll respond ASAP\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set up keyword-based SMS autoresponder eta_reply so messages containing ETA get \"Running late, about 20 minutes\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable a text rule called invoice_keyword for messages with the word invoice; reply \"Received, I'll review the invoice tonight\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Make auto-reply package_watch that fires if an SMS mentions package and says \"I'm not home, please leave it with the concierge\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Need a keyword trigger named wifi_issue: when a text includes wifi, answer \"Router rebooting, give me 10 minutes\".",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create rule reservation_help for incoming texts containing booking with reply \"I'm away from my phone, but I saw your booking message\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set an SMS auto-response called childcare_sick for texts that mention fever, saying \"At urgent care with the kid, updates later\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Add keyword-based text reply train_delay if someone says platform, send back \"Still at the station, trains are delayed\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "For messages containing codeword ALPHA, auto-reply \"Got it, will handle once I'm at my laptop\" and save as alpha_code.",
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create a rule support_keyword that replies \"I got your support text, I'll troubleshoot shortly\" whenever the SMS contains outage.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I want a text auto-reply only when +14155550999 messages and the message contains gate; call it airport_gate and send \"At the airport, let me get through security first\".",
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set up rule babysitter_emergency for sender +447911123456, keyword emergency, reply \"Seen this, stepping out now\".",
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable SMS auto-response courier_drop for +6125550198 when the text mentions delivery: \"Please leave it at reception, thanks\".",
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Make a rule client_eta that only auto-replies to +971501234567 if their message says ETA with \"Stuck in traffic, 10 min behind\".",
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create doctor_results for +34600111222 and only if the message includes results; send \"I'm away from my phone but will check the results later today\".",
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Add rule school_alert for sender +12125557777 with keyword pickup, auto-text \"Running late but heading there now\".",
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set text rule landlord_leak so +353861112233 gets \"Call the super if it's flooding, I'm on the train\" only when the text contains leak.",
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Turn on partner_code_red for +46701234567, keyword red, reply \"I saw this, leaving now\".",
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you make a combined sender+keyword SMS auto-reply? Rule nurse_callback, sender +18005550101, keyword refill, message \"At work, I'll call the pharmacy on break\".",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Rule id daycare_urgent please: only reply to +16175550144 when the text says fever with \"On my way to pick them up\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create a driving_reply rule with max 1 auto-reply per hour and message \"Driving now, will reply when safe\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable gym_locker with reply \"At the gym, phone's in the locker\" and cap it at 2 replies per hour per sender.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set up sleepy with \"Already asleep, I'll answer tomorrow\" for incoming texts, max 3 an hour.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Make a rule theater_mode that sends \"In a play right now, can't text\" with a limit of 4 auto-replies per sender each hour.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Add focus_block replying \"Heads down until 11\" and allow up to 5 auto replies an hour.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create road_trip with message \"On the road, delayed responses today\" and set max replies to 6.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable conference_day, reply \"At a conference session, will answer later\", max_replies 7.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set lunch_rush to auto-text \"Working through lunch, ping me after 2\" with limit 8 per hour.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please make rule exam_hall saying \"In an exam, phone is away\" and let it answer at most 9 times per sender per hour.",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Turn on festival_weekend with \"Loud venue, I probably won't see texts quickly\" and max out at 10 replies/hour.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set up cabin_trip to reply \"No signal in the mountains, I'll get back to you later\" and if I asked for 20 replies an hour, just use the tool's max.",
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create meeting_cap_test with \"In back-to-back meetings\" and a 0-per-hour limit request, basically the lowest allowed auto-reply rate.",
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable a text auto response named support_queue with reply \"I'm triaging tickets, responses will be slow\" and set max replies to 12 if needed.",
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Make rule church_service = \"At church, phone is silent\" with max_replies set to -2 since I only want the minimum allowed.",
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Auto-reply rule ferry_crossing, message \"On a ferry, reception is rough\", keep it under 99 replies an hour by using the app limit.",
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Need an SMS auto-responder for when I crash early: id early_bed, text back \"Went to bed super early, talk tomorrow\".",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Could you add a rule called coding_sprint that says \"I'm mid-debug and not checking texts\"?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set a text-away rule laundry_room with \"Downstairs doing laundry, I'll reply in a bit\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please make sms auto reply dog_walk -> \"Walking the dog, hands full rn\".",
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I want incoming texts to get \"At the pharmacy, long line\" for a while; save the rule as pharmacy_wait.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Start an auto-text rule school_concert with \"At my kid's concert, phone is on silent\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Create one called ikea_trip that replies \"Currently lost in IKEA, will text later\".",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Enable haircut with message \"Getting a haircut, can't answer right now\".",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Need rule tax_appointment saying \"Meeting my accountant, I'll reply after\" for SMS.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Set massage_session as an SMS auto-reply: \"Phone is tucked away, I'll be free in an hour\".",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "plz make autoreply driving2 \"cant text im on the freeway\" for sms",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "new txt rule mtg_now -> \"in mtg call u l8r\"",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "autoreply for +14155550123 only, id momdoc, say \"at dr appt\"",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "if sms has eta make rule etaish and send back \"few mins behind\"",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "setup sleeppls, msg \"asleep. text tmw\", max 2/hr",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "turn on txt autoanswer vacationnn = \"off grid this wk\"",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "for +447700900123 + keyword meds, rule rx_pickup, reply \"at chemist rn\"",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "need auto textback called kidpickup saying \"in car line\"",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "make sms responder code red_1 -> \"saw this, moving now\" if msg says red",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "add rul airport1, +12125550000 only, \"boarding now talk later\" max 11",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "What SMS auto-reply rules do I have right now?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "List my active text auto-responders.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Show me all the auto-reply rules for incoming SMS.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you list my current text-back rules?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Which SMS auto replies are enabled at the moment?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Display every auto-responder I've set for text messages.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Lemme see my SMS autoresponder rules.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "List rules for auto replying to texts.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Show my text auto-reply setup.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Do I currently have any SMS auto-reply rules saved?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Pull up the rules that automatically answer incoming texts.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I forgot what auto text replies I configured, can you show them?",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "What are my phone's SMS auto-response rules right now?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Need a list of all text-message auto replies I've created.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "show autoreply rules for sms",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "list txt auto responders",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "what rules are on for auto texting ppl back?",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Open the SMS auto-reply rule list.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can I get the current count of my auto-reply text rules?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Show the auto-response rules that would fire on incoming SMS.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "What text auto answers are configured on this phone?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "List my stored SMS away-message rules.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Bring up all my keyword-based and sender-based text auto-reply rules.",
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Did I leave any auto-reply rules enabled for texting?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Show me the full set of incoming-text auto responder rules, if any.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Need to review my SMS auto replies before I leave; list them.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "txt autoreply list pls",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Which rules are saved for automatic replies to texts from people?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Give me the roster of my SMS autoresponder rules.",
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "What auto-reply filters for texts exist right now on my phone?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Check my current SMS auto reply configuration.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I need to see whether the driving and vacation text rules still exist; list all SMS auto-replies.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Show any auto-text-back rules, including disabled ones if they're still stored.",
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "What autoresponder rules do I have for incoming sms, seriously all of them?",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "list the sms auto-reply stuff i set up ages ago",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Read out my SMS auto-reply rules one by one.",
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Before I add another rule, show me every existing text auto-responder.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Do I still have that old auto text thing enabled anywhere? list all SMS rules.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you audit my current SMS autoreply rules for me and just list them?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Need the current inventory of auto-reply rules for incoming texts.",
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Turn off all my SMS auto-reply rules.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Disable every text auto-responder I've got running.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Pause all automatic replies to incoming texts.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Kill all my SMS auto-responders.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Shut down the auto-reply setup for text messages completely.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please disable all text-back rules for now.",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I don't want my phone auto-answering texts anymore; turn the whole thing off.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Deactivate all incoming-SMS auto replies.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Stop every SMS away-message rule.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you disable all of my autoresponders for texting?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Turn off auto-reply for text messages across the board.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I set up a bunch of SMS auto replies earlier; disable all of them.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "No more automatic text backs — switch the whole auto-reply system off.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Disable auto-reply on SMS entirely.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "turn off all txt autoreplies",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "nuke every auto text responder pls",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "stop sending auto replies to people who text me",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Switch off any rules that automatically answer incoming texts.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Disable the SMS autoreply feature for all current rules.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can we shut off all my text-message auto response rules until tomorrow?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Turn the text autoresponder off everywhere, not just one rule.",
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please stop every rule that auto-replies to SMS right now.",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "make all sms autoreply rules inactive",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I need all text auto-responses disabled before this meeting starts.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Turn off the entire incoming-text autoresponder setup.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Drop every auto-reply rule into disabled mode for SMS.",
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "No auto texts please, disable all the current SMS reply rules.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Shut off my phone's auto text-back rules across the board.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I don't care which rules are there, just disable all SMS auto replies.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "disable the lot of them, all text auto responders",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove the auto-reply rule driving_mode.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete my SMS auto-responder rule called meeting_2pm.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Get rid of the auto text rule gym_time.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please remove the rule lunch_break from my SMS auto replies.",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete the movie_night auto-response rule.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you remove sleep_mode from my text auto-reply list?",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Erase the deep_work SMS autoresponder rule.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Drop vacation_april from the incoming-text auto reply rules.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove daycare_pickup, I don't need that text autoresponder anymore.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete battery_dead_soon from my SMS auto-response setup.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take out the boss_eta rule.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove mom_evening from my text auto replies.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please delete tokyo_arrival.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Get rid of pickup_line in the SMS autoresponder rules.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove partner_sleep rule from auto-reply.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete landlord_only from my phone's SMS auto-reply rules.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you remove paris_commute? It's the text auto responder for the metro.",
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take sister_flight out of the SMS auto reply config.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete berlin_workshop from my autoresponder list.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove daycare_call rule.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please remove urgent_ping, the keyword auto-reply for urgent texts.",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete eta_reply from the SMS auto response rules.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Get rid of invoice_keyword.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove package_watch from my text autoresponders.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete wifi_issue, I don't need that SMS keyword reply anymore.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take reservation_help out of the auto-reply rules for texts.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove childcare_sick from my SMS rules.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete the train_delay auto text-back rule.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you wipe the alpha_code rule?",
+    "difficulty": "obscure",
+    "style": "question",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Get support_keyword out of there.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove airport_gate from my text auto-reply setup.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete babysitter_emergency from the SMS auto responder.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please get rid of courier_drop.",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove client_eta rule from auto reply.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete doctor_results from my incoming SMS auto-response list.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take school_alert out of my auto-reply rules.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Remove landlord_leak from the text autoresponder config.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Delete partner_code_red.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please remove nurse_callback from SMS auto reply.",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Drop daycare_urgent from the rule list.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "rm driving2 autoreply rule",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "delete mtg_now text responder",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "remove rule rx_pickup from sms auto reply",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "kill airport1 auto txtback rule",
+    "difficulty": "noisy",
+    "style": "typo",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please remove early_bed from my SMS auto-reply rules.",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "auto_reply"
+    ],
+    "split": "single_tool"
+  }
+]

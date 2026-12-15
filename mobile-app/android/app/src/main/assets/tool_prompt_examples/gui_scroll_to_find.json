@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Scroll down this account page until the \"Privacy checkup\" card appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep moving through Settings until \"Developer options\" finally shows up near the bottom.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I need the \"Log out\" button from this profile menu; keep swiping until it's visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Take the display settings downward until the text \"Bluetooth tethering\" is on screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll until \"About tablet\" appears in the system settings list.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the section named \"Advanced preferences\" by paging down a few times.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Go upward in the chat until the text \"Beginning of conversation\" comes back into view.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "Keep scrolling down till the row titled \"Version info\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find \"Notification history\" on this long settings screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Search lower on the page for \"Storage manager\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scroll downward until the button text reads \"Accept and continue\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Swipe up until the menu option \"Sign out everywhere\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search by scrolling for the option about battery usage.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scroll the feed until you spot the post from Alice.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Keep swiping until the Submit button is reachable.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Locate Languages in the scrollable menu.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Reveal the offscreen Help entry by scrolling down.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hunt down the Backup setting, it's probably below the fold.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you scroll until Dark theme becomes visible?",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Swipe upward through the app settings until Data Saver appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll until the item with text \"Wi‑Fi calling\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the row that says Emergency alerts; keep scrolling if needed.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Move down the long list until you can see Archive chat.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll back up to the message that says \"meeting moved to 3\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Swipe through this screen until the Continue button shows up.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the FAQ section that's lower on the page — scroll until it appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Keep going down until \"Terms of Service\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll until Profile photo preferences comes into view.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the button labeled Connect account by swiping.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Go upward in the thread until the divider text \"Unread messages\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scroll down for \"Manage subscriptions\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Find \"Reset network settings\" in this settings page; keep scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Swipe till Battery optimization is on screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you scroll a bit more until \"Saved passwords\" appears?",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take me to the App permissions row by scrolling through the app info page.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Keep swiping until I can see the \"Delete account\" option.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll through the article until the comments section appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Page down until the Install update button is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find \"Blocked numbers\" somewhere in this list.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Scroll until the card titled Recent activity comes into view.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "There's a \"Learn more\" link lower down — keep scrolling until you see it.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Use the text \"Invite friends\" as the thing to look for and scroll until it appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scroll down until resource_id com.android.settings:id/title is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Keep swiping until resource_id com.baymax.app:id/btn_submit is on screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find the view with resource id com.spotify.music:id/recycler_view_item_text by scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Scroll until com.instagram.android:id/profile_header_business_address shows up.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you keep moving down until the control with id com.android.chrome:id/menu_group_divider is visible?",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Search this screen by resource_id; I need androidx.preference:id/title to appear.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Scroll until the node with resource id com.whatsapp:id/conversations_row_contact_name appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Keep swiping down to locate com.google.android.gm:id/senders.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find com.android.vending:id/0_resource_name_obfuscated in the list if it takes scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Scroll until resource_id com.google.android.apps.maps:id/search_omnibox_text_box is visible again.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Look for the element whose content description is \"Navigate up\" and scroll until it's on screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe until a button with content-desc \"More options\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the icon described as \"Open navigation drawer\" by scrolling if necessary.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Scroll down until the accessibility label \"Play trailer\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Keep paging until content_desc \"Show password\" comes into view.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "There should be a control with content description \"Collapse toolbar\" somewhere below; find it by scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Scroll through the checkout page until the element announced as \"Apply coupon\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Use the content description \"Camera shutter\" as the target and keep swiping until it appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the offscreen thing with content-desc \"Select account\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Scroll until the element labeled for TalkBack as \"Scan QR code\" shows up.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Scroll down, max 3 swipes, looking for \"Security\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Try up to 5 scrolls until \"Archived\" appears in the chat list.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Search upward for \"June 2024\" and stop after 8 swipes if it's not there.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Go down through the screen until \"Payment methods\" appears, but don't scroll more than 6 times.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Use direction up and keep scrolling until the banner saying \"Yesterday\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scroll down no more than 10 times to find \"Saved addresses\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe upward through older messages until you see \"Monday\", cap it at 12 scrolls.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "Find \"All mail\" by scrolling downward, maybe 4 or 5 swipes tops.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Scroll up with a max of 2 swipes to bring the \"Pinned\" section back into view.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Keep moving down until the control \"Export data\" appears; stop after 15 tries.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scroll down for \"system update\" pls",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "swipe till i can see dev options",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "go up in chat til the msg from mom shows",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "keep scrollin for backup n reset",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "find \"privacy\" by scroling down",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "look for notifcation history u may need 2 swipe",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "scroll dwn until account center pops up",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "need the \"allow while using app\" option its probly lower",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u keep swiping til logout apears",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "where's dark mode on this page, just scroll till u find it",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I can't see \"Manage storage\" yet — keep scrolling downward until it shows.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you go back up the timeline until the post mentioning Kyoto is visible again?",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "The setting I need is called \"Auto-fill service\"; scroll until you find it.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "On this ridiculously long checkout page, keep swiping until the Place order button is on screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Find the menu entry for \"Saved places\" by paging through the list.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please scroll upward until the top result card titled \"Recommended for you\" reappears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need the offscreen \"See all plans\" link — scroll to it.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep swiping down the app info page until Notifications permissions shows up.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Move through the list until the row for \"Google Play system update\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll until \"Appearance\" is on screen; if it's already there, don't keep going.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the share target named \"Slack\" in this vertically scrollable chooser.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "In the channel settings, keep going until \"Mute notifications\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Scroll down until the button text says \"Try again\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you find \"Location access\" by scrolling through this sheet?",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need to get to \"Subscription status\" — it isn't visible yet, so keep swiping.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Scroll down through the settings categories until \"Safety & emergency\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Go upward until the date separator \"April\" is back on screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the \"Export chat\" option, it's usually buried lower in the menu.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Scroll until the list item reading \"Nearby devices\" shows up.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use text matching for \"View all 28 comments\" and scroll till you get there.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swipe down until the \"Turn on sync\" prompt is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find \"Compact view\" in the screen options by scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I'm looking for \"Add another account\"; scroll until it appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please page down until \"History\" shows up in the left menu.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Scroll the privacy page until \"Ad topics\" becomes visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Go find the \"Family sharing\" section by swiping through the page.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Scroll until \"What this update includes\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the message bubble containing \"landed safely\" by scrolling upward.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "Keep swiping until the card with text \"Free trial ends tomorrow\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Try to bring \"Connected devices\" onto the screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Scroll down to find the choice labeled \"Only this time\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The target is resource_id com.google.android.youtube:id/title; scroll until it appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use text \"Starred messages\" and keep scrolling down through the chat options.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "On the permissions screen, scroll until the toggle row for \"Microphone\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you go up until the beginning of the recipe where it says \"Ingredients\"?",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Find the footer link \"Contact support\" by scrolling to the bottom part of the page.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Scroll until the product chip \"128 GB\" becomes visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Move up through the notes until the heading \"Trip ideas\" is on screen again.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Swipe down until you can see the button text \"Join waitlist\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find \"Screen time\" somewhere lower in this account page.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I need the row named \"Auto-rotate screen\"; keep scrolling through display settings.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Scroll until the content description \"Refresh\" is present on screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use resource_id com.android.permissioncontroller:id/permission_message and scroll till it appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find the accessibility label \"Expand\" by scrolling through the panel.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Scroll down until the item \"SIM card status\" appears in About phone.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Go back up until the channel header with \"#design\" is visible again.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Keep moving until \"Past orders\" shows up.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Find \"Storage sense\" by scrolling through the device care screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Swipe until the text \"Looking for something else?\" is visible near the bottom.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Upward scroll please, I need to see the message with the OTP code again.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you locate the offscreen \"Add payment method\" button? just keep scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Scroll till \"Auto-download media\" appears in chat settings.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Find the entry named \"Manage your Google Account\" on this page.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Continue downward until \"Use precise location\" becomes visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll the recycler until the tile text \"Weekend plans\" shows.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please swipe up until the first pinned message is in view.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Find the resource id com.google.android.apps.photos:id/title by scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "keep swiping til \"report a bug\" is there",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "scroll up to old msgs untl u see \"sent from ipad\"",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "look for content desc more options and stop when u hit it",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "go dwn max 7 swipes for \"linked devices\"",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "can you scroll till the \"allow access to photos\" prompt shows pls",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I'm buried in a giant settings page; find \"Private DNS\" by scrolling down.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "In this email thread, go up until the message with subject \"invoice attached\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "Scroll through the menu until \"Keyboard height\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the setting titled \"Bedtime mode\" — it's not on the current screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Page down till \"Security update\" shows up under device info.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll until the tab strip item \"Mentions\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "I need to reach \"Background data\" on this app page; keep swiping.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Move up until \"Yesterday at 8:41 PM\" appears again in the conversation.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "Scroll down till the element text says \"Restore purchase\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the bottom-sheet option \"Remove from library\" by scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you keep scrolling until the account section \"Personal info\" appears?",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Search by content description for \"Open search\" and scroll until you locate it.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Go downward until resource_id com.android.settings:id/summary is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find the row saying \"App language\" if it's offscreen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll up until the document heading \"Quarterly goals\" is back in view.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Keep swiping through the support article until \"Troubleshooting steps\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find \"Archive all\" somewhere below in this mail settings screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Scroll down for the checkbox text \"Send me product updates\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take the list downward until the \"Edit profile\" button becomes visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Go find \"Archived stories\" on this profile page.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Scroll until the accessibility text \"Voice search\" is present.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the option called \"Use without an account\" — keep scrolling till it appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Swipe up in the chat until the divider \"Unread messages\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find \"Printer services\" in system settings by scrolling down.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Scroll until the section title \"Recently deleted\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Downward search for the text \"Require device unlock\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please keep going until \"Message requests\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Scroll until the content-desc \"Bookmark\" appears on the reader toolbar.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find resource_id com.discord:id/channel_name by scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Look for \"Mobile data usage\" lower on the page.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Scroll upward until the first photo caption mentioning \"Lisbon\" is visible again.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "Keep swiping until the radio option \"Use device theme\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "find \"Transfer or reset device\" by scrolling, i always forget where it is",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "scroll more till emergency sos is visible",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "go up untill the post text \"Maya got concert tickets\" shows again",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "find resource id com.example:id/save_btn by swiping dwn",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "need content desc \"open navigation drawer\" visible",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "If the \"Check for updates\" button isn't already visible, scroll until it is.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Go down until the permission option \"Don't allow\" comes into view.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scroll through the account page to find \"Download your information\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Find the chat row with text \"Samir\" by scrolling the conversation list.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Swipe down till the section title \"Privacy controls\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please scroll up until the button \"Jump to present\" is visible again.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Find \"Turn on battery saver\" somewhere below.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep moving until the offscreen \"View receipt\" link shows up.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Scroll down for \"People & sharing\" in Google Photos settings.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to the \"Mark all as read\" control by scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Search upward until the earlier message containing \"gate changed\" is visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "Scroll through the admin panel until \"Two-factor authentication\" appears.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to find \"Use cellular data\" on this autoplay page — keep scrolling.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Go up until the header \"Sunday agenda\" is back on screen.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Find the content description \"Reply all\" by scrolling through the mail view toolbar if needed.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Scroll down until the row \"Notification categories\" shows up.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you keep swiping until \"Storage & cache\" appears in app info?",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Locate the offscreen text \"Invite by link\".",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Scroll until the story highlight named \"Recipes\" becomes visible.",
+    "labels": [
+      "gui_scroll_to_find"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  }
+]

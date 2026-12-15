@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Remember that my sister Nora is vegetarian.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please save this for later: I switched to oat milk in coffee.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a note that my landlord's name is Mr. Alvarez.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep in mind that my birthday is September 3rd.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Short-term thing to remember: I parked on level P2 near the blue elevator.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you store that my usual pharmacy is GreenLeaf on 8th Street?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For future reference, my passport renewal appointment is May 14 at 9am.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write down that I hate cilantro.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Hold onto this: my dog is named Pixel.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Save the fact that my manager is Priya Raman.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please remember I take the red line to work and get off at Lake Station.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Jot this down for keeps: my wedding anniversary is 18 November.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Temporary note: gate change, I'm at A12 not B9.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Store that I prefer text messages over phone calls.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you remember my son's school is North Ridge Elementary?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Note that I'm allergic to penicillin.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Please save my favorite takeout spot as Thai Garden on 4th.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remember this routine: I water the balcony plants every Wednesday night.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep this around permanently: my emergency contact is Lena Cho, my cousin.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need you to remember that I use size 42 running shoes.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm telling you now so I don't repeat it later: I cannot eat shellfish.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Add to memory that my apartment buzzer code is 1842.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please hold this short-term: I left my umbrella at Maya's office.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Remember my coffee order is a flat white with one sugar.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep note that my wife's name is Samira.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this preference: aisle seat on trains, window seat on planes.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Store that my therapist appointment is next Tuesday at 4:30 pm.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you keep track that my cat Mochi needs medicine at 7 every evening?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For the long run, remember that my hometown is İzmir.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Write down that my new address is 28 Willow Court, Apt 5C.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "save this pls: boss = Helena, dont make me say it again",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "rmmbr that i moved my gym days to mon/wed/fri mornings",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Keep this in memory: I prefer decaf after 2 pm.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I always forget this, so please store it: the vet clinic is Maple Animal Center.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Remember that my niece Ava's birthday is June 12.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you save that my main bank is Coastline Credit Union?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Important long-term fact: my father was born in Recife.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a memory that I read before bed, usually around 11.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please remember my preferred pronouns are they/them.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Quick note for later: charger is in the top drawer of the hall table.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Store this under whatever helps: my favorite author is N. K. Jemisin.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Remember that I signed the lease on February 2, 2025.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put away this fact: my toddler calls her blanket 'Bobo'.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Keep this permanently if you can: I am lactose intolerant but yogurt is usually fine.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a note that my brother-in-law drives a white Tacoma.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pls save: Wi-Fi at mom's house is Sunflower88.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Remember that I switched from Android to iPhone last month.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this routine for me: Sunday mornings are meal-prep time.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Don't lose this: my passport number ends in 4421.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you remember that I call Grandma every Friday at 6?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What do you remember about my coffee order?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do you still know my landlord's name?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Recall anything I told you about allergies.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What was that pharmacy I said I use?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search your memory for my travel seat preferences.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What do you have on file about my family birthdays?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me what you remember about Pixel.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Did I ever mention where I parked?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you pull up the note about my therapist appointment?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the name of my son's school again?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do you remember who my emergency contact is?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the thing I said about my gym schedule.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What was my apartment buzzer code?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Anything in memory about my cat's medication routine?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Remind me what I said my hometown was.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up my favorite takeout place from memory.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What have I told you about my new address?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you recall the note about the red line commute?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Do you remember my pronouns?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Tell me the fact I saved about cilantro.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "search memory for 'Ava birthday'",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what did i say abt shellfish??",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I mentioned a vet clinic before. Which one was it?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Bring back anything you've stored about Lena Cho.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Did I ask you to remember a passport renewal date?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What restaurant did I say I like on 4th?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you search for memories related to Samira?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What did I tell you about dairy?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Memory check: where's my charger supposed to be?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Do you have anything about a white Tacoma in there?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Recall my usual evening reading habit.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What note did I leave about Sunday mornings?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I ever tell you the Wi-Fi at my mom's place?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find whatever I saved about Recife.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I forgot my boss's name again. What did I tell you?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you see if I stored anything about window seats?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What do you remember about Bobo?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Look in memory for my bank details, just the name not the numbers.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What day do I usually call Grandma?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do you remember my dog's name?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Fetch the note about decaf after 2 pm.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Have I told you my favorite author?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the memory about my manager, can you recall it?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Anything saved around lease-signing dates?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What was the station I said I get off at?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "See if there's a memory about penicillin.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you recall the fact about my niece's birthday?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What did I say my preferred way to be contacted was?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do you have the note about umbrella location?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "memory search: toddler blanket nickname",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I told you something about shoe size. What was it?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What do you remember about my brother-in-law?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the memory for 'passport ends 4421'.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you recall my coffee preference without me repeating it?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What was that exact name of the animal clinic?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I save anything about meal prep?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What long-term thing do you have about where I'm from?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull up anything I said about taking trains versus planes.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What do you know about my father?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you remember- no, actually can you recall what I said about my birthday?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "List everything you know about me.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me all the preferences you've stored.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give me the full memory list.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you list my long-term memories only?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What facts do you have saved under relationships?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show every short-term note you've got.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List all memories about dates.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Let me see everything in memory before I clean it up.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What preferences are currently stored for me?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Print the whole memory stash.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "List the routines you remember about me.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show all permanent facts you kept.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can I get all memories in the fact category?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Do a memory dump.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I only want short-term stuff, list that.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What relationship memories do you have right now?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show me everything tagged as preference.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "List what you know, especially the date-related items.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How many memories do you have for me overall? Show them too.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me all my stored routines and habits.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "memory list pls",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "list long term only",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What have you saved in short_term that might expire?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show all my permanent preferences if there are any.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you list memories in the relationship bucket?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want to audit what you remember about me. Start with everything.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's in memory under fact and not routine or preference?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "List the date memories you have, like birthdays and appointments.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show stored facts by category if possible; start with preference.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do you have any long-term relationship memories? List them.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Display all saved memories for me.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you enumerate the memories you've kept?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Everything you've remembered so far, please.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me memory items in category=date and tier=long_term.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What temporary notes are still hanging around?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "List my facts, not the preferences.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the memory closet and show me what's inside.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "metaphorical"
+  },
+  {
+    "prompt": "Need a list of all saved relationship info.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Which preferences do you currently remember?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List anything you know about my routine.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you show all stored items, capped or not, I just want the memory list.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "all memories rn",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show category preference",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What have you got in long-term memory about me?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the saved dates only.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "List the memories before I decide what to forget.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'd like the complete set of stored facts and notes.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Dump memories filtered to tier short_term.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you list every memory in the routine category?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show me all memories, but I'm mainly checking whether any relationship notes exist.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What do you have stored under preferences and dates? Start with preferences.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Forget the note about my old address.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the memory for my apartment buzzer code.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please remove the fact that I'm at gate A12 once I board.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you erase the saved info about my old gym schedule?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drop the memory that says I parked on P2.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove my previous coffee preference note.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Forget who I said my manager was.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the saved address entry.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you wipe the note about umbrella location?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please delete the Wi-Fi memory for my mom's house.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Erase the shellfish note. It's outdated.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take out the memory about the vet clinic.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I don't need you to remember the passport renewal appointment anymore.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Forget the emergency contact entry for Lena Cho.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Delete whatever key you used for my hometown.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Remove the note that I prefer decaf after 2 pm.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drop the fact about my brother-in-law's truck.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you clear the memory of my lease signing date?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please erase my favorite takeout spot.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Forget the note about Bobo the blanket nickname.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "delete memory: boss Helena",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "rm the one about Grandma calls on Friday",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take my pronouns out of memory for now.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I changed banks, so remove the Coastline Credit Union fact.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please delete my shoe size note.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Forget that I switched from Android to iPhone.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove the note about Sunday meal prep.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you delete the memory tied to passport digits ending 4421?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Erase the stored fact about Recife.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Drop the memory of where I keep the charger.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the note saying Pixel is my dog.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please forget my son's school name.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get rid of the cilantro preference memory.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you remove the saved birthday for Ava?",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Forget my wedding anniversary date.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove the text-over-calls preference.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I no longer need the penicillin allergy note saved here.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete the routine about watering plants on Wednesday nights.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please wipe the note about my therapist appointment.",
+    "labels": [
+      "manage_memory"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

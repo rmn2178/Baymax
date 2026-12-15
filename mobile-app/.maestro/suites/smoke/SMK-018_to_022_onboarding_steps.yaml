@@ -1,0 +1,50 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+  - onboarding
+---
+# SMK-018 to SMK-022: Onboarding steps render correctly
+# Uses clearState — re-completes onboarding at end
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+
+# SMK-018: Welcome step
+- assertVisible: "BAYMAX"
+- assertVisible: "Your AI companion"
+- assertVisible: "Chat naturally with any AI model"
+- assertVisible: "Control your device with voice"
+- assertVisible: "Connect to the World Wide Swarm"
+- assertVisible: "Get Started"
+
+# SMK-020: Provider Setup step
+- tapOn: "Get Started"
+- waitForAnimationToEnd
+- assertVisible: "How BAYMAX Thinks"
+- assertVisible: "PROVIDER"
+
+# SMK-021: Voice Setup step
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+- assertVisible: "SPEECH-TO-TEXT"
+
+# SMK-022: Permissions step
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+- assertVisible: "Continue"
+
+# Re-complete onboarding
+- tapOn: "Continue"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "floating-dock"

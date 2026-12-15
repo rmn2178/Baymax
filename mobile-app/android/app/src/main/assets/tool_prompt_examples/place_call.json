@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Call Maya.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dial my mom.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ring up the dentist.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Phone Alex right now.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call 555-1234.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Place a call to this number.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Start a voice call to Dad.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dial the number I just mentioned.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "call mum",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "ring john",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "dial 911",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I need to talk to her right now, get her on the line.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Reach out to the plumber over the phone.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Put me through to the clinic.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a phone call to the airline customer service number.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hit me up a call with Sarah, I need to hear her voice.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "I'm running late, get the restaurant on the phone so I can tell them.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start an outgoing call to the last number in my call log.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Can you initiate a phone conversation with Bob for me?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Tap the call button for this contact.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ui_reference"
+  },
+  {
+    "prompt": "Connect me by voice to my brother.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Call Dr. Patel's office.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dial the pharmacy before they close.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Phone Nana, it's important.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ring the front desk at the hotel.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call the number in that text.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Please place a call to +1 415 555 0186.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you call Eli for me?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need you to dial my landlord.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get Megan on the phone.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Call the pizza place and ask if they're still open.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dial customer support at 800-555-0199.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call my wife.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ring my supervisor.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call that missed number back.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Please ring the vet clinic.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to phone the mechanic.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start a call with Uncle Rob.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you dial extension 204 at the office?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Call the courier, they can't find my building.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get my sister on the line asap.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Dial +44 20 7946 0958.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call back the last person who rang me.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Phone the school attendance office.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ring the takeaway and change my order.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Place a phone call to Omar.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call the bank fraud line now.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Can you put through a call to Jenna?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Dial my cardiologist.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call this contact.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "I need to speak to Chris, call him.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you ring reception downstairs?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Call 020 7946 0018 for me.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please phone the embassy.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Get the babysitter on the phone.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Dial my mom's mobile.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call the office landline.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ring up the nail salon.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Place a call to the number under Sam's profile.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Call the tow truck guy.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you dial my insurance agent?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I gotta call Mia before boarding, do it now.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "rushed"
+  },
+  {
+    "prompt": "Phone the pediatrician.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call the person from Craigslist about the couch.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Dial the roadside assistance number.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you call Grandma's house?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Put in a call to the mayor's office.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Ring the dog walker.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call my broker.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please call the garage and tell them I'll be late.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Start dialing 555 0188.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need to phone Daniel, like now.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Call over to the pharmacy.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "regional"
+  },
+  {
+    "prompt": "Ring my aunt in Glasgow.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dial the support line on the back of this card.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Call the hostel in Lisbon.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you get Priya on a phone call?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Phone home.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Call the locksmith.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ring room service.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Place a call to the clinic at 7.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Could you phone the realtor handling unit 5B?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Dial the number saved under emergency contact.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Call my son back.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me through to IT support.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Call admissions at NYU.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please dial +61 2 9374 4000.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "ring the barber",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Call the nurse station.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a phone call with Emma, connect it.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Call the parcel depot before they send it back.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Phone the church office.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dial that 833 number from the website.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Can you place an immediate call to Leah?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Call my editor.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ring the bodega downstairs.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get customer care on the line for me.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Dial 03-5555-0192.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please call Uncle Ben's cell.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Phone the diner and ask if they found my wallet.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Call my old roommate.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you ring the on-call doctor?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Dial the last outgoing number again.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Call support for my internet provider.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get Rosa on the phone before she clocks out.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need you to call the consulate.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Place a regular phone call to Ben, not a text.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Can you phone the moving company?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Dial +91 22 4000 1122.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call the dry cleaner.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ring my cousin Theo.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call the host, I'm outside the Airbnb.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please get me a call to the admissions office.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Dial the number from my notes labeled landlord new.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Phone the animal hospital.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call 5550181 now.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you connect a call to Pastor James?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Ring the tire shop.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I should call Nora before the meeting starts.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start a call to the last number I typed.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Call the auto body place on Main.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please dial my nephew.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Phone Zara from accounting.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call the helpline listed on this prescription bottle.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Get Mr. Alvarez on the line.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Dial the contact named ICE.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Can you call the marina office?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Ring the coffee shop, I left my keys there.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Place a call to 1-800-273-8255.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call my daughter’s school.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Phone the plumber who came last week.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Could you dial the conference center front desk?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "call the cab company",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Ring my dad's office line.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to reach Felix by phone, call him.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Dial the saved number for poison control.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Call the nearest urgent care.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please place the call to Tanya.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Phone that number Sarah sent earlier.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Get the repair tech on the phone.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Call the union rep.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dial my cousin in Toronto.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you ring apartment maintenance?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Call my mom on speaker would be nice, but just call her.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Phone the sushi place and tell them no avocado.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Dial 118 if that's the number I saved for info, actually just call it.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "messy"
+  },
+  {
+    "prompt": "Call the alumni office.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please ring Anika.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need to call the funeral home.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "somber"
+  },
+  {
+    "prompt": "Place a call to the number ending in 4421.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Get me through to billing.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Call the field office in Denver.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you phone the passport agency?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Dial the mobile number for Coach Ramirez.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Ring up Mom real quick.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "Call the daycare.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Phone my cousin Mari.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you dial the nurse practitioner?",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Call the furniture store where I bought the table.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need you to ring Jae before noon.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Place the phone call to my emergency contact.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Dial the hotline on the poster.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Call the pub and ask if my card is there.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please phone Leo at the number in his signature.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "Ring customer retention.",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "call mom pls",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "diall sara rn",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "phne the dentist asap",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "ring up tha landlord",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "call that numbr from the email",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "need u 2 call grandma",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "plz place a call to dr chen",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can ya ring the vet",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "yo call mike",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "lemme call the bank real quick",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "casual"
+  },
+  {
+    "prompt": "ugh just dial the hotel",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "frustrated"
+  },
+  {
+    "prompt": "get abuela on the phone",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "call the number under \"Mom new\"",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "dial the contact named roadside",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "phone my brother's new number",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "place a call to +33 1 42 68 53 00",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "call reception at the clinic building",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "ring the guy selling the bike",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "call the phone number from that flyer",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "i need to call her back before she leaves work",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "start calling 2125550107",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "could you get the pizza shop on the line",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "dial the office for senator kim",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "phone the lab, my results should be in",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "call my auntie in Nairobi",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "place a plain old phone call to Jordan",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "ring the after-hours number",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "call the mobile for Ravi",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "please dial mom's work phone",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "get that customer service number on a call",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "messy"
+  },
+  {
+    "prompt": "call the person who left the voicemail",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "dial the number on the yard sign",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "reference"
+  },
+  {
+    "prompt": "phone airport lost and found",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "call the church pastor",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "ring 555-0100 ext 9",
+    "labels": [
+      "place_call"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  }
+]

@@ -1,0 +1,65 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+  - navigation
+---
+# UX-007 to UX-013: Navigation dock UX
+- launchApp
+- waitForAnimationToEnd
+
+# UX-007: Dock floating visible
+- assertVisible:
+    id: "floating-dock"
+
+# UX-008/009: Active tab visual — tap each
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+
+# UX-010: All dock icons render
+- assertVisible:
+    id: "dock-tab-voice"
+- assertVisible:
+    id: "dock-tab-chat"
+- assertVisible:
+    id: "dock-tab-command"
+- assertVisible:
+    id: "dock-tab-swarm"
+- assertVisible:
+    id: "dock-tab-config"
+
+# UX-011: Dock hides on keyboard
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+# Keyboard should be up now, dock may be hidden
+- hideKeyboard

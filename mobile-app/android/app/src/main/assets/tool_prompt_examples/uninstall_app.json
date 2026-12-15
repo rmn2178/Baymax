@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Uninstall TikTok.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove Facebook from my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the Candy Crush app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get rid of this app I don't use anymore.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "uninstall spotify",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Trigger the uninstall dialog for Instagram.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "Take this app off my device.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Drop this application from the phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "remove app",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "My kid installed a game and I want it gone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Kick this bloatware off my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Please open the uninstaller for the weather app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "This app is draining my battery, I want it removed.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Clean up this unused app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wipe this program from my device entirely.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "dramatic"
+  },
+  {
+    "prompt": "I changed my mind about installing this, take it back off.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Launch the system dialog to delete this package.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "Bye bye to this shopping app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you uninstall Snapchat for me?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "I don't want Duolingo on here anymore.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "Open the remove-app screen for Netflix.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "Get WhatsApp off this phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Please uninstall Temu.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to delete Roblox from my son's tablet.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Remove the McDonald's app, I only needed it once.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can we get rid of Threads?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Take Uber Eats off my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to uninstall the app for my local bank.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Delete CapCut, I barely use it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get rid of Shein from this device.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove Discord from my phone for now.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Android's uninstall screen for Reddit.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "Can you make this phone forget Telegram ever existed?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Nuke Candy Crush from orbit.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Remove the Expedia app, trip's over.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take off the flashlight app I accidentally installed.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Uninstall Hulu.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Dump Groupon from my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "Can you remove Waze? I switched back to Google Maps.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete the random QR scanner app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open the uninstall prompt for Booking.com.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "I need this calorie tracker app gone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Kick Fortnite off the device.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Please remove Samsung Free from my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Launch the app delete dialog for Audible.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "Get rid of Picsart.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Take Canva off here.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I don't need the airline app anymore, uninstall it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please uninstall the grocery store app from my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Could you remove Tinder from this device?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Delete the meditation app, it's just notifications now.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Please uninstall the old TikTok package com.zhiliaoapp.musically.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I need com.snapchat.android removed.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Take com.amazon.mShop.android.shopping off this device.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Remove the package com.duolingo.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Uninstall com.ubercab.eats.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I want to remove Google Maps by package name, com.google.android.apps.maps.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I installed a coupon app at the mall and now I want it off my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "story"
+  },
+  {
+    "prompt": "This horoscope app keeps buzzing me every morning; can we uninstall it?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "complaint"
+  },
+  {
+    "prompt": "My storage is at 99% and the first thing to go is the food delivery app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I only downloaded the parking meter app for one weekend—please remove it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "That bingo game my aunt sent me? I want it deleted.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you open whatever Android uses to uninstall an app for my old VPN client?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "The flashlight app with all the ads needs to go.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Please remove the app my dentist made me install for appointment reminders.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I don't trust this caller ID app anymore, get rid of it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concerned"
+  },
+  {
+    "prompt": "Open the uninstall screen for the printer setup app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "That file manager I installed from an ad is sketchy. Remove it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "safety"
+  },
+  {
+    "prompt": "I borrowed this phone from my dad and want the game app gone before he sees it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "story"
+  },
+  {
+    "prompt": "Can we uninstall the church livestream app now that grandma figured out YouTube?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "The wallpaper app turned out fake; please delete it from my device.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I only needed that customs form app for one trip to Toronto. Take it off.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Get rid of the app my gym uses for check-ins.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "That countdown widget app is useless now; uninstall it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Delete the baby monitor app from this phone, we don't need it anymore.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Please launch the delete flow for the old two-factor authenticator app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "I have three weather apps for some reason. Start with removing AccuWeather.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "The app for my old apartment's laundry machines can go now.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please uninstall the karaoke app before my friends see it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "humorous"
+  },
+  {
+    "prompt": "That AI wallpaper generator is eating storage; I want it removed.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "complaint"
+  },
+  {
+    "prompt": "I don't use the bus ticket app since I moved—delete it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "life_change"
+  },
+  {
+    "prompt": "Take off the remote-control app for the TV I returned.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open Android's uninstall prompt for the obsolete COVID pass app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "My mom keeps tapping this casino app by mistake. Please remove it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "The stargazing app was fun once; now I just want it gone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you uninstall the neighborhood buy/sell app? Nobody uses it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I signed up for one festival and had to install their app. Remove it now.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Take the cruise line app off my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "travel"
+  },
+  {
+    "prompt": "Delete the cat translator app. Yes, really.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "humorous"
+  },
+  {
+    "prompt": "Get this ringtone maker app off here before it asks for more permissions.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "safety"
+  },
+  {
+    "prompt": "uninstal spotify pls",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "rm instagram app",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "del the temu app from my fone",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "get ridda this game app",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u open uninstall for netflix",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "i dont want this weather app no more remove it",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "kick roblox off my phon",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "bring up the app uninstall thing for tiktok",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "deletee the shopping app",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "open android del dialog 4 snapchat",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "nuke this dumb coupon app",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "i need that battery drainin app gone asap",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "take off uber eats frm my phone",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "open uninstallr for discord",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "dont need dis app anymore delete",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "trash the qr scaner app",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "yo can u uninstall hulu",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "I installed Adobe Acrobat just to sign one PDF, and now I'd like the app removed from my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "longform"
+  },
+  {
+    "prompt": "Yesterday I downloaded a sketchy cleaner app because a popup said my phone was infected. Please help me uninstall it before it does anything weird.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "story"
+  },
+  {
+    "prompt": "I was comparing grocery prices and ended up with three supermarket apps. Start by removing the Kroger one.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "My daughter keeps opening a makeup game during homework, so I need that app uninstalled from this device.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Open the delete-app prompt for the package com.fitbit.FitbitMobile, assuming that's the one for Fitbit.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you make Android ask me to uninstall the Ring app? We sold the camera.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please remove the train timetables app I used in Japan last month.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "The app called 'Super Cleaner 2026' needs to leave my phone immediately.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "safety"
+  },
+  {
+    "prompt": "Can you pull up the uninstall dialog for my old tax filing app? It's just clutter now.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I switched banks, so please get rid of the Chase app from this phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "life_change"
+  },
+  {
+    "prompt": "Delete the conference badge app from SXSW; I don't need it after the event.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please uninstall the PayPal app package com.paypal.android.p2pmobile.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "That moon phase app was for one camping trip and now it's just taking up space. Remove it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "story"
+  },
+  {
+    "prompt": "Get rid of the school pickup app; my kid graduated.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "life_change"
+  },
+  {
+    "prompt": "I need Outlook removed by package name: com.microsoft.office.outlook.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Please uninstall the old scanner app named CamScanner.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This prayer time app keeps auto-starting. I want it removed from my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Can you delete the Home Depot app? Project's finished.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take off the app for my old robot vacuum.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please uninstall the eBay app package com.ebay.mobile.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I used an AR measuring app once and never again. Uninstall it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Delete the polling place locator app from election day.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you remove the bingo app before my mother-in-law borrows my phone?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "humorous"
+  },
+  {
+    "prompt": "Open uninstall for the package com.toyopagroup.picaboo, if that's Snapchat's old package on this device.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Delete the random app called Video Downloader Pro that came from who-knows-where.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "safety"
+  },
+  {
+    "prompt": "The county fair app can go now; fair's been over for months.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please remove the package com.dropbox.android.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you bring up the uninstall confirmation for the app that controls my Christmas lights?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "The package I need removed is com.google.android.apps.podcasts.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Open the uninstall dialog for the DMV practice test app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "I only installed this fax app to send one form. Please delete it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you uninstall the app named Life360 from my phone?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "No more BeReal for me—take it off this device.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "The app my insurance company made me use for claims can be uninstalled now.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please remove that noisy step counter app from this phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Delete Viber.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you get rid of the Popeyes app? I downloaded it for one coupon.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want to uninstall an app by package name: com.yelp.android.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Remove the package com.zello.client.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you uninstall Skype using its package name, com.skype.raider?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "That idle mining game is melting my battery. Uninstall it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Open the app removal dialog for the e-scooter rental app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "I don't need the little league scheduling app anymore—season's done.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please uninstall the voice changer app before my kid finds it again.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Take Etsy off my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Could you delete the app package com.venmo?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Make Android prompt me to remove com.soundcloud.android.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I need the uninstall screen for the app that prints labels to my thermal printer.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "This resale app keeps emailing me and I never open it. Get rid of it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "annoyed"
+  },
+  {
+    "prompt": "Delete the app I used to top up my transit card in London.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "open delete app thing for temu",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls uninstall com.netflix.mediaclient from my phone",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "remove the dumb wallpaper hd app asap",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "can ya take discord off here",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "remove amazon prime video package com.amazon.avod.thirdpartyclient",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "that prayer beads counter app can go",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "trash com.duolingo now",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "get rid of this app, the one for my old apartment gate code",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "bring up uninstall for the app package com.google.android.apps.youtube.kids",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "please delete the humming identifier app I downloaded in the café",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "The app for my dash cam isn't needed anymore, please uninstall it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open the uninstall prompt for com.linkedin.android.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I want to remove a preloaded-looking app called App Market from this Android phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Could you start the delete package flow for com.booking?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Take off the audiobook app Libby; I switched back to paper books.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please remove the package com.tubitv.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Delete the app for my old smart bulb setup.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you uninstall the county parking app? I sold the car.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "life_change"
+  },
+  {
+    "prompt": "Delete the furniture assembly helper app from my IKEA project.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you uninstall the church giving app from my phone?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take Bumble off this device.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Open the system uninstall dialog for the old HOA app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "That habit tracker made me feel guilty every day. Delete it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "Get rid of the app from the museum audio tour.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Delete the temporary eSIM provider app I used in Spain.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Remove the app I used to check pollen counts during allergy season.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "seasonal"
+  },
+  {
+    "prompt": "Please uninstall the app called Xender.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the app that came with my rental e-bike lock.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want Glassdoor removed by package name, com.glassdoor.app.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Please delete the meal kit delivery app from my phone.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open the uninstall prompt for the genealogy app my aunt made me try.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Delete the airport lounge app from my last trip.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "remove that janky compass app",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "I don't need the hummingbird sighting log app anymore, so please remove it.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open the uninstall screen for the app that unlocks my coworking space door.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Delete the app for my old sleep sounds subscription.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "wellness"
+  },
+  {
+    "prompt": "Could you launch the system uninstall dialog for the app package com.headspace.android?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Take off the app for the smart scale I gave away.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you uninstall the package com.bereal.ft?",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Delete the karaoke scoring app from last night's party.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please uninstall Walmart using the package name com.walmart.android.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "That countdown-to-wedding app can finally be removed.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "life_event"
+  },
+  {
+    "prompt": "Please uninstall Instagram by package name, com.instagram.android.",
+    "labels": [
+      "uninstall_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  }
+]

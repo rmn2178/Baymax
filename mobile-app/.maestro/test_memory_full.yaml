@@ -1,0 +1,27 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: dock-tab-chat
+- waitForAnimationToEnd:
+    timeout: 3000
+# Create new chat
+- tapOn:
+    id: new-chat-button
+- waitForAnimationToEnd:
+    timeout: 2000
+# Type and send
+- tapOn:
+    id: chat-input
+- inputText: "My wife name is Maria. Please remember this."
+- waitForAnimationToEnd:
+    timeout: 1000
+# Try tapping the send area directly by finding any button visible 
+- tapOn:
+    text: "↑"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 5000

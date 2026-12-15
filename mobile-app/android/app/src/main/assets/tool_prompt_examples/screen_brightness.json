@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "what's my screen brightness right now",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "check current display brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "how bright is my phone screen at the moment?",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "read the current brightness value",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "tell me the brightness level on this screen",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "is auto brightness on, and how bright am I set to?",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "show current brightness percentage",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "what is my display light level right now",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "can you see what the brightness is set to",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "give me the current screen brightness in percent",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "brightness status?",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "how bright is this thing rn",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "read my phone's brightness setting",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the current display brightness value out of 255",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "tell me whether adaptive brightness is enabled and what the level is",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "specific"
+  },
+  {
+    "prompt": "screen too bright? actually first just tell me where it's at",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "before I change anything, what's my brightness now",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "check if the display is dimmed or cranked up currently",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "what brightness am I running right now on the phone",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "pull the current screen light setting",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "current brightness please",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "polite"
+  },
+  {
+    "prompt": "is my screen on auto brightness or manual right now",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "lemme know the present brightness level",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "how bright is the display set, exactly",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "read brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "display level now?",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "what's my brightness percentage and is adaptive mode active",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I can't tell if auto-brightness is on, check it",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "show me the current brightness number",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "query screen brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "what is the screen brightness value currently configured",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "need the current brightness before I go outside",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "is the phone dim right now or am I imagining it? check the brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "tell me how bright the display is set because it feels super low",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "read out the brightness setting and whether it adjusts automatically",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "specific"
+  },
+  {
+    "prompt": "what level is my screen light on",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "question"
+  },
+  {
+    "prompt": "can you inspect my display brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "current backlight setting?",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "obscure"
+  },
+  {
+    "prompt": "brightness rn pls",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wuts my screen brightness at",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "chk current brightnes",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "read current brite level",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "how brights the display",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "tell me if adaptive brightnes is enabled",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "what percent brightness am i on im in bed",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I’m in a dark room, check how high my screen brightness currently is",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "contextual"
+  },
+  {
+    "prompt": "for debugging, return the screen brightness and auto mode state",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "technical"
+  },
+  {
+    "prompt": "need the current display intensity",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "obscure"
+  },
+  {
+    "prompt": "what's the luminance setting on the screen right now",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "show brightness details",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "set brightness to 50 percent",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make the screen brighter",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "dim the display",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "turn brightness all the way up",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "lower the screen brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "crank the display to max",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "drop the brightness to minimum",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm about to fall asleep, make the screen really dim",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "it's blinding me, tone the screen down",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'm outside in the sun and can't see anything, make it much brighter",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "contextual"
+  },
+  {
+    "prompt": "make the phone easier on my eyes for reading in bed",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "turn brightness to 128",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "set display level to 200",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "I'm in a dark movie theater, drop the screen light",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "scan a QR code in sunlight, crank brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "brightness up a notch",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "push the display brightness higher please",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "set the screen brightness to 0",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "put brightness at 255",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "take brightness down to 15%",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "raise the display to about 80 percent",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "set brightness to 64 out of 255",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "bump the screen from dim to medium-ish",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make it just a little brighter, not max",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need this screen way dimmer for the baby to stay asleep",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "contextual"
+  },
+  {
+    "prompt": "set brightness to 255, I can barely read Maps in the sun",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "set my screen brightness to 8",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "set brightness around halfway",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "set the display brightness to 3",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "turn the brightness down by a lot",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "can you brighten the screen for a boarding pass scan",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "make my screen dim enough for bedtime reading",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "set brightness to 180",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "please set the display brightness to 90",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "screen brightness 30%",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "brightness 220",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "go brighter",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "go dimmer",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "max out the screen",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "minimum brightness, please",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "polite"
+  },
+  {
+    "prompt": "set brightness to 18 for a dark room",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I’m on the train at night, lower the display a bunch",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "driving in daylight, raise screen brightness a lot",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "the display is washing out outdoors, boost it",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "my eyes hurt, reduce the brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "contextual"
+  },
+  {
+    "prompt": "can you make the screen less harsh",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "increase brightness to 75%",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "set it to 10 percent",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "put the display at 1/4 brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "make brightness 3/4 of the way up",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "dial the screen light down to 20",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "set the panel brightness to 240",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "obscure"
+  },
+  {
+    "prompt": "backlight to 100",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "obscure"
+  },
+  {
+    "prompt": "please brighten my phone enough to show a ticket barcode",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "need it darker before I walk into the cinema",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "brighten the display for taking a photo outside",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "make this screen dim, like really dim",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "bring brightness down to 5% if you can",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "set display brightness to 127",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "change the brightness level to 30",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "set my screen to full blast",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "tone the screen light down a bit",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I just woke up, don't fry my eyes, dim the phone",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "contextual"
+  },
+  {
+    "prompt": "make the phone bright enough to use in direct sun",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "set brightness to 128",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "lower it to basically zero",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "up the display intensity",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "obscure"
+  },
+  {
+    "prompt": "reduce display luminance",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "raise the screen brightness to 150",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "lower the brightness to 90",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "set screen brightness for reading manga in bed",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "dim this to 25% so it's still readable",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "raise brightness to 60% but not full",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "set brightness to 33%",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "move brightness to 66 percent",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "specific"
+  },
+  {
+    "prompt": "brightness to 001",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "brite 245",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "dim plz",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "brighter pls i cant see",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "turn brighness down",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "set brightnes to 140",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "make screen brigther",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "dn the display, too bright",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "set brightness to 17 because this app is searing my retinas",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the screen at 200 for the airport scanner",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "put brightness at 40 before the meeting starts",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "raise it to 230, I'm on the beach",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "set the display to 85 for the car dashboard mount",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "dim the phone to 12 while my partner is sleeping",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "enable auto-brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "disable adaptive brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "switch to automatic brightness so it adapts",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "turn auto brightness on",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "turn off auto brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "let the phone handle brightness automatically",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "stop changing brightness automatically",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "use adaptive brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "manual brightness only please",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "turn auto brightness on for me",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "enable adaptive display brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "disable automatic screen dimming/brightening",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want the screen to adjust itself again",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "keep brightness fixed, don't auto-adjust",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "set auto brightness true",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "set auto brightness false",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "put the display back on automatic",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "switch brightness control to manual",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "can you enable auto-brightness and let the sensor handle it",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "specific"
+  },
+  {
+    "prompt": "disable adaptive mode, it's annoying",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "auto brightness pls",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "no more auto brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "turn adaptive brightnes on",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "disable auto brighness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "set brightness mode automatic",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "set brightness mode manual",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "make the phone stop dimming itself",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "have the screen adapt to ambient light",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "use ambient light based brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "lock brightness manually",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "obscure"
+  },
+  {
+    "prompt": "switch off the adaptive screen thing",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I’m going in and out of sunlight, enable auto brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "contextual"
+  },
+  {
+    "prompt": "for the movie theater, disable auto brightness and set brightness to 20",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "contextual"
+  },
+  {
+    "prompt": "turn on automatic brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "set manual brightness mode and stop auto changes",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "adaptive brightness on, please",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "polite"
+  },
+  {
+    "prompt": "adaptive brightness off",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "phone should manage screen brightness itself now",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I keep fighting the sensor, turn automatic brightness off",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "contextual"
+  },
+  {
+    "prompt": "enable auto brightess",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo"
+  },
+  {
+    "prompt": "manual mode for brightness pls",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "let ambient light decide screen brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "disable the screen's self-adjusting brightness",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "go back to adaptive brightness like Android normally does",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I want a fixed brightness, not auto",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "disable auto brightness and set brightness to 80",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "turn on auto brightness and make sure it manages the display",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "switch to manual mode and set the screen to 140",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "set brightness to 25 and keep auto brightness off",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "enable adaptive brightness, I don't want to manage this anymore",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "turn auto brightness off then crank the screen to 255",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "put brightness at 40 and disable automatic adjustment",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "enable auto brightness again",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "set manual mode with brightness 60",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "turn off adaptive brightness and dim the display to 10%",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "enable auto-brightness before I head outside",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "manual brightness at 200 please",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "compound"
+  },
+  {
+    "prompt": "disable auto and set screen level 30",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "compound"
+  },
+  {
+    "prompt": "auto on, thanks",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "auto off and brightness 170",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "set 90 brightness, no adaptive",
+    "labels": [
+      "screen_brightness"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  }
+]

@@ -1,0 +1,74 @@
+# E2E: TTS for Chat Responses
+# Verify that TTS speaks agent responses when on voice screen
+# The flow: go to chat, send a message, note response, then verify
+# voice screen can process and speak.
+appId: com.baymax.app
+name: "E2E: TTS Chat Response"
+tags:
+  - e2e
+  - tts
+  - voice
+---
+- launchApp:
+    clearState: false
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+# First go to chat and send a message to ensure agent is working
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 10000
+
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Say pong"
+- tapOn:
+    id: "chat-send-button"
+
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 120000
+
+# Now switch to voice screen
+- tapOn:
+    id: "dock-tab-voice"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 10000
+
+# Wait for voice engine to initialize
+- extendedWaitUntil:
+    visible:
+      text: ".*Voice engine ready.*"
+    timeout: 15000
+
+# Wait for mic to start
+- extendedWaitUntil:
+    visible:
+      text: ".*Mic ON.*|.*Listening.*"
+    timeout: 15000
+
+# Let it run for 15 seconds to observe STT/TTS behavior
+- extendedWaitUntil:
+    visible:
+      text: "THIS_WILL_NEVER_MATCH"
+    timeout: 15000
+    optional: true
+
+# Take a screenshot to see the debug panel state
+- assertVisible:
+    id: "voice-transcript-area"

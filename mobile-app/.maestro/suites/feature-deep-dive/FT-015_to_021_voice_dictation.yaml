@@ -1,0 +1,24 @@
+appId: com.baymax.app
+tags:
+  - feature-deep-dive
+  - P2
+  - voice
+---
+# FT-015 to FT-021: Voice dictation in chat (mic button)
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# FT-015: Mic button in chat input bar
+- assertVisible:
+    id: "chat-mic-button"
+
+# FT-021: Input field present for dictation result
+- assertVisible:
+    id: "chat-input"
+
+# Verify chat screen is stable
+- assertVisible:
+    id: "chat-screen"

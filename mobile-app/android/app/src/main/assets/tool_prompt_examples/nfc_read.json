@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Could you read the NFC tag I'm holding against the phone?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check this little NFC sticker and tell me what it contains.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What text or link is stored on this NFC chip?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "I've tapped the tag now—please read it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "If this NFC tag contains a web link, pull it out for me.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "nfc scan now",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "scan this nfc tag",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "This business card has NFC in it; can you read whatever's on it?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read whatever this MIFARE card exposes over NFC.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "See whether this NFC tag has any NDEF records.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you read the NFC tag that's touching my phone right now?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull the contents from the NFC sticker sitting on the desk.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I tapped a smart poster tag—where does it point?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read this NFC tag and show its ID plus technology list.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I programmed this fridge NFC tag ages ago; remind me what's on it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read whatever content this NFC label is carrying.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Okay, I just brought the tag close—tell me what's on it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Parse the NDEF data on this key fob tag.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "What NFC technologies does this card report?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read the tag and show the content it can decode.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just tapped a hotel key card to my phone, read anything you can from it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "See if this NFC badge has text or a link on it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read this tag and show me the records one by one.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me whether this NFC sticker contains a URL, phone number, or plain text.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you inspect the tag I tapped and show its identifier?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the chip in this conference badge.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the contents of the NFC token I just scanned.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please wait for an NFC tag and read it when I bring it close.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read the nearby tag; I mainly care about the text payload.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Scan the sticker on my notebook and tell me what it's programmed to do.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's on this Amiibo-style NFC tag?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read this smart business card and show the contact info if there is any.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I tapped an NFC poster, can you tell me the link embedded in it?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the NDEF type, record count, and contents from this tag.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read my desk NFC tag and tell me what it contains.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you scan the tag and list the NFC technologies it supports?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Keep listening for a nearby NFC tag for around 10 seconds.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Wait as long as 30 seconds for me to tap an NFC tag, then read it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Listen for the first NFC tag I present within 5 seconds.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Hold for a tag nearby and decode the payload.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What did I save on the NFC sticker under the coffee machine?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I made an NFC shortcut tag yesterday; read it back for me.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Scan this contactless chip and tell me whether it has NDEF data or just basic tag info.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read any text record on the tag I'm touching to the phone.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "There's a tag in this keychain fob, what's stored in it?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please scan the NFC label and extract the website from it if there is one.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Check this tag for a mailto or tel link.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I tapped a sticker and nothing opened automatically; can you read its contents manually?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me the tag id from this NFC card.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the tag data from the card I'm hovering over the phone.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "See what's encoded on this access card.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you decode the URI record on this NFC tag?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me every NDEF record on the tag I just tapped.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read this thing, I think it's an NFC sticker from an old automation setup.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need the contents of the nfc chip in this product label.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Scan the NFC luggage tag I just tapped and tell me what it says.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Pull whatever text is on this embedded NFC card.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the smart tag near the top of my phone now.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Decode this NDEF text record for me.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the decoded content on this NFC forum giveaway tag?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Read the tag and include the tech list like NfcA or IsoDep if available.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you inspect this NFC token and show any extra tag details if available?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "I just tapped my transit card; tell me anything readable on the NFC side.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Grab the contents from the tag taped behind the monitor.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the NFC sticker from my meds box.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What URL is hiding in this tap-to-open tag?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use NFC to read the tag I'm presenting.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Can you wait a bit longer and read the next NFC tag I touch?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "read this nfc tag pls",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "nfc read this card",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "scan the lil sticker on my router and tell me whats in it",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what did this nfc chip save again lol",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need the url off this tag asap",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read my key fob tag rn",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u decode this ndef thing",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show tag id + records from the chip i just tapped",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Wait for an NFC tag for about 20 seconds and read the one that shows up.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls see if this sticker has plain text or a phone number",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I want to know if this NFC tag contains a tel: link.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read this poster tag and tell me if it's pointing at a website.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "There's an NFC label on the package; what data is on it?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the content from this tag and, if it has NDEF, how many records there are.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the badge I just scanned and dump the data as text.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you parse an NFC URI record from this tag?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What does the NFC chip in this wedding invite say?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need to check what content is stored on this Mifare Ultralight tag.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check this NFC label for MIME text content.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read this tag near my phone and show all record contents.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "See if the tag I tapped has NDEF data on it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read the NFC sticker on my toolbox; I forgot if I saved Wi‑Fi info or a URL.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me if this chip is using NfcA, NfcB, NfcF, or NfcV.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the NFC tag attached to the sample tray.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inspect the NFC tag from this museum placard?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Decode whatever payload is available from the tag I just brought near the device.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read this NFC token and summarize the contents as plain text.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I tapped a smart poster, can you tell me where it sends people?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the NDEF record count from this tag if it has any.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What's on the NFC sticker inside this notebook cover?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please read this card's NFC data and expose the tag identifier too.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read the tag; if it's NDEF, decode the text or URI payloads.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you show me the contents of an NFC chip without launching another app?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I just tapped my own automation tag, remind me what's programmed there.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look at this NFC label and tell me if it has any records at all.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "There's an NFC tag on the whiteboard. Read it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the contactless tag hidden in this flyer.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Try to get the text from this NFC tag, even if it's just one short record.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Check whether this card exposes a readable NFC UID.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read this tap card and print the ID and technologies.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "NFC sticker on the lamp, what's encoded?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I need whatever this NDEF tag is carrying.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you read the next NFC tag I present within 15 seconds?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read this chip and tell me whether it has NDEF content or only basic tag info.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "If an NFC record isn't readable as text or URI, show its hex.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read this tag from my bike lock keychain.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you inspect the NFC business card and extract any website, email, or phone number?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the NFC tag on my plant pot.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What info is stored on this MIFARE-style sticker?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please scan this NFC token and tell me its type and content.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I have a tag near the phone right now—read it before I move it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Tell me what this tag says in plain English.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Decode the smart tag from the back of this brochure.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is there a URL in the NFC chip I just tapped?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the NFC payload from this visitor pass.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scan this tag and show the text record, not just the ID.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to inspect an NFC tag from a product demo stand.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you read the one I'm holding against the case right now? It's an NFC sticker.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read this thing for me—the little tap sticker with the phone icon.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "which nfc tech does this card use and whats on it",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read this nfc tag maybe wait up to 25 sec",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "decode uri/text from the ndef on this tag pls",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "i tapped a poster chip, where does it go",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u pull the uid off this nfc card",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "for unsupported nfc records, show the data as hex",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "scan this mifare ultralight tag and read whatever content the tool can get",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what was saved on this fridge sticker again",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read the contactless label near camera bump",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "check if this tag has ndef or just basic tech info",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read this NFC tag from the exhibit and tell me what data it has.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "I want the decoded contents of the chip in this loyalty card.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please read the tag and list each record separately.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read the NFC marker on the shelf and show me the embedded data.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What does this tap sticker open?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I tapped an NFC label on a machine, can you tell me the stored text?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Read the NFC data from this conference lanyard badge.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Inspect the tag and surface any mailto:, tel:, or https: payloads.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you tell if this is an NDEF tag and print the contents?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the ID and any human-readable records from the tag I just scanned.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the NFC label on this wine bottle.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me if this key fob NFC tag has more than one record when you read it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "I'm testing an NFC poster campaign; read the tag and show the destination.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you parse the tag from this sample card without writing anything to it?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the chip in this package insert and dump the content as text.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just need to know what this NFC sticker contains.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check the tag for text, URI, or MIME content.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check the tag for text, URI, or MIME records.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's on the NFC label attached to my studio monitor stand?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read this NFC badge and include the record count when it's available.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's on the NFC label on my studio monitor stand?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull the NFC content from this smart card on the table.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Try reading this nearby tag and decode any text payload in UTF-8.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the URI from this tap-to-call sticker.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "See what this customer card's NFC chip says.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "tell me whats in this nfc tag, maybe a link maybe text",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read the poster chip and give me the url if there is one",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "check uid + tech list on this card real quick",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "waiting for an nfc tag now, read it when it hits",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show ndef records from the tag im tapping",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can you read this smart label from my meds organizer",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Tell me whether this tag has no NDEF data and what technologies it reports.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "pull plain text from this nfc invite",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read this chip near the phone top edge pls",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Wait for an NFC tag for about 8 seconds, then read it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read the NFC sticker on my router and show me the decoded contents.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I found an old NFC key tag in a drawer; what's on it?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me if this tag reports IsoDep in its tech list and read any accessible NDEF content.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you read the NFC part of this employee badge?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What content is programmed onto this tiny round NFC sticker?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the tag and tell me whether it points to http, https, mailto, or tel.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I just tapped an NFC card from a trade show booth. What's on it?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Decode the NDEF records from the sticker on the parcel.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read this tag and show the contents, even if it's only basic tech info.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "scan for about 12 sec then read the first nfc tag",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read the NFC chip in this brochure and tell me the destination or text on it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Read the NFC chip in this brochure and tell me the destination link.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need to inspect a tap sticker that's supposed to contain contact details.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the tag under my desk mat.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's encoded on this contactless sticker from our office door?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you extract any text from the NFC card I'm touching now?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Scan the tag and tell me if there are multiple NDEF records.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read this NFC token; I mainly want the URL and tag id.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "See whether this label has no NDEF data but still reports technologies.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the information stored on this smart poster chip.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you decode a phone-number tag for me from this sticker?",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I have an NFC label near the antenna now, go ahead and read it.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please scan this tag and tell me exactly what records are inside.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read this NFC badge from the hackathon and show any text or link.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Read this NFC badge from the hackathon and tell me if it contains text or a link.",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "tell me if this nfc tag has a website, phone number, or email record",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "decode this ndef text record pls",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read the nfc chip from this smart poster asap",
+    "labels": [
+      "nfc_read"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  }
+]

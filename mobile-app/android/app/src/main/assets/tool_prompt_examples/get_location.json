@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Where am I right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get my current GPS coordinates.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's my latitude and longitude at this moment?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Find my exact location.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What city am I in right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the coordinates of where I'm standing.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mapish"
+  },
+  {
+    "prompt": "I need the address of my current spot to text a friend.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "gps please",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "my location?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Tell me the nearest street address for where I am.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm lost, can you figure out where I am?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I just landed and have no idea what part of town I'm in.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me where I am.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's my position on the map?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Which country am I in right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Grab coordinates so I can log this spot in my field notes.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Pinpoint me.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I need to tell the taxi driver where to pick me up.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check my current altitude and GPS fix.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What postal code am I in?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "For an emergency form, get my precise coordinates.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you read my current location and give me the full address?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need lat/lon only, no story, just the numbers.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "What are my coordinates plus the closest human-readable address?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show my present location with as much accuracy as the phone has.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Where exactly is this device right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use GPS and tell me where I am standing.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Current location with address please.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you reverse-geocode where I am?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need my current lat long for a geotag.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I'm filling out a police report and need my exact location.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What road am I on right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Get the street, city, and country for my current position.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Locate this phone right now.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do a quick location check and tell me the address.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you see where I currently am on earth?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need a pin-drop for my present spot.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mapish"
+  },
+  {
+    "prompt": "What's the address here?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "How accurate is my current GPS fix, and what are the coordinates?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tell me my current longitude, latitude, and elevation if available.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the location from my phone sensors right now.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Figure out my current position so I can share it in WhatsApp.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you get the location and postal code for where I am?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Where am I parked? Give me the coordinates of this spot.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I'm outside a venue and need the exact address immediately.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's my current GPS position with street address?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please fetch my location with high accuracy.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Low battery, but I still need to know where I am.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me where this phone is currently located.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need current coordinates for a field sample label.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Which locality am I in?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me the country code and postal code for my location.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find my current place name from GPS.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to tell someone where I am, what's the address here?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you identify my current location down to the street if possible?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What's this place called where I'm standing?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a precise fix before I start hiking from here.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get my location for the trip log: coordinates and address.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you tell me where on the map I am dropped right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mapish"
+  },
+  {
+    "prompt": "Read my current GPS and decode it into an address.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I don't know where this rideshare left me. Where am I?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Location check pls",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "whr am i rn",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need my loc asap",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "lat lon pls thx",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "current adress?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "geo me",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "yo where tf am i",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "pin me rn",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "what city is this lol",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "gps coords nowww",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you grab my bearings and current coordinates?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need my current coordinates and the time of the reading.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the current location reading this device can provide?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get me a high-accuracy location reading if possible.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Even if the GPS signal is weak, tell me my current location.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need my present position for a geocache entry.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Give me the coordinates, altitude, and accuracy for this survey point.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What are the current device coordinates in decimal degrees?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you get my location and resolve it to a mailing address?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Where am I exactly, including city and country?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to know which locality I'm in from my phone location.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me the address of my current standing point.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab my current GPS fix for the incident report.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Which locality am I currently in?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the nearest recognized address for this exact spot.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull my location in case I need to call roadside assistance?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get my current coordinates so I can paste them into Google Maps.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Where is this phone, latitude/longitude style?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "I'm on a trail with no signposts. What are my coordinates?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please tell me my present address, locality, and postcode.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Track down my current location from the device.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you identify the country and city from my current GPS?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need my exact pickup point for food delivery.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Where should I tell people to meet me? Give current address.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I'm checking into a site visit; tell me where I am now.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get my current place details for an expense report.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "What street am I on right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you figure out my current location even if GPS is flaky indoors?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need coordinates for this bird sighting before it flies off.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Give me a coordinate fix and address block for this device.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Where did I end up? pull the location.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please determine my current geographic position.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "Which postal area covers where I am standing?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "I'm trying to remember this overlook later; give me the coordinates.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me my lat/long and maybe the road name if you can.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need a GPS fix for search-and-rescue paperwork.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Where am I in town right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need the current location of the handset, including address if available.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "Can you pull a current fix with best possible precision?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get my current position and how accurate that reading is.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Address for my exact current coordinates, please.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What locality am I in from GPS?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "If I were to send an SOS right now, what location would it include?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Give me the coordinates of where I'm sitting in this train station.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need my current location to tag a photo.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Find the place name for my current GPS point.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need whereami info now",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "current locn + zipcode",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "where this phone at",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "where is here pls",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "my exact spot rn??",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need to know my position before I call a cab.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me the current street address and coordinates of this phone.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you obtain my latitude, longitude, and accuracy?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get current location details for debugging a geofence issue.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Where am I according to the device location provider?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just got off the bus somewhere unfamiliar; what address is this?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need current GPS coordinates for my run log.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fitness"
+  },
+  {
+    "prompt": "What spot on earth does my phone think I'm at?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you locate me and spell out the address lines?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to know the locality for my present position.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "What's the current device location in case I need to share my ETA?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please get my current coordinates and country code.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you pin down where I'm standing with GPS accuracy?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me where here is.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I need the address for this exact spot, not a nearby landmark.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "What is my current location fix?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Figure out my present whereabouts from the phone sensors.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get the current location for this device.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What are the coordinates under my feet right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Need a precise location ping for this stop.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What town did I just drive into?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you tell me my current place and zip code?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Location + address + accuracy, please.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I need to know my geographic coordinates before launching the drone.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Read my current location and convert it to a normal address.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to know the exact place this phone is sitting right now.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "If someone asked 'where are you', what should I send them?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "What's my current map pin?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mapish"
+  },
+  {
+    "prompt": "Can you get the current location without me opening Maps?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me the current location, even if the fix isn't perfect yet.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need coordinates from the handset for compliance paperwork.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "Which country, city, and postal code correspond to where I am?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "I'm at some random parking lot. What's the address here?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Where exactly did this photo walk leave me?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you detect my current location and show the road name?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need my present GPS point for a bug report.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What does the phone report as my current location right now?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the coordinates and address for this observation point.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get me my current coordinates for OpenStreetMap.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Locate me with high precision and include the address if possible.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "which city/country am i in rn",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "whats my gps fix",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need addr for where im standing",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "lat lng and zipcode plz",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "where did uber drop me lol",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you find my current coordinates for a safety check-in?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please provide my immediate location in decimal lat/long plus address.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "Need the current place name and country from GPS.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Where am I located right this second?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull location now so I can tell my friend where to meet me.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need to know the current address of this device for pickup.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get my geolocation right now.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you tell me where I'm physically located at the moment?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What's the current street, locality, and country code here?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "Need a location fix with altitude for this campsite.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you determine my current map coordinates and nearest address?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Where am I, and how accurate is that estimate?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Need current coordinates/address combo for a handoff.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Get my location so I can write 'arrived at site' in the report.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need a geotag for exactly where I'm standing now.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Find out where this handset currently is and give me the address lines.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "What's my current GPS address for the delivery driver?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need to verify my position before I mark attendance onsite.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you tell me my current spot on the globe?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "location rn with full addr",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what postcode am I at currently",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pull my coordinates from the phone",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "give me my current locale from gps",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "street address for here asap",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I need to know exactly where I am before I send the rescue team a waypoint.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's my current location and the nearest proper address?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you fetch current lat, lon, and accuracy details?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get a precise current fix and tell me the city, postal code, and country.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the location of this device right now, ideally with address lines.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "formal"
+  },
+  {
+    "prompt": "Where on earth is this phone currently sitting?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need my present coordinates to annotate a sample jar.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please identify my current location from GPS or network and give the address.",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What are my current coordinates for this checkpoint?",
+    "labels": [
+      "get_location"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  }
+]

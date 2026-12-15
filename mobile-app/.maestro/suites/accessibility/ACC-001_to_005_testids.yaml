@@ -1,0 +1,44 @@
+appId: com.baymax.app
+tags:
+  - accessibility
+  - P4
+---
+# ACC-001 to ACC-005: Core testIDs present
+- launchApp
+- waitForAnimationToEnd
+
+# ACC-001: Dock tabs have testIDs
+- assertVisible:
+    id: "floating-dock"
+- assertVisible:
+    id: "dock-tab-voice"
+- assertVisible:
+    id: "dock-tab-chat"
+- assertVisible:
+    id: "dock-tab-command"
+- assertVisible:
+    id: "dock-tab-swarm"
+- assertVisible:
+    id: "dock-tab-config"
+
+# ACC-002: Chat input testID
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-input"
+
+# ACC-003: Send button testID (visible when text entered)
+- tapOn:
+    id: "chat-input"
+- inputText: "test"
+- assertVisible:
+    id: "chat-send-button"
+- hideKeyboard
+
+# ACC-005: Config sections have testIDs
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"

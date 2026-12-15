@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Show me my latest incoming text message snippets.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read unread texts in my inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Filter my inbox by +1 555 0100 and show those texts.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "anything in inbox?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I'm expecting a one-time password, check if it arrived as a text.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check if the carrier sent me a port-out code via SMS.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "See if someone texted me the Wi-Fi password.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "recent sms",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Bring up my incoming SMS history.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find recent SMS from the Uber driver number.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What did the babysitter text a few minutes ago?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look for an OTP in my recent messages.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open my inbox texts and show the newest ones.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Filter to inbox texts from 021 998 7711.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show received messages from the number I just copied: +49 151 23456789.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Check my SMS inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check for a one time code in my inbox texts.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the most recent shortcode message with a login code.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get the most recent inbox text messages on my phone.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did any inbox message arrive from a shortcode?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I heard the text tone twice, show me the new SMS.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Load my text inbox and show the top messages.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did my boss text me while my phone was on silent?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show my text messages.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read the recent SMS inbox entries?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the latest texts from Grandma.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What are the last texts that hit my inbox?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me what texts I got while I was away?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you check the inbox for messages from my mother?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "show texts",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Read the messages that came in while I was busy.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show unread textz",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I need the text with the restaurant reservation details.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "did fedex txt tracking link",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you inspect my received text inbox and tell me how many messages are there?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check if my ride sent 'I'm outside' by SMS.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "read newest txts w/o opening app",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I need the newest inbox texts with the sender, body, and date.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bring up inbox messages from Wells Fargo.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show me texts from the pharmacy number.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read recent text messages from my phone inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "need last 3 sms asap",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read my latest SMS messages.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to know if the teacher texted about tomorrow.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read texts from Mom.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Did my apartment building text about maintenance?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Check whether the login code arrived by SMS.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "latest texts",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "While I was in the shower, did anyone text me?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I was driving, read the texts that came in.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Did the clinic text my appointment time?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "new verification text?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Read the latest text with an OTP before it expires.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Without opening the Messages app, show me the most recent SMS bodies from the phone inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "read messages",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Did my kid's school send a text alert?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "is there a verifcation sms",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Look for any SMS from the embassy.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Check if Verizon sent me anything by SMS.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Did Uber send the signup code over text?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "delivery sms",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Read the newest text from Google with a login code.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "latest msg from wife",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I want my latest text inbox messages.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the last SMS from Sarah.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Did the two-factor text from Microsoft arrive yet?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "unread texts",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Read the newest messages without opening Messages.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the newest SMS that might contain a 2-step code.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me messages from the pizza place.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read recent texts from Dad.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "latest bank txt pls",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read my inbox texts from the last little while.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show the latest text with a six-digit code in it.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I just need the newest text in my inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "My train is boarding, just show me the newest texts fast.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look at my inbox for the latest auth text.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fetch incoming SMS history from the system provider.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I'm waiting on a pickup code from the courier, check my texts.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull up the last message my bank sent me.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find messages from 40404.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's the last text I got?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull up the text that has the security number I need.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Only show messages from my landlord.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Check whether the landlord sent the door code by SMS.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read any texts I got recently.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "chk inbox texts plz",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Give me the newest inbound texts, capped at ten unless I ask for more.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "List the newest texts I received, not sent ones.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull up my recent SMS?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Before I call her back, what did Jenna text me?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "what was tht last text i got",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "See if Stripe sent a confirmation code by SMS.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show any texts from my bank's shortcode.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "mom texted?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "code by sms?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Let me see the latest messages I received by text.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the latest SMS from FedEx.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "did i get tha code text yet",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read the latest incoming message from my inbox so I don't have to unlock the Messages app.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I only care about regular inbound SMS-show the latest ones.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show the last 5 texts from my wife.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the text that has my sign-in code.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "sms inbox",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Show messages from +1 555 0100.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Did my identity verification text come in yet?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "read my sms rn",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Only display SMS from the package locker service.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the last couple texts from my sister.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the latest text containing a reset code.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm expecting the gate code by text, did it arrive?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Did my bank text a security code?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show the last 5 text messages on this phone.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check recent SMS where the sender matches +1 555 0100.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Did someone text me the Zoom link?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can I see the last couple texts that came in?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What did Mom text me most recently?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I'm waiting on a texted PIN, can you read the latest SMS?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Display my SMS inbox sorted by newest.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did Chase text me recently?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read messages from the recruiter who texted me.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "last sms",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Return up to ten received SMS items, newest first.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find my recent SMS from the airline.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "last 5 texts",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "show msgs frm +1 555 0100",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "If there are a lot, cap it at fifty and show the newest received texts.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the most recent verification text.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Did the moving company text an ETA?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I think the pharmacy texted that my prescription is ready; can you verify?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull the latest text messages from the phone's SMS inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did my dentist text me a reminder?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "new text?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Open texts from +81 90 1234 5678.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you check if Mom texted me?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Check my recent SMS for a passcode.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I can't look at my phone right now, read my latest text in plain text.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Did anyone send me an address by SMS?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Did I get a verification code over SMS just now?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm locked out unless that code text arrived; check my SMS inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "See whether the pet sitter sent an update by text.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show the message body from the newest text, I'm on my bike.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show inbox messages from +1 212 555 4421.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "any new txt msgs?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "mom txt me?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What's sitting in my SMS inbox right now?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read the last few messages from my inbox while I'm on Android Auto?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Look for inbox messages from my bank's number.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tell me if a code message came in from my bank number.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find SMS from +44 20 7946 0958.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "text inbox pls",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Check if the daycare texted me anything important.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check if any new SMS came in while I was away.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did the delivery service send me a tracking link by text?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the newest message with a tracking link.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show texts from this sender only: +33 6 12 34 56 78.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I was offline on the subway; what texts came through?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read my inbox texts, newest first.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did the hotel send me check-in instructions over SMS?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show the last 15 SMS that were received.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "grab my inbox msg from wife",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read the newest text from my husband.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Bring up the most recent message bodies from SMS inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I get that package pickup SMS or not?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Any new text messages?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show messages from the school alert number.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show the recent received SMS entries with who sent them and the text content.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pull the most recent SMS entries and tell me the count.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "read my smss",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Did my friend send the concert seats by text?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "scan for 2fa txt i just got",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Tell me the latest sender and message body from my SMS inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "bank text?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "otp text",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I only want texts from Priya.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show the latest received messages on my phone.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the latest SMS because my hands are full.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fetch the last few SMS from the inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read my latest MFA text.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check for a text from the building intercom service.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the last 3 SMS messages I got.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull up inbox messages from Alex only.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show the newest inbox messages first.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "See whether the checkout verification text arrived.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I just landed; what SMS did I miss?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show recent received text messages only.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the most recent 10 SMS inbox messages.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up texts from my doctor's office.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull up the latest SMS because my screen is cracked.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to see my latest received texts.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up the newest SMS from whoever texted me last.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the last message that looks like a verification SMS.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the latest 20 texts from my inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What text came in from the delivery driver?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the most recent SMS messages.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me what texts came in most recently.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "texts from +15550100",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you read my last verification message without me opening the app?",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Quickly show what's in my SMS inbox.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scan my inbox for a 2FA code that just came through.",
+    "labels": [
+      "read_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  }
+]

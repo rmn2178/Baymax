@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Read /sdcard/Download/notes.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/Documents/todo.txt and show me the text.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's inside /sdcard/Download/config.json?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Cat /sdcard/Movies/render.log.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the contents of /sdcard/Books/reading-notes.md.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the first 2000 characters of /sdcard/Download/server.log.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull up /sdcard/Notes/shopping-list.txt so I can see what I wrote.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Load /sdcard/Download/draft_email.txt and show the raw body.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I forgot what is in /sdcard/Documents/packing_list.md, read it back to me.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Let me see the contents of /sdcard/Download/export.csv.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open and display /sdcard/Download/prompt-template.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Spit out the content of /storage/emulated/0/Download/recipe.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to read /sdcard/Books/quotes.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open /sdcard/Documents/journal-2026-04-13.md and show me what it says?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show the text in /sdcard/Download/.env.sample.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /sdcard/Android/data/com.example.app/files/debug.txt for me.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open /sdcard/Download/meeting_notes.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does /sdcard/Podcasts/episode-ideas.txt say?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Display /sdcard/Download/nginx.conf as plain text.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /sdcard/Documents/receipts/april-summary.csv.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I see /sdcard/Download/README before I send it?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Bring up /sdcard/Notes/mom-birthday-ideas.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this file path and show me the contents: /sdcard/Documents/grad-school-plan.md",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /storage/emulated/0/Download/ssh_config_backup.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please show me whatever is inside /sdcard/Documents/invoice-draft.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need the raw text from /sdcard/Download/changelog.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /sdcard/Download/lyrics.txt out of storage.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open /sdcard/Telegram/Telegram Documents/ticket.txt?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "View /sdcard/Documents/notes from therapist.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the body of /sdcard/Download/docker-compose.yml.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to inspect /sdcard/Documents/budget-rough.txt line by line, start by reading it.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open /sdcard/Download/customer-list-final-final.csv and dump the text.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /sdcard/Signal/attachments/caption.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me what's written in /sdcard/Documents/kids-lunch-rotation.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Could you show /sdcard/Download/api-response.json exactly as saved?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open /sdcard/Documents/Scanned Forms/ocr-output.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just saved /sdcard/Download/rant.txt, let me read it back.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Display /sdcard/Music/setlist.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /sdcard/Documents/租约-notes.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's in /sdcard/Download/🔥-captions.txt?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "question"
+  },
+  {
+    "prompt": "Read /sdcard/Download/app.log starting at character 5000.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open /sdcard/Recordings/app.log from offset 12000 and show me the next chunk.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I only need the first 800 chars of /sdcard/Documents/story.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show me 300 characters from /sdcard/Download/error.log starting at 900.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab the text from /sdcard/Download/huge_trace.txt but cap it at 1500 characters.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read /sdcard/Movies/subtitles.srt from offset 2000 with a max length of 1000.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you open /sdcard/Download/crash.txt and return just the first 1200 chars?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Fetch /sdcard/Documents/novel-draft.md beginning at char 4200.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the next 600 characters from /sdcard/Download/router.log after offset 1800.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read a slice of /sdcard/Documents/diary.txt starting at 250 and stop after 700 chars.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Only show the first 10000 characters of /sdcard/Download/giant.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open /sdcard/Download/build-output.log at offset 64000.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a preview of /sdcard/Documents/research.md, maybe the first 500 chars.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start reading /sdcard/Download/meeting-transcript.txt at character 9000.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you pull 2000 chars from /sdcard/Download/access.log starting at 30000?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read /sdcard/Documents/brainstorm.txt from the top but don't go past 400 chars.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the portion of /sdcard/Download/stacktrace.txt after character 1100.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me a chunk of /sdcard/Documents/long-email.txt from offset 75.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read /sdcard/Download/session.log, offset 2048, max 2048.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open /sdcard/Documents/manuscript.md and give me the section starting 15000 chars in.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read only the first 600 chars from /sdcard/Download/today.txt?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take /sdcard/Download/systemdump.txt and return a short excerpt from offset 500.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I don't need the whole file, just 900 chars of /sdcard/Documents/outline.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read /sdcard/Download/run.log from char 98000 with max_length 1500.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show the tail-ish part of /sdcard/Documents/stream-notes.txt by starting at offset 3200.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the opening chunk of /storage/emulated/0/Download/manifest.json, maybe 300 chars.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read /sdcard/Download/chat_export.txt from offset 100000 so I can skip the beginning.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Only load a snippet from /sdcard/Documents/essay.txt; offset 120, length 450.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you open /sdcard/Download/kernel.log and show the first 800 characters?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read /sdcard/Download/weird-long-file.txt starting at 0 but cut it off at 2500 chars.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the middle of /sdcard/Documents/book.txt, so start at character 20000.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open /sdcard/Download/http_dump.txt and return the first 1024 characters.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Peek into /sdcard/Documents/journal.txt from offset 60000.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /sdcard/Download/trace-2026-04-14.txt, offset 333, max 777.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you skip ahead in /sdcard/Documents/lesson-plan.md and show me a chunk from 1400 onward?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Just preview the first 1200 characters of /sdcard/Download/migration.sql.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want the next 150 characters in /sdcard/Documents/kanban.txt after char 50.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open /sdcard/Download/retro-notes.txt and show 400 characters starting at offset 900.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me 1000 characters from /sdcard/Documents/meeting_notes_long.txt starting at offset 0.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read /sdcard/Download/plaintext.backup from offset 5 with max_length 20.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I saved tomorrow's grocery list as /sdcard/Download/grocery-list.txt; can you show me what I put on it?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "That markdown note about camping gear in Documents — what does it say again?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I just exported a CSV from the bank app to /sdcard/Download/transactions.csv. Let me look at the text before I share it.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "There's a recipe file in my notes folder at /sdcard/Notes/shakshuka.txt. Pull up the contents.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I wrote an apology draft earlier and forgot the wording. It's in /sdcard/Documents/apology.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "The log I generated a minute ago is /sdcard/Android/data/com.example.sync/files/last-sync.log. Open it.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you bring up the raw JSON from /sdcard/Download/api-response.json?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I dropped a file called poem-final-maybe.txt in Downloads; read it back so I can cringe.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to check what I actually typed into that config backup before I overwrite it.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the text from /sdcard/Documents/journal-after-therapy.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I know the file is on the phone somewhere: /sdcard/Download/wifi-passwords.txt. I need the contents, not metadata.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can we look at the body of the markdown draft I was editing on the bus?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open /sdcard/Movies/subtitles.srt so I can see the dialogue text.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to read the exported chat transcript file, not search for it.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "That tiny README in Downloads, what's actually written inside?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "My friend sent me a plain text checklist and I saved it under /sdcard/Documents/chores.txt — display it.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Please open /sdcard/Documents/landlord-questions.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need the contents of /sdcard/Download/nginx.conf so I can compare it mentally.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The file itself is the thing I care about here. Show me what's in /sdcard/Download/manifest.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read back /sdcard/Documents/draft-vows.txt without changing anything?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Before I send this markdown to Maya, let me see the saved text one more time.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What did I write in that txt called dad-gift-ideas? It's on the sdcard.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the words inside /sdcard/Documents/Scanned Forms/ocr-output.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I don't need a summary, I need the raw file contents from /sdcard/Documents/snippets.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull up the text in my cue-cards file from the Music folder.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you open /sdcard/Download/bank-export.csv so I can inspect the rows as text?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "The answer should already be in a local file named /sdcard/Download/temp-notes.md. Read it.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I wrote a rough breakup text into a note file. Please show me the embarrassing thing.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Display the body of my saved shell script notes file.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just need to see what /sdcard/Documents/contract-notes.txt says, not edit it or move it.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open /sdcard/Documents/meds-tracker.txt so I can check tonight's dose notes.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's in /sdcard/Download/release-notes-from-slack.txt?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the literal contents of /sdcard/Download/sample_payload.json.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you show me the text from my study guide markdown?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Bring up the prompt template file I keep reusing for Claude.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "The source of truth is /sdcard/Documents/final-copy.txt. Let's read that.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please reveal what is inside /sdcard/Documents/voiceover-script.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I saved the Wi‑Fi debug output to /sdcard/Download/wifi-debug.txt. Open it and show me.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "My exported todo list is sitting in Downloads; let me read it from there.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "There should be a plain text file called names-for-cat.txt. What's inside?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "read /sdcard/Notes/notes.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "cat /sdcard/Download/file.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open /sdcard/Documents/file.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show me the text in /sdcard/Download/thefile.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read /sdcard/Download/todo.txt pls",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wats in /sdcard/Notes/weekend-todo.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open /sdcard/Documents/ideas.md rn",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need txt from /sdcard/Download/log.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read file at that path /sdcard/Download/meh.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u open /sdcard/Notes/list.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "lemme see /sdcard/Documents/plan.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read first part of /sdcard/Recordings/biglog.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "skip 500 chars in /sdcard/Download/biglog.txt then read",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show raw /sdcard/Download/out.json",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "txt inside /sdcard/Documents/freeverse.txt?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open the dang file /sdcard/Download/ugh.md",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "cat /sdcard/Download/.zshrc",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need content not info for /sdcard/Download/readme.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read /sdcard/Documents/brain dump.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what did i write in /sdcard/Notes/late-night.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "load /sdcard/Download/trace.log but only first 1200 chars",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read /sdcard/Download/trace.log from offset 200",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo open /sdcard/Documents/song.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "gimme contents of /sdcard/Download/list.csv",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show /sdcard/Download/err.log start at 9k",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read /sdcard/Documents/uni essay.md first 700 chars",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open text file i saved in downloads: /sdcard/Download/nope.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "plz read /sdcard/Documents/ok.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wtf is in /sdcard/Download/mystery.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read this path /storage/emulated/0/Download/a.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show text frm /sdcard/Download/config.yml",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "r e a d /sdcard/Documents/note.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open /sdcard/Download/space name.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need 600 chars from /sdcard/Download/spam.log starting at 1000",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read /sdcard/Documents/ßeta.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "contents?? /sdcard/Download/plan.md",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open file not folder /sdcard/Documents/check.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read /sdcard/Download/x.txt max 20",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show me whats in /sdcard/Documents/meeting.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "cat that saved txt: /sdcard/Download/blah.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open /sdcard/Download/app-release.apk. I know it isn't plain text, but I still want to see what the read gives back.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Can you open /sdcard/Pictures/banner.png? Even if it isn't text, show me the file read result.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Try opening /sdcard/Movies/clip.mp4 from storage. I mostly want to know what reading it returns.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Read /sdcard/Download/archive.zip for me. If it isn't readable as text, that's fine.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Open /sdcard/Download/report.pdf and show me what the file read returns.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Please read /sdcard/Download/model.bin. I know it may not come back as normal text.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Open /sdcard/Music/demo.mp3 for me. If it's not text, just show the read result.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Can you read /sdcard/Download/firmware_v1.0.7.bin? I still want the output even if it's binary.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Try to open /storage/emulated/0/DCIM/Camera/IMG_20260414_120011.jpg and show me what comes back.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Read /sdcard/Download/protobuf_dump.dat for me, even if the output isn't human-readable.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Open /sdcard/Download/slides.pptx and show me whatever reading it returns.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Can you open /sdcard/Download/contracts.docx? I want to see what comes back when it's read.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Open /sdcard/Download/font.ttf and show me the result of reading it.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Read /sdcard/Download/database.sqlite-wal. If it isn't text, that's still okay.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Please open /sdcard/Download/backup.ab and show me what you get.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Can you read /sdcard/Download/ebook.epub straight from the device and show the result?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Load /sdcard/Download/scan.heic and show me what reading the file returns.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Try opening /sdcard/Download/capture.pcap. I know it may not look like plain text.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Try opening /sdcard/Android/obb/com.game.studio/main.42.com.game.studio.obb and show me what comes back.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Read /sdcard/Download/tensorflow-lite-model.tflite for me, even if the output is only binary-file info.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Open /sdcard/Download/meeting agenda.txt and show exactly what it says.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you read /sdcard/Documents/sermon-outline.md for me?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I only want a peek at /sdcard/Download/notes_from_call.txt, like the first 500 chars, not the full wall of text.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "read /sdcard/Download/patch.diff",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What did I save in /sdcard/Documents/thank-you-card-draft.txt?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show the content of /sdcard/Download/boring-but-important.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open /sdcard/Documents/meal-prep.tsv as text.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you jump into /sdcard/Download/telemetry.log at offset 45000?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need to read the local file where I kept the baby-name shortlist: /sdcard/Documents/baby-names.txt.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "pls open /sdcard/Download/i_guess_this_is_it.txt",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read the markdown file in Downloads called release-plan-v3.md.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me /sdcard/Documents/house-rules.txt because I forgot rule number whatever.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read /sdcard/Download/metrics.log starting from character 250000 and return 1500 characters.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you open /sdcard/Documents/playlist-ideas.txt and just return the saved words?",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "The file path is /sdcard/Download/launch-checklist.txt — let me see the contents.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open /sdcard/Documents/midnight-thoughts.md from offset 30.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need to know what's in /sdcard/Download/tab-separated-weirdness.tsv.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "read dat file /sdcard/Download/ok-seriously.log first 50 chars",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Let me read /sdcard/Documents/rehearsal-notes.txt before I walk on stage.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Try opening /sdcard/Download/design.sketch. Even if it isn't plain text, show me what reading it returns.",
+    "labels": [
+      "read_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "edge_case"
+  }
+]

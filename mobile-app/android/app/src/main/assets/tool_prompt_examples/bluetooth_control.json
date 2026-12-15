@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Is Bluetooth on right now?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "BT status?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Check whether bluetooth is enabled on my phone.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn Bluetooth on.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Bluetooth settings.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show my paired Bluetooth devices.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List bonded devices.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "What earbuds are paired with this phone?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Take me to the Bluetooth screen.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to pair a new speaker, open the Bluetooth menu.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "My headphones won't connect, is BT even enabled?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Toggle BT off to save battery.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which watches and fitness trackers have I bonded with?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Help me hop into Bluetooth settings fast.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Is my phone currently discoverable to other devices over Bluetooth?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me a list of all remembered Bluetooth gadgets.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Before I start my run, confirm my earbuds are paired.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show the Bluetooth adapter state.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn BT on so I can use my car audio.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I want to forget a device, get me to the BT page.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show paired speakers and headphones.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me if bluetooth is off, on, or in the middle of switching?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open the settings page where I can enable Bluetooth.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What Bluetooth devices has this phone already bonded with?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the list of paired devices for my receipt printer.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is the phone's BT radio disabled?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bring up Bluetooth settings so I can connect my keyboard.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show me every paired accessory, not just the active one.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check if my Galaxy Buds are in the bonded list.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand_specific"
+  },
+  {
+    "prompt": "Open bluetooth preferences please.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "bluetooth on or nah",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Need BT state for troubleshooting my watch sync.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "List the devices this phone remembers over Bluetooth.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch the Bluetooth settings panel.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is Bluetooth turning on right now or already on?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What is my adapter name in Bluetooth status?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me the Bluetooth address and current state.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I can't hear Spotify in the car, check whether Bluetooth is enabled.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Let me see paired devices before I reset my earbuds.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take me straight to bluetooth settings, not general settings.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which paired devices are bonded right now?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the page where I can switch bluetooth off.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have any Bluetooth devices paired at all?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please check the Bluetooth status on this handset.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need to connect a barcode scanner, open Bluetooth settings.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show bonded LE devices if there are any.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is bluetooth available on this device?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me my paired device list for BT.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can I get the bluetooth status before I board the plane?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Jump to the Bluetooth menu so I can pair Mom's hearing aids.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What headphones, speakers, and watches are already paired?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "bt settings",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "bt paired devices",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "bt on?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Turn on bluetooth for my game controller.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need to see if the adapter is still turning off.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open Bluetooth so I can connect to the hotel room speaker.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "List all bonded device names and whatever type info you have.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is my phone's bluetooth stack currently active?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take me where bluetooth gets toggled.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show paired car stereos and earbuds.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull up the BT settings screen?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need the bluetooth page because my mouse won't reconnect.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check BT before I try Android Auto again.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What bonded peripherals are saved on this phone?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open bluetooth settings so I can remove an old printer.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is Bluetooth enabled enough for paired devices to show up?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a quick list of remembered bluetooth devices.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show whether Bluetooth is turning_on, turning_off, on, or off.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get me the current Bluetooth state for debugging.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Which devices are bonded to this handset over BT?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the bluetooth page, I need to pair a Nintendo controller.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you verify bluetooth is on before I start the treadmill app?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I want to know if any earbuds are paired without digging through settings.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show all paired bluetooth gadgets including watches and trackers.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need bluetooth status and adapter name.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take me to the place where I can turn BT back on.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "List paired devices for my support call.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "bluetooh on?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open blutooth settings",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what bt stuff is paired rn",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "my speaker isnt showing, is bluetooth disabled",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need bonded devcies list",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "go to bluetooth settngs pls",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show paired hedphones",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "bt statuz",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "turn bt on plz",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "take me 2 bluetooth menu",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Did I ever pair my JBL Flip with this phone?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand_specific"
+  },
+  {
+    "prompt": "Is the car's hands-free system still in my paired devices?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open Bluetooth settings so I can connect a PS5 controller.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need to check whether bluetooth is off because battery is draining.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Which device names are bonded already?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up the screen for Bluetooth toggling and pairing.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you list all paired devices remembered by the adapter?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need Bluetooth on for my glucose monitor.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's the current Bluetooth adapter address?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Before I hand this phone to IT, show the paired bluetooth list.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open Bluetooth settings; I need to attach a thermal label printer.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check if BT is enabled before my Zoom call headset tries to connect.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Do I have any bonded BLE devices saved?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take me into Bluetooth settings to pair a heart-rate strap.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show paired devices count.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's my phone called in Bluetooth right now?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is Bluetooth switched on at the adapter level?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the Bluetooth settings page to troubleshoot my car stereo.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Which bonded devices are dual-mode versus LE?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open BT settings because my stylus won't reconnect.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you see if any device is paired under bluetooth?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I forgot whether I turned bluetooth off after the flight, check it.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "List my remembered bluetooth accessories.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to settings for bluetooth, I need to pair a cash drawer.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is the bluetooth adapter in an unknown state or something normal?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show my phone's BT identity and status.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the paired device roster for a bug report.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open Bluetooth menu ASAP, rental car audio isn't connecting.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me if bluetooth is currently mid-transition.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find out whether any headphones are bonded already.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open bluetooth so I can pair my kid's tablet keyboard.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What bonded devices does this adapter know about?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to verify Bluetooth is enabled before scanning with this trigger handle.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show all paired device names on one screen if possible.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "bring up bt settings for pairing",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "paired bluetooth list please",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "is bt off rn",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "turn bluetooth back on",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "take me to bluetooth setup",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "need to check paired earbuds before leaving",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you open the Bluetooth area so I can forget an old Tesla connection?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is my Amazfit watch still paired?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand_specific"
+  },
+  {
+    "prompt": "Show whether there are zero paired Bluetooth devices.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the screen for adding a new bluetooth device.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need BT status for my bug reproduction notes.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What devices are bonded, including printers and speakers?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bluetooth page please, my Ring scanner needs re-pairing.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you verify if bluetooth is enabled on this Android?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List everything paired over bluetooth, even if it's not connected now.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to know if the phone radio for bluetooth is on before I start setup.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open Bluetooth settings for me; the OBD2 dongle won't connect.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Which devices has this phone bonded with in the past?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me paired devices for Bluetooth troubleshooting at work.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Did I pair any wireless keyboards to this phone?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Take me to Bluetooth because I need to switch it off in the theater.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's the exact current BT state?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need the list of bonded bluetooth addresses.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open bluetooth settings, then I can pair my drone remote.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is bluetooth disabled right now yes or no",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show paired devices saved by the system adapter.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please open the Bluetooth settings screen on Android.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you tell whether BT is turning off?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to see if my Bose QC earbuds are already paired.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand_specific"
+  },
+  {
+    "prompt": "Open the BT page because my insulin pump setup needs it.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "List the phone's bonded accessories and peripherals.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bluetooth control status check.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Go to the bluetooth settings page so I can connect to conference room audio.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show all remembered BT devices on this handset.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I see paired device names before I wipe network settings?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is the adapter named something weird over bluetooth?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open Bluetooth menu for pairing a Brother printer.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What smartwatches are already bonded to this phone?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to know if bluetooth is on before I start nearby share.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take me to bluetooth settings to toggle it manually.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show paired devices because my support agent asked for them.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "is bluetooth enabld",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open bluetooth settins",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "list bonded divices",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "my earbuds wont pair, bt on?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need bluetooth menu for new speker",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "which devics are paired in bt",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "bt toggle screen plss",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show me paired devics and names",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "bluetooth adress and state?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is bt truning on or what",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Check Bluetooth before I unlock the scooter helmet headset.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open BT settings for pairing a portable ECG monitor.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What bonded audio devices do I have saved?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to inspect paired device types for QA.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the Bluetooth screen so I can connect a meeting room clicker.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Are there any paired devices if bluetooth is currently enabled?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show the current bluetooth state and phone name.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "List remembered Bluetooth devices before I sell this phone.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take me to BT settings; I need to pair a warehouse scanner.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you see whether my phone even has Bluetooth available?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need the paired device list, especially speakers.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up Bluetooth settings, my Mazda isn't appearing.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show if bluetooth is on because my Tile tracker won't sync.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What bonded device count do we have on this test phone?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the Bluetooth area for pairing a card reader.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Did I ever pair a smartwatch with this handset?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need BT settings to connect a lav mic receiver.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check whether bluetooth is disabled before bedtime mode kicks in.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show the list of bonded devices and their names.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open Bluetooth settings so I can turn it off quietly?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What's stored in paired bluetooth devices on this phone?",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the BT page for pairing my rowing machine sensor.",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "tell me bluetooth status + name",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "casual"
+  },
+  {
+    "prompt": "paired devices for bluetooth please thx",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "open bt cuz my car wont hook up",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "which headphones are saved in bt",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "is my phone bluetooth on rn pls",
+    "labels": [
+      "bluetooth_control"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  }
+]

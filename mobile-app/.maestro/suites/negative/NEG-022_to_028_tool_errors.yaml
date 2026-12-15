@@ -1,0 +1,29 @@
+appId: com.baymax.app
+tags:
+  - negative
+  - P3
+  - tools
+---
+# NEG-022 to NEG-028: Tool error handling
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Verify chat is functional even without tools configured
+- assertVisible:
+    id: "chat-screen"
+- assertVisible:
+    id: "chat-input"
+
+# Try sending a tool-requiring message without proper config
+- tapOn:
+    id: "chat-input"
+- inputText: "Send SMS to +1234567890: Hello"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+# Should handle gracefully — either error message or permission request
+- assertVisible:
+    id: "chat-screen"

@@ -1,0 +1,21 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-voice"
+    timeout: 30000
+- tapOn:
+    id: "dock-tab-voice"
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 20000
+# Tap top-right where Test button should be
+- tapOn:
+    point: "90%,6%"
+- extendedWaitUntil:
+    visible:
+      text: ".*TTS.*triggered.*|.*TTS.*done.*|.*TTS.*error.*|.*TTS.*playing.*"
+    timeout: 30000

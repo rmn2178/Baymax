@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Record 10 seconds of audio.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start a voice memo right now.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Capture the ambient sound in this room for 15 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Mic on, grab a quick clip.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please record 30 seconds from the microphone and save it.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Make an m4a of what the office sounds like for 20 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Can you tape what I'm about to say? Keep it around 12 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Record a one-minute audio note before I forget this idea.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Listen through the mic and save a short file of the room noise.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need a 3gp clip of the cafe ambience for 25 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Record the birds outside my window for 45 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Grab 8 seconds of audio from the mic so I can test the speaker later.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Start recording audio.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save my next thought as an audio file, maybe 18 seconds tops.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use the phone mic to capture a 5 second sample.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you record what's happening around me for half a minute?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need a quick room-tone recording, 7 seconds is enough.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Capture 40 seconds of ambient noise and keep the output as m4a.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Turn on the microphone and record me humming for 9 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "technical"
+  },
+  {
+    "prompt": "Make a little voice note, around 14 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "I hear a weird rattle in my car engine, capture 20 seconds so I can send it to my mechanic.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Record the baby babbling for 15 seconds please.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take an audio snapshot of this moment.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I want a 3gp recording of the train noise for 33 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you capture a very short microphone sample, about a second long?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Record 59 seconds of my meeting room before people walk in.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need ambient audio from the park for one minute.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Make me a short m4a voice memo.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you record the rain on the balcony for 22 seconds?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Capture whatever the mic hears for the next 11 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "I need a file of the fan noise in here, say 16 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Start a dictation recording for 50 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Grab a recording from the microphone in 3gp format, 10 seconds long.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Record my voice saying the password hint, just 6 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Mic check, record 4 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Save an audio clip of this espresso machine sound for 13 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Record a quick note to self about the dentist appointment.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you capture the room ambience as m4a for 27 seconds?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to sample the AC hum for 19 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please make a 3gp of my voice memo, about 17 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Record the hallway noise outside apartment 4B for 21 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need proof of the upstairs stomping again, grab 24 seconds of audio.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Capture 31 seconds from the microphone and save the clip.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you record me counting to ten? short clip only.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Make an audio file of the blender noise for 12 seconds so I can compare it later.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Start recording with the mic for 28 seconds and keep the output in cache.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Record a 3gp snippet of the subway platform ambience.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I need 44 seconds of audio from this rehearsal room.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you save a microphone recording of my idea before I lose it?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab 3 seconds of room noise for calibration.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "record 10 sec audio pls",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "start mic recoding for 14 seconds",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "specific"
+  },
+  {
+    "prompt": "voice memo rn, like 9 sec",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "can u capture the weird beeping in my kitchen for 18s",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "chat"
+  },
+  {
+    "prompt": "need an m4a of this humming sound asap",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "3gp please. record the room for 20 sec.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "tape this idea before i forget lol",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "mic on 6s save it",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "reocrd the rain for 30 seconds",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "lemme get a quick audio clip of the dog snoring",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "record the old radiator knocking for 26 seconds, i need to show maintenance.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "capture 52 seconds of the classroom before the lecture starts.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "please save a 3gp recording of my grandfather telling the recipe, under a minute.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I want to record the church bells outside for 41 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Use the microphone to catch the clicking sound my bike makes, 23 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save 2 seconds of silence from the room as m4a.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "I need a short field recording of the creek behind the cabin.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Record my pronunciation of Worcester sauce so I can laugh at it later.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Can you capture the office printer noise for 17 seconds?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Make an m4a recording of the ocean surf from here for 35 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want to save a mic recording of this jam session, 55 seconds max.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Capture the station announcement over the speaker for 7 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need a quick voice note for future me about invoice 4821.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Record 29 seconds of the washing machine spin cycle.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please make a 3gp of the hallway echo outside the theater.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Could you grab a mic sample of my cat purring for 10 seconds?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Start an audio recording and stop after 58 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the sound of the espresso grinder, around 8 seconds in m4a.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Make a quick memo while I say the grocery list out loud.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Capture ambient audio from this hotel room for 32 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Record the squeak in this ceiling fan for 11 seconds so I can compare before and after oiling it.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need a tiny 3gp recording of the crosswalk signal beeps.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you save what the room sounds like right now?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "mic memo: project skylark, don't order the blue tiles",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "record about 60 seconds of the river so i can loop it later",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need 3 seconds from the mic to check whether the permission prompt worked.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Grab an m4a of my uncle's toast at dinner, maybe 25 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Record the barking outside building C for 18 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you make a short microphone recording of me practicing French?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need a file of the diesel generator noise for 34 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Please capture the ambience in Terminal 2 gate A14 for 43 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Save a voice note saying call Mara about the lease.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Make a quick audio file from the mic, format m4a, 24 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture 3gp audio of the auction room murmur for 19 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I keep hearing a pop from the vents, record 9 seconds of it if possible.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Start recording my voice memo about chapter 7 edits.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Could you capture the sound of these coins jingling for 4 seconds?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a short room-tone file before we shoot the next scene.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Record the microwave beep pattern for 6 seconds in 3gp.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "capture audio memo dont let me forget the locksmith at 4",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "hey, can you record the thunder for like 27 sec",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make a tiny clip of the room so i can inspect the noise floor later",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chat"
+  },
+  {
+    "prompt": "Record 38 seconds of ambient audio in the museum atrium.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please save the next 12 seconds from the microphone as a file attachment.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Need an audio clip of Leo saying happy birthday to Nana.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Record the sound coming from the breaker box for 14 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Put the mic live and save 36 seconds from this courtyard.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you grab an m4a of the rehearsal piano through the phone mic?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I need a voice memo for submit VAT forms by Friday.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "recording pls 5s kitchen fan",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "can u do a 3gp recording of the playground noise, 21 sec",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Take a microphone sample of this vinyl crackle for 16 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Start a brief audio capture for the room around me, no longer than 10 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save 47 seconds of the market noise outside stall 19.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "I want a quick memo of me saying the Wi-Fi password for grandma.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you record the cicadas tonight for 54 seconds?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Make a 3gp clip of this elevator motor sound.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture the ambient buzz in this coworking space for 18 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need an m4a note: check on parcel 7Z19 tomorrow morning.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Record the fountain in Plaza de España for 23 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I want to record the smoke detector's weird chirp for a short clip while it's doing it.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you save the next 15 seconds of room audio in m4a?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "make audio memo: ask devon about api keys",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need to document the landlord's door buzz, grab a 7 second clip right now.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Record the applause after the school play for 30 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please capture a 39-second audio file of the lobby piano.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Use the microphone to make a short memo for my therapist questions.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the room sound saved as 3gp because the file can be rough.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Capture 42 seconds of the generator room hum behind the stage.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you record me saying all the medication names once?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need a tiny microphone recording of the aquarium pump.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Record the buzz from my laptop charger for 5 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Save an m4a clip of the hostel hallway at 2 a.m., around 20 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start audio capture for 13 seconds, just whatever the mic hears.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "voice note me saying the serial number from the router sticker",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Could you make a 3gp of the flea market ambience for 28 seconds?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Grab the sound of this old floorboard creaking, maybe 6 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a clip of my niece reading page 14 aloud.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Please record 37 seconds of the crowd outside the stadium.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Capture a memo while I explain the bug I hit in build 314.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "mic file of the kettle whistling, 9 sec, thx",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "I want 46 seconds of ambient sound from the ferry deck.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you record the sound test in this auditorium as m4a?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Make an audio note saying bring passport photos to visa appointment.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need to hear whether the new fridge still clicks, capture 18 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save a short 3gp from the mic of the street musician downstairs.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Record the room for 10 seconds so I can check the background noise level later.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please grab 57 seconds of monsoon rain hitting the roof.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "audio memo: tell Jen the code is 4816 and not 4186",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you capture the squeal from the shopping cart wheel for 8 seconds?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Make a microphone recording of the chapel reverb after I clap.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need a 3gp voice memo because storage isn't important here.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Record my son practicing the violin for 26 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture the clatter of dishes from this diner for 14 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Start a short recording of this room's ambience in m4a format.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need the next 5 seconds from the mic as an audio file, nothing fancy.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "recording of the harbor horns please, maybe 22 secs",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you save a quick voice note about task PR-882?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want the microphone to capture this fluorescent ballast buzz for 17 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "terse"
+  },
+  {
+    "prompt": "Make a 3gp ambient recording from inside the parking garage.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please record 12 seconds of the creek under the bridge.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a memo while I say the passphrase for the lockbox.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Capture the whirr of the sewing machine for 18 seconds in m4a.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you record this alley at night for 30 seconds? I want the soundscape.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "voice note before I chicken out: ask for the raise tomorrow",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture 49 seconds of the busker on 5th and Main.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Make a mic recording of me spelling my email address slowly.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Please save a 3gp clip of the rain gutter dripping for 11 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I need to capture the sound of my coffee grinder before it dies completely.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "record the room tone for ADR reference, 15 sec should do",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you make a short m4a of this fountain pen scratching on paper?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Grab the next 20 seconds from the phone mic and save the file path.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want an audio file of the pharmacy waiting area for 24 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to catch the rattle in the dashboard on this road, 16 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Save a quick recording of Aunt May telling me the tamale recipe.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you record 53 seconds of the laundromat background noise?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Make a 3gp clip of the crowd chanting outside city hall.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need an m4a voice memo for the sentence I'm practicing in Japanese.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Record the hum of the server closet for 9 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "please just capture audio of whatever this strange tapping is",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Take a one-off microphone recording of the leaves rustling outside tent 6.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you save 32 seconds of the arcade noise in 3gp?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a tiny memo that says renew domain on 2026-05-01.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Record the echo under this underpass for 7 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want to capture the sound of Nora laughing right now.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please create an m4a of the newsroom ambience, around 18 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "record quick note: invoice A-771 was already paid",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the microphone on for 40 seconds to capture this meditation bell session.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Grab a 3gp recording of my backpack zipper sound for 3 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Could you record a short voice note while I say the hotel room number and safe code?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Capture the soft hiss from the radiator valve for 12 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I need a room ambience file from this Airbnb, maybe 27 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Save the next 6 seconds of mic input as m4a.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "hey record my cousin doing the impression again lol",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make an audio memo about the patch cable routing before setup starts.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please record the soft clunk in the washing machine for 11 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you save an m4a of the courtyard fountain after midnight?",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a 3gp clip of the snack cart bell for 5 seconds.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat"
+  },
+  {
+    "prompt": "Record my grandmother saying the soup recipe before dinner ends.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Capture 28 seconds of the wind rattling this window frame.",
+    "labels": [
+      "audio_record"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "descriptive"
+  }
+]

@@ -1,0 +1,46 @@
+appId: com.baymax.app
+tags:
+  - config-e2e
+  - P2
+---
+# CFG-022 to CFG-030: Capabilities & proactive config
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# CFG-022/023: What BAYMAX is allowed to do? — capability toggles
+- scrollUntilVisible:
+    element: "What BAYMAX is allowed to do?"
+    direction: DOWN
+- tapOn: "What BAYMAX is allowed to do?"
+- waitForAnimationToEnd
+
+# CFG-024/025: What BAYMAX Remembers
+- scrollUntilVisible:
+    element: "What BAYMAX Remembers"
+    direction: DOWN
+- tapOn: "What BAYMAX Remembers"
+- waitForAnimationToEnd
+
+# CFG-026: Acts on Her Own — proactive config
+- scrollUntilVisible:
+    element: "Acts on Her Own"
+    direction: DOWN
+- tapOn: "Acts on Her Own"
+- waitForAnimationToEnd
+
+# CFG-030: GPU layers in Local Intelligence
+- scrollUntilVisible:
+    element: "Local Intelligence"
+    direction: DOWN
+- tapOn: "Local Intelligence"
+- waitForAnimationToEnd
+
+# CFG-031: Permissions section
+- scrollUntilVisible:
+    element: "Permissions"
+    direction: DOWN
+- tapOn: "Permissions"
+- waitForAnimationToEnd

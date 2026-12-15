@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Send a Telegram bot message to my default chat saying build finished.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post \"deploy complete\" through the configured Telegram bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the Telegram Bot API to notify my group that the server is back up.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send this status update via my Telegram bot: all tests passed.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire off a Telegram message saying lunch moved to 1pm.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push a bot notification to Telegram that backup job 7 succeeded.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message my Telegram channel with \"new beta is live\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send \"meeting starts in 10\" to the bot's chat?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Broadcast \"flash sale ends tonight\" via Telegram bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Post a plain text alert to Telegram without opening the app.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use the HTTP Bot API to send \"printer is jammed again\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Call Telegram sendMessage with text \"sync completed\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Deliver this note to Telegram: don't forget mom's prescription.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell my subscribers on Telegram that the stream is starting now.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send \"ETA 6:45\" to my Telegram group.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Drop a quick Telegram bot message saying I landed safely.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Notify the monitoring channel on Telegram that CPU is back under 70%.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Post \"warehouse door closed\" using my configured bot token.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send an API-based Telegram message to @night_ops saying runner offline.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use bot token 123:abc to send \"hello from staging\" to chat_id -100222333.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send this text through Telegram bot with Markdown: *Build passed* on `main`.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram bot send: <b>Payment received</b> using HTML parse mode.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you push a MarkdownV2 message to Telegram saying *Disk cleaned*?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post this formatted Telegram message with HTML: <i>Doors locked</i>.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send \"*Reminder:* dentist at 4\" to Telegram using Markdown.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use MarkdownV2 and send `_quiet hours enabled_` to my bot chat.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Deliver an HTML Telegram message with <code>txn_4932</code> in it.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message Telegram with bold and italic formatting, use the bot API not the app.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send a formatted alert to my Telegram channel that says <b>Hotfix deployed</b>.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send this as MarkdownV2 over Telegram bot: `pod restarted`.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post the screenshot I just took to Telegram via the bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Upload /sdcard/Pictures/error.jpg to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send this image to my Telegram channel with no caption.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push /storage/emulated/0/DCIM/Camera/IMG_20260414_090122.jpg through the Telegram bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you bot-send the PNG from /sdcard/Download/chart.png to my group?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Telegram bot: send photo_path /sdcard/Screenshots/login-fail.png.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Share the latest screenshot to Telegram without opening Telegram itself.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Upload the photo /sdcard/Pictures/receipt.jpeg to @family_updates.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send /storage/emulated/0/Pictures/meme.webp to my configured Telegram chat.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Push this GIF to Telegram bot chat: /sdcard/Download/dance.gif.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post a picture to Telegram saying \"front gate camera frame\" as the caption.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the image /sdcard/Pictures/cat.png with caption \"office visitor\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Telegram Bot API: upload photo /sdcard/Screenshots/build.png and caption it \"nightly green\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you send this screenshot to Telegram with caption build fixed?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use my default bot to post /sdcard/Download/menu.jpg with caption \"today's lunch\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send /sdcard/Pictures/sunrise.jpg to chat_id -10012345 with caption \"dock at 6am\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Upload the image and label it \"broken seal on package 184\" in Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram bot, fire this picture over with the caption \"parking spot B7\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need this PNG in Telegram with a short caption: \"v2 graph\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post the photo from /sdcard/Download/whiteboard.png and say \"ideas from standup\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send this mp4 to Telegram bot: /sdcard/Movies/demo.mp4.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Upload the video clip /storage/emulated/0/Movies/doorcam.mov to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Push a short recording to my Telegram channel.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bot-send /sdcard/DCIM/Camera/VID_7781.mp4 to @ops_media.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you send this video to Telegram without launching the Telegram app?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Telegram HTTP API: upload /sdcard/Download/crash-repro.mp4.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post the movie file /sdcard/Movies/walkthrough.avi to my Telegram group.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send that screen recording to Telegram bot chat.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the bot token to deliver this mp4 to chat_id -100999.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Upload /sdcard/Movies/inspection.mov with caption \"elevator noise\" to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send this video clip and caption it \"before fix\" in Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post /storage/emulated/0/Movies/demo.mp4 with caption \"checkout flow\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Telegram bot: send the recording saying \"camera 2 at 03:14\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push the mp4 with note \"customer reported flicker\" to my channel.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send this video to Telegram and add caption \"render stutter\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send document /sdcard/Download/report.pdf to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Upload the file /sdcard/Documents/invoice-April.pdf through the Telegram bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Push this PDF to my Telegram channel with caption \"signed copy\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram bot send /storage/emulated/0/Download/logs.zip to @debug_drop.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you send the spreadsheet /sdcard/Download/q2-budget.xlsx to Telegram?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send the attachment /sdcard/Download/terms.docx to my configured bot chat.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Deliver /sdcard/Download/release-notes.txt to Telegram via Bot API.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post this file to Telegram: /sdcard/Download/site-survey.pdf.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Upload /sdcard/Documents/contract.pdf and caption it \"client signed\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send the document /sdcard/Download/scan.pdf saying \"passport copy\" in Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Telegram bot: push /sdcard/Download/backup.tar.gz with caption \"nightly snapshot\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you send /storage/emulated/0/Documents/spec.pdf to chat_id -10012345 with caption \"draft 4\"?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Drop the file /sdcard/Download/report-final.pdf into Telegram and label it \"board version\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use Telegram bot to upload /sdcard/Download/receipt.pdf with note \"refund docs\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send this generic document file over Telegram bot, no app, just API.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use my configured Telegram bot and default chat for \"build queue drained\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send \"sensor battery low\" to @warehouse_alerts on Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use bot token 777:XYZ but keep the default Telegram chat and send \"manual override active\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send \"rotation done\" to chat_id -100456 using the saved bot token.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post /sdcard/Pictures/pallet.jpg to @dock_team using the default bot config.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use bot token 111:ABC to upload /sdcard/Download/diagram.png to @eng_channel.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send /sdcard/Movies/clip.mp4 to chat_id -100888 with caption \"forklift issue\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "With the configured bot, upload /sdcard/Documents/manifest.pdf to @imports.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Telegram bot please send \"good morning crew\" to chat_id -10070001.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use my saved Telegram settings and post the screenshot from /sdcard/Screenshots/bug.png.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I don't have Telegram installed, just use the bot API to send \"call me when free\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need this sent to Telegram over the internet, not through the app: \"router rebooted\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Notify my Telegram subscribers that episode 8 is up.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Push the build-finished thing to that Telegram chat.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you drop a note in Telegram that the nanny is here?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell the Telegram channel the patio table is reserved for 8.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Post to Telegram that the milk has been delivered.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram-bot this: rehearsal starts at 7 sharp.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire a Telegram alert for \"water leak under sink\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you use the Bot API and let my chat know the job timed out again?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send the photo from the loading dock camera to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put that screen capture in Telegram for the QA group.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Upload the bug screenshot to my Telegram bot chat.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send the receipt pic to Telegram so I don't lose it?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post the image from /sdcard/Camera/IMG_5560.jpeg to the channel.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Ship this picture over Telegram bot to @art-drop.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Telegram API, send my screenshot file /sdcard/Screenshots/payment-error.png.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please forward this local image file to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the whiteboard photo in Telegram before I leave.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push /sdcard/Pictures/label_printer_fail.jpg into that Telegram group.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Share the clip from the doorbell camera on Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the screen recording I saved a minute ago to Telegram bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Upload this MOV to the Telegram channel for review.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you post my mp4 walkthrough in Telegram?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Telegram bot please send /sdcard/Movies/trimmed-issue.mp4.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put the customer video into Telegram with caption \"reported lag\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the dashcam clip to my Telegram group.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Push /storage/emulated/0/DCIM/Camera/VID_9912.mp4 to @incident_media.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need this avi file posted to Telegram right now.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post the elevator recording in Telegram and tag it \"stuck between floors\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the PDF I downloaded to Telegram bot chat.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Upload my report file to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Telegram API, send /sdcard/Download/bank-statement.pdf to my private channel.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you push this document to Telegram with caption \"for legal\"?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send the zip archive /sdcard/Download/export.zip to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post /sdcard/Documents/lease.pdf in the Telegram group.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the bot to upload the file I just saved, report-final-final.pdf, to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need this spreadsheet sent to Telegram before noon.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Drop /sdcard/Download/oncall-rotation.csv into @team_planning via Telegram bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send the scanned form to Telegram with note \"HR copy\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use HTML parse mode and send <b>Door forced open</b> to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please send a Markdown message to Telegram saying *flash freeze warning*.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Push this HTML-formatted bot message: <a href='https://status.example.com'>status</a>.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send `_airplane mode test_` over Telegram using MarkdownV2.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Telegram Bot API: post <code>retry_count=4</code> with HTML mode.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use Markdown and send \"*Invoice paid* by Acme\" to my channel.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bot-send the photo /sdcard/Pictures/repair.jpg with caption <b>after fix</b> using HTML.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Upload /sdcard/Movies/demo.mp4 with caption *beta walkthrough* in Markdown.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send /sdcard/Documents/spec.pdf and caption it <i>customer copy</i> via HTML parse mode.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post /sdcard/Pictures/map.png with caption `_route b_` using MarkdownV2.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you send a Telegram message in MarkdownV2 that says *job 17 complete*?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send the file /sdcard/Download/alert.pdf to @opsdocs with caption *sev2*.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use saved Telegram settings to send <b>System restored</b>.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post to @mychannel via bot API: \"doors open at 8\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send this through my Telegram bot to -1001234567890: shift covered.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram sendMessage to @river_club with text \"kayaks are ready\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the configured chat_id and this explicit bot token to send \"check coolant\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the default bot token but override destination to @release_feed for \"v1.9 shipped\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send /sdcard/Pictures/IMG-2026-04-14.png to -100808080 with caption \"new sign\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Upload /sdcard/Movies/site.mov to @field_team with caption \"roof inspection\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Push /sdcard/Download/purchase-order.pdf to -100333444 with caption \"vendor copy\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post \"Sonia is outside\" to my Telegram bot chat please.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell @choir_updates on Telegram that rehearsal room changed to B12.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send \"generator fuel at 35%\" to -1009012 over Telegram bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use my bot to notify Telegram that the package locker is full.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a Telegram bot alert for \"garage door left open\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please shoot this note to Telegram: dog walker came at 2:05.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put \"we're at table 16\" in my Telegram group.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drop \"leaving now, 20 min away\" into Telegram via bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram bot, say \"new RSVP from Elena\" in the channel.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you send \"air purifier filter replaced\" through Telegram Bot API?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "bot send telegram msg saying ferments ready downstairs",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "tg bot pls send \"prod db restarted\" to ops chat",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "send this foto to telegram bot /sdcard/Pictures/door.png",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "send vid to tg bot /sdcard/Movies/test.mp4 cap \"lag\"",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "push pdf to telegram /sdcard/Download/id-scan.pdf",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "use telegram api not app send \"on my way\"",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "ship screenshot to tg @qa_room",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "telegram bot sendMessage \"mom reached home\"",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "post this png 2 telegram with caption \"meter reading\"",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "typo",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "send doc to -10012345 caption \"bank copy\"",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I need that Telegram bot thing to send the crash screenshot to the team.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you use my bot and post the report PDF where the auditors can see it?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Without opening Telegram, send a quick note that the babysitter has arrived.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use the Telegram HTTP API to drop today's menu photo in the family channel.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please deliver the checkout screen recording to Telegram for the mobile devs.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send the signed contract file to Telegram and call it \"executed version\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push a MarkdownV2 Telegram message saying *ship date moved to Friday*.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put this warehouse snapshot into Telegram with caption \"bay 3 damage\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the mp4 from my Downloads folder to Telegram with note \"speaker buzz\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Upload the PDF receipt to @expense_queue using the Telegram bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you message my Telegram channel that court starts at 9:30?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use HTML and send <b>Class cancelled</b> to the Telegram group.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post the image file /sdcard/Pictures/seatmap.png to Telegram bot chat.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bot API please send /sdcard/Download/incident.pdf with caption \"customer copy\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a Telegram bot post for \"wash cycle done\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the local file /sdcard/Download/debug.txt to my Telegram chat.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put /sdcard/Pictures/fridge.jpg on Telegram and caption it \"before restock\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use my configured Telegram bot to send the phrase \"all clear on floor 2\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Upload /storage/emulated/0/Download/parking-pass.pdf to Telegram.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send a Telegram bot message with Markdown saying *server warmup complete*.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you post /sdcard/Movies/boarding.mp4 to @trip_log on Telegram?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Telegram bot, upload /sdcard/Pictures/flyer.png to @club_news with caption \"final poster\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Deliver \"coffee machine fixed\" to chat_id -100424242 via Telegram bot.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use bot token 555:DEF and send /sdcard/Documents/brief.pdf to @case_room.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post this Telegram bot alert: <i>sprinklers test at 5</i>.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the whiteboard png to Telegram and caption it \"April roadmap\".",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Upload the gif /sdcard/Download/preview.gif to my Telegram channel.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Telegram API upload document /sdcard/Download/evidence.pdf to -100111222.",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you send \"gate code changed to 4821\" through the configured Telegram bot?",
+    "labels": [
+      "telegram_bot_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  }
+]

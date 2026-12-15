@@ -1,0 +1,54 @@
+appId: com.baymax.app
+---
+# E2E Voice STT Test — Deepgram
+# Pre-requisites: 
+#   1. System audio output set to BlackHole 2ch
+#   2. Emulator "Virtual microphone uses host audio input" = ON
+#   3. App already past onboarding with Deepgram key configured
+
+- launchApp:
+    clearState: false
+
+# Wait for app to fully load
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# Navigate to Voice tab
+- tapOn:
+    point: "12%,94%"
+
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Verify we're on voice screen
+- extendedWaitUntil:
+    visible: "voice-screen"
+    timeout: 5000
+
+# Wait for voice engine to initialize 
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 15000
+
+# Take screenshot showing listening state
+- takeScreenshot: /tmp/e2e_stt_01_listening.png
+
+# Now play speech through BlackHole → emulator mic
+- runScript:
+    file: scripts/play_test_speech.sh
+
+# Wait for the transcript to appear (give time for audio routing + transcription)
+- extendedWaitUntil:
+    visible: ".*chocolate.*"
+    timeout: 20000
+
+# Take screenshot showing transcription result  
+- takeScreenshot: /tmp/e2e_stt_02_transcript.png
+
+# Wait for agent response
+- extendedWaitUntil:
+    visible: "Processing"
+    timeout: 10000
+
+# Take final screenshot
+- takeScreenshot: /tmp/e2e_stt_03_response.png

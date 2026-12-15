@@ -1,0 +1,18 @@
+appId: com.baymax.app
+name: "E2E: gui_key + gui_dump_ui — press HOME then dump UI hierarchy"
+tags:
+  - e2e
+  - gui
+---
+- launchApp
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "new-chat-button"
+- tapOn:
+    id: "chat-input"
+- inputText: "Use gui_key tool to press HOME. Then use gui_dump_ui tool to list elements on screen."
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "elements|hierarchy|FrameLayout|Launcher|android.widget|Sent key|HOME"
+    timeout: 90000

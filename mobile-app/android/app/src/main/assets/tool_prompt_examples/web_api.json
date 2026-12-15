@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Call this REST endpoint and show me the body plus status code: https://api.example.com/v1/status",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "GET https://jsonplaceholder.typicode.com/posts/1 and tell me what comes back",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "curlish"
+  },
+  {
+    "prompt": "Hit api.example.com/health for me",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you query https://api.github.com/repos/octocat/Hello-World ?",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Check this API URL: https://httpbin.org/get",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a GET request to https://api.weather.test/current?city=Berlin",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch https://service.acme.dev/v2/users/481",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Call the endpoint api.mycorp.internal/v1/ping",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Please request https://api.example.org/customers/993/orders?limit=5",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open this API, not the website: https://inventory.example.net/api/items/42",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Need the raw API response from https://api.space-agency.test/launches/next",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you ping https://status.example.com/api/check and tell me the HTTP code",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "GET the profile JSON from https://api.social.test/users/maya",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call this endpoint with default settings: https://demo.example.io/version",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Request api.contoso.dev/v1/projects/88/tasks?state=open",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "what does https://reqres.in/api/users?page=2 return",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Try this service URL: https://maps.example.test/api/geocode?zip=94107",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "send a GET to https://api.finance.test/rates/USD/EUR",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "curl equivalent: GET https://api.example.com/v2/features",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "curlish"
+  },
+  {
+    "prompt": "Quick check on https://backend.example.org/api/alive",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you hit https://api.music.test/albums/rumours/tracks",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Look up the API response for https://api.travel.test/flights/AB123",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "please call customer-api.example.com/v1/accounts/00017/balance",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "GET https://api.example.com/search?q=wireless+charger&limit=3",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only need the endpoint response from https://petstore.swagger.io/v2/store/inventory",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "POST this JSON to https://api.example.com/v1/leads: {\"name\":\"Ava Chen\",\"email\":\"ava@example.com\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a POST request to api.example.net/v1/messages with body {\"text\":\"hello\",\"urgent\":false}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Create the record via https://crm.example.test/api/contacts using {\"firstName\":\"Noah\",\"lastName\":\"Patel\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Hit this webhook with POST: https://hooks.example.dev/incoming/abc123 and payload {\"event\":\"test\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "webhook"
+  },
+  {
+    "prompt": "Can you send {\"sku\":\"TSHIRT-XL\",\"qty\":2} to https://shop.example.org/api/cart/add",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need to POST signup data to https://api.startup.test/register",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "POST https://httpbin.org/post with {\"debug\":true,\"source\":\"android\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "curlish"
+  },
+  {
+    "prompt": "Please create a ticket at api.support.test/v1/tickets using JSON {\"subject\":\"Printer offline\",\"priority\":\"high\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Forward this payload to https://events.example.com/webhook/orders: {\"orderId\":9041,\"status\":\"paid\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "webhook"
+  },
+  {
+    "prompt": "post this nested json to https://api.example.com/v1/profile {\"name\":\"Lina\",\"prefs\":{\"theme\":\"dark\",\"lang\":\"en\"}}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a POST to api.todo.test/items with {\"title\":\"buy oat milk\",\"done\":false}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "I need to call https://notify.example.io/push with body {\"token\":\"fake-token\",\"title\":\"Hi\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "POST a JSON array to https://api.example.net/v1/bulk/users: [{\"id\":1},{\"id\":2}]",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Send {\"message\":\"hello 🌍\",\"channel\":\"general\"} to https://chat.example.dev/api/send",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Make a POST request to https://api.example.com/v1/notes with an empty JSON body if needed",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Use PUT on https://api.example.com/v1/users/42 with {\"name\":\"Riley Moss\",\"role\":\"admin\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Replace the customer record at api.example.org/v2/customers/42 using {\"email\":\"new@example.org\",\"active\":true}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "PUT https://httpbin.org/put body {\"mode\":\"full\",\"version\":7}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "curlish"
+  },
+  {
+    "prompt": "Can you update https://inventory.example.test/api/items/9001 with {\"price\":19.99,\"stock\":14}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Send a full replacement payload to https://api.school.test/students/118",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need a PUT request to api.devices.test/v1/thermostats/22 using {\"targetTemp\":21}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Overwrite this resource: https://api.blog.test/posts/300 with {\"title\":\"Fixed headline\",\"body\":\"Updated copy\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "PUT new settings to https://service.example.net/user/7/preferences {\"emailOptIn\":false,\"timezone\":\"Europe/Berlin\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "replace the config at https://ops.example.dev/api/config/current with {\"featureFlag\":true}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "lowercase"
+  },
+  {
+    "prompt": "Upload this JSON as a PUT to api.example.com/v1/layouts/homepage {\"sections\":[\"hero\",\"faq\"]}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Set the entire profile object on https://api.social.test/profiles/zoe using {\"bio\":\"coffee first\",\"city\":\"Portland\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "PUT to https://api.example.com/v1/warehouse/bin/A-19 and show me the response",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Patch just the email on https://api.example.com/v1/users/42 to {\"email\":\"rhea@example.com\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "PATCH https://httpbin.org/patch with {\"status\":\"archived\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "curlish"
+  },
+  {
+    "prompt": "Can you send a patch request to api.crm.test/v1/contacts/884 with {\"phone\":\"+1-415-555-0142\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Update only the shippingAddress field at https://orders.example.org/api/orders/5501",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to modify part of the record via https://api.example.dev/items/91 using JSON {\"color\":\"blue\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "PATCH this endpoint please: https://service.test/users/me/preferences with {\"digest\":\"weekly\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "apply a partial update to api.example.net/v1/projects/18 {\"owner\":\"samir\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Change just one field on https://api.health.test/patients/7 -> {\"allergies\": [\"peanuts\"]}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Send a PATCH for https://api.docs.test/files/abc123 metadata {\"title\":\"Q2 notes\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you patch https://api.example.com/v1/settings with {\"beta\":true,\"cohort\":\"orange\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a small partial update against https://inventory.example.io/api/sku/ABC-9",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "DELETE https://api.example.com/v1/sessions/abc123",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove the record at api.example.net/v1/items/778",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Can you make a DELETE call to https://reqres.in/api/users/2",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please delete https://api.todo.test/tasks/91",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to remove this subscription via https://billing.example.org/api/subscriptions/sub_99",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Delete the webhook registration at https://events.example.dev/hooks/44",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a DELETE request for api.mycorp.dev/v1/cache/keys/homepage",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "drop this resource: https://api.blog.test/comments/839",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Make the API call that deletes user 604 from https://service.example.com/users/604",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "DELETE the draft at https://content.example.net/api/drafts/55 and tell me the status",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hit this endpoint with a bearer token header: https://api.github.com/user/repos",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "auth_header"
+  },
+  {
+    "prompt": "Call https://api.weather.test/forecast with header X-API-Key: demo-key-123",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "custom_header"
+  },
+  {
+    "prompt": "Make a GET to api.example.com/v1/report with Authorization: Bearer test-token and Accept: application/json",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "POST to https://service.example.io/v1/checkins with headers {Authorization: Bearer fake123, X-App-Version: 4.2.1} and body {\"lat\":37.77,\"lng\":-122.42}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "header_heavy"
+  },
+  {
+    "prompt": "I need to call https://api.example.org/private/stats using header x-client-id: android-beta",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "custom_header"
+  },
+  {
+    "prompt": "Send this JSON to https://hooks.example.dev/build with X-Signature and X-Env headers",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "webhook"
+  },
+  {
+    "prompt": "GET https://api.example.net/v2/account with headers for Authorization and Accept-Language en-US",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you query api.finance.test/portfolio with header Authorization: Bearer fake-portfolio-token",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "POST https://api.example.com/v1/feedback with Content-Type application/json and body {\"rating\":5,\"note\":\"works great\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Call https://inventory.example.org/api/scan using header X-Warehouse: east-2",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "custom_header"
+  },
+  {
+    "prompt": "Use a 5 second timeout and GET https://api.example.com/v1/pulse",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "timeout"
+  },
+  {
+    "prompt": "Try https://slow.example.net/report but cap the request at 120000 ms",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "timeout"
+  },
+  {
+    "prompt": "Can you hit api.example.org/v1/snapshot with a 1 second timeout",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Run a POST to https://api.example.dev/jobs with body {\"job\":\"refresh\"} and timeout 3000ms",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "timeout"
+  },
+  {
+    "prompt": "I want to call https://service.example.com/test-endpoint with a 60 second timeout",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "timeout"
+  },
+  {
+    "prompt": "Ping this API and don't wait forever: https://backend.example.io/alive",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please use timeout_ms 999999 for https://api.example.com/bulk/export",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Set timeout to 250 ms for https://api.example.com/v1/check and try anyway",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Could you request https://redirect.example.test/api/start and follow any redirects",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "redirect"
+  },
+  {
+    "prompt": "Send a GET to http://short.example.org/r/abc and tell me the final HTTP status after redirects",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "redirect"
+  },
+  {
+    "prompt": "Test whether this API returns a 500: https://api.example.com/v1/fail",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "error_check"
+  },
+  {
+    "prompt": "I need the response from https://api.example.net/not-found even if it's a 404",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "error_check"
+  },
+  {
+    "prompt": "Send the request to https://status.example.io/api/error-case so I can inspect the status code",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debug"
+  },
+  {
+    "prompt": "Check if api.example.dev/v1/downstream is throwing server errors right now",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Make a GET request to https://api.example.com/v1/huge-report; if the body is enormous I still want whatever comes back",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "truncation"
+  },
+  {
+    "prompt": "Call https://logs.example.net/api/export and return the response even if it's really long",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "truncation"
+  },
+  {
+    "prompt": "I need the API body from https://api.example.org/text-feed even if it's plain text not JSON",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_type"
+  },
+  {
+    "prompt": "Can you request https://api.example.com/xml/status and tell me the status even if the content type is XML",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_type"
+  },
+  {
+    "prompt": "POST this escaped JSON string to https://api.example.dev/messages {\"text\":\"He said \\\"ship it\\\"\",\"room\":\"eng\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "escaped_json"
+  },
+  {
+    "prompt": "Send {\"tags\":[\"red\",\"sale\"],\"count\":3,\"archived\":false,\"note\":null} to https://api.example.com/v1/catalog/filter",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typed_json"
+  },
+  {
+    "prompt": "POST this Unicode payload to https://lingua.example.net/v1/jobs with {\"sourceText\":\"¿Dónde está la estación?\",\"targetLocale\":\"en\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Need to POST emoji payload to api.chat.test/reactions {\"emoji\":\"🔥\",\"messageId\":\"m_77\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Use GET on https://api.example.com/v1/users?ids=1,2,3,4",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "query_params"
+  },
+  {
+    "prompt": "Fetch https://api.example.org/search?query=jackets&sort=price_desc&page=2",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "query_params"
+  },
+  {
+    "prompt": "Can you call api.example.net/v1/events?from=2026-05-01&to=2026-05-07&city=Tokyo",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Request https://api.example.dev/metrics?app=com.example.mobile&build=8421",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "query_params"
+  },
+  {
+    "prompt": "GET the API endpoint for train departures: https://transport.example.com/api/departures?stopId=4412",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Check package tracking via https://shipping.example.io/api/track/ZX991234567US",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Hit https://api.crypto.test/prices/BTC-USD",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you call https://api.recipes.test/v1/recipes/ramen?include=ingredients",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Use the API at https://scores.example.org/v2/games/20260414/boxscore",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Need the JSON from https://api.library.test/books/isbn/9780143127741",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Please make a request to api.parking.test/v1/zones/12/availability",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Call https://airquality.example.net/api/current?lat=34.05&lng=-118.24",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Could you POST to https://api.example.com/v1/check-password with {\"password\":\"not-a-real-password\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "securityish"
+  },
+  {
+    "prompt": "Send a DELETE for https://api.example.org/v1/invites/expired_44",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put this body on api.example.dev/v1/profiles/u_19 {\"displayName\":\"Mika\",\"pronouns\":\"she/her\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Patch api.example.dev/v1/profiles/u_19 with {\"bio\":\"on a train rn\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Post to https://api.example.net/v1/orders with {\"items\":[{\"sku\":\"A1\",\"qty\":1},{\"sku\":\"B2\",\"qty\":4}],\"coupon\":\"SPRING20\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "nested_json"
+  },
+  {
+    "prompt": "Call https://api.example.com/v1/me with header Authorization Bearer fake-mobile-token and show the status code",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "auth_header"
+  },
+  {
+    "prompt": "Can you test this webhook URL with POST and body {\"ping\":true}: https://maker.example.com/hooks/run",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "webhook"
+  },
+  {
+    "prompt": "Need an API request, not browser stuff: https://api.example.io/v1/articles/slug/how-to-sleep-better",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Could you fire https://api.example.io/v1/articles/slug/how-to-sleep-better/reactions with {\"kind\":\"like\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "get me the response from api.example.com/v1/feature-flags/current",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "POST api.example.com/v1/feature-flags/override {\"flag\":\"newCheckout\",\"enabled\":true}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Delete api.example.com/v1/feature-flags/override/newCheckout",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "PATCH https://api.example.com/v1/devices/iphone-15-pro with {\"owner\":\"Nadia\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Need to update thermostat state via https://api.home.test/v1/rooms/kitchen {\"mode\":\"heat\",\"target\":22}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Please call https://api.example.org/v1/forms/991/submit with {\"answers\":{\"q1\":\"yes\",\"q2\":5}}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "nested_json"
+  },
+  {
+    "prompt": "Can you make a POST request to https://api.example.org/v1/forms/991/submit?preview=true",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "query_params"
+  },
+  {
+    "prompt": "run GET on https://api.example.com/v1/uptime?region=eu-west-1",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "lowercase"
+  },
+  {
+    "prompt": "api call pls https://api.example.net/v1/messages/unread",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "casual"
+  },
+  {
+    "prompt": "pls POST this to api.example.net/v1/messages/read {\"ids\":[\"m1\",\"m2\"]}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u hit https://api.example.org/v1/presence/me",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "do a patch on api.example.org/v1/presence/me {\"status\":\"brb\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "del https://api.example.org/v1/presence/me/session/current",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need to call https://api.example.com/v1/auth/test with header X-Debug: true because login is acting weird",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debug"
+  },
+  {
+    "prompt": "Hit the staging health endpoint for me: https://staging-api.example.com/v1/reports/daily",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "environment"
+  },
+  {
+    "prompt": "POST to staging-api.example.com/v1/reports/daily/run body {\"date\":\"2026-04-14\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "environment"
+  },
+  {
+    "prompt": "Replace run 77 on staging with {\"status\":\"approved\"} at https://staging-api.example.com/v1/reports/daily/run/77",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "environment"
+  },
+  {
+    "prompt": "Clean up the staging report run via DELETE https://staging-api.example.com/v1/reports/daily/run/77",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "environment"
+  },
+  {
+    "prompt": "Can you request https://qa-api.example.net/builds/latest?platform=android",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "environment"
+  },
+  {
+    "prompt": "POST a release note draft to https://qa-api.example.net/builds/notes with {\"version\":\"5.4.0-beta3\",\"text\":\"Fixes push issue\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "environment"
+  },
+  {
+    "prompt": "I want the API response from https://api.example.com/v1/experiments?userId=u_847&device=android",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Patch experiment enrollment at api.example.com/v1/experiments/checkout/enrollments/u_847 {\"bucket\":\"B\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Delete enrollment https://api.example.com/v1/experiments/checkout/enrollments/u_847",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "POST this job payload to https://scheduler.example.org/v1/jobs {\"task\":\"call mom\",\"runAt\":\"2026-04-14T19:30:00-07:00\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Fetch today's scheduled jobs from https://scheduler.example.org/v1/jobs?due=today",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "PATCH scheduler.example.org/v1/jobs/44 with {\"state\":\"done\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Delete scheduled job 44 at https://scheduler.example.org/v1/jobs/44",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Could you hit api.coffee.test/v1/orders/current because the kiosk app is stuck",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Send {\"size\":\"large\",\"milk\":\"oat\"} to https://api.coffee.test/v1/orders",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Patch my coffee order at https://api.coffee.test/v1/orders/2026-0414-99 {\"extraShot\":true}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Cancel order with DELETE https://api.coffee.test/v1/orders/2026-0414-99",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need to test whether https://api.example.dev/v1/batch/import responds with 503 right now",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "error_check"
+  },
+  {
+    "prompt": "Make the request to https://api.example.dev/v1/batch/import with body {\"source\":\"s3://demo-bucket/file.json\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "GET api.example.dev/v1/batch/import/993/status",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Patch api.example.dev/v1/batch/import/993/status {\"state\":\"cancelled\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Try https://api.example.com/v1/devices/scan with headers {X-Device-Id: emulator-5554, X-Platform: android}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "header_heavy"
+  },
+  {
+    "prompt": "POST https://api.example.com/v1/devices/register {\"deviceId\":\"emulator-5554\",\"pushToken\":\"fake_push\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile"
+  },
+  {
+    "prompt": "Update push token via PATCH https://api.example.com/v1/devices/register/emulator-5554 {\"pushToken\":\"fake_push_2\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile"
+  },
+  {
+    "prompt": "Remove the device registration at https://api.example.com/v1/devices/register/emulator-5554",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile"
+  },
+  {
+    "prompt": "Can you call https://api.example.net/v1/support/chats/last?user=maya.ross",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "POST a support reply to https://api.example.net/v1/support/chats/last/messages {\"text\":\"Still seeing the bug\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "PUT https://api.example.net/v1/support/chats/config {\"autoAssign\":true,\"queue\":\"android\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "DELETE https://api.example.net/v1/support/chats/threads/t_447",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Call this endpoint and include Accept-Language: fr-FR -> https://api.example.com/v1/content/home",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "custom_header"
+  },
+  {
+    "prompt": "Need the API output from https://api.example.com/v1/content/home?locale=fr-FR",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "query_params"
+  },
+  {
+    "prompt": "POST translation feedback to https://api.example.com/v1/i18n/feedback {\"key\":\"home.title\",\"comment\":\"sounds stiff\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "PATCH https://api.example.com/v1/i18n/feedback/17 {\"resolved\":true}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "do a req to https://api.example.io/v1/meh idk why the app freezes there",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "post this maybe? https://api.example.io/v1/meh/test {\"ok\":1}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need auth header on api.example.io/v1/secure/check, bearer faketoken123",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "get https://api.example.io/v1/latency-test and use 2000ms timeout",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you call https://api.example.com/v1/orders/5521/refund-preview?currency=USD",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "POST https://api.example.com/v1/orders/5521/refunds {\"amount\":12.34,\"reason\":\"damaged\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "PATCH refund note at https://api.example.com/v1/orders/5521/refunds/r_88 {\"internalNote\":\"customer sent photo\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "DELETE https://api.example.com/v1/orders/5521/refunds/r_88",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "domain_specific"
+  },
+  {
+    "prompt": "Call https://prefs.example.net/v1/channel-settings for user me",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "PUT https://prefs.example.net/v1/channel-settings {\"email\":false,\"push\":true,\"sms\":false}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Patch just the push field on https://prefs.example.net/v1/channel-settings with {\"push\":false}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Call routing.example.org/v1/geo/reverse?lat=48.8566&lng=2.3522 and tell me what it returns",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "POST this checkpoint payload to routing.example.org/v1/geo/checkins {\"lat\":48.8566,\"lng\":2.3522,\"label\":\"hotel\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Delete the waypoint checkin at https://routing.example.org/v1/geo/checkins/992",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you PATCH https://routing.example.org/v1/geo/checkins/992 with {\"label\":\"museum\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need a simple API ping to api.example.test/ping from my phone hotspot",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "POST https://api.example.test/ping/log {\"network\":\"hotspot\",\"signal\":\"weak\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Try GET https://api.example.com/v1/orders/%23A551 because the encoded ID keeps failing",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Call https://api.example.com/v1/search?query=100%25%20cotton",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "POST to https://api.example.com/v1/debug/echo with {\"lineBreaks\":\"a\\nb\\nc\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "escaped_json"
+  },
+  {
+    "prompt": "PATCH https://api.example.com/v1/debug/echo/7 {\"quote\":\"\\\"odd\\\" value\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "escaped_json"
+  },
+  {
+    "prompt": "DELETE https://api.example.com/v1/debug/echo/7",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "GET admin.tenanthub.io/v1/tenant/acme-co/users?role=owner",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "POST admin.tenanthub.io/v1/tenant/acme-co/users {\"email\":\"owner2@acme.co\",\"role\":\"owner\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "PATCH admin.tenanthub.io/v1/tenant/acme-co/users/u_22 {\"role\":\"billing\"}",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "DELETE admin.tenanthub.io/v1/tenant/acme-co/users/u_22",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "implicit_https"
+  },
+  {
+    "prompt": "Can you test https://api.example.net/v1/smoke with headers {X-Smoke-Test: true} and tell me if it passes",
+    "labels": [
+      "web_api"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debug"
+  }
+]

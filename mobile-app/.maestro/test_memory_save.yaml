@@ -1,0 +1,23 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: dock-tab-chat
+- waitForAnimationToEnd:
+    timeout: 3000
+# Create a new chat
+- tapOn:
+    id: new-chat-button
+- waitForAnimationToEnd:
+    timeout: 2000
+# Type message to save wife name
+- tapOn:
+    id: chat-input
+- inputText: "My wife's name is Maria. Please remember this."
+- tapOn:
+    id: chat-send-button
+- waitForAnimationToEnd:
+    timeout: 5000

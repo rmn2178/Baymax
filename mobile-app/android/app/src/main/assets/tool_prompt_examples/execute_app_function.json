@@ -1,0 +1,1802 @@
+[
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the AppFunction to create a note in Google Keep titled 'Trip ideas'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute function_id=create_note on com.google.android.keep with parameters {title:'Trip ideas', body:'check flights tonight'}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use function_id=addTask on com.todo.app to add 'buy oat milk' to my to-do list.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call addTask on the Todo app package with due='tomorrow 9am' and text='submit expense report'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Start a 12 minute timer through the Clock app's AppFunction, don't open the UI.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Invoke the compose function on Gmail for package com.google.android.gm with recipient Maya and subject 'running late'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use AppFunctions to send 'I'm downstairs' in Telegram without launching the app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run function_id=create_event on com.google.android.calendar for Friday at 3pm called 'Dentist'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger Spotify's playSong app function for 'Blue Train'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Fire the Maps search function with query 'coffee near Union Square'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Share 'Front desk said room is ready' through the installed sharing app's exposed app function.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the exposed AppFunction in Contacts to add a new contact named Priya, number 555-0188.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "The note app exposed function_id=create_note on com.keep.alt — execute it with title 'Spare key' and body 'under planter'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run function_id=add_reminder on com.tasks.app with title='water plants' and time='7pm'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "I want to structurally invoke the fitness app's start_workout function, not tap through screens.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Have Keep programmatically create a note titled 'Ideas' with body 'ask for patio quote and paint samples'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Kick off sendPayment on my banking app for amount 50 to Alex.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use structured app invocation to trigger com.shopping.app function_id=save_for_later for item 'linen duvet cover'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "That discovered AppFunction was package com.todo.app, function_id=addTask — run it again with title 'pick up poster tube'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "headless: run com.shop.app function_id=add_to_cart sku=SKU-44 qty=2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute an Android 16 AppFunction call on com.example.app with function id 'X'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Can you execute package_name=com.todoist function_id=quickAdd with parameters text='call mom at 6'?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the installed calendar app's function API to create lunch with Nina tomorrow at noon.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please run the message-sending app function on Signal for Jordan: 'made it home'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Directly invoke the ride-share app's book_ride function with pickup 'Union Station' and dropoff 'Terminal 2'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Open no screens, just execute the note app function that saves 'locker code 4812'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call function_id=search on com.google.android.apps.maps with parameters {query:'gas near me' }.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the package com.spotify.music function playPlaylist with playlist='Focus Flow'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run add_contact on com.android.contacts for 'Evan Chen', phone '212-555-0144'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger the clock app's startTimer function for 90 seconds.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use AppFunctions to make the journaling app create an entry that says 'great day at the beach'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Invoke compose_email in Gmail with to='team@work.io', subject='ETA', body='10 minutes out'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Can you execute the calendar app function to add 'board-game night' this Saturday at 7 pm?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the grocery app's add_item function with bananas, eggs, and rice.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call the meditation app function start_session for a 5 minute breathing exercise.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use package com.fit.app and function_id=startWorkout with parameters {type:'run', duration:30}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please fire the note-taking app function archive_receipt with merchant='Corner Market' and total='18.40'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute create_event on com.google.android.calendar: title='Parent teacher conference', start='2026-05-03T16:30'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Ask the banking app's AppFunction to transfer 15 dollars to Sam.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the weather app's save_location function for Kyoto.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "I already know the function_id and package_name: execute function_id=save_trip on com.travel.app with city='Seoul' and month='October'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call execute_app_function for com.todo.app / function_id=completeTask / taskId=8842.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the scanner app's save_pdf function for a document named 'lease-renewal'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Could you invoke the smart-home app function that turns off the bedroom lamp?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute app function create_boarding_pass_note in Keep with title 'Gate 22B'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Fire function_id=add_bookmark on the read-later app package with url='https://example.com/story'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the password manager's app function to save a login for atlas.dev.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run search on com.maps.app for '24 hour pharmacy'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger the contacts app function to create 'Mechanic' with number 555-0109.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Invoke sendMessage on com.whatsapp with recipient 'Mom' and text 'train delayed 20 min'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Don't launch anything, just execute the AppFunction that logs my water intake as 500 ml.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Perform the app-level function call for package com.clock.app id=start_stopwatch.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run function_id=add_to_cart against com.retail.app with itemId='93811' and quantity=1.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Start the music app's playAlbum function for 'Kind of Blue'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use app functions to draft a text in Messages saying 'parking on 3rd floor'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute package_name=com.notes.app function_id=create_note with title 'Meeting room code' and body '48291'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Can you call com.baymax.todo function_id=addTask parameters={title:'send invoice', priority:'high'}?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger Gmail's compose function for rina@example.com with subject 'photos' and attach nothing.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the travel app's app function to save the hotel 'Hotel Okura Kyoto' to favorites.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run package_name=com.android.contacts function_id=add_contact with name='Leo' phone='5551234567'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the package function that starts navigation to 221B Baker Street in Maps.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call the calculator app's save_result function with label 'paint estimate'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Headless invocation: com.fitness.tracker / startWorkout / {mode:'cycling', distance:10}",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "AppFunction please: add reminder 'renew passport' for next Monday in my tasks app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run create_event on my installed calendar app for dinner with Omar at 7:30 tonight.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute Telegram package com.telegram.messenger function_id=sendMessage with chat='Family' and message='cake is in the fridge'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use com.shopping.app function_id=apply_coupon code='SPRING20' on cart_id='CART-204'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call the podcast app's subscribe function for 'The Daily'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Fire app function pin_location on the maps app for 'trailhead parking'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Could you execute addExpense on my budget app with amount 12.45 and category coffee?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Do the AppFunction execution for package com.mail.app function archiveThread with threadId 72.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "run app func id=save_place pkg=com.trip.app params name='Blue Lagoon'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "pls execute the todo app fn 'snoozeTask' for task 901 till tmw morning",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call package_name=com.clock.app, function_id=set_alarm, parameters {hour:6, minute:15, label:'airport'}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the habit tracker's complete_habit function for 'stretch'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the notes app function create_checklist with title 'store run' and items milk, soap, carrots.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger com.google.android.calendar create_event for title 'rent due' on the first of next month.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the wallet app's sendPayment app function with amount='18.00' memo='split lunch'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call playSong in Spotify for 'Baymaxtine'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the app function interface to create a contact called 'Building manager'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "I have the function id already; execute function_id=bookmark_place on com.cityguide.app with payload {name:'Midnight Diner', neighborhood:'Nakano' }.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Invoke start_timer in the clock package for 25 minutes, pomodoro style.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Can you run the commerce app's add_to_wishlist function for item 44718?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Need the app function on Maps that searches ramen near Shinjuku station.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute compose on Gmail to draft an email to professor@uni.edu saying I'll be late.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please call the grocery package function clear_completed_items.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the journaling app's attach_photo_entry function with photo_name='sunset-pier.jpg' and note 'gold sky after rain'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run package com.android.contacts, function add_contact, params {'name':'Aunt Mei','phone':'555-0152'}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Don't open Keep, just execute its create_note function with title 'garage code'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "AppFunctions on Android 16: execute com.smart.home function_id=setThermostat with temperature 68.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger the transit app's buy_ticket function for one adult fare.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "The note app exposed create_checklist on com.notes.app — call it with title 'camping' and items tent, stove, matches.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute add_calendar_event on package com.calendar.alt with title 'Vet' and date '2026-06-11'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the translation app's save_phrase function for 'where is the station'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "run com.msg.app fn=sendMessage to=Noah txt='here now'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Can you fire the workout app function that starts yoga for 20 mins?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the package-level app API for com.maps.app search query='EV charger near me'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use function_id=create_note and package_name=com.keep.clone to save 'meds after dinner'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "I need a headless call into the mail app's compose_draft function with subject 'invoice attached'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger bookmark_article on the news app for article_id='world-8841'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the ticketing app function save_event with name 'Jazz Fest'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call com.clock.app function_id=startTimer parameters={seconds:45}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the notes AppFunction to create a quick note: 'meter reading 03821'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute function_id=shareText on com.sharehub.app with text='gate changed to C12' and target='Slack'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please invoke addTask on com.todo.app with title='email landlord', due='tonight'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Fire the package function that adds 'coriander' to my grocery list app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "App function call: com.spotify.music / playSong / {'song':'Dreams','artist':'Fleetwood Mac'}",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run function_id=scan_qr on the payments app with mode='pay'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the installed app's exposed function to open a new expense report draft, but through AppFunctions.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Can you use structured app invocation to archive note_id='trip-ideas' in my notes app?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Invoke maps search on package com.google.android.apps.maps for 'vegan bakery near me'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call add_contact for 'Dr Patel' in Contacts with office number 555-0113.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the plant-care app function water_logged for fern amount 200ml.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use com.bank.app sendPayment with amount 125.75 recipient 'Landlord' memo 'April rent'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "pls run keep appfn create_note title='stuff to pack' body='charger, socks, passport'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the reminder app's complete_reminder function for item 'pay electricity'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger create_event on the calendar package for a recurring standup every weekday at 9.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use appfunction call on com.clock.app to set an alarm called 'meds' at 8:05 pm.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Fire the package's create_playlist function and name it 'Late train'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call the food delivery app's reorder_last_meal function.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute package com.todoist.android function quickAdd params text='book dentist friday'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the messaging app function to send 'left keys under mat' to the house group.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run my finance app's log_expense app function for taxi 34.20.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Invoke the meditation package function start_session with type='sleep' duration=30.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "do appfn pkg=com.mapbox.app id=search params q='petrol station'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please favorite the track 'A Case of You' through the music app's app function.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use package com.grocery.app function_id=create_list to create a shopping list named 'BBQ'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run com.travel.app function_id=check_in_flight with bookingCode='H72KQ'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger the note app's append_to_note function on 'Garden' with 'buy fertilizer'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the camera utility's save_preset function called 'night street'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call setThermostat on the home app package with temperature=72 and mode='heat'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the app function API to RSVP yes in the events app for Friday's meetup.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run create_contact in com.android.contacts with name='Landlord emergency' phone='5550199'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger the shopping app function checkout_preview on cart_id='WEEKEND-7'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Can you execute package com.shop.app function_id=add_to_cart again, but set sku='A19-RED' and qty=3?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "I need the app-level function invocation for making a Keep note called 'locker 24 left'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call search on the maps package for 'post office open now'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the learning app's mark_lesson_complete function for lesson 8.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute package_name=com.whatsapp function_id=sendMessage with recipient='Dad' text='call me when free'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the grocery list app function add_item with text='sparkling water'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Fire compose_email on com.mail.app to jules@example.com subject 'slides' body 'sent in drive'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use AppFunctions, not intents, to start a 10 minute focus timer in the clock app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "AppFunction request: package com.fit.run, function begin_run, parameters {goal:'5k'}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the maps app function that stars 'Brooklyn Botanic Garden'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run book_ride on com.rideshare.app pickup='Home' dropoff='Airport'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please invoke add_note with package_name=com.notes.app and parameters body='where I parked: B2'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call the payment app's request_money function for 23 from Ben.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "run pkg=com.mail.app fn=markImportant p={threadId:402} pls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the cookbook app function save_recipe with url='https://recipes.example/black-sesame-cookies'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use com.google.android.calendar function_id=create_event params {title:'Soccer', start:'2026-04-20T18:00'}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger the habit app's snooze_habit function until tomorrow morning.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call the wallet app AppFunction sendPayment amount 8.5 recipient='Marta' reason='coffee beans'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Need a headless app-function execution to draft a note in Keep saying 'reset router after 9'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute app fn for com.google.android.gm compose with to='hr@company.com' subj='PTO'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the smart-lighting app function set_scene for 'movie night'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the app function result path that creates a reminder called 'take vitamins'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call function_id=playPlaylist on com.spotify.music with parameters {playlist:'Deep Focus'}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please trigger the app function that logs a migraine in my health tracker.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute create_draft on the blog app package with title 'April update'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run add_pass on the wallet package for a loyalty card named GreenMart.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Invoke the maps app function to search 'quiet cafe with wifi'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use package com.android.contacts, function add_contact, params name='School office', phone='555-0102'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "plz appfunction this: pkg=com.todo.app id=addTask p={title:'pick up dry cleaning'}",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call my note app's create_note function with title 'Books to read' and body 'Orbital, Martyr!, Dune'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run function_id=save_destination on the travel app for city 'Lisbon'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the messaging package function schedule_message for tomorrow 8am saying 'happy birthday!'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Can you fire the installed app function that adds 2 avocados to my list app?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use AppFunctions to queue 'Here Comes the Sun' in my music app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call package com.mail.app function_id=moveThreadToFolder to move thread 194 into folder 'Receipts'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run com.clock.app function_id=set_alarm parameters={hour:5, minute:50, label:'flight'}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the campus app's check_in_class function for BIO202.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "terse",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "App fn: pkg=com.weather.app id=save_location params {city:'Reykjavik'}",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please use the package's exposed function to create a shared note titled 'Cabin supplies'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger sendMessage in the chat app with recipient='Lena' text='meeting moved to room 4'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "I need com.shop.app function add_to_cart run with sku 'A19-RED' quantity 4.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute package-level function call to com.budget.app set_monthly_budget amount=600 food.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the reading app's bookmark_page function for url 'https://longform.example/river-town'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call the expense app function split_bill with amount 84 among 3 people.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the calendar app function to add 'Call with recruiter' next Wednesday at 11am.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "appfcn run keep note title='tax docs' body='folder on shelf'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the photo app's favorite_photo function for photo_id='IMG_2048'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run function_id=turn_off_device on the smart-home package for the bedroom fan.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger com.mail.app compose_email to dana@studio.io subject 'proofs' body 'uploaded'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use app functions to create a one-off reminder in my tasks app for Monday noon: call pediatrician.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call the courier app's track_package function with tracking number 1Z82A93.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute the diary app function mood_entry with mood='anxious' note='before presentation'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please invoke the notes app function that appends 'check coolant' to the car list note.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run com.google.android.apps.maps function_id=search parameters={query:'nearest library'}.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Need the app function execution for the package that starts a stopwatch now.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use the household app's add_chore function assign='Milo' chore='take out trash'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute package com.keep.alt function_id=create_note with a new title 'Gift ideas'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Fire the journaling app function create_entry body='landed safely in Osaka'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Can you call the banking package's freeze_card function for my debit card?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Run the map app's navigate_home function via AppFunctions.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Execute addTask on my tasks app for 'renew gym membership' due this weekend.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Use function_id=search and package_name=com.maps.app to look up 'bike repair near me'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Call the recipe app function save_recipe for url 'https://recipes.example/miso-udon'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "run pkg=com.signal.app id=sendMessage p={recipient:'Ana',text:'outside'}",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Trigger the note app's create_note function, title 'wifi reset', body 'hold button 10s'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "execute_app_function"
+    ],
+    "prompt": "Please execute the shopping package function remove_from_cart for item 5831.",
+    "split": "single_tool"
+  }
+]

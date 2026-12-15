@@ -1,0 +1,39 @@
+appId: com.baymax.app
+tags:
+  - config-e2e
+  - P2
+  - stubs
+---
+# STB-001 to STB-011: Stub/partial config tests — verify graceful UX
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# STB-001: Daily budget is display-only
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+# Verify section opens without crash
+- assertVisible: "PROVIDER"
+
+# STB-003: Vision provider dropdown
+- scrollUntilVisible:
+    element: "How BAYMAX Sees"
+    direction: DOWN
+- tapOn: "How BAYMAX Sees"
+- waitForAnimationToEnd
+
+# STB-006/007: Memory config stubs
+- scrollUntilVisible:
+    element: "What BAYMAX Remembers"
+    direction: DOWN
+- tapOn: "What BAYMAX Remembers"
+- waitForAnimationToEnd
+
+# STB-008 to STB-011: Channel stubs — generic tests
+- scrollUntilVisible:
+    element: "How BAYMAX Connects"
+    direction: DOWN
+- tapOn: "How BAYMAX Connects"
+- waitForAnimationToEnd

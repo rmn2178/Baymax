@@ -1,0 +1,1802 @@
+[
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press the Android back button.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Go back one screen.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Hit BACK for me.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you send the system back key?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Dismiss this page with the back keyevent.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "I need the phone's back button, not a tap gesture.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Back out of this dialog using the hardware key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Fire KEYCODE_BACK.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use the Android back key here.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Navigate backward one level.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Please hit home.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Take me to the launcher with the HOME key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send the home button press.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Jump to the home screen.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Issue KEYCODE_HOME.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you press the system home button?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Open the recent apps view.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Show app switcher.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press recents.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send APP_SWITCH.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Bring up overview / recents.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Open the multitasking screen with the hardware key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Hit the menu key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Dispatch KEYCODE_MENU.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Open the old-school hardware menu button.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press search on the device.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send the dedicated SEARCH keyevent.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Trigger the hardware search button.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "I need a back key press, not a swipe.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use the physical-style home keyevent.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Back pls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "home btn",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "recents key",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "menu button on android",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "search hardware key",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Pop the current screen with BACK.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Return to launcher via keyevent, not UI automation.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Open overview using KEYCODE_APP_SWITCH if that's what you call it.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you emulate the old capacitive menu key?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "System-nav back, please.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press enter.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send the ENTER key to submit this field.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Hit return on the soft keyboard.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Fire KEYCODE_ENTER.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "I need a carriage-return style submit here.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Confirm this input with Enter.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press delete once.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Backspace the last character.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send DEL.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Issue KEYCODE_DEL.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you hit backspace in the focused field?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Erase one character using the delete key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press tab.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Move focus with TAB.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Dispatch KEYCODE_TAB.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Tab to the next control.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you send a tab character keyevent?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press escape.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send ESC.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Issue KEYCODE_ESCAPE.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Cancel out with the escape key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use ESCAPE here like a keyboard cancel.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press space.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Insert a space with the hardware keyevent.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Hit the space bar once.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send KEYCODE_SPACE.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Need one blank space key press.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "return key",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "backspace pls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "tab over to the next thing",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "esc key",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "spacebar",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use ENTER instead of tapping the submit button.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Simulate a keyboard backspace, not text replacement logic.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Give the focused view a Tab key press.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send escape like I'm on a Chromebook keyboard.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Drop one literal space via keyevent.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Need RETURN, same as enter.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "DEL key event, one time.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you nudge focus forward with tab?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Keyboard cancel pls, escape I think",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "space key please not typed text macro",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press volume up.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Turn the volume down with the hardware key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send VOLUME_UP.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Hit VOLUME_DOWN once.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Issue KEYCODE_VOLUME_UP.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Issue KEYCODE_VOLUME_DOWN.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Bump media volume up one notch.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Lower the volume by one key press.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press the power button.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Simulate a POWER key tap.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send KEYCODE_POWER.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Toggle the screen with the power keyevent.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press camera.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Trigger the dedicated camera shutter key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Dispatch KEYCODE_CAMERA.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use the hardware camera button event.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press DPAD_UP.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Move focus down with the d-pad.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send DPAD_LEFT.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send DPAD_RIGHT.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press DPAD_CENTER.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Issue KEYCODE_DPAD_UP.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Issue KEYCODE_DPAD_DOWN.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Nudge selection left using the remote-style key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Move right one item via dpad keyevent.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Click the focused item with DPAD_CENTER.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Page down.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press page up.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send KEYCODE_PAGE_DOWN.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send KEYCODE_PAGE_UP.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Jump to start with MOVE_HOME.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Jump to end with MOVE_END.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "obscure",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Press the home-on-line key, meaning MOVE_HOME not launcher home.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Hit end-of-line via MOVE_END.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "remote up",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "dpad center please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "vol up",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "vol dn",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "pwr key",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "camera shutter button event",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Need a page-down keypress, like on a keyboard accessory.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use d-pad down to move focus in this TV-style UI.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send one DPAD_CENTER click, not touch input.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Lower ringtone/media with volume-down hardware event.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Wake or sleep via a POWER keyevent.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "obscure",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Trigger camera keycode as if from a headset shutter.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Dispatch keycode 4.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send keycode 3.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Could you fire keyevent 66?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Run raw keycode 67.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use numeric keycode 61 here.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Please send 111 as a keyevent.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Issue keycode 187.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Trigger raw key 82.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send 84 to the device.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you dispatch keycode 24?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Fire 25 as an Android key event.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use 26 for this.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Raw keycode 27 please.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send 62.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Keyevent 19.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Keyevent 20 please.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Dispatch 21.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Dispatch 22.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "I need keycode 23.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send code 92.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send code 93.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you issue 122?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Please issue 123.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use Android keycode four, the back one.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Pass through numeric keyevent 187 for overview.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Raw 66 to submit the focused input.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Push keycode 67 so the last char gets deleted.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Need literal keyevent 111, escape.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you send 24 for volume-up?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Issue 20 to move down in the focus chain.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Numeric keycode 92, page up.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Numeric 123 for move-end.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "keycode 4 pls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "raw 66",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "send 187 app switch",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "noisy",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "82 menu keyevent",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "noisy",
+    "style": "fragment",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "do 24",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Need the integer form of BACK, so just dispatch 4.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use raw keycode instead of the named alias: 3.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Please inject keyevent number 27, the camera button.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Call input keyevent with 61.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send the numeric app-switch key, 187.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "I'm stuck on a modal; hit back.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "The text field is focused, press enter to submit.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Volume's too loud, send one volume-down press.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Please open recents so I can switch apps.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "On this Android TV screen, move focus right.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use dpad center to activate the selected tile.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "obscure",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Need the hardware search key like old devices had.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Pretend someone pressed the capacitive back key.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Can you send a menu-button event to the app?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Give me one escape keystroke to cancel this popup.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Home out of this app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Return to the launcher now.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Bring the overview cards up.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Delete one char from the focused box.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Tab forward from the current field.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Insert a spacebar press in the current input.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use page down to scroll the focus region.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Move to line start with MOVE_HOME keycode behavior.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Move to line end with MOVE_END behavior.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Trigger the camera hardware event, not launch by tap.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send power-button press semantics.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Make it act like I pressed backspace on a physical keyboard.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Could you hit enter instead of clicking the button?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "One BACK keyevent should do it.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Use HOME, uppercase whatever, just go home.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "I want APP_SWITCH specifically.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "Send RECENTS if that's the alias you support.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "DEL the previous character.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "ESC out of this.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "gui_key"
+    ],
+    "prompt": "TAB once.",
+    "split": "single_tool"
+  }
+]

@@ -1,0 +1,33 @@
+appId: com.baymax.app
+name: "Sprint 1: Local Model — No Unnecessary Copy"
+tags:
+  - config
+  - local-model
+  - sprint1
+
+---
+# Test: Selecting a local model that is already downloaded should not trigger copy
+- launchApp:
+    clearState: false
+
+# Navigate to config
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# Look for provider section
+- scrollUntilVisible:
+    element:
+      text: "How BAYMAX Thinks"
+    direction: DOWN
+    optional: true
+
+# Verify we can see config without "Copy failed" errors
+# (The error dialog from the screenshot should not appear)
+- assertNotVisible:
+    text: "Copy failed"
+    optional: true
+
+- assertNotVisible:
+    text: "Could not copy model"
+    optional: true

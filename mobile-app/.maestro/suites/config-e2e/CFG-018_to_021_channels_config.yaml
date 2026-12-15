@@ -1,0 +1,31 @@
+appId: com.baymax.app
+tags:
+  - config-e2e
+  - P2
+  - channels
+---
+# CFG-018 to CFG-021: Channel configuration E2E
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# Navigate to How BAYMAX Connects
+- scrollUntilVisible:
+    element: "How BAYMAX Connects"
+    direction: DOWN
+- tapOn: "How BAYMAX Connects"
+- waitForAnimationToEnd
+
+# CFG-018: Telegram tile present
+- assertVisible: "Telegram"
+  optional: true
+
+# CFG-020: Discord tile present
+- assertVisible: "Discord"
+  optional: true
+
+# CFG-021: Slack tile present
+- assertVisible: "Slack"
+  optional: true

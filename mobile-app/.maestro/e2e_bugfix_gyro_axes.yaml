@@ -1,0 +1,49 @@
+appId: com.baymax.app
+name: "Bugfix: Gyroscope axes corrected for neuroswarm rotation"
+tags:
+  - e2e
+  - swarm
+  - bugfix
+
+---
+# Verifies the neuroswarm visualization renders correctly on Voice screen
+# and that Camera3D initializes properly (gyroscope axes were swapped).
+#
+# NOTE: Gyroscope axis mapping cannot be fully verified in emulator
+# (no real sensor data). This test verifies the neuroswarm renders
+# and the voice screen is stable with the Camera3D fix applied.
+
+# ── Verify voice screen with neuroswarm ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertVisible:
+    id: "voice-screen"
+
+# Wait for swarm to render and listening to start
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: bugfix_gyro_01_swarm_visible
+
+# ── Navigate away and back — swarm should re-render cleanly ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: bugfix_gyro_02_swarm_after_nav

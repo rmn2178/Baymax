@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Tap the button labeled Continue.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the Save button and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click the element with text \"Sign in\".",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap whatever says OK on this screen.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Locate the login button and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hit Next at the bottom.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Find the checkbox that says I agree and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the link that reads Forgot password.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Press the text Done.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Click the menu item called Settings.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap whichever tab is labeled Inbox.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search the screen for Start and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find and tap the Submit control on this form.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you press Allow on the permission popup?",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tap Cancel before this dialog disappears.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the chat by tapping Messages.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Press Retry if it's visible.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tap Buy now.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Find the row that says Payment methods and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click Profile.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Tap Continue with Google.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Press Not now.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I need the button that says Verify email tapped.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please hit Create account.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Tap the Search field text if it literally says Search.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Find the item labeled Order history and open it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Press View all.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Tap the text Learn more.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Select Help & support by tapping it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the on-screen button named Upgrade and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the chip that says Vegetarian.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Hit maybe later.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "lowercase"
+  },
+  {
+    "prompt": "Tap the banner text Try again.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Click on Your orders.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the option reading Use password instead.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find Continue as guest and tap that.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Press the label Bluetooth.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Tap on Wi‑Fi if it's on the page.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you hit Delete draft?",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the tab called Activity.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tap Accept all.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Press Remind me tomorrow.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Find the tiny text Add address and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "descriptive"
+  },
+  {
+    "prompt": "Click the button that says Resend code.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap Show more comments.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the label Home and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap Invite friends.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Press Confirm booking.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Click Skip for now.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Find and tap the text Back to cart.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the button saying Scan receipt.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you press Enable notifications?",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Tap the element with the visible text Dark mode.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find \"Emergency contacts\" on screen and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted"
+  },
+  {
+    "prompt": "Press the thing that reads Join waitlist.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Tap My rewards.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Hit Go live.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Tap Archive chat.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Find the option marked Primary and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Security by tapping its label.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Press the text button Add another email.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tap \"Use current location\" for me.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted"
+  },
+  {
+    "prompt": "Find and press the text Start workout.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click the card title Recent files.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tap Manage subscription.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I'm looking for \"Print test page\" — tap that exact text.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Press Save changes before I lose this.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tap See translation.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Find the resource id com.android.settings:id/search and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Press whatever element has resource_id containing fab_send.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the view whose resource id includes login_button.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find and click com.baymax.app:id/continueButton.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the control with resource_id sign_in.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Press the element whose resource id contains checkout_cta.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Click the node matching resource_id toolbar_search.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap resource id account_menu_item.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find com.google.android.permissioncontroller:id/permission_allow_button and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Use the element with resource_id messageComposerSend and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the widget whose id contains btn_primary.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Click anything with resource_id forgot_password.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Press com.spotify.music:id/play_pause.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the element if its resource_id has nav_profile.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find id settings_row_notifications and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the view with resource_id com.whatsapp:id/send.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Can you click the element whose resource_id contains otp_submit?",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Press the item with id recycler_next_button.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap by resource id only: com.instagram.android:id/profile_tab.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find the UI element where resource_id includes add_to_cart and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Hit the thing with resource_id audio_toggle.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap com.android.chrome:id/tab_switcher_button.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find and press the resource id field_search.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Open the item with resource_id menu_settings.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the control whose resource id contains permission_deny_button.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Please click com.google.android.gm:id/compose_button.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap id btnCheckoutNow.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find the node with resource_id com.amazon.mShop.android.shopping:id/a-autoid-1 and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Press the view whose id has snackbar_action.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap by id: share_sheet_copy.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Click the element matching resource_id permission_allow_foreground_only_button.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Need the control with resource_id map_fab_my_location tapped.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the one with id chip_group_done.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find com.slack:id/bottom_nav_dms and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Touch the element if resource_id contains install_button.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the row by resource_id preference_widget_switch.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Click id action_save_to_device.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the element whose ID string includes sync_now.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find by resource_id com.microsoft.teams:id/call_button and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Use resource_id add_card_cta please.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Press the component with id btn_login_continue.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap resource_id promo_close.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find the thing with resource_id bottom_navigation_profile and tap.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Could you hit the element whose id contains export_pdf?",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap on the accessibility label Microphone.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Find the item with content description Add to cart and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the control whose accessibility label is Navigate up.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Click the element with content_desc More options.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Press the thing announced as Search.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the icon whose content description says Close.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Find the button with accessibility text Send message and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap content description Open navigation drawer.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Hit the element labeled for accessibility as Show password.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Press whatever has the content desc Play.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the icon if its accessibility label is Favorite.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Find and click the item with contentDescription \"Share\".",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Use the accessibility name Expand.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the content-desc Notifications.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Please press the element whose screen reader label is Bookmark.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Click the accessibility label Camera shutter.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the icon described as Upload.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Find the control with content description Open calendar and tap.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Hit the button whose a11y label is Refresh.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the UI element announced as Collapse.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Find content_desc Voice search and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Click the button with accessibility text Go back.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the icon whose content description is Downloads.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Press the element labeled Mute microphone for accessibility.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Use the thing with content_desc Add alarm.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the a11y label \"New chat\".",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Find and tap the element with content description Attach file.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Press the item announced as Open camera.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap accessibility label Filter.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Click the control whose content desc reads Delete conversation.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Hit the icon with description Reorder.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Find the accessibility label Next month and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap whatever is described to TalkBack as Emoji picker.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Press the content description Mark as unread.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Need the element with content_desc \"Search places\" tapped.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the icon if screen readers call it Open in browser.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Find the control with accessibility text Toggle flashlight.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Click on the element whose content description is Pause.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the a11y label \"Add note\" please.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Press content-desc Start navigation.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Use the element announced as Copy link.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the accessibility label Open settings.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Find by content description only: Move to trash.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap the icon with content_desc QR scanner.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Click the screen-reader label Sort order.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Press the element whose content description is Invite people.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Tap a button that says Continue, I don't know where it is.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "No coordinates from me — just find Sign up and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you look across the current screen for \"Allow while using the app\" and press it?",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "permission_dialog"
+  },
+  {
+    "prompt": "Tap the visible text \"Pay now\" if it's anywhere in the UI tree.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Find something matching \"Inbox\" on this screen and click it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Button says CONTINUE in caps maybe; tap it anyway.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "case_insensitive"
+  },
+  {
+    "prompt": "hit contin ue? no sorry, tap Continue",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "press settngs",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "find \"Log in\" n tap",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tap the send icon by its accessibility label, should be Send",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the permission sheet option \"Only this time\".",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "permission_dialog"
+  },
+  {
+    "prompt": "Please tap the entry called Mara's order.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "named_entity"
+  },
+  {
+    "prompt": "Find \"Terminal 2 pickup\" and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "named_entity"
+  },
+  {
+    "prompt": "Tap the item labeled Apr 19, 7:30 PM.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "datetime"
+  },
+  {
+    "prompt": "Click the card that says invoice_1048.pdf.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "filename"
+  },
+  {
+    "prompt": "Find the text https://example.com/reset and tap it if it's clickable.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "url_like"
+  },
+  {
+    "prompt": "Tap package name? no, the resource id contains com.android.systemui:id/negative",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "I just need the on-screen \"Use photo\" button pressed.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tap whichever element says Add card ••• 4242.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Find \"Mom\" in the chat list and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "named_entity"
+  },
+  {
+    "prompt": "Press the option labeled Español.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "locale"
+  },
+  {
+    "prompt": "Tap the text Français if it's visible.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "locale"
+  },
+  {
+    "prompt": "Find the row with content description \"Navigate to work\" and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Click the control with resource_id theme_toggle and text Dark mode if you can find it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound_hint"
+  },
+  {
+    "prompt": "Tap the button that says Let's go.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need \"Approve request\" tapped on the current screen.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find the element named Airplane mode and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "tap 'ok'",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tiny"
+  },
+  {
+    "prompt": "pls hit resend",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find the accessibility label \"More, collapsed\" and tap it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Touch the UI element with content_desc \"Navigate home\".",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Press resource_id btn_share_now if that's present.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Tap the visible label Guest checkout.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you click \"Pair new device\" for me?",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Find the text \"Session expired\" and tap the only action under it that says Sign in again.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Tap the resource id with partial match newsletter_subscribe.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "resource_id"
+  },
+  {
+    "prompt": "Find content description \"Skip intro\" and press it.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Need the little x with accessibility label Close dialog tapped.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "content_desc"
+  },
+  {
+    "prompt": "Press the button text Continue shopping.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the menu option Data usage.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Privacy policy by tapping its text.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find and tap the control whose resource_id contains biometric_prompt_confirm.",
+    "labels": [
+      "gui_find_and_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "resource_id"
+  }
+]

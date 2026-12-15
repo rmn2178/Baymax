@@ -1,0 +1,31 @@
+appId: com.baymax.app
+name: "E2E: List Apps Tool — verify list_apps tool execution"
+tags:
+  - e2e
+  - tools
+  - list_apps
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "List the installed apps on this device"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Chrome|Settings|Gmail|apps|installed"
+    timeout: 30000

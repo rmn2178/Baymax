@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Show me info about the Chrome app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "What version of Instagram is installed on this phone?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How big is the Spotify APK right now?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What permissions does TikTok ask for on my device?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "When was WhatsApp last updated here?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me the target SDK for com.google.android.gm.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is Facebook enabled on this phone right now?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the version number and install date for Signal.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How much storage does Netflix take up as an APK?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check whether the installed YouTube app is enabled.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need app details for com.adobe.reader.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull the version, package name, and enabled status for Gmail.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Which manifest permissions has Discord declared?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Report the version code and version name of the Bank of America app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Give me the installed app details for Facebook Messenger.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me the APK size of the Facebook app on my phone.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up the APK size and last update time for Reddit.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check what minSdk Snapchat targets.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Before I update Slack, tell me the current installed version.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "App info for the Brave browser please.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you inspect com.spotify.music and tell me its version and APK size?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What's the package metadata for Uber Eats?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the installed version of com.zhiliaoapp.musically.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "See if Telegram is disabled or still enabled.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How many permissions does CapCut request?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is Google Maps a preloaded system app here?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check the first install time for com.whatsapp.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What was the last update timestamp for Signal Private Messenger?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Grab app info on Disney+.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "How large is the APK file for com.netflix.mediaclient?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the app name and package details for Gmail.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me whether com.instagram.android is enabled and what version it's on.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Do a quick app info lookup for Amazon Shopping.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What version of Discord is installed on this phone?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show versionCode for the Twitter Android app package.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Target sdk on Duolingo?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "minimum sdk for the Kindle app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "When did I first install Spotify on this device?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is the YouTube package a system app or user app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need package facts for com.google.android.apps.photos.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you check app info for my Chase banking app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the APK size in MB for Google Drive?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List the permissions for the Reddit app installed here.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "version + install date for com.openai.chatgpt",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I want the version, APK size, and permissions for com.adobe.lrmobile.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Is Samsung Internet enabled right now?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the app metadata for Microsoft Teams.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the current version name of Zoom on this phone?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Check whether com.roblox.client is installed as a system app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How many permissions does the PayPal app have?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you pull app info for com.google.android.apps.maps?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to confirm the exact package version for WhatsApp Business.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show me first installed and last updated for Instagram.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What app name is tied to com.microsoft.office.outlook?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you inspect the APK size of VLC?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me if Firefox is enabled and what its package name is.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Permissions requested by the Temu app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me minSdk and targetSdk for Threads.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the version code for com.amazon.kindle.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How big is the APK for Google Meet?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Was TikTok installed from the system image or by the user?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull the basic app metadata for com.snapchat.android.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check package info for Cash App.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you get installed app details for LinkedIn?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What version of Uber is on this device, exactly?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need declared permissions count for Pinterest.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the package name and app label for Discord on this device?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the install date for the Etsy app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Last update time for Dropbox please.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much space does the APK for Canva take?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is Google Photos a system app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Need all the core metadata for com.duolingo.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find out which permissions BeReal requests.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What is the versionName/versionCode pair for Spotify Lite?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Check the target SDK of the ChatGPT Android app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me the minimum SDK for Signal?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show app info for com.nianticlabs.pokemongo.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "how big is apk for insta",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wht perms does snapchat want",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need ver of yt music asap",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is fb a sys app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "chk version + perms for com.google.android.youtube",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "last updte on telegram?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "What version of the Temu app is installed?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "minsdk for capcut??",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "package details 4 com.reddit.frontpage",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "is discord enabled rn",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What version is installed for com.google.android.apps.messaging?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Pull the package metadata for Adobe Acrobat Reader.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want the permission list for Google Home.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How large is the installed APK for Airbnb?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check when DoorDash was first installed.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the last update timestamp for Microsoft Authenticator.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to know if com.google.android.calendar is a system app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the target sdkVersion for Venmo?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show me the min sdk and permission count for Coinbase.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "App info lookup: com.waze.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Could you inspect the package com.google.android.apps.docs?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me if Twitch is enabled and what version it's running.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need version name for the Costco app on this device.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How many manifest permissions does Life360 declare?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get install/update dates for Microsoft OneDrive.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the apk file size for Yelp?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Is Google Keep Notes a system package here?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the version, install date, and permission count for com.fitbit.FitbitMobile.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Check app metadata for the McDonald's app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What is the current versionCode for Proton Mail?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Pull package details for the Target app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need app info on com.ebay.mobile.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Which permissions are requested by SoundCloud?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find first install time for Adobe Express.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How big is the APK in megabytes for Mozilla Firefox?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is the Walmart app enabled?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Check target sdk / min sdk for Notion.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me the package name and app label for Google Wallet.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Version info for com.microsoft.emmx please.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What's the app metadata for Shazam?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get permissions and permission count for Ring.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to see whether Google Play Books is a system app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show install date and last update for Booking.com.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much storage does the APK for Xender use?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you inspect com.skype.raider for me?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What version of Picsart is installed?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "App info for the FedEx app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I need declared permissions for Steam Mobile.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check if Khan Academy is enabled on this phone.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the target sdk for com.linkedin.android?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "minimum sdk on the Expedia app please",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What version and target SDK does Snapchat report?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Give me the package details for the Google Calculator app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you tell whether com.google.android.contacts is a system app and which version it is?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Before I troubleshoot battery drain, I need the APK size for Facebook Messenger.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me the install timestamp for Signal and the last time it was updated.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need an app-info dump for com.google.android.apps.youtube.music.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is the Outlook app disabled, or still enabled?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the app label for com.amazon.mShop.android.shopping?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me the current version name of the CVS Pharmacy app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What permissions does the Shop by Shopify app request on Android?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check version code for Google Authenticator.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How large is the APK for the Hopper app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need minSdk, targetSdk, and permission count for Robinhood.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What version name and version code does Google Maps have here?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find package info for com.contextlogic.wish.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show first install time for Google Translate.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "When was the Reddit app last updated on this device?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is the Tumblr app enabled right now?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me app details for the package com.snapchat.android.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What version of the BBC News app is installed?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Permissions list for Microsoft Lens please.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How big is the APK file for Adobe Scan?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Target SDK of the Etsy seller app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I need package metadata for the Webtoon app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check if com.google.android.apps.nbu.files is a system app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the version and install date for Strava?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you inspect the app info for the Calm meditation app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me the permission count for the RingCentral app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the package name, app name, and version for the Max streaming app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How much does the APK for Google Classroom weigh?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "When did I first install Notability?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Last updated timestamp for the Zillow app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What min sdk does the Reddit app use?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to know whether the Google Clock app is enabled.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "App info pls for com.google.android.keep",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "size mb of spotify lite apk",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "what vers of signal do i have rn",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "how big is the temu apk tho",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "chk if yt kids enabled",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is com.android.vending system app",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "need target sdk for discord asap",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "first install date cashapp",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "last upd8 for amazon music",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "package name, version, and apk size for AccuWeather",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you look up app details for com.grindrapp.android?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the version code and permission count for the Alexa app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What does com.google.android.apps.youtube.kids report for app info?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Inspect the package for Mozilla Focus.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How large is the APK for the Indeed Job Search app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is the Play Store app a system app and is it enabled?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me the minSdk/targetSdk pair for Pinterest.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want the install and update times for Proton VPN.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show permissions declared by the CNN app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the current version of the Chase app installed here?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Give me app metadata for com.surfshark.vpnclient.android.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How many permissions does the Signal app request?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check the APK size of Google News.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Need package info for com.yahoo.mobile.client.android.mail.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the package name and version for Apple Music on Android?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find out whether the Todoist app is enabled.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you get the first install time for the Walmart Business app?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Last update for Google Tasks please.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me if com.google.android.apps.photosgo is a system package.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the version, enabled status, and permission count for com.discord.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you pull app info for com.google.android.calculator2?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the app label and version for Audible.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How many permissions does the Zoom app request on Android?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me whether Google TV is enabled and if it's a system app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What was the first install date for Microsoft Outlook?",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "APK size and version for the Subway app, please.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Check min sdk for Google Voice.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Give me the permission list for the Trello app.",
+    "labels": [
+      "app_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  }
+]

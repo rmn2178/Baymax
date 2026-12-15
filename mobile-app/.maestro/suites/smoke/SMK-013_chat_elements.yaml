@@ -1,0 +1,20 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-013: Chat screen has input bar with all icons
+- launchApp
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+- assertVisible:
+    id: "chat-input"
+- assertVisible:
+    id: "chat-mic-button"
+- assertVisible:
+    id: "chat-pick-image"
+- assertVisible:
+    id: "chat-take-photo"

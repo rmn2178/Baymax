@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Can you share \"late night ramen run\" through whatever app I pick?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the universal share popup with \"meeting moved to cafe luna\" ready to go.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to send out this update: \"thank you for coming everyone\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the universal share popup with \"new menu drops Friday\" ready to go.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me choose the app and send this text: \"beta is live, please be gentle\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push this out and let me pick the destination: \"new menu drops Friday\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the universal share popup with \"our table is ready\" ready to go.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the share chooser for this line: \"tiny victory for today\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post this somewhere for me: \"if you were waiting for the link, here it is\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you share \"please read the second slide\" through whatever app I pick?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push this out and let me pick the destination: \"thank you for coming everyone\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share this: \"my passport photo outtakes are criminal\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to post this and choose the app later: \"launch thread draft\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the share sheet for \"receipts attached just in case\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put \"meme of the week\" into the normal Android share menu.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post this somewhere for me: \"send this to the group please\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post this somewhere for me: \"caught the train by six seconds\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post this somewhere for me: \"new tattoo healed nicely\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push this out and let me pick the destination: \"receipts attached just in case\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post this somewhere for me: \"sunset from the ferry\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the share chooser for this line: \"wish me luck on this interview\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post this somewhere for me: \"thank you for coming everyone\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to post this and choose the app later: \"use this exact wording please\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a share dialog for \"a little proof of life\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the share sheet for \"concert clips from last night\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me choose the app and send this text: \"new tattoo healed nicely\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share this: \"our table is ready\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the share sheet for \"the logo update is final\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you share \"promo goes live tomorrow morning\" through whatever app I pick?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the share chooser for this line: \"concert clips from last night\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to post this and choose the app later: \"posting this now unless you hate it\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me choose the app and send this text: \"the mural came out better than expected\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a share dialog for \"the logo update is final\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you share \"debug notes for the issue\" through whatever app I pick?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the universal share popup with \"a little proof of life\" ready to go.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to post this and choose the app later: \"a little proof of life\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to post this and choose the app later: \"night market was worth the rain\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to post this and choose the app later: \"promo goes live tomorrow morning\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Attach /storage/emulated/0/Pictures/meme-final.png and open the share chooser with \"here is the flyer for Saturday\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share this screenshot with a note: /storage/emulated/0/Pictures/edited/reel-cover.png and \"concert clips from last night\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Pair this image with my caption and let me choose the app: /sdcard/DCIM/Camera/IMG_20260410_071502.jpg + \"launch thread draft\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /storage/emulated/0/Movies/thumbnails/poster.jpg with the message \"grandma asked for this picture\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Attach /storage/emulated/0/Pictures/Family/grandma-birthday.jpg and open the share chooser with \"a little proof of life\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /sdcard/Download/screenshot_bug_report.webp with the message \"this made me laugh way too hard\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Pair this image with my caption and let me choose the app: /storage/emulated/0/Pictures/edited/reel-cover.png + \"late night ramen run\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I need this file shared out: /sdcard/Download/screenshot_bug_report.webp, and the text should be \"menu test print\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Let me pick whether /storage/emulated/0/Movies/thumbnails/poster.jpg goes to Instagram, WhatsApp, or something else, with caption \"the logo update is final\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Open the Android share menu for image /storage/emulated/0/Movies/thumbnails/poster.jpg plus the text \"do not judge my handwriting\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I want to post this picture with the words \"meeting moved to cafe luna\". File is /sdcard/Pictures/promo/mockup-v3.png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I need this file shared out: /sdcard/Download/event_flyer.jpg, and the text should be \"late night ramen run\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share via menu, include /sdcard/DCIM/Camera/IMG_20260410_071502.jpg, and say \"first day in Lisbon\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share via menu, include /storage/emulated/0/Pictures/meme-final.png, and say \"please read the second slide\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Attach /sdcard/Download/event_flyer.jpg and open the share chooser with \"this one is for the family chat\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share the photo /storage/emulated/0/Pictures/meme-final.png with the caption \"debug notes for the issue\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Can you send /storage/emulated/0/Pictures/edited/reel-cover.png with the caption \"my desk setup after cleanup\" through the normal share sheet?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Can you send /sdcard/Download/event_flyer.jpg with the caption \"do not judge my handwriting\" through the normal share sheet?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I need this file shared out: /storage/emulated/0/Movies/thumbnails/poster.jpg, and the text should be \"put this wherever I can post it\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Let me pick whether /storage/emulated/0/Android/media/com.whatsapp/WhatsApp/Media/sticker-fail.png goes to Instagram, WhatsApp, or something else, with caption \"new tattoo healed nicely\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Attach /sdcard/Download/launch-thread-graphic.png and open the share chooser with \"road trip playlist cover\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /sdcard/Download/launch-thread-graphic.png with the message \"new apartment, still chaos\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Can you send /storage/emulated/0/Pictures/Family/grandma-birthday.jpg with the caption \"here is the flyer for Saturday\" through the normal share sheet?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Pair this image with my caption and let me choose the app: /storage/emulated/0/Movies/thumbnails/poster.jpg + \"wish me luck on this interview\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Post this image and caption together: /storage/emulated/0/Movies/thumbnails/poster.jpg / \"thank you for coming everyone\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share the photo /sdcard/Download/event_flyer.jpg with the caption \"posting this now unless you hate it\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Post this image and caption together: /storage/emulated/0/Pictures/edited/reel-cover.png / \"the mural came out better than expected\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share this screenshot with a note: /storage/emulated/0/Pictures/meme-final.png and \"this one is for the family chat\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I want to post this picture with the words \"receipts attached just in case\". File is /sdcard/DCIM/Camera/IMG_20260410_071502.jpg.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Let me pick whether /sdcard/Download/event_flyer.jpg goes to Instagram, WhatsApp, or something else, with caption \"late night ramen run\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Attach /sdcard/DCIM/Camera/IMG_20260414_183211.jpg and open the share chooser with \"receipts attached just in case\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share the photo /storage/emulated/0/Pictures/meme-final.png with the caption \"the cake survived the drive\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Open the Android share menu for image /storage/emulated/0/Pictures/meme-final.png plus the text \"the logo update is final\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Open the Android share menu for image /sdcard/Download/screenshot_bug_report.webp plus the text \"send this to the group please\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I want to post this picture with the words \"team dinner pics\". File is /sdcard/DCIM/Camera/IMG_20260414_183211.jpg.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I need this file shared out: /storage/emulated/0/Movies/thumbnails/poster.jpg, and the text should be \"grandma asked for this picture\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Post this image and caption together: /sdcard/DCIM/Camera/IMG_20260414_183211.jpg / \"a little proof of life\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /sdcard/Download/event_flyer.jpg with the message \"do not judge my handwriting\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Can you send /sdcard/Download/launch-thread-graphic.png with the caption \"can someone review this bug?\" through the normal share sheet?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I need this file shared out: /storage/emulated/0/Pictures/Family/grandma-birthday.jpg, and the text should be \"look what Milo did to the couch\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /sdcard/Download/launch-thread-graphic.png with the message \"please read the second slide\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I want to post this picture with the words \"first day in Lisbon\". File is /storage/emulated/0/Pictures/meme-final.png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Attach /storage/emulated/0/Pictures/Receipts/lunch-team.png and open the share chooser with \"my passport photo outtakes are criminal\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /sdcard/DCIM/Camera/IMG_20260414_183211.jpg with the message \"we are open again\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Can you send /sdcard/Pictures/trip_to_osaka.jpeg with the caption \"first day in Lisbon\" through the normal share sheet?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share the photo /sdcard/Pictures/trip_to_osaka.jpeg with the caption \"this one is for the family chat\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Post this image and caption together: /storage/emulated/0/Pictures/meme-final.png / \"summer drop preview\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I need this file shared out: /sdcard/DCIM/Camera/IMG_20260414_183211.jpg, and the text should be \"debug notes for the issue\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Let me pick whether /sdcard/DCIM/Camera/IMG_20260414_183211.jpg goes to Instagram, WhatsApp, or something else, with caption \"tiny victory for today\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Pair this image with my caption and let me choose the app: /storage/emulated/0/Pictures/meme-final.png + \"here is the flyer for Saturday\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Post this image and caption together: /storage/emulated/0/Pictures/Cover Photos/cafe-window.jpg / \"please read the second slide\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /sdcard/Download/event_flyer.jpg with the message \"put this wherever I can post it\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Pair this image with my caption and let me choose the app: /sdcard/DCIM/Camera/IMG_20260410_071502.jpg + \"tiny victory for today\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I want to post this picture with the words \"the cake survived the drive\". File is /storage/emulated/0/Android/media/com.whatsapp/WhatsApp/Media/sticker-fail.png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Pair this image with my caption and let me choose the app: /sdcard/Download/launch-thread-graphic.png + \"night market was worth the rain\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Open the Android share menu for image /storage/emulated/0/Pictures/Cover Photos/cafe-window.jpg plus the text \"first day in Lisbon\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /storage/emulated/0/Pictures/Cover Photos/cafe-window.jpg with the message \"caught the train by six seconds\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share this screenshot with a note: /sdcard/DCIM/Camera/IMG_20260410_071502.jpg and \"please read the second slide\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Let me pick whether /storage/emulated/0/Pictures/Cover Photos/cafe-window.jpg goes to Instagram, WhatsApp, or something else, with caption \"soft launch tonight at 7\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Attach /sdcard/Download/screenshot_bug_report.webp and open the share chooser with \"promo goes live tomorrow morning\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Share the photo /sdcard/DCIM/Camera/IMG_20260414_183211.jpg with the caption \"concert clips from last night\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Pair this image with my caption and let me choose the app: /sdcard/Pictures/trip_to_osaka.jpeg + \"quick update from Osaka\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Can you send /storage/emulated/0/Pictures/meme-final.png with the caption \"debug notes for the issue\" through the normal share sheet?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Can you send /sdcard/Pictures/trip_to_osaka.jpeg with the caption \"night market was worth the rain\" through the normal share sheet?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Let me pick whether /sdcard/Pictures/promo/mockup-v3.png goes to Instagram, WhatsApp, or something else, with caption \"road trip playlist cover\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /sdcard/Pictures/trip_to_osaka.jpeg with the message \"the mural came out better than expected\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Forward /storage/emulated/0/Movies/thumbnails/poster.jpg with the message \"can you take a look at this?\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "I want to post this picture with the words \"first day in Lisbon\". File is /storage/emulated/0/Pictures/Cover Photos/cafe-window.jpg.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Let me pick whether /sdcard/DCIM/Screenshots/receipt_april.png goes to Instagram, WhatsApp, or something else, with caption \"launch thread draft\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "Post this image and caption together: /storage/emulated/0/Android/media/com.whatsapp/WhatsApp/Media/sticker-fail.png / \"grandma asked for this picture\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "attachment"
+  },
+  {
+    "prompt": "For email-ish apps, use subject \"Trip update\" and text \"team dinner pics\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "For email-ish apps, use subject \"Photo update\" and text \"this is the error I mentioned\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share \"meeting moved to cafe luna\" and set the subject to \"Photo update\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "For email-ish apps, use subject \"Invoice copy\" and text \"this is the error I mentioned\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share \"a little proof of life\" and set the subject to \"Need your thoughts\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share \"please read the second slide\" and set the subject to \"Campaign asset\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please share this with subject \"Family pic\": \"meeting moved to cafe luna\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please share this with subject \"Photo update\": \"posting this now unless you hate it\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the chooser with subject \"Family pic\" and body text \"look what Milo did to the couch\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the chooser with subject \"Trip update\" and body text \"new apartment, still chaos\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please share this with subject \"Campaign asset\": \"my camera roll is a museum of bad choices\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the chooser with subject \"Invoice copy\" and body text \"sunset from the ferry\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the chooser with subject \"Launch note\" and body text \"can you take a look at this?\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please share this with subject \"Family pic\": \"thank you for coming everyone\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "For email-ish apps, use subject \"Campaign asset\" and text \"grandma asked for this picture\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Put \"the mural came out better than expected\" in the body and \"Draft post\" in the subject when possible.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please share this with subject \"Campaign asset\": \"this bug only happens on Android 14\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the chooser with subject \"Campaign asset\" and body text \"beta is live, please be gentle\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share image /sdcard/Pictures/promo/mockup-v3.png with caption \"this bug only happens on Android 14\" as image/*.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the share sheet for /storage/emulated/0/Pictures/meme-final.png, set mime type image/png, and use the text \"I cannot believe this worked\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Let me share /sdcard/Download/event_flyer.jpg as image/jpeg with the message \"sunset from the ferry\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share image /storage/emulated/0/Pictures/Family/grandma-birthday.jpg with caption \"new apartment, still chaos\" as image/jpeg.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share image /storage/emulated/0/Pictures/meme-final.png with caption \"can someone review this bug?\" as image/png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Send /sdcard/DCIM/Camera/IMG_20260410_071502.jpg with caption \"here is the flyer for Saturday\" and mark it as image/jpeg.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Let me share /storage/emulated/0/Android/media/com.whatsapp/WhatsApp/Media/sticker-fail.png as image/png with the message \"receipts attached just in case\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share image /storage/emulated/0/Pictures/Family/grandma-birthday.jpg with caption \"thank you for coming everyone\" as image/jpeg.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Let me share /sdcard/Download/launch-thread-graphic.png as image/png with the message \"this one is for the family chat\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Let me share /storage/emulated/0/Movies/thumbnails/poster.jpg as image/jpeg with the message \"can you take a look at this?\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Send /sdcard/DCIM/Screenshots/receipt_april.png with caption \"finished the bookshelf at 1am\" and mark it as image/png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the share sheet for /storage/emulated/0/Movies/thumbnails/poster.jpg, set mime type image/jpeg, and use the text \"quick update from Osaka\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Let me share /sdcard/Pictures/trip_to_osaka.jpeg as image/* with the message \"here is the flyer for Saturday\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the share sheet for /sdcard/DCIM/Screenshots/receipt_april.png, set mime type image/png, and use the text \"quick update from Osaka\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I have not decided whether this should go to Facebook or just into the family chat, so open the share chooser with \"road trip playlist cover\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I have not decided whether this should go to Messenger or just into the family chat, so open the share chooser with \"before and after repaint\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you tee this up in the Android share thing? Text should be \"this made me laugh way too hard\" and I will decide the app.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please hand this off to another app so I can post it: \"my passport photo outtakes are criminal\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Set up a share for \"this made me laugh way too hard\" and let me pick between WhatsApp and whatever else is installed.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me the regular share options for \"thank you for coming everyone\"; I'll choose from there.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me the regular share options for \"debug notes for the issue\"; I'll choose from there.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I have not decided whether this should go to Telegram or just into the family chat, so open the share chooser with \"meme of the week\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me the regular share options for \"can you take a look at this?\"; I'll choose from there.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need to send this out from my phone without picking the app yet: \"beta is live, please be gentle\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please hand this off to another app so I can post it: \"wishlist for v2\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please hand this off to another app so I can post it: \"posting this now unless you hate it\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please hand this off to another app so I can post it: \"first day in Lisbon\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I just want that system share screen to pop up with \"can someone review this bug?\" already filled in.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need to send this out from my phone without picking the app yet: \"opening night was packed\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please hand this off to another app so I can post it: \"opening night was packed\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me the regular share options for \"someone explain this weather\"; I'll choose from there.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Don't post directly anywhere, just get the share picker ready with \"please retweet if you know anyone hiring\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me the regular share options for \"this made me laugh way too hard\"; I'll choose from there.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I just want that system share screen to pop up with \"finally fixed the espresso machine\" already filled in.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please hand this off to another app so I can post it: \"we are open again\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Don't post directly anywhere, just get the share picker ready with \"we are open again\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need to send this out from my phone without picking the app yet: \"team dinner pics\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Set up a share for \"beta is live, please be gentle\" and let me pick between Signal and whatever else is installed.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "This is for a bug report and maybe also for Slack, so open the share dialog with subject \"Photo update\", text \"beta is live, please be gentle\", and attachment /sdcard/Pictures/promo/mockup-v3.png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Instead of opening one app directly, can you prepare the normal share flow with the text \"promo goes live tomorrow morning\" and the image file /storage/emulated/0/Pictures/Receipts/lunch-team.png, then let me choose where it goes?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Please launch the generic Android share menu, include the message \"the logo update is final\", attach /sdcard/Download/screenshot_bug_report.webp, and keep it flexible so I can pick the destination app myself.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "I took a picture and want to send it to one of my social apps, but I am still deciding which one, so please open the Android chooser with the caption \"the cake survived the drive\" and attach /storage/emulated/0/Pictures/edited/reel-cover.png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "This is for a bug report and maybe also for Slack, so open the share dialog with subject \"Bug screenshot\", text \"posting this now unless you hate it\", and attachment /sdcard/Download/screenshot_bug_report.webp.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Please launch the generic Android share menu, include the message \"please read the second slide\", attach /sdcard/Download/launch-thread-graphic.png, and keep it flexible so I can pick the destination app myself.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "I want to cross-post this picture without committing to one platform yet; use /storage/emulated/0/Android/media/com.whatsapp/WhatsApp/Media/sticker-fail.png, add the caption \"finished the bookshelf at 1am\", and show me the share sheet.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Instead of opening one app directly, can you prepare the normal share flow with the text \"beta is live, please be gentle\" and the image file /sdcard/DCIM/Camera/IMG_20260410_071502.jpg, then let me choose where it goes?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "I want to cross-post this picture without committing to one platform yet; use /sdcard/DCIM/Camera/IMG_20260410_071502.jpg, add the caption \"can someone review this bug?\", and show me the share sheet.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "I'm sending this either to Gmail or to Slack, not sure yet, so load the share chooser with \"this made me laugh way too hard\" and the photo /sdcard/DCIM/Screenshots/receipt_april.png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "I want to cross-post this picture without committing to one platform yet; use /sdcard/Pictures/trip_to_osaka.jpeg, add the caption \"meeting moved to cafe luna\", and show me the share sheet.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "I took a picture and want to send it to one of my social apps, but I am still deciding which one, so please open the Android chooser with the caption \"the logo update is final\" and attach /sdcard/DCIM/Camera/IMG_20260410_071502.jpg.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "I'm sending this either to Gmail or to Discord, not sure yet, so load the share chooser with \"this bug only happens on Android 14\" and the photo /storage/emulated/0/Movies/thumbnails/poster.jpg.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "I took a picture and want to send it to one of my social apps, but I am still deciding which one, so please open the Android chooser with the caption \"opening night was packed\" and attach /storage/emulated/0/Pictures/meme-final.png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Instead of opening one app directly, can you prepare the normal share flow with the text \"finally fixed the espresso machine\" and the image file /sdcard/DCIM/Camera/IMG_20260414_183211.jpg, then let me choose where it goes?",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "I took a picture and want to send it to one of my social apps, but I am still deciding which one, so please open the Android chooser with the caption \"our table is ready\" and attach /storage/emulated/0/Pictures/edited/reel-cover.png.",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "share this pic /sdcard/Download/screenshot_bug_report.webp n say \"we are open again\"",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need the chooser not direct post, text=\"quick update from Osaka\"",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "put /sdcard/DCIM/Camera/IMG_20260414_183211.jpg + \"my desk setup after cleanup\" in the share menu",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo just open the share sheet w \"if you were waiting for the link, here it is\"",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo just open the share sheet w \"use this exact wording please\"",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need the chooser not direct post, text=\"the mural came out better than expected\"",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "send /storage/emulated/0/Pictures/Receipts/lunch-team.png w caption \"please read the second slide\" pls",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open share thing for \"summer drop preview\"",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "lemme choose app + send \"tiny victory for today\"",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "sharee this rn \"new tattoo healed nicely\"",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "send /sdcard/DCIM/Camera/IMG_20260410_071502.jpg w caption \"new tattoo healed nicely\" pls",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "put /storage/emulated/0/Pictures/meme-final.png + \"this bug only happens on Android 14\" in the share menu",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Route this through Android's share menu: \"sunset from the ferry\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Hand this text to another app through the chooser: \"finally fixed the espresso machine\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start a normal phone share for \"do not judge my handwriting\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start a normal phone share for \"soft launch tonight at 7\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Route this through Android's share menu: \"a little proof of life\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start a normal phone share for \"launch thread draft\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start a normal phone share for \"someone explain this weather\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring up the system share options for \"team dinner pics\".",
+    "labels": [
+      "social_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  }
+]

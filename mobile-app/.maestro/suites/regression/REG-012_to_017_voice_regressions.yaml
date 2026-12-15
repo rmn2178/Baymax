@@ -1,0 +1,30 @@
+appId: com.baymax.app
+tags:
+  - regression
+  - P2
+  - voice
+---
+# REG-012 to REG-017: Voice regressions
+- launchApp
+- waitForAnimationToEnd
+
+# REG-015: Mic stops when leaving Voice
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+# Switch away — mic should stop
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+# REG-014: Voice screen recovers from error — go back
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"

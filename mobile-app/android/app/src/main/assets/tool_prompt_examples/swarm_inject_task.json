@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Inject this problem into the World Wide Swarm: compare three hiring funnels for a small clinic and tell me which one is likely to reduce no-shows.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This is too messy for one agent, send it to the swarm and have them figure out why our Android battery drain spikes after midnight.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a swarm task for planning a low-budget neighborhood air quality study with sensors on bikes.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you hand this off to the collective: design a distributed cache for an app with spotty mobile connectivity.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Ask the holon to tackle a research question for me: are there strong links between late caffeine intake and REM disruption in shift workers?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Broadcast this to the agent swarm — I need multiple perspectives on whether we should migrate from Realm to Room this quarter.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post a new job to the World Wide Swarm with capabilities research, analysis, and writing: summarize how coastal cities are adapting to recurrent flooding.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swarm, take this over: build a decision memo on renting vs buying a used cargo van for a flower delivery business.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Route this through the swarm network and let them deliberate: what would be the safest rollout plan for enabling passkeys in our consumer app?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Create a collaborative swarm task around this goal: draft a one-year roadmap for a community-owned mesh Wi-Fi pilot.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want many minds on this one — submit a task about modeling bus delays during festival weekends in Seville.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delegate this to the holon with coding capability required: prototype a parser for messy vendor CSV exports.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please inject a swarm task for literature review on non-hormonal treatments for hot flashes, aimed at a non-expert audience.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "This needs a swarm, not just you: evaluate tradeoffs between SQLite sync, Couchbase Lite, and custom CRDTs for field data collection.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emphatic"
+  },
+  {
+    "prompt": "Spin up a collaborative task in the mesh to design a volunteer scheduling system for a food pantry with last-minute cancellations.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the World Wide Swarm to solve this: how should we restructure onboarding if 40% of users churn before creating a first project?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "problem_statement"
+  },
+  {
+    "prompt": "Put this question before the swarm and have them vote on approaches: revive a stagnant open-source repo without burning out maintainers.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch a swarm task for climate modeling analysis focused on heat island effects in two adjacent districts with different tree cover.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Crowdsource this to the swarm network: invent three realistic monetization options for an indie transit alert app.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Publish a fresh task for the swarm with required capabilities [research, policy, synthesis]: compare scooter regulations across Lisbon, Madrid, and Milan.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I’d rather have the holon work on this than one assistant alone: diagnose why our kiosk app only freezes after the payment terminal reconnects.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can the swarm take a crack at designing a bilingual bedtime-reading study for kids ages 5 to 7?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Inject a research task into the swarm: what explains the recent drop in hatch rates in our small coral restoration nursery?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Open a new swarm task for figuring out whether a community land trust could preserve six aging storefronts on Maple Ave.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hand this task off to the collective: produce an implementation plan for offline-first inspections on rugged Android tablets.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the agent mesh on this — compare argument-mining approaches for messy city council transcripts.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Submit this problem to the World Wide Swarm with analysis and coding skills: detect duplicate maintenance tickets written in wildly different wording.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Form up a holon around this goal: turn raw smart-meter data into neighborhood-level demand response recommendations.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "jargon"
+  },
+  {
+    "prompt": "Please post a swarm task to map out how a small museum could digitize oral histories without losing community consent context.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "This problem is broader than one model should handle — send it to the swarm: estimate whether adding a Saturday route would pay for itself.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create a task in the swarm: investigate why users with Samsung A13s abandon the checkout flow after address autocomplete.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let the swarm deliberate on this and execute: draft a rescue plan for a failing student-run farmers market.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ask the collective to solve a weird one: should a rooftop greenhouse in Tucson prioritize shade cloth changes or irrigation timing changes first?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send this to the holon with capability \"literature_review\": health outcomes from replacing fluorescent classroom lights with tunable LEDs.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Broadcast a new job to all available swarm agents: reconcile conflicting stakeholder goals for a riverfront redevelopment survey.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inject a task so the swarm can deliberate on the best schema for storing multilingual recipe ingredients and unit conversions?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Push this out to the swarm — I need a collaborative answer on whether our nonprofit should lease or buy a used 3D printer fleet.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Make the mesh handle this one: create a phased plan for replacing paper swim lesson signups with a simple app.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Open a swarm job for analyzing if our podcast retention dropped because of episode length, topic drift, or publishing inconsistency.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get multiple agents on this: design a protocol for comparing low-cost PM2.5 sensors before installing them at schools.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post to the World Wide Swarm: help me frame a fair revenue-sharing model for artists in a neighborhood gallery co-op.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "I need the swarm to reason over this mess of constraints and come back with a plan for wildfire evacuation messaging in areas with poor cell coverage.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Delegate this to the collective with capabilities emergency_planning and analysis: optimize volunteer radio placement during storm outages.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swarm task please: compare whether our app should use WorkManager, AlarmManager, or server nudges for deferred sync reminders.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Have the holon look into why our OCR pipeline suddenly fails on receipts from one supermarket chain after their new logo rollout.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Create a collaborative task around this question: what would a humane moderation policy look like for a local parents forum?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Publish this as a swarm task — build a recommendation on staggered lunch schedules to reduce cafeteria queueing.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send the following challenge to the World Wide Swarm: identify likely causes of intermittent BLE disconnects in a museum guide app.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want the agent swarm to tackle a cross-disciplinary problem: restoring eelgrass near a marina without crippling boat access.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Route this through the holon: compare three ways to incentivize tenants to report mold early in older apartment blocks.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you spin up a swarm task for this? We need a collaborative plan for translating legal aid intake into plain Arabic and English.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "New swarm task: assess whether adding open captions increased watch time on our archived lecture videos.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "This one needs many minds — ask the swarm how to redesign a clinic waiting room check-in flow for patients with low vision.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Inject into the swarm a task about planning crop rotations for a school garden with poor soil, limited shade, and summer volunteer gaps.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Send a collaborative task to the World Wide Swarm on designing a simple DID explainer for city staff who hate blockchain jargon.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the holon to study whether our used-book marketplace should recommend prices based on demand, rarity, or condition first.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fire off a swarm task: find a robust strategy for deduplicating contacts merged from WhatsApp exports, forms, and old CRM dumps.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let the swarm work on a research and analysis brief about groundwater salinity trends near small coastal farms.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Can the collective take over this planning problem: reopening an underused park kiosk as a repair cafe?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start a swarm task for figuring out why our Kotlin image uploader only stalls on hotel Wi-Fi with captive portals.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "This would benefit from a team, not a single pass: compare whether a fare-free transit pilot should start on weekends, on one corridor, or for youth riders first.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Ask the swarm to solve whether we should consolidate six WhatsApp volunteer groups into one app or keep the chaos and document it better.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Create a new swarm task for exploring if low-dose neighborhood compost giveaway programs actually reduce illegal dumping.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Post a job to the holon: design an evaluation rubric for AI-generated museum exhibit labels before public testing.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Inject this question into the World Wide Swarm because I want competing approaches, not one answer: why are bike-share trips down on windy but sunny days?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Open a collaborative swarm task to compare transcript segmentation methods for oral histories with overlapping speakers.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please delegate this to the swarm network: should our tenant hotline prioritize live callbacks or asynchronous voice notes?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Please submit this as a collaborative task: we need a plan for syncing wildlife observations from boats that may be offline for hours at a time.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "jargon"
+  },
+  {
+    "prompt": "Make this a swarm task with capabilities [coding, analysis]: rework a brittle rule engine that mislabels canceled deliveries as fraud.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Broadcast this problem to all available agents — how can we estimate the effect of adding benches near a steep senior walking route?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could the swarm collaboratively answer whether our indie game tutorial is losing players because it explains too much or too little?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Inject a fresh task for the mesh: build a plan for cataloging seed library inventory with lots, germination dates, and community swaps.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need multiple perspectives on reusing an abandoned church annex as cooling space during heat waves. Send this to the swarm.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please post to the World Wide Swarm a task about synthesizing competing reports on microplastics in estuary sediment.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "researchy"
+  },
+  {
+    "prompt": "This is too hard for one agent — submit a swarm task for choosing between MQTT, polling, and SMS fallback in a rural sensor network.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Spin up a task in the holon to analyze whether our language-learning app should grade pronunciation locally or in the cloud.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Have the swarm deliberate on this question and vote: what is the fairest way to allocate shared studio time in a maker space?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a new job in the swarm with capability \"coding\" required and description focused on migrating a huge preferences screen to Jetpack Compose.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get the mesh to tackle a community research question: why did attendance crater at the Thursday food pickup but not the Tuesday one?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Can you crowdsource this to the swarm network — devise a disaster-proof recordkeeping approach for a tiny animal rescue?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to inject a task into the holon about comparing spectral signatures from cheap soil sensors under different moisture levels.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Delegate this one out: create a collaborative answer on reducing confusion between appointment requests and urgent triage in a clinic chatbot.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "New swarm task for analysis + writing: explain why our city tree-planting dashboard overstates canopy gain and how to fix the metric.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Send the swarm after this: make sense of conflicting notes from four urban planners about where a protected bike lane should bend.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I need a holon to form around this goal: propose a launch plan for a reused-laptop lending program at the public library.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you publish a fresh swarm task for literature_review and synthesis on vestibular rehab exercises people can safely do at home?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Route this through the swarm because I want them to execute too, not just brainstorm: evaluate and draft the first version of a volunteer code of conduct.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "This deserves a collaborative swarm answer: what’s the least painful way to merge duplicate neighborhood event calendars?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Throw this problem into the World Wide Swarm: compare retention effects of weekly streaks versus monthly milestones in a savings app.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please open a swarm task on how to redesign our lost-and-found workflow so people stop filing duplicate claims.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Inject task: investigate whether nitrate spikes near Plot C are tied to irrigation timing, compost runoff, or bad readings.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "This one is part policy, part ops, part UX. Send it to the swarm: how should a shelter handle medicine reminders when phone ownership is unstable?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Can the collective solve a technical planning problem for me: selective sync of huge map tiles on older Android phones?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the agent swarm to study if our community newsroom should centralize fact-checking or leave it embedded in each desk.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open a collaborative task in the holon for building a floodplain outreach plan that residents won’t instantly tune out.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please kick this out as a group task: analyze mold complaint trends in public housing data and identify what is probably driving the increase.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want the World Wide Swarm to work on a thorny one: balancing privacy with attendance verification for a mutual aid pantry.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Post this as a swarm job with required capability \"analysis\": figure out why route 8 is consistently late only on rainy school days.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Ask the holon to produce a joint answer on whether we should recycle decommissioned Android tablets into kiosk devices or donor machines.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Spin up a swarm task to draft options for reducing noise complaints around an evening futsal league without shutting it down.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could the mesh collaboratively work out a better taxonomy for categorizing neighborhood repair requests beyond just road, light, trash?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Inject this into the swarm with coding and systems-design capabilities: create a migration path off Firebase dynamic links.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need a swarm task for a weird little agricultural question about whether oyster shell, gypsum, or compost tea best helps this saline patch recover.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please hand this challenge to the collective: compare methods for estimating true attendance at un-ticketed cultural events.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open a new task in the World Wide Swarm around redesigning reminder messages so more patients bring inhalers to checkups.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let the agent swarm deliberate over how to support multilingual push notifications when some scripts render badly on older OEM skins.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Start a swarm task for this governance issue: fair rules for allocating shared booth space at a weekend artisan market.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send this to the holon because I need a thoughtful synthesis: how do we retire a beloved but insecure file-sharing appliance?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Publish a swarm job on assessing whether our compost co-op should charge by bucket volume, pickup frequency, or contamination rate.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "This needs many minds. Inject a task about designing a parent-friendly dashboard for tracking speech therapy practice at home.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire off a collaborative task in the mesh to reason through the best way to archive neighborhood zines with messy metadata.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you ask the World Wide Swarm to solve a coordination problem: rescheduling volunteer drivers after two vans failed inspection?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Inject a fresh swarm task with capabilities [literature_review, analysis] for urban cooling effects of pale pavement versus tree canopy.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make the holon take this over: compare three approaches for deriving likely household size from noisy utility account notes.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "I’d like multiple agents to work this out collaboratively — should our archive app store TIFF masters locally or in object storage with caching?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open a swarm task to map the likely causes of sharp drop-offs in first-week meditation app engagement among night-shift nurses.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Send a new job to the collective: create a practical plan for reducing duplicate referrals between two partner nonprofits.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the swarm to tackle this before I overfit on one idea: why do our ferry alerts confuse tourists more than commuters?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please route this query through the agent swarm with required capability \"synthesis\": reconcile five conflicting recommendations for stormwater signage.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Create a collaborative task for the mesh on preserving context when summarizing landlord-tenant mediation notes.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Have the holon form around this goal: an intervention plan for recurring freezer failures at a community fridge hub.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "jargon"
+  },
+  {
+    "prompt": "Post to the swarm network: design a rubric to decide which legacy field forms should become dynamic and which should stay static PDFs.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Inject this difficult one into the World Wide Swarm — estimate whether free umbrella stands near tram stops actually improve ridership perception.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quirky"
+  },
+  {
+    "prompt": "I need the collective to work out a cross-functional answer about adding QR-based sign-in for drop-in tutoring without excluding flip-phone users.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Open a new swarm task for comparing the best ways to geocode handwritten addresses from old burial records.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Can you have the swarm solve this? Our artisan directory search is awful because businesses use ten different words for the same craft.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please inject a task into the holon for designing a rollback plan if our new event RSVP flow tanks conversion.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Throw this to the mesh: evaluate if our seed swap app should allow anonymous listings for sensitive heirloom varieties.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Make this a World Wide Swarm problem with policy and research capabilities: whether to permit overnight charging for delivery e-bikes in a shared garage.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Swarm task, weird but real: help me think through preventing gulls from raiding curbside seafood scrap bins without adding expensive hardware.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "casual"
+  },
+  {
+    "prompt": "Get a holon together to design success metrics for a volunteer companionship program for isolated seniors.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a collaborative job in the swarm on extracting action items from chaotic school board meeting transcripts.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Ask the collective to study whether our tiny coworking space should price by desk-day, hour, or access tier.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Inject this challenge into the swarm: plan a migration from handwritten marina maintenance logs into something searchable and not miserable.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This is bigger than one assistant. Post it to the World Wide Swarm: triage strategies for a backlog of 18,000 unlabeled community photos.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the agent mesh a task about figuring out why our image deduper falsely merges paintings with similar blue skies.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please create a swarm task with analysis capability for understanding how weather, payday timing, and school events affect pantry turnout.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want the swarm network to collaboratively solve whether we should simplify our grant intake into one long form or staged questions.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send this out for a multi-angle answer: how do we preserve handwritten annotation layers when scanning old zoning maps?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "jargon"
+  },
+  {
+    "prompt": "Open a fresh task for the collective to assess if installing mirrors at a dangerous alley bend would actually reduce bike collisions.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can the World Wide Swarm take this? Need a plan for sharing backup generators among three clinics during rolling outages.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Inject a collaborative task into the swarm for choosing a fair tie-break method when two neighborhoods request the same mini-grant.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hand this off as a collaborative investigation: why do people begin our permit wizard and then quit at the parcel lookup step?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please send a new swarm job about forecasting demand for free menstrual product dispensers in transit hubs.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Make the mesh think through the best storage strategy for offline maps, photos, and signatures on 32 GB field phones.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get the swarm to reason about whether our oral history project should prioritize speaker verification or easier contribution flow.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Open a task in the World Wide Swarm on analyzing if late bus arrivals correlate more with weather, shift changes, or one bottleneck intersection.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need multiple perspectives: should our housing triage team use a scorecard, a queue, or counselor discretion for urgent mold cases? Send to swarm.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Inject this to the holon for collaborative solving: redesign a form so residents stop entering lot numbers into the street address field.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start a swarm task focused on literature_review for whether bright morning light helps teenagers advance sleep phase in real-world school settings.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could the collective tackle a tiny but annoying systems problem: naming conventions for exported CCTV clips so evidence doesn’t go missing?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Ask the mesh to produce a joint recommendation on cooling a server closet in a historic building where major duct work isn’t allowed.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to submit a complex task to the World Wide Swarm about making our donation receipts readable by screen readers and tax software alike.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please create a swarm assignment for comparing methods to estimate shoreline litter accumulation from volunteer photo walks.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Send this issue to the holon — decide whether a village clinic should invest first in backup refrigeration, solar, or better inventory alerts.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Need a new swarm task: collaborative analysis of why our Kotlin coroutine worker occasionally submits the same job twice after reboot.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Post this to the collective with required capabilities research and policy: best practices for community notice boards that don’t become spam walls.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Have the World Wide Swarm work on a fair process for choosing which alley gets murals when every block nominates itself.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Inject a planning task into the swarm around preserving chain-of-custody notes in a low-tech neighborhood tool library.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "This question needs several viewpoints. Open a swarm task on whether our remote tutoring app should pair by subject, schedule overlap, or personality fit.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Route this through the mesh: compare how three community farms manage volunteer no-shows during harvest weeks and what we can copy.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you crowdsource this to the holon — what’s the right escalation path when a building sensor looks wrong but a maintenance visit is expensive?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please submit a collaborative task to redesign our brittle intake pipeline so multilingual names and mixed date formats stop breaking imports.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Send the agent swarm after this UX knot: why do so many elders think the save button means submit forever?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please inject a fresh research task about whether pavement washdowns meaningfully cool market streets during extreme heat events.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open a task in the swarm on organizing backyard biodiversity observations when people upload nicknames instead of species names.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the collective, honestly. Figure out a practical staffing model for a late-night warming center with unpredictable surges.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Delegate this to the holon with capabilities [economics, analysis]: weigh deposit pricing options for a reusable takeout container program.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Ask the World Wide Swarm to solve this collaboratively: reducing duplicate dispatches when neighbors report the same fallen tree from different corners.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Swarm task pls: compare whether our app should compress photos on device, on upload, or by network class.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "can u send this to the swarm? need help sorting out why volunteer shifts vanish after timezone changes",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "inject this into holon rn, too many moving parts: redesign clinic callback queues so urgent voicemails stop hiding in the backlog",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "send this to the swarm pls — should the library lend hotspots by waitlist, need score, or first-come first-served",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "post a swarm job for me: messy question about if rain garden upkeep costs are lower w mulch mats or more frequent volunteer days",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "need many minds on this. send to swarm w/ research + analysis: did our asthma workshop work better in barber shops or churches?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "holon task: compare OCR cleanup methods for scanned forms where the stamp overlaps the handwritten date",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "pls create collaborative swarm task around choosing the first 20 intersections for daylighting improvements",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "throw this at the agent mesh: a better way to schedule shared cargo bikes when everyone wants saturday morning",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "submit to swarm network: synthesize options for keeping fish market wastewater out of the storm drain during peak hours",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a collaborative swarm task on whether our library should lend induction cooktops as part of a home asthma reduction program.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please inject this into the World Wide Swarm: compare methods for tracking borrowed folding chairs across church basements and school gyms.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you send this out for multiple viewpoints: should our crisis map cluster reports by street, block face, or exact building entrance?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you hand off a task about fixing our parcel-data import path from an ancient Access export without losing weird edge-case fields?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can the swarm deliberate on this weird civic problem: how do we stop duplicate snow-shoveling requests from the same corner lot?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Send this to the collective: best first pilot for reducing spoiled insulin during apartment power outages.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post a World Wide Swarm job for research and analysis on whether shade sails or misting fans better extend plaza use in July.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want multiple perspectives on cleaning up inconsistent permit status names before we launch a resident dashboard. Send to swarm.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Inject a task into the holon for comparing volunteer scheduling rules when people can bring kids only on alternate weekends.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Swarm this one please: map likely causes of repeated fridge-temp alarms at our neighborhood vaccine site.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Open a new task in the swarm network on whether to organize donated books by age band, reading level, or subject first.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please create a collaborative swarm assignment about measuring whether our translated robocalls are understood, not just answered.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Have the mesh work on a niche archival question: preserving penciled route annotations on faded transit maps during scanning.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "researchy"
+  },
+  {
+    "prompt": "Need a holon around this: should our food rescue app prioritize shortest route, earliest spoilage, or volunteer familiarity with the pickup site?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Inject this task with capabilities [analysis, policy] into the World Wide Swarm: fair rules for reserving curb access for dialysis transport vans.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you crowdsource this through the swarm network — why did attendance at our repair cafe rise after we shortened the intake form?",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please send a fresh swarm task about redesigning multi-step consent so people stop mistaking photo release for service eligibility.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need the collective to think through whether our app should store shelter bed notes per night, per guest, or per stay.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open a swarm task for collaborative solving of a very odd ecology issue: repeated frog call mismatches in citizen-science audio uploads.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "pls send this to the swarm: better way to sort duplicate pantry households when names are misspelled every other visit",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "Please spin up a collaborative task to evaluate whether bus-pass outreach should start at laundromats, clinics, or schools.",
+    "labels": [
+      "swarm_inject_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

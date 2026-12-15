@@ -1,0 +1,34 @@
+appId: com.baymax.app
+---
+# Test: Debug panel shows live transcription with secondary color
+
+- launchApp:
+    appId: "com.baymax.app"
+    clearState: false
+
+# Navigate to voice
+- tapOn:
+    point: "12%,94%"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 10000
+
+# Debug log should show initialization messages
+- extendedWaitUntil:
+    visible: ".*Voice engine ready.*"
+    timeout: 8000
+- takeScreenshot: /tmp/voice_debug_01_init
+
+# Should show mic started
+- extendedWaitUntil:
+    visible: ".*Mic ON.*"
+    timeout: 8000
+- takeScreenshot: /tmp/voice_debug_02_mic
+
+# Verify transcript area exists
+- extendedWaitUntil:
+    visible:
+      id: "voice-transcript-area"
+    timeout: 3000
+- takeScreenshot: /tmp/voice_debug_03_area

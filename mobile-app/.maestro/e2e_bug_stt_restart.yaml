@@ -1,0 +1,26 @@
+appId: com.baymax.app
+---
+# TEST: Voice screen listening state survives silence restarts
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 15000
+
+- extendedWaitUntil:
+    visible: ".*Listening.*"
+    timeout: 20000
+- assertVisible:
+    id: "voice-screen"
+- assertVisible:
+    text: ".*Listening.*"
+
+# Wait 10s — during this time Android STT fires silence timeouts
+# and the watchdog restarts. The state should remain "Listening".
+- waitForAnimationToEnd:
+    timeout: 10000
+
+- assertVisible:
+    text: ".*Listening.*"
+- assertVisible:
+    id: "voice-screen"

@@ -1,0 +1,18 @@
+appId: com.baymax.app
+name: "E2E: gui_screenshot — take device screenshot via chat"
+tags:
+  - e2e
+  - gui
+---
+- launchApp
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "new-chat-button"
+- tapOn:
+    id: "chat-input"
+- inputText: "Use the gui_screenshot tool to capture the device screen"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "GUI_SCREENSHOT|screenshot|Screenshot saved|captured"
+    timeout: 90000

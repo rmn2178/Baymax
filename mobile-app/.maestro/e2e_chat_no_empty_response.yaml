@@ -1,0 +1,81 @@
+# E2E: Chat No Empty Response
+#
+# Validates that tool-calling queries never show "(empty response)"
+
+appId: com.baymax.app
+name: "E2E: Chat No Empty Response"
+tags:
+  - e2e
+  - chat
+  - tools
+  - regression
+
+---
+
+- launchApp:
+    clearState: false
+
+# Skip onboarding
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+# Wait for app to fully load
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 30000
+
+# Navigate to Chat
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 10000
+
+# Clear chat
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+
+# ── Test: Tool query (date/time) ──
+- tapOn:
+    id: "chat-input"
+- inputText: "What time is it?"
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for full response
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 180000
+
+# No empty response should be visible
+- assertNotVisible:
+    text: "(empty response)"
+
+# Agent response should exist
+- assertVisible:
+    id: "chat-bubble-agent"
+
+# ── Test: Simple text query ──
+- tapOn:
+    id: "chat-input"
+- inputText: "Say ok"
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for response
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 180000
+
+# Still no empty response
+- assertNotVisible:
+    text: "(empty response)"

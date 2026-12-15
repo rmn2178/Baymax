@@ -1,0 +1,84 @@
+appId: com.baymax.app
+tags:
+  - regression
+  - P2
+  - navigation
+---
+# REG-024 to REG-027: Navigation regressions
+- launchApp
+- waitForAnimationToEnd
+
+# REG-024: Rapid tab switching — no crash
+- tapOn:
+    id: "dock-tab-voice"
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "dock-tab-command"
+- tapOn:
+    id: "dock-tab-swarm"
+- tapOn:
+    id: "dock-tab-config"
+- tapOn:
+    id: "dock-tab-voice"
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "dock-tab-command"
+- tapOn:
+    id: "dock-tab-swarm"
+- tapOn:
+    id: "dock-tab-config"
+- tapOn:
+    id: "dock-tab-voice"
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "dock-tab-command"
+- tapOn:
+    id: "dock-tab-swarm"
+- tapOn:
+    id: "dock-tab-config"
+- tapOn:
+    id: "dock-tab-voice"
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "dock-tab-command"
+- tapOn:
+    id: "dock-tab-swarm"
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+# Verify no crash — last tab renders
+- assertVisible:
+    id: "config-screen"
+
+# REG-025: All dock icons visible
+- assertVisible:
+    id: "dock-tab-voice"
+- assertVisible:
+    id: "dock-tab-chat"
+- assertVisible:
+    id: "dock-tab-command"
+- assertVisible:
+    id: "dock-tab-swarm"
+- assertVisible:
+    id: "dock-tab-config"
+
+# REG-027: Tab state preserved on switch
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "preserve this text"
+- hideKeyboard
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible: "preserve this text"
+  optional: true

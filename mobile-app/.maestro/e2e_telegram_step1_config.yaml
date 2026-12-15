@@ -1,0 +1,71 @@
+appId: com.baymax.app
+---
+# Step 1: Configure Telegram (bot token + chat ID)
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 10000
+
+- tapOn:
+    id: dock-tab-config
+- waitForAnimationToEnd:
+    timeout: 5000
+
+- scrollUntilVisible:
+    element:
+      text: "How BAYMAX Connects"
+    direction: DOWN
+    timeout: 15000
+- tapOn:
+    text: "How BAYMAX Connects"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- scrollUntilVisible:
+    element:
+      text: "Telegram"
+    direction: DOWN
+    timeout: 8000
+- tapOn:
+    text: "Telegram"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Bot token — triple tap to select all, then type replaces selection
+- scrollUntilVisible:
+    element:
+      id: telegram-bot-token-input
+    direction: DOWN
+    timeout: 8000
+- tapOn:
+    id: telegram-bot-token-input
+- tapOn:
+    id: telegram-bot-token-input
+- tapOn:
+    id: telegram-bot-token-input
+- eraseText:
+    charactersToErase: 200
+- inputText: ${BAYMAX_TG_BOT_TOKEN}
+
+# Chat ID — triple tap to select all
+- scrollUntilVisible:
+    element:
+      id: telegram-chat-id-input
+    direction: DOWN
+    timeout: 8000
+- tapOn:
+    id: telegram-chat-id-input
+- tapOn:
+    id: telegram-chat-id-input
+- tapOn:
+    id: telegram-chat-id-input
+- eraseText:
+    charactersToErase: 200
+- inputText: ${BAYMAX_TG_CHAT_ID}
+
+- waitForAnimationToEnd:
+    timeout: 3000
+- pressKey: back
+- waitForAnimationToEnd:
+    timeout: 2000

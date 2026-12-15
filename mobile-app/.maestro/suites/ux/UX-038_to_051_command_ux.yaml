@@ -1,0 +1,58 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+  - command
+---
+# UX-038 to UX-051: Command Center UX
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+# UX-040: Summary bar layout
+- assertVisible: "Tasks"
+- assertVisible: "Scheduled"
+- assertVisible: "Triggers"
+- assertVisible: "Sessions"
+
+# UX-042: Empty state icons
+- tapOn: "Active Tasks"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "tasks-empty-state"
+    optional: true
+
+# UX-046: Collapsible section animation
+- scrollUntilVisible:
+    element: "Scheduled Jobs"
+    direction: DOWN
+- tapOn: "Scheduled Jobs"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "schedules-empty-state"
+    optional: true
+
+# UX-048: Session card section
+- scrollUntilVisible:
+    element: "Recent Sessions"
+    direction: DOWN
+- tapOn: "Recent Sessions"
+- waitForAnimationToEnd
+
+# UX-049: Memory stats progress bar
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "memory-stats-panel"
+    optional: true
+
+# UX-050: Clear working memory button
+- assertVisible: "Clear Working Memory"
+  optional: true

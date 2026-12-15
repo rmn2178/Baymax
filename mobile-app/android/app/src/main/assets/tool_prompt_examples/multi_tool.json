@@ -1,0 +1,3042 @@
+[
+  {
+    "prompt": "Take a picture of this crumpled receipt and pull every line of text off it before it disappears in my bag.",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you snap the whiteboard from the conference room and turn the writing into plain text?",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Front camera won't help here — use the back cam on this handwritten note and transcribe whatever's readable.",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "quick pic then OCR pls, it's the wifi sticker on the router and the print is tiny",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Photograph the parking sign and tell me exactly what the posted hours say.",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the serial number off the label on this box; take the photo first, then read the text out of it.",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Grab a photo of my notebook page and digitize the scribbles so I can paste them later.",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Take a no-flash shot of the menu and extract the text, the restaurant is weirdly dark.",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "snag a pic of this bus schedule + read all the times for me",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Before I throw this paper away, photograph it and OCR the whole thing into text.",
+    "labels": [
+      "camera",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the camera on this QR code and tell me what's encoded in it.",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you take a photo of the shipping label and decode the barcode on it?",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Point the rear camera at this event ticket and read the QR before I get to the gate.",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I just got a wifi card from the hotel — snap it and parse the QR so I can join faster.",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Take a picture of the UPC on this cereal box and tell me the number.",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "photo this coupon barcode and see what it says, it's too small for me to squint at",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Grab the code from the restaurant table QR using the camera, don't just describe it.",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Need the boarding pass QR decoded from a fresh camera shot, not an old screenshot.",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Back cam, no flash if you can, then scan the barcode on this medicine box.",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "take pic -> read qr. i'm already at the door lol",
+    "labels": [
+      "camera",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take a photo of what's in my fridge and tell me what ingredients you can identify.",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you snap my dog's rash and tell me what you see?",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Use the camera on this dashboard warning light and explain what the symbol looks like.",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Photograph the outfit I'm wearing and tell me whether these shoes clash.",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "advice"
+  },
+  {
+    "prompt": "Take a picture of this plant and help me figure out what kind it is.",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Grab a photo of the package that arrived and describe any damage you notice.",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "inspection"
+  },
+  {
+    "prompt": "front cam selfie and tell me if I still look half asleep before this call",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Snap the pantry shelf and tell me if any cans look dented, leaking, or otherwise sketchy.",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Take a picture of my handwritten seating chart and tell me if the names are legible and laid out clearly.",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need a quick photo of the room, then describe what's making it look so cluttered.",
+    "labels": [
+      "camera",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Look through my recent photos and tell me which one actually has the sunset in focus.",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the latest picture I took of my cat in the gallery and describe what she's doing.",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you browse my camera roll for the whiteboard shot from today and summarize what's on it visually?",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Check my gallery for the photo of the broken sink and tell me how bad the damage looks.",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I know I snapped the buffet line earlier — pull it from my recent images and tell me what foods are visible.",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Browse my screenshots from this afternoon and tell me which one contains the order confirmation page.",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show me the newest dog photos and tell me which one has his face clearly visible.",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Go through my recent pictures and figure out whether any of them caught the license plate clearly.",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "investigative"
+  },
+  {
+    "prompt": "I took a bunch of outfit mirror shots; from the gallery, tell me which image looks the most polished.",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "advice"
+  },
+  {
+    "prompt": "Open my latest vacation pics and describe the monument in the one I shot this morning.",
+    "labels": [
+      "media_gallery",
+      "analyze_image"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show me my biggest videos and delete the one from last night that's eating all my storage.",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Browse recent screenshots and trash the one named Screenshot_20260414-2.png.",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you pull up today's camera roll and remove the photo from 3:12 PM that I took by accident?",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Find the heaviest photo in my gallery and delete IMG_0001.jpg if it's still there.",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "I recorded like three test clips — list the latest videos and get rid of the shortest throwaway one.",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Check my gallery for the receipt photos and delete the sideways duplicate.",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the last five images I saved and wipe the meme screenshot named meme_typo.png.",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Need to free space fast: browse huge gallery files and nuke the old concert video copy.",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Find that random screenshot I grabbed of the lock screen yesterday and delete it.",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "gallery cleanup time — surface my recent media and remove selfie_2026-04-14.jpg",
+    "labels": [
+      "media_gallery",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show me my latest videos and tell me how big the biggest one is before I share it.",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Browse the gallery for the receipt photo I took today and give me its file size and timestamp.",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you list my recent screenshots and tell me which file is the largest?",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull up the newest image in my camera roll and show me the path, MIME type, and modified time.",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Look through my photos from this weekend and tell me whether the beach panorama is a monster file.",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need metadata on the last clip I recorded — find it in the gallery and stat it.",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Browse my images and tell me the exact size of the picture named something like IMG_2026*.jpg.",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What are the top three largest videos on my phone, and how big is each one?",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Grab the most recent photo from the gallery and confirm it's not zero bytes before I send it.",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Find my latest screenshot and show me the file details like a file manager would.",
+    "labels": [
+      "media_gallery",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a file picker so I can choose the scan, then extract all the text from it.",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me pick an image from Drive and OCR whatever words are on it.",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you bring up the document chooser for PDFs or images and then read the text inside the one I tap?",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "I don't know the path — just let me select the photo and pull the writing out of it.",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Open the picker filtered to images; after I choose one, transcribe the note in it.",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need to browse for a receipt file and turn it into plain text once I select it.",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ask me to pick the screenshot from Downloads, then OCR the confirmation code off it.",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "file chooser first, text extraction second. it's a menu pic somewhere in storage",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Let me manually choose the handwritten page and digitize it.",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Open SAF so I can select that bus timetable image, then read all the times from it.",
+    "labels": [
+      "document_picker",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Open the file picker and after I choose the PDF, tell me its size and MIME type.",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me select a document from storage, then show me the metadata for it.",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you ask me to pick the attachment and then stat the file so I know how big it is?",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Bring up the chooser for images; once I tap one, show me the path, extension, and modified date.",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I don't remember where that resume lives, so let me browse to it and then inspect the file details.",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open a picker for application/pdf and tell me whether the file I pick is writable.",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the system file browser, then metadata on whatever CSV I select from Downloads.",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Let me visually choose the video and then tell me how enormous it is before I upload it.",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "picker pls, then show extension + last modified for the image I choose",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Give me a file chooser and inspect the selected document like a mini file manager.",
+    "labels": [
+      "document_picker",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Download the invoice from https://example.com/invoice-443.pdf and tell me the file size once it's saved.",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab https://example.com/menu.pdf, save it locally, then show me its MIME type and size.",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you fetch https://downloads.example.org/app-release.apk and confirm how big it is before I install it?",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull down the CSV from https://example.com/data/monthly-report.csv and stat the saved file for me.",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Download https://tickets.example.com/boarding-pass.pdf to my phone and check that it didn't save as zero bytes.",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Save the image from https://cdn.example.com/photos/parcel.jpg, then tell me when the file was modified and what type it is.",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need https://example.com/reports/q2-summary.pdf on-device; after the download finishes, inspect the file details.",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "download https://example.com/archive/build.zip then tell me exact bytes + filename, i wanna know if it completed right",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Fetch the audio clip from https://example.com/audio/voicemail.m4a and give me the local path plus its size.",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Download the JSON from https://api.example.com/results.json and show me whether it saved as application/json or something else.",
+    "labels": [
+      "download_file",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Download https://example.com/sample.pdf and delete it right after so I can just test the link.",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the file from https://example.com/test.bin, make sure it downloads, then remove the local copy.",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you fetch https://downloads.example.org/installer.apk and toss it afterward if it actually saved okay?",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull down https://example.com/audio/test.mp3 for a second and then erase it, I only need to know the URL works.",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Download https://cdn.example.com/images/funny-cat.jpg, then trash it because I don't want it lingering in storage.",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Test-download https://example.com/big.zip and clean up the file when you're done.",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need to verify https://example.com/reports/status.pdf isn't dead; save the file then delete the local copy.",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "download https://example.com/tmp/check.txt -> confirm it landed -> nuke it. that's all",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Fetch https://example.com/data/export.csv to Downloads and wipe it afterward so my folder doesn't get messy.",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Download https://example.com/docs/terms.pdf for a moment, then remove it from disk once the fetch succeeds.",
+    "labels": [
+      "download_file",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Find the PDF named something like invoice in Downloads and tell me how big it is.",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my Documents for files mentioning Tokyo and show me metadata for the match.",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you locate resume_2026*.docx and tell me when it was last modified?",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Grep my notes folder for 'meeting budget' and stat whichever file contains it.",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "terse"
+  },
+  {
+    "prompt": "Find the newest .csv under /sdcard/Download and give me its file size and MIME type.",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I lost the draft contract — search storage for files with draft in the name, then inspect the right one.",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Look for old.log somewhere on the phone and tell me if it's writable before I touch it.",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Search for quarterly*.pdf and then show me the path plus exact bytes for the match.",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "where'd I save that markdown note about Kyoto? find it and show the file details too",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find the attachment I downloaded called ticket maybe, then tell me whether it's hidden and how large it is.",
+    "labels": [
+      "file_search",
+      "file_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find every .log file in Downloads and delete the one named crash_old.log.",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my screenshots for anything with duplicate in the filename and remove those files.",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "cleanup"
+  },
+  {
+    "prompt": "Can you hunt down old-backup.db and delete it once you find the path?",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Look through Documents for files containing 'draft invoice' and trash the file named invoice_draft_old.pdf.",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Find that installer.apk I downloaded last week and get rid of it.",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Search recursively for temp*.txt under /sdcard and wipe the junk file.",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I know there's a markdown note with 'throw away' in it somewhere — locate it and delete it.",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "comb storage for anything named report_old and nuke the file",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find the accidental recording in Movies and remove it from disk.",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my phone for quarterly_draft.csv; if it turns up, delete the file.",
+    "labels": [
+      "file_search",
+      "delete_file"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Find Maya in my contacts and open an email draft to her.",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you look up Dr. Lee's saved email and start a message asking for my lab results?",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull up Jordan Blake from my contacts and compose an email with subject 'Lunch next week'.",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need to email the plumber I saved last month — find his contact card first.",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Search my contacts for anyone named Rivera and draft an email to the one with the Acme address.",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open a new email to Mom using the address in my contacts, just subject it 'Checking in'.",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Do I have Emma Carter saved? If yes, start an email to her about the photos.",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "look up Priya in contacts + fire up a mail draft to her work email",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find the babysitter's entry and open an email asking if she's free Friday night.",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Search my phonebook for Chris and compose a thank-you email to whatever address I have for him.",
+    "labels": [
+      "get_contacts",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check whether I already have Jordan Blake saved, and if not add him with 555-0199.",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "See if Emma Carter is in my contacts yet; otherwise create a card for her with emma@larch.dev and 555-4412.",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you search my contacts for Dr. Singh and, if she's missing, add her with the new office number 555-2021?",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Look up Raj Taxi in my phonebook — if I never saved him, add 555-2020 under that name.",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Before you make a duplicate, check for Mike Sparks first, then add him at 555-3030 only if he isn't there already.",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Do I already have Wedding Photographer saved? if not, add that contact with 555-7788.",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Search for Aunt Linda; if somehow she's not there, create the contact with 555-8181 as her mobile.",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "find 'Tom from gym' first, and only add him at 555-6767 if my address book doesn't already have that exact name",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Check whether the plumber is already in my contacts; if not, save Joe Plumbing at 555-9090.",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pls see if Alex Rivera exists already, then add him w/ 555-6262 and alex@company.com if he doesn't",
+    "labels": [
+      "get_contacts",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What day is next Tuesday exactly, and put lunch with Nina on my calendar at noon.",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Figure out what date two weeks from Friday lands on, then schedule my dentist for 9am that morning.",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you tell me if tomorrow is the 14th yet and add 'pay rent' if it is?",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Convert 3 PM London time next Tuesday to my local time and book the call on my calendar.",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "timezone"
+  },
+  {
+    "prompt": "I need the date for six weeks from now, then block off two hours for exam prep.",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check what day April 22 falls on this year and create a jury duty event for it.",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me whether next Monday afternoon is still before the 15th, then add a deep-work block there.",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "what's the local time for 14:00 UTC tomorrow? put 'team sync' there once you figure it out",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Work out the date ten days from today and schedule coffee with Alex at 4.",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Find the first of next month for me and drop a 'pay credit card' event on that date.",
+    "labels": [
+      "calendar",
+      "date_time"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check my battery and dim the screen if I'm already below 20 percent.",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "How much charge do I have left, and while you're at it drop brightness way down.",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me if the battery is running hot, then lower the display because the phone feels cooked.",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Battery report first, then crank brightness up — I'm about to walk into sunlight.",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you see whether I'm charging and set auto-brightness on?",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Quick power check, then make the screen less blinding for bed.",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "Read the battery temperature and voltage, and if it's fine, bump brightness to something readable outside.",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "battery? also screen too bright lol, fix that",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show me the detailed battery health and set the display to about half brightness.",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Before I leave, tell me the battery percent and make the screen easier to see in the car.",
+    "labels": [
+      "battery_info",
+      "screen_brightness"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Is Bluetooth on, and what's my battery percentage before I connect the speaker?",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check battery status and list my paired Bluetooth devices.",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you tell me whether my earbuds are paired and if I have enough charge for a run?",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Open Bluetooth settings for me and also give me the full battery report.",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I think BT is draining me — show Bluetooth state plus battery health and temperature.",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "See if my car audio is remembered in Bluetooth and tell me how much juice the phone has left.",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need a quick BT status + battery check before boarding.",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "paired devices pls, and am I charging or nah?",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Confirm Bluetooth is enabled, then tell me whether I'm on wireless charging.",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Before my workout, check that my headphones are in the bonded list and that the phone won't die halfway through.",
+    "labels": [
+      "bluetooth_control",
+      "battery_info"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Check my Gmail notifications and open an email to me@example.com summarizing the newest message.",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "What notifications did I miss from work, and open an email draft to team@acme.com summarizing them?",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you read the latest Slack alert and compose an email follow-up to my manager at boss@acme.com about it?",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Look at recent notifications from the airline app and draft an email complaint to support@airline.example if my flight changed again.",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show me the latest Teams ping, then open a mail draft to team@acme.com summarizing it.",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I was away from my phone — read my missed Gmail notifications and start an email to support@example.com if one is from them.",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Check whether I got any notification from the landlord and draft an email to landlord@example.com back about the leak.",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "notifications first, email draft second. mostly looking for the recruiter one, and send the draft to recruiter@jobs.io",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Peek at my current notification shade and open a new email to me@example.com about the most urgent message there.",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read recent app alerts from com.google.android.gm and compose a response email to support@example.com about the latest one.",
+    "labels": [
+      "app_notifications",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "See whether any installed app exposes a built-in action for creating notes, then run it to make a note called 'Call mom'.",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look through the actions installed apps expose for timers and run the right one to start a 12 minute timer.",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you look up whether Gmail exposes a built-in compose action, then invoke it with a draft to sam@example.com?",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Find a built-in app action for adding calendar events and use it for coffee with Alex tomorrow at 4.",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Browse the actions my apps expose for anything that can send a Telegram message to Jamie, then fire it with 'running late'.",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Find an app action that can create a reminder for me, then run it for 'pick up dry cleaning tomorrow at 6'.",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Search the app actions on this phone for shopping or add-to-cart and run the one that fits a 12-pack of sparkling water.",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "find an app action for 'create task: call the dentist tomorrow' first, then actually call it",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "List the note-creation actions from Keep or similar apps, then use the best match to save 'idea: rooftop cinema'.",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "See if any workout app on my phone exposes a start-workout action, and run it if it does.",
+    "labels": [
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Take the email address on my clipboard and open a draft to it.",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's in my clipboard? If it's that support address, start an email composer.",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Copy 'Quick update on Friday plans' to the clipboard, then open an email draft to jules@example.com.",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Read whatever I copied and paste it into the body of a new email to team@acme.com.",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you stash 'Thanks again for today' on the clipboard and then draft an email to maya@example.com?",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Put 1Z999AA10123456784 in my clipboard and open a message to support@example.com so I can paste it.",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "clipboard first, email second — I copied the address a sec ago",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Grab the pasted text I have right now and use it as the body of a fresh email to dad@example.com.",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Copy 'Invoice attached' to the clipboard, then compose an email to accounting@acme.com.",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me what's on my clipboard and start an email to that contact if it looks like an email address.",
+    "labels": [
+      "clipboard",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read my clipboard, see whether any app exposes an action for sharing that text, and run it.",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "I've got a grocery list copied — find an app action that can create a note from clipboard text and run it.",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you check the clipboard for my address, then find a maps-related app action and fire it with that text?",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Look at what I copied, search the installed app actions for 'share' or 'send message', and run the best match.",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Take whatever's on my clipboard, find a note app action that can save it, and use that if you can.",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "clipboard -> find a suitable app action -> run it with that text",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I copied 'Design sync tomorrow 2pm'; find a calendar app action that can use it and run it.",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check my clipboard and see if any installed app has an action for turning that text into a to-do, then run it.",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "See if any app action can send what I copied to Telegram, and if it can, use it.",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "If what's on my clipboard looks like a grocery list, find an app action that can save it as a note and run that.",
+    "labels": [
+      "clipboard",
+      "discover_app_functions",
+      "execute_app_function"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the latest invoice PDF in Downloads and share it to Telegram.",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search my phone for the file called ticket.pdf and open it in whatever app can handle it.",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you locate the beach photo from yesterday and share it into Instagram?",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Look for report_2026_final.csv, then send it to the notes app or another app that can import it.",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Find that quarterly spreadsheet and push it to Gmail as a share target.",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Search storage for the MP3 named demo_mix and open it in Spotify or any music app that accepts a deep link/share.",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "hunt down my resume pdf and launch it in a viewer app",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Locate the screenshot with the QR in the filename and share it to whichever messaging app is installed.",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the markdown note about Kyoto and send the file to my notes app.",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search for the latest receipt image and route it into the email app as a share target.",
+    "labels": [
+      "file_search",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Download https://example.com/flyers/summer-sale.pdf and share it to WhatsApp when it's done.",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab https://cdn.example.com/images/outfit.jpg and open it straight in Instagram if possible.",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you fetch https://example.com/audio/demo.mp3 and send the saved file to Telegram?",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Download https://example.com/menu/restaurant-menu.pdf and launch it in a PDF viewer app.",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Pull down https://example.com/screenshots/article.png and share it to the chooser so I can pick Slack.",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the CSV from https://example.com/data/prices.csv, then hand it off to whatever spreadsheet app can open it.",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "download https://tickets.example.com/show-ticket.pdf + shove it into Gmail as a share target",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Save the photo from https://cdn.example.com/trips/hike.jpg and route it into my Pocket app or browser share sheet.",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Fetch https://downloads.example.org/app-release.apk and open it in whatever app can handle APK files.",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Download https://example.com/docs/brief.pdf, then share it to com.google.android.gm.",
+    "labels": [
+      "download_file",
+      "app_functions"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a photo of this receipt, extract the text, and open an email to accountant@acme.com with it.",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Snap the handwritten note from grandma, OCR it, then draft an email to family@example.com with the transcription.",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you photograph the whiteboard and email the text to team@acme.com?",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Use the camera on this business card, pull the printed details out, and start an email to the address you find.",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Take a pic of the parking ticket and draft an email complaint to appeals@city.example with the ticket text in the body.",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture the menu, OCR the specials, then open an email to jamie@example.com so I can send them over.",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "photo this document + read it + start a mail to legal@acme.com with the extracted text",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Grab a no-flash shot of the serial label, transcribe it, and draft an email to support@example.com including that number.",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a picture of the appointment card and email the details to partner@example.com.",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the sign translated later, but first just photograph it, OCR it, and open an email draft to me@example.com containing the text.",
+    "labels": [
+      "camera",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Take a photo of this QR business card, decode it, and save the contact if it's one of those vCard codes.",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scan the contact QR on his phone with my camera and add him to my address book?",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Use the back camera on this badge QR and create a contact from whatever person info is inside.",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "My dentist has her details in a QR code card — snap it, parse it, and add her.",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a picture of the QR on the flyer; if it's contact info, save it as a new contact.",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "camera -> decode QR -> add person to contacts if there's a phone number",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Grab that networking-event QR code and turn it into a contact entry for me.",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Photo the code on his business card and store the decoded phone/email as a contact.",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scan this contact card QR with the camera and save the person under the company name if needed.",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I met someone great and they showed a QR contact card — capture it and put them in my phone.",
+    "labels": [
+      "camera",
+      "barcode_scan",
+      "add_contact"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "story"
+  },
+  {
+    "prompt": "Find the receipt photo I took earlier, extract the text, and draft an email to reimbursements@acme.com.",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Browse my gallery for the whiteboard shot from this morning, OCR it, then open an email to team@acme.com.",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you grab the screenshot with the confirmation code, read the text, and start an email to support@example.com?",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Look through recent images for the menu photo and email the OCR'd text to jamie@example.com.",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Use the latest photo in my gallery, pull out any readable text, and draft a mail to me@example.com with it in the body.",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I snapped an appointment card yesterday — find it, OCR the details, and email them to spouse@example.com.",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "gallery pic of note -> OCR -> email draft to me@example.com please",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find the handwritten page I photographed, digitize it from the gallery, then compose an email to me@example.com.",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the most recent screenshot from banking, read the text on it, and start a message to support@bank.example.",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Search my recent photos for the sign I took at the venue and email the extracted text to group@example.com.",
+    "labels": [
+      "media_gallery",
+      "ocr",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open a file picker so I can choose the QR screenshot, then decode it.",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me select an image from storage and scan the barcode inside it.",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you bring up the chooser for images and read the ticket QR from the file I pick?",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I don't know the path to the boarding pass screenshot — let me browse to it, then parse the QR.",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open the document picker filtered to images and decode any barcode in the selected picture.",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the system file browser first; afterward scan the UPC from the product photo I choose.",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "picker pls then read the wifi QR in that screenshot from Downloads",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Ask me to pick the coupon image and tell me what barcode value it contains.",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me manually choose the shipping-label photo, then decode the Code 128 on it.",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open SAF, I'll tap the restaurant QR screenshot, and you decode it from there.",
+    "labels": [
+      "document_picker",
+      "barcode_scan"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Download the receipt image from https://cdn.example.com/receipts/lunch.png and extract all the text from it.",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch https://cdn.example.com/screens/serial.png and OCR the serial number in the picture.",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you grab the scanned invoice at https://example.com/invoices/april-scan.jpg and turn it into plain text?",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull down https://example.com/screens/confirm-code.png, then read the confirmation code off it.",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Download https://example.com/images/menu-board.jpg and transcribe the dishes so I don't have to squint.",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need the poster from https://example.com/events/poster.jpg saved locally, then OCR the event time and address.",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "download https://cdn.example.com/images/fine-print.png + OCR it pls, mostly the tiny print at the bottom",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Fetch the handwritten-note photo from https://cdn.example.com/notes/note1.jpg and digitize whatever text is readable.",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save the boarding pass screenshot from https://tickets.example.com/boarding-pass.png, then pull the printed text out of it.",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Download https://cdn.example.com/scans/page-1.png to my phone and read every word you can from it.",
+    "labels": [
+      "download_file",
+      "ocr"
+    ],
+    "split": "multi_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Put dinner with Ava on my calendar for Friday at 7 and draft an email invite to ava@example.com.",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Schedule the dentist appointment for March 15 at 9am, then open an email to confirm it with office@dentist.example.",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you create a meeting tomorrow at 2 and start an email to team@acme.com with the details?",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Block off next Tuesday morning for deep work and draft an email to team@acme.com telling everyone I'm unavailable.",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Add coffee with Alex on Saturday at 4, then compose a quick follow-up email to alex@example.com.",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Book 'pay rent' on April 1 and open an email draft to landlord@example.com while you're at it.",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "calendar event first, email second: jury duty on the 22nd and a heads-up to boss@acme.com",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Create a calendar entry for the recital on April 20 at 6 PM and draft an email to grandparents@example.com about it.",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Schedule lunch with Mom Friday noon at Olive Garden, then start an email to mom@example.com asking if that still works.",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put my interview on the calendar for Thursday at 3 PM and draft a thank-you email shell to recruiter@jobs.io so I don't forget later.",
+    "labels": [
+      "calendar",
+      "compose_email"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check my recent Gmail notifications and put the appointment I confirmed there onto my calendar.",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the latest notification from the airline app and add the new departure time to my calendar.",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you look at my missed Slack notifications and create a calendar event for the meeting someone moved?",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "See whether I got a text-style notification about dinner Friday and add it to my calendar if so.",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Pull the newest Teams alert and schedule the call mentioned in it.",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I ignored my phone all afternoon — check notifications and add the dentist reminder if it's there.",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "notifications -> find reschedule note -> calendar it",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Look through current notifications for anything about jury duty and put the date on my calendar.",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me recent app alerts from Gmail or Calendar and create the event that the message is asking about.",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "If there's a posted notification from the school app about the recital, add that event to my calendar.",
+    "labels": [
+      "app_notifications",
+      "calendar"
+    ],
+    "split": "multi_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  }
+]

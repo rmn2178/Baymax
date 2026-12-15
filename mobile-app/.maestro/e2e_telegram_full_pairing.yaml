@@ -1,0 +1,145 @@
+appId: com.baymax.app
+---
+# Full E2E: Telegram Integration with Device Pairing
+#
+# Flow:
+#   1. Config → Telegram → enter bot token + chat ID + enable toggle
+#   2. Read pairing code from UI
+#   3. Send pairing code to bot via Telegram API (runScript)
+#   4. Verify pairing succeeded
+#   5. Chat → create incoming_call trigger
+#   6. Command → verify trigger
+#
+# Env vars (pass via --env):
+#   BAYMAX_TG_BOT_TOKEN, BAYMAX_TG_CHAT_ID
+
+# ═══ STEP 1: Launch & navigate to Config ═══
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 10000
+- tapOn:
+    id: dock-tab-config
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# ═══ STEP 2: Expand "How BAYMAX Connects" → Telegram ═══
+- scrollUntilVisible:
+    element:
+      text: "How BAYMAX Connects"
+    direction: DOWN
+    timeout: 15000
+- tapOn:
+    text: "How BAYMAX Connects"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- scrollUntilVisible:
+    element:
+      text: "Telegram"
+    direction: DOWN
+    timeout: 8000
+- tapOn:
+    text: "Telegram"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# ═══ STEP 3: Enter bot token ═══
+- scrollUntilVisible:
+    element:
+      id: telegram-bot-token-input
+    direction: DOWN
+    timeout: 8000
+- tapOn:
+    id: telegram-bot-token-input
+- eraseText:
+    charactersToErase: 200
+- inputText: ${BAYMAX_TG_BOT_TOKEN}
+
+# ═══ STEP 4: Enter chat ID ═══
+- scrollUntilVisible:
+    element:
+      id: telegram-chat-id-input
+    direction: DOWN
+    timeout: 8000
+- tapOn:
+    id: telegram-chat-id-input
+- eraseText:
+    charactersToErase: 200
+- inputText: ${BAYMAX_TG_CHAT_ID}
+
+# Dismiss keyboard
+- pressKey: back
+- waitForAnimationToEnd:
+    timeout: 2000
+
+# ═══ STEP 5: Scroll to pairing code and read it ═══
+- scrollUntilVisible:
+    element:
+      id: pairing-code-display
+    direction: DOWN
+    timeout: 10000
+
+# Copy the pairing code text
+- copyTextFrom:
+    id: pairing-code-display
+
+# ═══ STEP 6: Send pairing code to Telegram bot ═══
+- runScript:
+    file: scripts/send_pairing_code.js
+    env:
+      BOT_TOKEN: ${BAYMAX_TG_BOT_TOKEN}
+      CHAT_ID: ${BAYMAX_TG_CHAT_ID}
+      PAIRING_CODE: ${maestro.copiedText}
+
+# Wait for bot to process pairing
+- waitForAnimationToEnd:
+    timeout: 10000
+
+# ═══ STEP 7: Navigate to Chat and create trigger ═══
+- tapOn:
+    id: dock-tab-chat
+- waitForAnimationToEnd:
+    timeout: 5000
+
+- tapOn:
+    id: new-chat-button
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 2000
+
+- tapOn:
+    id: chat-input
+- inputText: "When somebody calls me, send me a notification message to Telegram with the caller phone number. Use the manage_trigger tool to create an incoming_call trigger."
+- tapOn:
+    id: chat-send-button
+
+# Wait for agent (3 min max)
+- assertVisible:
+    text: "trigger"
+    timeout: 180000
+
+# ═══ STEP 8: Verify on Command screen ═══
+- tapOn:
+    id: dock-tab-command
+- waitForAnimationToEnd:
+    timeout: 5000
+- assertVisible:
+    id: command-screen
+
+- scrollUntilVisible:
+    element:
+      text: "Triggers"
+    direction: DOWN
+    timeout: 15000
+- tapOn:
+    text: "Triggers"
+    index: 0
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- scrollUntilVisible:
+    element:
+      text: "Incoming Call Hook"
+    direction: DOWN
+    timeout: 10000

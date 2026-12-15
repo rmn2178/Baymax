@@ -1,0 +1,28 @@
+appId: com.baymax.app
+tags:
+  - feature-deep-dive
+  - P2
+  - images
+---
+# FT-001 to FT-009: Image upload & attachment in chat
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# FT-001: Image picker icon exists
+- assertVisible:
+    id: "chat-pick-image"
+
+# FT-010: Camera icon exists
+- assertVisible:
+    id: "chat-take-photo"
+
+# FT-005: Send image without text — verify canSend logic
+- assertVisible:
+    id: "chat-input"
+
+# FT-008: Verify input bar layout
+- assertVisible:
+    id: "chat-mic-button"

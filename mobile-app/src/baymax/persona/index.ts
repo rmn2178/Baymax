@@ -1,0 +1,33 @@
+export {
+  ConfidenceVerifier,
+  confidenceVerifier,
+  verifySafetyGates,
+  detectFinancialOrCredentialStop,
+  detectEmotionalCrisis,
+  HARD_SAFETY_PATTERNS,
+  MAX_AUTO_REPLY_STREAK,
+  type SafetyGateCode,
+  type SafetyDecisionAction,
+  type HardStopMatch,
+  type SafetyVerificationInput,
+  type SafetyVerificationResult,
+} from './confidenceVerifier';
+
+export {
+  PersonaTwinEngine,
+  personaTwinEngine,
+  InMemoryOutwardTwinDAO,
+  adaptReplyToPersonaPolicy,
+  assertOutwardTwinOnly,
+  REM_STAGE5_EDITS_STORAGE_KEY,
+  type PersonaStyleCode,
+  type ContactRelationship,
+  type EmojiDensity,
+  type PersonaPolicy,
+  type OutwardTwinMemoryRecord,
+  type OutwardTwinDAO,
+  type IncomingPersonaMessage,
+  type PersonaReplyDecision,
+  type RemStage5EditLogEntry,
+  type PersonaStorageAdapter,
+} from './personaTwinEngine';

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "What's my heart rate right now?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check my BPM.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Read the heart rate sensor once.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many steps has this phone counted since boot?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me a body sensor snapshot.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pulse check please.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you read my watch heart-rate sensor?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show the current heart rate in bpm, if the wearable is picking it up.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get the step counter value from the pedometer sensor.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read both pulse and steps in one go.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "How fast is my heart beating after that run?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Just climbed three flights of stairs, what's my pulse now",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need a resting heart-rate reading before I start yoga.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you tell me the steps-since-boot number?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Heart rate only, don't bother with steps.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Step counter only.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Read all available body sensors.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is the heart sensor seeing anything or is it blank again?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Quick biometrics check: pulse plus pedometer total.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Grab my BPM off the wearable for a one-time read.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many steps since the device restarted?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What does the body sensor tool see right now?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "Need the live pulse number, not an estimate.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please read the heart monitor sensor one time.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Show me my step count from the hardware sensor, not the fitness app cache.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "My watch feels loose, is there any heart-rate reading coming through?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "BPM now pls",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "steps rn",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "heart + steps",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Give me a pulse reading before coffee.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I just woke up; check my resting bpm.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How many steps has the step counter logged since boot so far?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can this device read body sensors at the moment?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do a fitness sensor snapshot please.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read my heart rate and let me know if the sensor timed out.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Pull the current step counter from Android sensors.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the pedometer total on this phone?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read pulse from the body sensor, just once.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need both BPM and steps since boot.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Check whether the wearable is worn well enough to get a heart-rate sample.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you take a body-sensor snapshot for today's workout log?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Heart sensor check before my meeting.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Fetch the step counter reading.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read all body metrics you can from sensors.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's my pulse on the sensor right this second?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Count the steps from the hardware counter, not today's estimated steps.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I only care about heart rate bpm.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I only care about steps since boot.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give me whatever the body sensors can provide and include any warnings.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "Can you see a heart-rate sensor on this device? If yes, read it.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Sensor readout for pulse and step counter, please.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What's my current heart beat reading?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "paraphrase"
+  },
+  {
+    "prompt": "How many steps has the pedometer chip seen since startup?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Body sensors snapshot, thanks.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Read the cardio sensor value.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull a heart-rate sample from my watch.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the pedometer sensor total after this walk.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show BPM and steps together in one response.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you query the body sensors and tell me what's available?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a one-off pulse reading while I'm sitting still.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Did the step counter move at all since boot?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read heart rate bpm once and stop listening.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check my pulse after the spin bike.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How many steps does the sensor think I've done since reboot?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "paraphrase"
+  },
+  {
+    "prompt": "Take a body sensor snapshot from the wearable.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you poll the heart sensor now?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the step counter sensor now.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the 'all' body-sensor readout.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "What's my BPM from the hardware sensor, not the app dashboard?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "My trainer asked for my pulse right after the set. Grab it.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need step total from the phone sensor before I reboot.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can this watch provide heart-rate data right now?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read heart rate if available; otherwise tell me it's unavailable.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "error_aware"
+  },
+  {
+    "prompt": "Read step counter if available; otherwise say the sensor isn't there.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "error_aware"
+  },
+  {
+    "prompt": "Take a quick sensor-based fitness read.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "How's my pulse looking? Just read the sensor.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pedometer reading pls, since boot.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "hr sensor now",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need both body sensors after my walk home.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Before I start the treadmill, what's my resting pulse?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What does the step counter say right now?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please sample the heart-rate monitor on the device.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Give me a sensor snapshot for pulse and steps, with any warnings attached.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Is my wearable even reporting a BPM value today?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the body sensor readout for my health notes.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Read the step tally from the hardware counter.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you check my pulse without opening the fitness app?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I just sat down after running for the bus; what's my heart rate?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How many boot-lifetime steps are stored in the sensor?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "One pulse sample please, I'm testing if the watch is worn correctly.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Use the body sensors and tell me pulse plus step total.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "Get today's closest thing from the sensor: heart rate and current step counter.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Step count from the sensor chip, please.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you grab a BPM reading before my medication?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Heart rate readout from the watch sensor, thanks.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read my body sensors because the gym app looks wrong.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need raw-ish heart rate from hardware.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the body sensor status: pulse, steps, any missing sensors?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "diagnostic"
+  },
+  {
+    "prompt": "Check if there's a step counter sensor and read it.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "diagnostic"
+  },
+  {
+    "prompt": "Check if there's a heart-rate sensor and read it.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "diagnostic"
+  },
+  {
+    "prompt": "Can you give me the combined body sensor summary?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "BPM check after lunch.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "How many steps has the pedometer seen since the phone booted this morning?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "body sensor snapshot now pls",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read pulse + pedometer from sensors.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Trying to debug my wearable: is there any heart-rate event at all?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Could you fetch the current bpm from the body sensor?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need a step counter reading for troubleshooting Google Fit sync.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "What heart-rate value do the sensors report when I'm standing still?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tell me the hardware step count, not the app's daily total.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please do a one-shot read of all supported body sensors.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the pulse sensor and the steps sensor together.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "After that espresso, check my heart rate.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need to know if the heart monitor times out when unworn. Try reading it.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Can I get a pulse sample from the watch before my workout starts?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's my step counter at the hardware level?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Give me a BPM snapshot and step total snapshot in one message.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "read my pulse rn lol",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "steps since reboot?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "sensor all",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Please query body sensors for heart rate and pedometer count.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "How many steps has the sensor accumulated overall since startup?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "paraphrase"
+  },
+  {
+    "prompt": "I need a wearable sensor sanity check: heart rate plus steps.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "diagnostic"
+  },
+  {
+    "prompt": "Take one reading from the heart sensor; I'm checking strap placement.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you measure my BPM while I'm calm?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the current pulse according to the device sensor?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "paraphrase"
+  },
+  {
+    "prompt": "Read body sensors and report any unavailable ones too.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "error_aware"
+  },
+  {
+    "prompt": "Step counter number please, the since-boot one.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the sensor count of steps before I power-cycle this phone.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you sample the pulse monitor from Android's sensor stack?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Body metrics from sensors only, please.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Is there a heart-rate bpm value right now or no signal?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "error_aware"
+  },
+  {
+    "prompt": "Grab step counter value from the watch/phone sensor.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read me a pulse number, any valid sample is fine.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How many steps has the hardware counter seen since boot, roughly?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I want to log pulse and step count from sensors before my walk.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Could you do the all-sensors body read and summarize it?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "tool_aware"
+  },
+  {
+    "prompt": "what's my hrm reading",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pedometer total from sensor pls thx",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need a body-sensor summary because Samsung Health is acting weird.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you read the heart sensor once for a BPM sample?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's my current beats-per-minute from the wearable?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "paraphrase"
+  },
+  {
+    "prompt": "Give me the step counter's cumulative value.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read pulse and step tally after my evening walk.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check my sensors for heart rate before I go to sleep.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "One combined body sensor read, please and thank you.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need the phone's hardware pedometer count, not Apple Health or anything synced.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you see whether a heart sensor exists on this device and get a reading?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "diagnostic"
+  },
+  {
+    "prompt": "Please tell me the current BPM and the steps-since-boot total.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the wearable pulse sensor; I just tightened the band.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "How many cumulative steps are on the step counter sensor?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a quick cardio + steps snapshot.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Check body sensors while I'm on the couch doing nothing.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get the heart-rate sensor sample and report any warning if it fails.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "error_aware"
+  },
+  {
+    "prompt": "Fetch steps since boot and tell me if no step counter is present.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "error_aware"
+  },
+  {
+    "prompt": "Can you read whatever body sensors are available on this device?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "heart sensor pls, watch mode",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need step counter after reboot testing.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Read body sensors for a wearable demo.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's the current pulse sensor value after that scare?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a one-time reading from the heart-rate monitor now.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get my boot-total steps from the sensor before the battery dies.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you return a pulse reading and the cumulative step count?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "Read the body sensors and give me a plain summary.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trying to verify BODY_SENSORS works — can you read heart rate?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the pedometer hardware sensor to verify it's present.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a BPM sample right after climbing the hill.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What does my wearable say my heart rate is, right now?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the sensor's step count since startup and don't mix in app history.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Give me an all-body-sensors snapshot with any missing-sensor errors.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "diagnostic"
+  },
+  {
+    "prompt": "Can you check my heart monitor and pedometer together?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "compound"
+  },
+  {
+    "prompt": "short pulse check",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "raw step counter value",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "full body sensor read",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I want a sensor-based pulse read before my doctor's call.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you sample heart rate from the watch because the widget froze?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need cumulative steps from the motion sensor stack.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read pulse and steps; include any timeouts if one sensor doesn't answer.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "error_aware"
+  },
+  {
+    "prompt": "What's my bpm according to the hardware right now, pls?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How many steps are in the device counter since bootup?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "paraphrase"
+  },
+  {
+    "prompt": "Use body sensors to check if the wearable is still detecting my pulse.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Please grab heart rate now; I'm doing a manual calibration.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Give me the pedometer's since-boot count after this errands run.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need that combined pulse/steps snapshot for my notes app.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you do a sensor read for pulse only?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you do a sensor read for step counter only?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you do a sensor read for everything available?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "heart rte now??",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "stp counter val plz",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "all body sensers read",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "I'm testing an Android build; read heart rate from SensorManager.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "For QA, fetch the TYPE_STEP_COUNTER value.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "For this demo, show heart rate bpm and steps since boot in one result.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "demo"
+  },
+  {
+    "prompt": "Check my biometrics sensors after the dog walk.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you pull a pulse sample if the device is being worn?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need sensor-based step total for a bug report.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What's available from body sensors on this handset?",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "diagnostic"
+  },
+  {
+    "prompt": "Please read the body sensor package: heart rate and/or steps.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Grab my current pulse and cumulative step count, if those sensors exist.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "error_aware"
+  },
+  {
+    "prompt": "See if the heart monitor has a reading before I head out.",
+    "labels": [
+      "body_sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  }
+]

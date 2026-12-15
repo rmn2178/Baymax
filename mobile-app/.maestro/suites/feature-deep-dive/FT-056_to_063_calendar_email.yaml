@@ -1,0 +1,30 @@
+appId: com.baymax.app
+tags:
+  - feature-deep-dive
+  - P2
+  - google
+---
+# FT-056 to FT-063: Calendar & email tools
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# FT-056: Calendar read via chat
+- tapOn:
+    id: "chat-input"
+- inputText: "What is on my calendar this week?"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+# Wait for response
+- extendedWaitUntil:
+    visible:
+      id: "message-assistant-0"
+    timeout: 30000
+    optional: true
+
+# Verify chat stays functional
+- assertVisible:
+    id: "chat-screen"

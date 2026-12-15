@@ -1,0 +1,17 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: dock-tab-chat
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: chat-input
+- inputText: "When somebody calls me, send me a notification message to Telegram with the caller phone number. Use the manage_trigger tool to create an incoming_call trigger."
+- tapOn:
+    id: chat-send-button
+- waitForAnimationToEnd:
+    timeout: 5000

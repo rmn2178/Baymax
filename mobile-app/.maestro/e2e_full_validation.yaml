@@ -1,0 +1,106 @@
+appId: com.baymax.app
+---
+# E2E: Full validation — onboarding, local provider setup, download model, chat
+- launchApp
+
+# ── Onboarding: select Local provider and download model ──
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      # Step 1: Provider Setup — select Local
+      - extendedWaitUntil:
+          visible: "PROVIDER"
+          timeout: 10000
+      # Tap provider dropdown
+      - tapOn: "OpenRouter"
+      - extendedWaitUntil:
+          visible: "Local Inference (on-device)"
+          timeout: 5000
+      - tapOn: "Local Inference (on-device)"
+      # Wait for local model section and download button
+      - extendedWaitUntil:
+          visible: "Download Model"
+          timeout: 15000
+      - tapOn: "Download Model"
+      # Wait for download to complete (530MB)
+      - extendedWaitUntil:
+          visible: "Download complete"
+          timeout: 900000
+      # Tap Continue
+      - tapOn: "Continue"
+      # Step 2: Voice — skip
+      - extendedWaitUntil:
+          visible:
+            id: "onboarding-skip-voice"
+          timeout: 5000
+      - tapOn:
+          id: "onboarding-skip-voice"
+      # Step 3: Permissions
+      - extendedWaitUntil:
+          visible: "Permissions BAYMAX needs"
+          timeout: 5000
+      - scrollUntilVisible:
+          element:
+            id: "onboarding-continue"
+          direction: DOWN
+          timeout: 10000
+      - tapOn:
+          id: "onboarding-continue"
+
+# Wait for main app
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 30000
+
+# ── Test 1: Config sections collapsed by default ──
+- tapOn:
+    id: "dock-tab-config"
+- extendedWaitUntil:
+    visible:
+      id: "config-screen"
+    timeout: 15000
+- assertVisible: "How BAYMAX Thinks"
+- assertVisible: "How BAYMAX Sees"
+- assertVisible: "How BAYMAX Speaks & Listens"
+- assertVisible: "How BAYMAX Connects"
+
+# ── Test 2: API Key field NOT visible for Local provider ──
+# Expand "How BAYMAX Thinks" section
+- tapOn:
+    id: "config-section-thinks"
+# The provider should be "Local" and no API key field
+- extendedWaitUntil:
+    visible: "LOCAL MODEL"
+    timeout: 10000
+# Model should show as ready (downloaded in onboarding)
+- assertVisible:
+    id: "local-model-ready"
+
+# ── Test 3: Chat with local inference ──
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 15000
+- tapOn:
+    id: "chat-input"
+- inputText: "Say hi in one word"
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 5000
+- tapOn:
+    id: "chat-send-button"
+# Verify user message appears
+- extendedWaitUntil:
+    visible: "Say hi in one word"
+    timeout: 5000
+# Wait for AI response (local inference is slow on emulator)
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 300000

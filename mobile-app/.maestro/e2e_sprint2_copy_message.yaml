@@ -1,0 +1,28 @@
+appId: com.baymax.app
+name: "Sprint 2: Copy Message on Long Press"
+tags:
+  - chat
+  - copy
+  - sprint2
+
+---
+# Test: Long press on message copies to clipboard
+- launchApp:
+    clearState: false
+
+# Navigate to chat
+- tapOn:
+    id: "dock-tab-chat"
+
+# Wait for messages to load
+- waitForAnimationToEnd
+
+# If there's an agent message, long press it
+- longPressOn:
+    id: "chat-bubble-agent"
+    optional: true
+
+# "Copied" toast should briefly appear
+- assertVisible:
+    text: "Copied"
+    optional: true

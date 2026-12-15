@@ -1,0 +1,1802 @@
+[
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Spotify.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch WhatsApp.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start the calculator app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Fire up Chrome.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Google Maps for me.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch com.google.android.youtube.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start Instagram.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the camera app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Bring up Gmail.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run the Uber app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "I want to listen to music, open Spotify.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Pop open Telegram.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start Netflix so I can watch something.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Chase Mobile.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch app by package name com.android.chrome.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Get me into Slack.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Take me to the Maps app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Google Fit.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Fire the launch intent for com.twitter.android.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the clock app so I can check alarms.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you open Discord?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "fragment",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Need YouTube right now.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "start com.spotify.music",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Please launch the app with package name com.whatsapp.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Waze, I'm already late.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Pull up Amazon Shopping.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Could you bring up Google Photos?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Google Keep.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run PayPal.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch the app com.zhiliaoapp.musically.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start Samsung Health.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open AccuWeather.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "lemme into snapchat",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Duo Mobile please.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Kick off Microsoft Teams.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you start the app package org.mozilla.firefox?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "I need to check email, open Outlook.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Signal.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch com.google.android.apps.maps.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start the recorder app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Bring up Venmo.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Adobe Acrobat.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the Walgreens app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Get TikTok running.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Would you open Yelp?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the United app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Please open com.amazon.mShop.android.shopping.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "I need directions, start Maps.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run Cash App.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Tiny Flashlight.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can u open spotify real quick",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "shorthand",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "start insta",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch the package com.discord.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Google Calendar.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Boot up Zoom.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Take me into Reddit.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open com.microsoft.office.outlook.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open ParkMobile.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you fire up DoorDash?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open LinkedIn.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch com.google.android.apps.photos",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Google Authenticator.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open CVS Pharmacy.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start Notion.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Could you load up Twitch?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the Tesla app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run com.snapchat.android for me.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Arlo.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "shorthand",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "bring up chrome beta",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "I need Slack for a sec, open it.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch the Sonos app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Microsoft Authenticator.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start com.ubercab.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you open Etsy?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the Kindle app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Get me to the app with package dev.fitcloudpro.app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "start the app package com.google.android.calendar",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Messenger.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Nanit.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open NordVPN.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start Robinhood.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Please run com.google.android.apps.messaging.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the Costco app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you launch Pinterest?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the app called Life360.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Get Google Drive open.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "I need the app com.adobe.reader now.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Headspace.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start Bluesky.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Fire up the app package com.google.android.keep.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the Domino's app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Bring up Fitbit.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "launch signal pls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open SmartThings.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you start the package com.netflix.mediaclient?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open DJI Fly.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Threads.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch T-Mobile Tuesdays.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start the app named com.waze.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Google Home.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "I need to check in for my flight, open United.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the package com.microsoft.teams.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Pull up Yelp so I can find food.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run Proton Mail.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open August Home.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start the Bible app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch com.chase.sig.android.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you open CapCut?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Canvas Student.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Adobe Scan.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Bring up the app package com.google.android.deskclock.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Temu.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Instacart.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the app for package name com.paypal.android.p2pmobile.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "casual",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "yo open discord",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "typo",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can u launch maps",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "pls open com.android.vending",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Need to send a voice note, open Telegram.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the QR scanner app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start the package io.homeassistant.companion.android.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Transit.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Kick open Hulu.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch the McDonald's app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the package com.pandora.android please.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run Garmin Connect.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Duke Energy.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Get me into Airbnb.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start com.google.android.apps.docs.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you open the Ring app?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Khan Academy.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "I need the package org.telegram.messenger launched.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Audible.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Bring up BeReal.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch the package com.instagram.android",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "very_obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Omnipod.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start Duolingo.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Could you open Booking.com?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "launch com.google.android.apps.youtube.music",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the package name com.reddit.frontpage.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run Strava.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Fishbrain.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Libby.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you bring up WeChat?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open CSC Go.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch the package com.google.android.apps.walletnfcrel.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Walmart.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start the package tv.twitch.android.app.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Expensify.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open SpotHero.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Please open com.whatsapp.w4b.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Fire up Canva.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start the package com.linkedin.android.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "very_obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open myPhonak.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Paprika Recipe Manager.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "launch tik tok",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open NBC News.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run the app package com.google.android.apps.translate.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Please start TripIt.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Marriott Bonvoy.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch the package com.dropbox.android.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Galaxy Wearable.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you open VSCO?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "I need the package com.google.android.apps.authenticator2.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open IRS2Go.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "very_obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Seamwork.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the package name com.google.android.apps.nbu.paisa.user.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Bring up Pocket Casts.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you run the app com.evernote?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open FordPass.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start the package us.zoom.videomeetings.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "very_obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Kisi.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Need Shazam open.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Please launch package com.google.android.gm.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Furbo.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Blood Donor.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you start YNAB?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run the package com.google.android.apps.tachyon.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the package com.facebook.katana.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Start the neighborhood app Nextdoor.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open ChargePoint.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Microsoft Remote Desktop.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Please open com.calm.android.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open ServiceTitan Mobile.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Get the package com.microsoft.skydrive running.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Habitica.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "shorthand",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "start cashapp",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Can you pop open Webex?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the package com.toyopagroup.picaboo.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open When I Work.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open MySchoolBucks.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Run the package com.duolingo.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open package com.todoist now.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Need Adobe Scan.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open the package com.google.android.apps.photos.scanner.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Could you launch Todoist?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Ancestry.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "bring up the app for com.amazon.avod.thirdpartyclient",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open Merlin Bird ID.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Open GEICO.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "package_name",
+    "labels": [
+      "launch_app"
+    ],
+    "prompt": "Launch the package de.schildbach.wallet.",
+    "split": "single_tool"
+  }
+]

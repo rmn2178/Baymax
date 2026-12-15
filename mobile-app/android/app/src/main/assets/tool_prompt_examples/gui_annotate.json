@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Take a screenshot and draw numbered boxes around every tappable thing on the screen.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me an annotated screenshot with each interactive element labeled by number.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Mark up the current UI so every button and input has a visible index.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the screen with numbered bounding boxes on all clickable controls.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture the current view and overlay IDs on each thing I can interact with.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a labeled screenshot of the app so I can choose an element by number.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Paint boxes around all actionable widgets and number them.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a screenshot with numbered tags on every interactable element.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you annotate the screen so each tap target has a number next to it?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Produce a labeled UI screenshot with visual markers for each control.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Overlay bounding boxes and index numbers on everything interactable right now.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take an annotated screenshot of this page so I can refer to element numbers.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Label every clickable thing on screen with a number.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Draw target boxes on the controls in the current screenshot.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Annotate what's on screen with boxes around every element I can tap.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture the display and mark each interactive widget with an index label.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the UI with numbered callouts on all usable elements.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please make one of those screenshots where every button gets a little number badge.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want the current screen marked up so I can say tap item 7 or 12.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Box and number every interactable element in this app view.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Make the screenshot referenceable by adding numbered boxes to the elements.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tag each actionable control visually so a model can point to it later.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Prepare a numbered overlay of the current mobile screen.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Need the screen annotated with bounding boxes and element IDs.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Take the current screenshot and number all the controls on it.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make me a screenshot where every tappable widget is highlighted and numbered.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put visible labels on every interactive region of the current screen.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the app screen turned into a numbered element map.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Draw rectangles around tap targets and print their numbers.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the screen with visual markers on each interactive item.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Annotate the visible controls so I can reference them by index instead of description.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I get a numbered screenshot of everything clickable here?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Label the tap targets in the screenshot.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Before we decide where to tap, show me a screenshot with all the interactive bits numbered.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I can't describe this screen well, so please give me one with numbered boxes over anything I can press.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you label the current interface so I can say go to number 4?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you turn the current UI into one of those numbered reference screenshots?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me all actionable elements with little numbered labels overlaid.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want to point at controls by index, so annotate the screen first.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Make a visual map of the current view showing every control and its number.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please box the items I can interact with and put a digit on each.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Give me the numbered overlay version of this screen, not just a plain screenshot.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contrastive"
+  },
+  {
+    "prompt": "What's clickable here? Show it as an annotated screenshot.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need to inspect the current app visually; mark every interactive element with a box and index.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Make it obvious what I can press by labeling the live screen.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you prep a screen with numbered targets so I can reference them in my next message?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I don't need the raw hierarchy, just the screenshot with the controls marked up.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you overlay IDs on the buttons, text fields, toggles, whatever is interactable?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me the screen with boxed tap zones so I can choose one by number.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Let's start by labeling the actionable UI elements on the current page.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I need an image of the present screen where the interactable components are indexed.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Rather than describing the layout, show me a numbered screenshot of the controls.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you make the current app page referenceable with numbered bounding boxes?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want a screenshot that tells me at a glance which elements are interactive and what numbers they have.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please annotate the visible widgets so a follow-up instruction can say tap number 3.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Give me a visual index for this app screen before we continue.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you mark up everything actionable in the current view?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the current screen converted into a labeled target map.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Put numbered overlays on whatever can be tapped right now.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the screenshot plus index labels for all interactive controls.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me a marked-up version of this phone screen where each touch target is numbered.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Create a screenshot overlay that enumerates the clickable elements.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Make a numbered callout image from the current UI.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Prepare the screen so I can say choose item 8 without describing where it is.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need an image that labels every interactive thing in view for later reference.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you make the current Android screen into a numbered action map?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me a screenshot with marks on all touchable regions, each one numbered.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'd like the current screen annotated with clickable-element numbers.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Let's get a numbered markup of the screen before tapping anything.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Generate the screenshot that has all interactable widgets boxed and labeled.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "annotate screen",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "number the buttons on this screen",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "show clickable stuff w boxes",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need labeled screenshot of current page",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "box all tap targets",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "put numbers on everything i can press rn",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u mark the screen so I know what's tappable",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "take current screen n label every control",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need image w ids over all interactables",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "gimme the numbered ui screenshot",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Could you do that thing where the screenshot has little numbered boxes on the tappable parts?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'm on a messy settings page and just want a marked image of all the controls so I can point to one.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a numbered screenshot for grounding because describing the layout by words is getting annoying.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please take the current app view and add numeric labels to anything interactive, including tiny icons if they're tappable.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Give me the marked-up screen version so I can reply with just a number instead of saying the blue button under the banner.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "I'm about to ask you to tap something in the Chase app, but first make a screenshot with every actionable element numbered.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show the Spotify screen as a labeled overlay of interactable widgets; I want to reference the play controls by index.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Before navigating this flight check-in page, annotate the screen with boxes and IDs on the controls.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I'm lost in this banking app. Can you give me a screenshot with numbers on everything I could tap?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Turn the current checkout screen into a numbered reference image so we can discuss fields and buttons unambiguously.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please create a numbered element overlay of the login page, including the email field, password field, and any visible actions.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Make a screen image for planning that shows every pressable item with a visible number badge.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Create the kind of UI screenshot where a model can say click 5 because each target is boxed and labeled.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need a targeting overlay on this screen, basically numbered rectangles over all interactive regions.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please annotate this Android view so every actionable widget is visible as an indexed box.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Can you make the current phone display easier to talk about by numbering the tappable elements?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want the on-screen controls boxed and numbered, kind of like an accessibility debugging screenshot.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "analogy"
+  },
+  {
+    "prompt": "For this signup flow, make a numbered screenshot so I can tell you to pick the right checkbox by ID.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get me an annotated image of the app with all interactive components called out visually.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put numeric callouts on every control in view so the next step can refer to element IDs.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Show me which bits of this screen are actionable by boxing them and assigning numbers.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a visible index over the tappables because this screen has too many tiny icons to describe reliably.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Produce a numbered screenshot overlay of the current Compose UI.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "On this map screen, label the interactable controls with numbers so I can say zoom button 2 or layers button 5.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you annotate the visible Telegram chat screen so every actionable icon and field is indexed?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Make a screenshot with labels on all controls in the Uber app so I can identify the correct pickup option by number.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I'm handing this to a vision-language model next; give it the screen with numbered boxes around the interactable elements.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just want a marked screenshot of the available UI actions from here.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me a screenshot where every possible tap target has a colored numbered box.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Prep the current view for reference-based navigation by indexing the interactables visually.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "planning"
+  },
+  {
+    "prompt": "Would you make a visual element index for this screen, with numbers overlaying the touchable widgets?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Draw the current app screen with numbered boxes around all the things a user could act on.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please give me the current view as a numbered interactive-element screenshot, not plain pixels.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contrastive"
+  },
+  {
+    "prompt": "mark tappables pls",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "number every clickable on the screen real quick",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "put lil numbers on the buttons etc",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "want the screen w boxes over stuff i can press",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls annotate current ui w element ids",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u do the numbered screenshot thing for this page",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show all interactables w index #s",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "draw bboxes on all clickable items",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "i need a screen i can point at by number bc describing this ui is impossible",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you mark up the checkout page? I'm on my phone in line at Trader Joe's and just need a numbered screenshot so I can say which field to hit.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "My mom is asking where to tap in her insurance app, so please label the current controls with numbers and boxes.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take the current screen and add visible number labels to every element that looks interactable, even if it's just an icon button.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Please create the annotated screenshot used for element selection, with all interactables indexed in the image itself.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Give me the current app view as an action map: boxes around controls, numbers on the boxes, screenshot underneath.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Label the visible YouTube controls by number so I can tell you which button under the video to use.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you make a numbered overlay for this Amazon product page so the options and buttons are easy to reference?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Annotate the current Discord screen with numeric callouts on every action target.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Make a numbered interactable-element screenshot from the page that's open now.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "For the app screen in front of me, annotate every pressable control so the next command can use element numbers.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I'm going to ask you to tap the right chip in a second, so first show me the screen with all chips and buttons numbered.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I need numbered callouts on the controls because this page has three identical Continue buttons.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me a bounding-box overlay for the tappables in the current app state.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Render the screen with interactable regions boxed and indexed.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Need numbered visual labels over all touch targets before we continue navigating.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you output the screenshot that highlights every interactive widget and assigns each one a number?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make me the current-screen markup with boxes around anything clickable, focusable, or otherwise actionable.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the UI screenshot annotated for selection by index.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you provide a numbered screenshot of the visible controls in Google Maps? I need to reference the route options by ID.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Mark up this Reddit screen so the reply field, sort control, and other actionable bits all have numbers.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show the app state as a screenshot with indexed interactables for disambiguation.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "I need a visual list of touch targets, not a textual one.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contrastive"
+  },
+  {
+    "prompt": "Please overlay element numbers directly on the screenshot so I can point to 6, 9, or 14.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you produce a screenshot where every interactable gets a colored rectangle and a small numeric badge?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I'd like the current interface converted into a numbered overlay image for precise element selection.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Would you annotate the current app screenshot with IDs on every pressable or focusable element?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Make the visible screen easier to reference by boxing all interactables and numbering them in-place.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a screenshot with every button, field, toggle, and chip called out by number.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you label the available tap targets on this Duolingo screen so I can tell you which lesson tile to open?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Annotate the visible Slack workspace screen with numeric tags over each actionable control.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Give me the current mobile UI as a screenshot overlaid with numbered bounding boxes for every interactable item.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "need current screen w marked controls for model to reason abt",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "draw index labels on all pressable things in view pls",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show what can be tapped + number it",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "make a numbered bbox screenshot of this ui",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put reference numbers on the interactive regions of the current screen so I can answer with just an ID.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm trying to help someone over the phone; please label this screen's buttons and fields with numbers.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Create a screenshot overlay of all UI elements that are actually actionable, each one indexed.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I just need the current page turned into a numbered interaction map.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Add visible numeric tags to every interactable thing on screen and return that annotated image.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please box and number the active controls on this screen so it becomes easy to discuss exactly what to tap.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you give me a screenshot with numbered callouts for the currently interactable elements in the app?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Turn the present UI into a visual element index with overlay boxes and digits.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Need the live screen marked so a later step can say tap element 11.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Give me an element-numbered screenshot of this app screen for disambiguating next actions.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Can you create an annotated screenshot of the current interface where each interactable has an index?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make the current screen into a box-and-number overlay of everything the user can interact with.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do the numbered overlay pass on this screen.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need a screenshot with indexed clickable elements from the app as it stands right now.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please create the visual labels over all touchable widgets on the current screen, including icon-only buttons.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need a marked screenshot of the current state so I can pick controls by number instead of location.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you annotate all the tap targets on this screen and assign each one a number for reference?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Return the current app view as an indexed screenshot of interactable elements.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "I want the screenshot version where each actionable UI element is boxed and numbered in the image itself.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you prep a visual element map for this screen? Numbers on the interactables, screenshot in the background.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Give me the interactable-overlay screenshot for the current state.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please turn this app page into a numbered target sheet.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need the on-screen action targets highlighted and indexed visually.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Show the current view with numbered visual anchors on all interactable elements.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "jargon"
+  },
+  {
+    "prompt": "Please generate a screenshot with element numbers over every interactable component that is currently visible.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "I need a user-interface screenshot annotated with numbered boxes for all controls I can act on right now.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "mark screen w numbers so i can just say hit 4",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls make the tappable-things screenshot",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need visual ids on current app screen asap",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "box + label every button/input/toggle on the page",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you create that labeled screenshot artifact for the current screen so we can reference elements by number in the next step?",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "planning"
+  },
+  {
+    "prompt": "Produce a current-screen image with numbered boxes on all interactables for downstream action selection.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want the current page as a set-of-marks style screenshot, with every actionable element indexed.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "jargon"
+  },
+  {
+    "prompt": "Generate the annotated screenshot that lets me pick UI elements by integer label.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please capture the screen and overlay numbered bounding boxes on each interactable element you detect.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a reference screenshot of this app where every interactive element is boxed and assigned an ID.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Label the current screen's interactables with numbers so I can tell you exactly which one to press.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Output an annotated image of the active UI with all tappable components indexed.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Create a screenshot that highlights and numbers every interactable element in view.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the current interface marked up with numbered boxes around each actionable control.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please return a screenshot with visible numeric labels for all interactive widgets on the screen.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Annotate this screen so every pressable thing is boxed and easy to reference by number.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the numbered bounding-box screenshot of the current app state.",
+    "labels": [
+      "gui_annotate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  }
+]

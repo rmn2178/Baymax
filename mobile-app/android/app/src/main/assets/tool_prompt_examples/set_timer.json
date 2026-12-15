@@ -1,0 +1,1802 @@
+[
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a timer for 10 minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a 25 minute pomodoro.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "3 minute timer.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "conversational",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "My eggs need 6 minutes, count down for me.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Tell me when 90 seconds are up.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "conversational",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "The pasta takes 11 minutes, time it please.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Countdown 45 seconds.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Give me a half hour focus block.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "conversational",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Steep the tea for 4 minutes and buzz me.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a one hour timer for the roast.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "conversational",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I'm doing a plank, time 60 seconds.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Begin a 2 minute countdown for my mouthwash.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "20 min timer, I need to leave the house by then.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Kitchen timer, twelve minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I'm meditating, give me 10 minutes of silence then chime.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Quick 30 second timer for the microwave.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Put a countdown on for the laundry, 38 minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Workout rest timer, 90 seconds go.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you set a timer for 7 minutes with the label French press?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a 90-minute study timer called chemistry review.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need a countdown for 2 hours while the stock sim runs.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please set a timer for 75 seconds and name it side plank.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "One minute timer labeled ramen egg.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer for 14 minutes, title it banana bread check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start counting down from 5 minutes for my inhaler spacer.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a 3 hour timer named road trip break.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Could you do 20 seconds for the hand wash song?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need a 50 second countdown with label espresso shot.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a timer for 6 minutes 30 seconds for soft boiled eggs.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please start a timer for 45 minutes labeled deep work.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "The cookies should come out in 13 minutes, keep time.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a countdown for 8 minutes and tag it dumplings.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can I get 2 hours and 15 minutes on a timer called flight laundry?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a 12-second timer for my solder joint cooldown.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer, 33 minutes, label it sourdough autolyse.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please run a countdown for 90 minutes and label it roast chicken.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Give me 5 minutes for journaling, labeled nightly reset.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a 42 minute timer called laundry swap.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I have to flip the tofu in 9 minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Countdown 1 hour 20 minutes for the brisket wrap.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please make a 10 second timer named test alarm.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Time my cold brew bloom for 45 sec.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need exactly 22 minutes before I pull the brownies.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you put on a 16 minute timer labeled rice noodles?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "90 sec countdown for rest between sets.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "worklike",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a timer for 55 minutes and call it sprint retro notes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Give me a timer for 2 minutes, label 'contact lenses'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a silent-ish countdown for 35 minutes named reading block.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Put 1h on the clock for the turkey stock.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need a countdown for 27 minutes called airport parking check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "My dentist said rinse for 30 seconds, time that.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a 48 minute timer called freezer defrost check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Count down 2 minutes for the ramen to soften.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you run a timer for 1 minute 30 seconds labeled breathing drill?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Do a 7-hour timer named brisket oven off.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "worklike",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need 25 mins of focus, title it inbox zero.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer for 6 seconds so I can test vibration.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a countdown for 31 minutes called wash cycle check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set 4 minutes for my pour-over bloom plus drawdown check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Thirty minute timer, label yoga nidra.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need to leave in 12 minutes, start counting.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you time my kid's nebulizer for 8 minutes?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a timer for 70 minutes named parking garage meter check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Give me 11 minutes for the frozen bao buns.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please put a 2 minute timer on and call it toothpaste fluoride wait.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "8m timer for screen break.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I want a countdown for 95 seconds, label dead hang.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a one-hour timer called wash the dye out.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start 17 minutes for quinoa, please.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you start a timer for 2h labeled slow charger check?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Put a 40 minute countdown for my library parking session.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Time 75 minutes for the sourdough final proof.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a timer for 24 minutes and name it pomodoro 2.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need something to go off in 3 minutes for the dumpling steam.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a 50 minute timer called focus mode before pickup.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Make a timer for 4 hours, label overnight oats check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Could you set 35 seconds for whitening strips placement?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Countdown 26 minutes for the air fryer wings.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please time 9 minutes 30 seconds for the chemex drawdown.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a timer for 52 minutes and call it laundry fold race.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Ring after 3 hours for the stockpot, label skim broth.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need a 30-second countdown labeled reboot router.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Put 19 minutes on for the naan dough rest.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "travel",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you set a timer for 44 minutes called gate-check reminder?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a 6h timer labeled check marinade.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "One tiny timer for 8 seconds so I can take a long exposure photo.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "academic",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you keep time for 1 hour 45 minutes, call it exam practice?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set timer 2 minutes label burpee rest.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need the rice off the heat in exactly 18 minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a countdown for 62 seconds named wall sit.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you do a 28 minute timer for my delivery pickup buffer?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a timer for 3 hours and message me with ferment check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "creative",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need 41 mins of uninterrupted writing, call it chapter sprint.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start 2m 30s for the baby bottle warmer.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer 7 sec label shutter release.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "home",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a countdown for 1 hour called switch the sprinkler zone.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Pls do 13 min for the edamame.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "set timer 5 mins label dont burn garlic",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need like 40 sec for this mouth guard soak thing.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "home",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a 2 hour timer called basement freezer check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Could you set 17 seconds for the resin bubble pass?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "travel",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Make it 37 minutes and name it train station leave now.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need a timer for 4 minutes 20 seconds, label black tea.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start countdown 29 min for chickpeas in the Instant Pot.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "personal",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you keep a 16 minute timer for my patch test?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Put 10 hours on a timer named feed the starter again.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need a timer till the parking grace period ends, 9 minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "worklike",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Do a 43-minute countdown labeled quarterly stretch break.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a timer for 2 hours 40 minutes, call it smoker wrap.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please set a one and a half minute timer named curl rest.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer for 23 min, label pick up Maya from piano.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need to check the glaze in 14 minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set 72 seconds for dead bug holds, please.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you start a timer for 6 mins labeled tofu press flip?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer me for 3 hours while the broth simmers.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need a countdown of 49 minutes, title it meeting overrun escape.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start 11 minutes for steeping the dye bath.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "photo",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Give me 6 seconds before the selfie burst starts.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "home",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please put a 34 minute timer called switch the sheets in the dryer.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Countdown for 2 hours, message check EV charging speed.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set timer to 39 minutes for the lentils.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "worklike",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Could you mark 58 minutes as focus block no. 3?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "noisy",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "start a timer for 9 seconds and call it bluetooth pairing window",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need 32 mins on the clock for chicken thighs.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "home",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer for 1 hr 10 min named garage freezer crack-open reminder.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a timer for 88 seconds; label it ankle stretch.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Could you do 24 minutes for the rice cooker steam rest?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please start a 47 minute timer called block Reddit and write.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "personal",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need a 12 minute timer for my son's nebulizer mask.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set 63 minutes for the roast vegetables and call it tray rotate.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need a 2-minute timer labeled don't touch the laminator pouch.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer 4 mins label green tea.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a 27 minute timer named call mom after oven preheat.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wellness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start 99 seconds for box breathing round.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "personal",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please set a timer for 46 minutes called wash hair dye out.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "2 minute countdown for my retainers soak.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer for 5h labeled soak dried mushrooms overnight.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Could you make a timer for 67 seconds titled side bridge?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a 13 minute countdown for Alfredo, message stir sauce.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "worklike",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a 58 minute timer called budget review sprint.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set timer please for 8 minutes and label it waffles.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need to check the kiln peephole in 45 minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start 2 hours 5 minutes called pressure canner cooldown.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a timer for 14 seconds named watch ad before skip.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you put 6 minutes 45 seconds on for udon?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "countdown 35 mins label stop doomscrolling",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need 3 min for the ice bath, call it get out now.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "home",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Do a 4 hour timer named switch laundry to dry before bed.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please set 83 seconds for forearm plank.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer 16 minutes for roasted carrots.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "travel",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set 2h 20m with message airport bag drop leave now.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "worklike",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a countdown for 20 minutes labeled pomodoro: invoices.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "wellness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please time 41 seconds for this breathing hold.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a one-minute timer called tea bag out.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need a 6 hour timer for the overnight levain, label feed starter.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Put 17 min on, title it ramen eggs ice bath done.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you set a timer for 2 minutes and 5 seconds called squat rest?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "home",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set timer 1 hour message stop the sprinkler front yard.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need 28 seconds before opening the pressure valve again.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "worklike",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Thirty-five minute countdown, label budget focus.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "pls set timer 90 sec for rest btwn sets",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "home",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Could you start a timer for 73 minutes named meal prep reset?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "photo",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start 4 seconds so I can jump into the frame after tapping record.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set 18 minutes for hard-boiled eggs and call it ice bath next.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please run a timer for 1 hour 12 minutes labeled turkey chili simmer.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer for 43 minutes, label wash silk blouse by hand.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you keep time for 11 hours? Message: rotate the brisket in the cooler.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "personal",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need 3 minutes for gua sha, title left side face.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "worklike",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Put on a timer for 65 minutes labeled finish slides before lunch.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "set a timer for 9 min called dont forget the garlic bread",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need 27 seconds before the game round starts.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please start a 5 minute timer called cool the sterilized jar.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you do 2 hours 55 minutes for the pork shoulder?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "One 15-second countdown named NFC hold still.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "academic",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a timer for 59 minutes and call it essay sprint.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need 31 sec for lip scrub, dont let me overdo it.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a countdown for 7 minutes labeled Miso soup simmer.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "home",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please put 2h 10m on a timer called rotate compost tumbler.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a 91-second timer for hollow hold.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer 45 min label stop marinating the shrimp.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you set 8 minutes for my patchouli incense and call it open the window?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I have exactly 19 minutes before my parking receipt expires.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "noisy",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set timer 12 sec msg rotate polarizing filter.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "personal",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please count down 2 minutes 20 seconds for the steam inhalation.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "weird",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Start a 6 hour timer labeled check phone in the rice myth experiment.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "technical",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Need a 33-second countdown called fan test phase two.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set 1 hour 5 minutes for the congee and label it stir pot.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please start a timer for 2 minutes named stop scrolling and stand up.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer for 74 seconds, label calf stretch left.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a 9 hour timer called refill the dehydrator trays.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you start a countdown for 23 minutes, message clean the moka pot?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "30 second timer pls for breath hold",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "academic",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Make me a 51 minute timer named finish chapter notes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "home",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "I need 2 hours on a timer for the garage fridge temp check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set a 17-minute countdown called tofu in the air fryer.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fitness",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please do 66 seconds for side plank right.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "terse",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Set countdown 3 minutes label incense ash check.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "worklike",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Can you start a 57 minute timer called final edit sprint?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Timer, 18 sec, message unplug router now.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "specific",
+    "labels": [
+      "set_timer"
+    ],
+    "prompt": "Please set a timer for 2 hours 30 minutes and call it soup bones done.",
+    "split": "single_tool"
+  }
+]

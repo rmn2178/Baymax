@@ -1,0 +1,32 @@
+appId: com.baymax.app
+tags:
+  - boundary
+  - P3
+---
+# BND-008 to BND-011: Conversation boundaries
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# BND-010: Rapid sequential sends (debounce test)
+- tapOn:
+    id: "chat-input"
+- inputText: "message 1"
+- tapOn:
+    id: "chat-send-button"
+- tapOn:
+    id: "chat-input"
+- inputText: "message 2"
+- tapOn:
+    id: "chat-send-button"
+- tapOn:
+    id: "chat-input"
+- inputText: "message 3"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+# Verify no crash
+- assertVisible:
+    id: "chat-screen"

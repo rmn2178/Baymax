@@ -1,0 +1,32 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 15000
+- tapOn:
+    point: "80%,94%"
+- extendedWaitUntil:
+    visible:
+      text: "Configuration"
+    timeout: 8000
+- assertVisible: "PROVIDER"
+- assertVisible: "CONTEXT WINDOW"
+
+# Restart
+- stopApp
+- launchApp:
+    clearState: false
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 15000
+- tapOn:
+    point: "80%,94%"
+- extendedWaitUntil:
+    visible:
+      text: "Configuration"
+    timeout: 10000
+- assertVisible: "PROVIDER"

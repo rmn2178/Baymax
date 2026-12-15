@@ -1,0 +1,60 @@
+# Expo
+.expo
+.expo-shared
+dist/
+web-build/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Credential files and dev scripts (NEVER COMMIT)
+scripts/prepopulate-config.ts
+scripts/check-automotive.sh
+
+# Build artifacts
+*.apk
+*.aab
+*.ipa
+
+# OS files
+.DS_Store
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Android
+android/app/build/
+android/.gradle/
+android/app/src/main/res/drawable-*/
+# Ignore generated/build artefacts under assets/ but keep curated runtime data
+# (prompt examples for tool retrieval, BM25 reranker manifest & corpus, etc.).
+# These are version-controlled inputs the app loads via context.assets.open().
+android/app/src/main/assets/*
+!android/app/src/main/assets/tool_prompt_examples/
+!android/app/src/main/assets/tool_selection/
+
+# iOS
+ios/Pods/
+ios/build/
+
+# Temporary files
+*.tmp
+.claude-state.md
+oauth.config.json
+
+# Secrets — NEVER COMMIT
+*.keystore
+*.jks
+keystore.properties
+promo-secrets.json
+secrets.json
+*.secrets
+*.keys
+/screenshots/

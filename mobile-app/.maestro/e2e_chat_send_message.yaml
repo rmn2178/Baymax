@@ -1,0 +1,25 @@
+appId: com.baymax.app
+---
+# E2E: Send a message in Chat
+- launchApp
+
+# Navigate to Chat
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 10000
+
+# Type a message
+- tapOn:
+    id: "chat-input"
+- inputText: "Hello Baymax"
+- hideKeyboard
+- tapOn:
+    id: "chat-send-button"
+
+# Verify message appears
+- extendedWaitUntil:
+    visible: "Hello Baymax"
+    timeout: 5000

@@ -1,0 +1,38 @@
+appId: com.baymax.app
+name: "E2E: Self-Learning Memory — verify mistake journal and preferences"
+tags:
+  - e2e
+  - memory
+  - self_learning
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Send a message that should trigger preference learning
+- tapOn:
+    id: "chat-input"
+- inputText: "I prefer concise answers. Be brief."
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "brief|concise|noted|understood"
+    timeout: 30000
+
+# Navigate to Command screen to check memory stats
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible: "Memory"

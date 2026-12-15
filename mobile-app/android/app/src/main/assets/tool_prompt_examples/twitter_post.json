@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Post this to Twitter: we just shipped dark mode in version 2.4.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tweet that I just launched my new app.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share this on X with the link https://example.com/blog/launch.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Draft a tweet about the concert tonight starting at 8 at Red Rocks.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send to my X followers: coffee is life.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "tweet this",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Post a quick update on X saying I'm going live in 10 minutes.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Shoot a tweet out about the flash sale ending at midnight.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Compose a new tweet with this text: finally fixed the login bug.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want my followers on the bird app to know about this sale.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Put this hot take on X: tabs are fine actually.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Broadcast this to my Twitter audience with https://myshop.com attached.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Help me share an announcement on X with a link to the blog post https://acme.dev/post.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the X compose screen with this message: doors open at 7, show at 9.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "new tweet",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Tweet the photo caption I just wrote: sunset over Lake Como, no filter.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to let everyone on Twitter know the event is postponed until Friday.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fire off a tweet real quick saying the app is back online.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Drop this as a post on X with the article URL attached: AI notes from Build Day https://notes.example.ai.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "share on X",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you tee up a tweet that says beta invites are rolling out now?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open Twitter and prefill: We hired two amazing engineers this week.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make an X post for me saying the meetup moved to room B12.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start a tweet draft: free shipping all weekend at northstar.co.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post on Twitter that the workshop is sold out.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I wanna tweet 'landed in Tokyo and immediately found ramen'",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Throw this onto X: new episode is up https://pod.example/44.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need a tweet drafted for my followers: shipping update, orders are delayed by 48 hours.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you open a Twitter compose window with 'good luck to everyone taking finals today' ?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send this out on X: our servers will undergo maintenance at 2am UTC.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Write a tweet draft saying preorders start tomorrow morning.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post this thought to Twitter with the link https://open.example.com: tiny wins add up.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a tweet that says I’m speaking at JSConf Berlin next month.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share to X: neighborhood cleanup this Saturday at 10am in Dolores Park.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Compose something for Twitter about the cafe reopening after renovations.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you prep a post on X that reads 'version 3.1 is now available on Android' ?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push this message to Twitter: flights are delayed because of weather.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the bird app composer with 'happy birthday Maya!!!'",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tweet out the link to my article https://ana.blog/how-i-built-it with a short intro.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Let me post on X: tickets for the Austin show are live now.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set up a tweet saying the giveaway closes tonight at 11:59 pm.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to share this on Twitter: new menu drops Friday.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you draft an X post about our pop-up at 5th and Main tomorrow?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post 'we're hiring senior Android devs' on Twitter and include https://jobs.acme.dev.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make me a tweet about the patch notes for today's release.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open Twitter compose with 'my train is delayed again but at least the playlist is good'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Blast this on X: livestream starts in five minutes https://stream.site/live.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Tweet something like 'small reminder to back up your photos'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share my update on Twitter: order #4821 has shipped.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you create a tweet draft for the scholarship deadline extension?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "x post saying i finally passed the exam",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "pls tweet this for me: brunch at noon?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "post on twitter abt the farmers market being cancelled bc rain",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "make a tweet w/ this url https://example.org and say full writeup is here",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open x and put in 'we hit 10k downloads today'",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "bird app post: game night got moved to thursday",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "twitter compose 'new sticker pack just dropped'",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "send a tweet saying merch is back in stock",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "put this on x: all hands starts at 4pm eastern",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "draft me something for twitter re: the newsletter is out now",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you share that my package finally arrived and the unboxing video is next?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to tell Twitter the beach cleanup pulled in 80 volunteers.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open X with a post about our team winning the hackathon last night.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get a tweet ready saying registration closes on April 30.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post to Twitter: just tried the new espresso tonic and wow.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create an X post with this text and link: read the roadmap https://roadmap.example.com.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need to announce on Twitter that class is remote tomorrow.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you prep a tweet about my dog turning 14 today?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put 'server migration completed successfully' into a new X post.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tweet my update that booth 19 has free samples all afternoon.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the compose screen on Twitter with a note about today's outage being resolved.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I should probably tweet that the wedding website is live: https://samandlee.wed.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share on X that the bakery sold out of croissants by 9 again.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Draft a post for Twitter saying chapter 6 is available now.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Queue up an X message: see you all in Chicago for the summit.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a tweet that says the coupon code SPRING20 expires tonight.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you make a Twitter post for my followers about the new mural downtown?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start a tweet with 'we adopted a cat and her name is Pixel'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put this on the bird app with the link attached: release notes https://app.example/release-notes.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Tweet: office hours moved from 3 to 4:30.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post an X update saying the ferry is running late because of fog.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open Twitter and prefill a thank-you note for everyone who donated.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a tweet draft for the campus blood drive next Tuesday.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send out on X that table reservations are open now?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a new tweet saying the playlist for the road trip is finally done.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share this on Twitter for me, with the URL https://music.example/playlist.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Draft an X post about the volunteer orientation being in room 204.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post to my Twitter followers that the app no longer needs an invite code.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open X compose with 'our little bookstore turns 5 today'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a tweet saying my talk slides are here https://slides.example.dev.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Set up a Twitter post about the fundraiser crossing $50k.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make an X draft: espresso machine is fixed, cafe opens at 7 tomorrow.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you start a tweet about the reunion location changing to the east lawn?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share to Twitter that the final episode airs Sunday.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you help me post on X about free returns through June?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tweet out that lane 3 at the pool is closed for maintenance.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open a Twitter draft with 'made too much chili, neighbors come by'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'd like to post this on X: patches welcome, docs especially.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please prepare a tweet saying our support hours are extended this week.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to tell Twitter the rooftop movie is still happening despite the wind.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put together an X post with this intro plus link: new case study https://acme.design/case-study.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you make a tweet for the alumni group about tomorrow's breakfast?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share this little update on Twitter: grandma is home from the hospital and doing well.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Draft a post on X saying subscriptions can now be paused.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tweet this exact line: somehow the tomatoes survived the frost.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get Twitter ready with a post that the chess club meets at 6 in the library basement.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open X and fill in 'restock tonight at 8pm pst'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "i need a tweet saying pool party moved indoors",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "x draft pls: sample sale starts at noon sharp",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "twiter post this 'found my passport lol'",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "post this on the bird app: quiz is open-book this time",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make it say on x that dylan left his keys at the studio",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "tweet with url https://newsletter.example and say april issue just dropped",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "open twitter compose for 'we reached 1 million steps in the challenge'",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "lemme tweet that the cupcakes are free in the break room",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you tee up something for X about the rain delay at the ballpark?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Share that the beta is open to everyone now on Twitter.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a tweet draft mentioning our booth at GDC this week.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post to X that I've uploaded the behind-the-scenes photos.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open Twitter with text about the landlord finally fixing the heater.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you prep an X post saying our trivia team actually won for once?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a tweet for this launch note and include https://github.com/acme/app/releases/tag/v1.8.0.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Tweet that the buskers by the station were incredible tonight.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share on Twitter: call for papers closes Friday at 5.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post an update on X that route 22 is skipping Elm Street today.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create a tweet draft around this thought: don't ignore your tiny maintenance tasks.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to post on the bird app that my Etsy shop is back from vacation mode.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Draft a Twitter message saying there are extra tickets at the door.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open an X compose screen for a post about our game patch going live?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start a tweet that says the baby finally slept through the night.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put out on Twitter that the webinar recording is available.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need an X post with this URL: https://dev.to/me/retrospective and some text saying retrospective is up.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share this to Twitter: library hours extended during finals week.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open X with 'state fair meetup at the giant ferris wheel at 2'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you make a tweet saying mint chocolate is back for a limited run?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post to Twitter that the neighborhood power is back.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I should tell X our Discord server passed 20,000 members.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Draft me a tweet about the rehearsal starting 30 minutes later.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please create an X post that says watch party at my place, kickoff at 7:20.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tweet this for me with the link https://maps.example/cafe : popup shop here today.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Queue a Twitter post: applications reopen in June.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open the Twitter composer with 'just finished a 14-mile hike and my legs are filing complaints' ?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share on X that all preorders include the enamel pin while supplies last.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a tweet draft about the museum staying open late on Thursday.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post our spring recital date on Twitter: May 18, 6:30 pm.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open X compose for a post that says the customer portal is back up.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to tweet the article link https://company.example/blog/security-update with a quick security note.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Send an X update that parking is behind the building, not in front.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you draft a Twitter post saying the picnic is now at Riverside Park?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to tweet that my cello teacher says scales really do fix everything.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share a post on X about the ramen pop-up selling out in 90 minutes.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Prepare a Twitter message that the printer on floor 3 is working again.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make an X draft for this: our open-source grant applications are live.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Twitter and prefill a post that thanks everyone for the kind messages.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tweet the phrase 'we made it to Friday somehow'",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put this update on X with the URL https://film.example/trailer : trailer is finally out.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you start a tweet saying office dog Hazel learned to high-five?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share on Twitter that the zine fair table number is C14.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need an X post that says our tenant meeting starts at 6:15 in the lobby.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create a tweet with the text 'bought strawberries that actually taste like strawberries'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post to Twitter about the release candidate being available for testing.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open X compose with a note that the beach bonfire is canceled due to wind advisory.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you prepare a tweet draft saying coffee tasting at 11, free if you bring your own cup?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tweet that the mentor signup form is here https://forms.example/mentor.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need a Twitter post for 'we're taking a short break, back Monday'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Set up an X post saying tonight's setlist is all requests.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share this with my Twitter audience: moved the repo to https://github.com/org/project.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a tweet that the ceramics class has two spots left.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open Twitter with 'our anniversary sale starts now'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you draft an X post about replacing the old AC unit this weekend?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tweet out that the scavenger hunt clue just dropped in the app.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post on X: forgot how good a paperback feels on a train ride.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create a Twitter draft with https://tickets.example and text saying last batch of tickets just opened.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want to share on X that the seminar room changed from H201 to H114.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you make a tweet for the quote 'the build passed on the first try, suspicious' ?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open a tweet composer with this: vegan donuts are back tomorrow morning.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share on Twitter that my cousin's food truck is parked outside City Hall today.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need an X post saying our API status page is clean again.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Post this link on Twitter with a short note: https://arxiv.org/abs/2401.12345 interesting paper.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Draft a tweet saying the afterparty moved upstairs to Studio B.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open X compose and type 'new porch swing installed, summer can begin'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please set up a Twitter post that the courthouse rally starts at noon on the north steps.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tweet that the final patch notes are published.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share to X that free flu shots are available in the student center today.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you prep a tweet with 'garage sale 8am Saturday, 14 Oak Street' ?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a Twitter draft about the language exchange meeting being at the usual cafe.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Post to X that the moon looks fake tonight.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open X compose with '@mika thanks for the recommendation — booked it.'",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Draft a tweet saying build logs are finally boring again.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you prefill a Twitter post with 'late-night ramen run succeeded'?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share on X that the cherry blossoms peaked today in Ueno Park.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tweet this update with https://status.example.com: incident fully resolved.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a new tweet draft for the record swap at 3pm behind the bookstore.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Twitter compose and put 'scholarship applications now accepted through July 1'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need an X post about our standup moving to 9:45 for the rest of the week.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Prep a tweet for 'fresh sourdough at the counter in 20 minutes'.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put this on Twitter: the keynote stream has captions now.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Draft an X post with the link https://blog.example/road-trip and text saying photo recap is up.",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you start a tweet saying the greenhouse is open again after repairs?",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the bird app and prefill 'first tomatoes of the season!!!'",
+    "labels": [
+      "twitter_post"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  }
+]

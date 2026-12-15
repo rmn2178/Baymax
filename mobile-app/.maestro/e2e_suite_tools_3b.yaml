@@ -1,0 +1,104 @@
+# E2E Suite: Tools batch 3b — Shell/Search/Location/File/Flash
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# ── SHELL ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use shell tool to run command whoami"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SHELL"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── LOCATION ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use get_location tool to get current GPS coordinates"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "GET_LOCATION"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── DELETE_FILE ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use delete_file tool to delete /data/data/com.baymax.app/cache/e2e.txt"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "DELETE_FILE"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── FLASHLIGHT ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use flashlight tool with action toggle"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "FLASHLIGHT"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── BRIGHTNESS ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use brightness tool with action get"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SCREEN_BRIGHTNESS"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 90000
+
+# ── SCREEN_ROTATION ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use screen_rotation tool with action get"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SCREEN_ROTATION"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+- assertNotVisible:
+    text: "Agent execution failed"

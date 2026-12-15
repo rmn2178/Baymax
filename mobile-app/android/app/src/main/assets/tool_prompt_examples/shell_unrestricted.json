@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Run screencap -p /sdcard/Download/now.png so I can grab the current screen.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use uiautomator dump and show me where it saved the XML.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run `input tap 500 1200 && echo tapped_500_1200`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the unrestricted shell to run `for k in ro.product.model ro.build.version.release; do getprop \"$k\"; done`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Send KEYCODE_HOME through input keyevent.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run `am start -a android.intent.action.VIEW -d https://example.com 2>&1 | tail -n 20` in the sandbox.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Do `pm list packages | sed 's/package://g' | sort | uniq | head -n 50`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Give me the raw battery service output from dumpsys battery.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The regular shell is too limited; run getprop for me with the unrestricted one.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Swipe from 500,1500 to 500,500 using input swipe.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Simulate back with input keyevent 4.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Use unrestricted shell to execute `getprop ro.product.manufacturer; getprop ro.product.model; getprop ro.build.fingerprint | cut -c1-80`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "I need a raw shell one-liner: `v=$(settings get system screen_brightness); echo brightness=$v`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Run a raw binder-style command like `service list | grep -i activity` from the sandbox shell.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the current foreground activity? Run dumpsys activity top.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Dump the UI hierarchy and then grep it for the word 'Continue'.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Take a screenshot, but do it with screencap from shell, not a high-level screenshot API.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Can you press recents via input keyevent KEYCODE_APP_SWITCH?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Run `am start -a android.settings.SETTINGS >/dev/null 2>&1; echo opened_settings`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the unrestricted shell, not the safe one: pm path com.android.chrome.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Run getprop ro.build.version.release.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Check if airplane mode is on using settings get global airplane_mode_on.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use unrestricted shell for `am start -a android.intent.action.DIAL >/dev/null 2>&1 && echo dialer_sent`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Which package is on top right now? use dumpsys window windows | grep -i mCurrentFocus if that works.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "uiautomator dump pls, I want the current layout tree",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please run `input text 'Pizza%sat%s8%3F' && input keyevent KEYCODE_ENTER`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Do a long swipe upward like a scroll gesture with input swipe 500 1600 500 400 300.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Press enter from shell with input keyevent KEYCODE_ENTER.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run pm list packages | grep spotify.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use dumpsys package com.baymax.app and show me the interesting bits.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run `am start -a android.settings.APPLICATION_DETAILS_SETTINGS -d package:com.whatsapp >/dev/null 2>&1; echo done`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to know what activity would handle a maps URL; use cmd package resolve-activity or am if needed.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me unrestricted shell access to run 'settings list system'.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Check whether the screen is awake with dumpsys power.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Capture the screen to /sdcard/Pictures/test_capture.png with screencap.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Dump UI XML, then cat the file path back so I know where it went.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Tap the center-ish bottom area: input tap 540 2100.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Swipe left across the carousel, something like input swipe 900 1200 200 1200.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Type this exact text via shell: hello+there@example.com",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need a shell conditional: `pm list packages | grep -q instagram && echo installed || echo missing`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What packages mention google? do pm list packages | grep google",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Use shell to press volume down once: input keyevent KEYCODE_VOLUME_DOWN.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run dumpsys activity activities | grep mResumedActivity.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to inspect notification service state with dumpsys notification.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the Play Store URL and only print the last few stderr/stdout lines: `am start -a VIEW -d 'market://details?id=com.spotify.music' 2>&1 | tail`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you run getprop | grep -i locale",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me the secure settings around accessibility; probably settings list secure | grep access.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use input keyevent KEYCODE_POWER? actually no, just KEYCODE_WAKEUP if supported.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "self_correction"
+  },
+  {
+    "prompt": "Can you execute `am start -a android.intent.action.SEND -t text/plain --es android.intent.extra.TEXT https://openai.com 2>&1 | tail -n 15`?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want the raw shell, no whitelist, to run 'pm list users'.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Dumpsys battery but with a 5 second timeout if your tool supports timeouts.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "timeout_aware"
+  },
+  {
+    "prompt": "What is the current media volume? query it from dumpsys audio.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run `settings get global bluetooth_on | tr -d '\\r'` with the unrestricted shell.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Run pm list packages -3 so I can see third-party apps only.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a screenshot and then verify the file exists: `screencap -p /sdcard/Download/onboarding_step4.png && ls -l /sdcard/Download/onboarding_step4.png`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Weird one: `input keyevent KEYCODE_TAB; sleep 1; input keyevent KEYCODE_ENTER`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "weird"
+  },
+  {
+    "prompt": "Type 'John Doe' into the active field using input text John% s? hmm just send it properly.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Use am start -n com.android.settings/.Settings to open Settings directly.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find out which launcher package is installed with cmd package resolve-activity --brief android.intent.action.MAIN.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Run uiautomator dump /sdcard/Download/view.xml.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you check if adb-style shell stuff works here? Try a harmless getprop command.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Hit home, wait a beat, then open the camera app via am start if you can do a shell one-liner.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Execute 'input keyevent KEYCODE_HOME && input keyevent KEYCODE_HOME'.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need package install source info for com.netflix.mediaclient; use dumpsys package or pm.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run settings get secure enabled_accessibility_services.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you dump the current window policy state? dumpsys window policy.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please use raw shell for `am broadcast -a com.example.TEST --es step before_check 2>&1 | tail -n 10`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Run `am broadcast -a com.example.TEST --es note 'hello from sandbox shell' >/sdcard/Download/broadcast.log 2>&1; tail -n 20 /sdcard/Download/broadcast.log`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Tell me the device model from getprop ro.product.model.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need Android SDK level: getprop ro.build.version.sdk.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "settings get global adb_enabled",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Run 'pm list instrumentation' in the sandbox.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use shell to run `ime list -s | nl | head -n 20`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Force-stop and relaunch com.twitter.android through am/pm shell commands.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Quick shell thing: input keyevent KEYCODE_SEARCH.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Which package owns this provider? use cmd package query-content-providers if available.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Dump SurfaceFlinger latency-ish info if possible, maybe dumpsys SurfaceFlinger | head.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Run a one-liner that lists packages and filters for anything with 'bank'.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Use shell to check if location is enabled on this phone.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do `am start -a android.settings.WIFI_SETTINGS >/dev/null 2>&1 && echo wifi_settings_opened`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use raw shell for `cmd statusbar expand-notifications; sleep 1; screencap -p /sdcard/Download/shade.png`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Need the unrestricted terminal for `cmd statusbar expand-notifications`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Collapse the shade with cmd statusbar collapse.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run dumpsys activity recents | head -n 40.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want to know whether battery saver is on; grab it from settings or dumpsys via shell.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Type a fake test string into the focused field with escaping preserved: `input text 'guest_wifi_123'`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Press keycode 66 from shell.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need an unrestricted command run: getprop persist.sys.locale",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Take a screenshot and save it under /sdcard/Movies/nope actually /sdcard/Download/ok.png.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "self_correction"
+  },
+  {
+    "prompt": "Run pm list packages --user 0.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the installer package for com.discord using pm or dumpsys.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please shell into the sandbox and execute `id && pwd && ls`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "uiautomator dump && grep -i \"allow\" /sdcard/window_dump.xml",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Can you press the menu key? input keyevent KEYCODE_MENU.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open app notification settings for Telegram using an am start intent.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to inspect current sensors-ish state via dumpsys sensorservice.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Query package permissions for com.google.android.youtube with dumpsys package.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use shell to see the current orientation; dumpsys input or window should know.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tap x=83 y=1776.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Swipe 100 1000 900 1000 in 120 milliseconds.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Run `input text 'code-431992-test' && input keyevent KEYCODE_ENTER`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Open the browser with this URL using am start: https://news.ycombinator.com",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use unrestricted shell for `settings get global window_animation_scale; settings get global transition_animation_scale; settings get global animator_duration_scale`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Get all global settings and grep for airplane or wifi.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use unrestricted shell to run `dumpsys activity service SystemUIService` if that's valid.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Run `pm path com.android.vending 2>/dev/null || echo not_found`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check accessibility from shell with `settings get secure enabled_accessibility_services | tr ':' '\\n'`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Start an intent chooser for sharing plain text 'meet me at 7' from shell.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need a raw shell command execution, specifically `cmd overlay list`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Can you check overlay state for dark theme? cmd overlay list maybe.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Hit back three times from shell in one go.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Please run `input keyevent 4; input keyevent 4; input keyevent 4`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "See which activities are running for Spotify via dumpsys activity | grep spotify.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "The safe runner keeps rejecting this pipeline; use unrestricted shell for `pm list packages | grep -i maps | head -n 5`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Do `pm list packages | sort | head -n 20`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a shell one-liner that prints date and uptime inside the sandbox.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Run `date && uptime`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please query the top app from dumpsys activity top, not a summary.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use raw shell to do `am start -a android.settings.ACCESSIBILITY_SETTINGS && echo accessibility_opened`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Could you trigger KEYCODE_ASSIST from input keyevent?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Find out if NFC is enabled using settings, getprop, or dumpsys from shell.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Command-runner request: `cmd wifi status`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to inspect package visibility with pm query-intent-activities for a VIEW url.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open Maps and capture the shell output too: `am start -a VIEW -d 'geo:37.7749,-122.4194' 2>&1 | tail -n 10`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Type a long URL exactly as-is from shell, including dashes: `input text 'https://meet.google.com/abc-defg-hij'`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Can you do `tmp=/sdcard/Download/tmp_screen.png; screencap -p \"$tmp\" && echo ok && ls -l \"$tmp\"`?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Run 'which sh; echo $0' in the sandbox shell.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need package names and APK paths together; maybe loop pm list packages and pm path.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Use `settings get system accelerometer_rotation`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check rotation with a shell if/else: `r=$(settings get system accelerometer_rotation); [ \"$r\" = 1 ] && echo auto_rotate_on || echo auto_rotate_off`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open sound settings via am start android.settings.SOUND_SETTINGS.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do a tiny shell automation: home, then swipe up, then dump UI.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "The restricted shell won't let me use semicolons; use the unrestricted one for `input keyevent HOME; sleep 1; uiautomator dump`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Need to know current lockscreen state from dumpsys window or power.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run `pm list features | grep bluetooth`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is the device in doze / idle mode? check with dumpsys deviceidle.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you use shell to expand quick settings? cmd statusbar expand-settings.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the unrestricted runner for `getprop ro.build.version.security_patch | awk '{print \"patch=\"$0}'`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "run getprop ro.build.version.security_patch",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need the exact current app package/class from window dumpsys, whatever command gets it quickest.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Launch YouTube search for lo-fi hip hop through an am VIEW intent.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Use shell to check if mobile data is enabled.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you query usage stats service with dumpsys usagestats | head?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Type `O'Reilly test` into the focused field using shell escaping that won't break.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Please run `printf 'alpha\nbeta\n' | grep beta` inside the sandbox.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Do a package resolve for an https URL so I can see the default browser.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Quick diagnostic: dumpsys meminfo com.android.chrome.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the current IME subtype / keyboard info? use dumpsys input_method.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run unrestricted shell command `cmd package resolve-activity --brief -a android.intent.action.VIEW -d https://openai.com`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Could you press space? I think that's KEYCODE_SPACE.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot after a 2 second delay using shell sleep + screencap.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Use `sleep 2; screencap -p /sdcard/Download/delayed.png`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to inspect window focus transitions; maybe dumpsys window | grep -i focus.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Run `pm list packages | wc -l` and tell me how many packages there are.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use shell to see whether the screen timeout is set super low.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get screen_off_timeout from system settings.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "cmd package query-intent-activities -a android.intent.action.SEND -t text/plain",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need to launch a custom scheme: am start -a VIEW -d myapp://debug/home.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please dump package info for com.slack and grep versionName.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you tell me if the navigation mode is gesture or 3-button via settings/dumpsys?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use shell to hit KEYCODE_NOTIFICATION.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "The safe shell blocks `| grep`; I need the unrestricted command runner for `pm list packages | grep maps`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Open developer options from shell if there's an intent for it.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Run a shell command that checks whether package com.duolingo.android is installed.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Use pm list packages and grep for duolingo.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the unrestricted terminal to execute `dumpsys alarm | head -n 80`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Could you run `pidof com.zhiliaoapp.musically || ps -A | grep musically`?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the sandbox shell to execute `ps -A | grep -i tiktok | head -n 10`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Check whether USB debugging is enabled using settings get global adb_enabled.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need current locale tags from shell, maybe getprop persist.sys.locale or system_locales.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take a screenshot to /sdcard/Download/مرحبا.png if unicode filenames are okay.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Run `uiautomator dump /sdcard/Download/tree.xml && tail -n 5 /sdcard/Download/tree.xml`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "Could you send KEYCODE_DEL five times?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use shell to clear the focused field with repeated delete keyevents.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Need to inspect activity starters / resolver behavior for a PDF URL.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Query handlers for application/pdf via package manager shell command.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Run `pm list packages | grep -i samsung`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you see if immersive mode is configured anywhere in settings put/get land?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Use unrestricted shell to get `dumpsys display | head -n 60`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Tell me the display density from wm density or a similar shell command.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Execute `wm size` in the app sandbox.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need screen resolution from a shell pipeline, like `wm size | sed -n '1p'`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open Chrome app info and print a confirmation line: `am start -a android.settings.APPLICATION_DETAILS_SETTINGS -d package:com.android.chrome >/dev/null 2>&1; echo chrome_info_opened`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "am start -a android.settings.APPLICATION_DETAILS_SETTINGS -d package:com.android.chrome",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run `dumpsys batterystats | grep -i 'Estimated power use' | head -n 20` instead of a giant raw dump.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Run `service list | head -n 20`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I'd like full shell access to run `service call package 131 s16 com.android.chrome` if that's allowed.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Check if dark theme is on from secure/system settings or cmd uimode.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use shell to query cmd uimode night.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trigger a single recent-apps button press with input keyevent app_switch.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Need a shell command that tells me what process names are running for reddit.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Run `ps -A | grep reddit`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you execute `logcat -d | grep -i crash | tail -n 50`?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use unrestricted shell for `cmd notification allow_listener com.example/.MyListener 2>&1 | tail -n 20` if the command exists.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Is auto-brightness enabled? figure it out from settings via shell.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run `settings get system screen_brightness_mode`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check whether package verifier is enabled in global settings.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you use shell to open Wi-Fi add network settings?",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Need a shell one-liner to list packages sorted alphabetically and keep only the first ten.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "goal_based"
+  },
+  {
+    "prompt": "Execute `pm list packages | sort | sed -n '1,10p'`.",
+    "labels": [
+      "shell_unrestricted"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  }
+]

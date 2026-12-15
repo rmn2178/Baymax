@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "What is 2 + 3 * 4?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "calculate 18% of 240",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "sqrt(144)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "formula"
+  },
+  {
+    "prompt": "How much is a 15% tip on an $86 bill?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "1024 / 32",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "formula"
+  },
+  {
+    "prompt": "Compute sin(pi/2)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's 2^10?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Split a dinner bill of 187.40 five ways",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "If I drove 312 miles on 9.8 gallons, what's my mpg?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "(75 - 32) * 5 / 9",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "quick math 47*63",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "log(1000)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "formula"
+  },
+  {
+    "prompt": "Area of a circle with radius 7 please",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Double-check this: 3.14159 * 12^2",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Recipe serves 4 and I need 11, what's 350 * 11 / 4?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "absolute value of -42",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "floor(9.87)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "formula"
+  },
+  {
+    "prompt": "Simple interest on 12000 at 6% for 3 years",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "Can you work out 8.5 * 19.2 for me?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "99.95 minus 17.48 minus 12.50",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's 64 % 9?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the remainder when 137 is divided by 12",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "cos(0)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "formula"
+  },
+  {
+    "prompt": "tan(pi/4)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "sqrt(2^2 + 3^2)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "How much is 22% off 79.99?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "$248.60 split between 3 roommates",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Budget check: 4250 - 1899 - 740 - 216",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "budget"
+  },
+  {
+    "prompt": "What's the monthly average of 1840 / 12?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "If I add 17, 29, 41, and 63 what do I get?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "ceil(14.01)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "log10(100000)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "e^2",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "pi * 9^2",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "Can you evaluate ((18+7)*3)/5?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need 7*6*5*4*3*2 worked out",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's -15 + 48?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "-3 * -9",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "formula"
+  },
+  {
+    "prompt": "Please compute 0.75 * 640",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "If 480 people filled 60% of the seats, how many seats total?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "What's the ratio 27/36 as a decimal?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need 1.08^12 for monthly compounding rough math",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "finance"
+  },
+  {
+    "prompt": "Can you do 5 + 4 * (12 - 3)?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "sqrt(81) + sqrt(49)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "abs(-273.15)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "My phone says 13,742 steps at 0.0008 calories each, total?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "What's 240 seconds divided by 60?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much batter for 2.5 batches if one batch uses 180g flour?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recipe"
+  },
+  {
+    "prompt": "(9/5)*22 + 32",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "Can you calculate 14.6% of 835?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to know whether 9999/16 is about 625",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "sin(0)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "formula"
+  },
+  {
+    "prompt": "cos(pi)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "sqrt(0.25)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "Work out 125 * 0.0825",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much does each person pay if 6 friends split 421.80 evenly?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "Take 560 and reduce it by 17%",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find 35% of 68",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Would you calculate 13^3 for me",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "((3.5 + 2.1) * 4) / 7",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "Mortgage scratchpad: 325000 * 0.0675 / 12",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "finance"
+  },
+  {
+    "prompt": "Roughly how many kilometers is 26.2 * 1.60934?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversion"
+  },
+  {
+    "prompt": "What do I get if I subtract 58.73 from 100?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need 48 boxes for 19 items each, total items?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "6% sales tax on 42.50",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "Can you evaluate abs(-5) + abs(-12)?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "floor(3.9999)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "ceil(3.0001)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "What is pi * 2 * 14? circumference check",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the average of 12, 18, 23, and 31",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Average test score if I got 88, 91, 76, and 95?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "Can you crunch 17.25 * 14 - 9.99?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the square root of 2025?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "2.54 * 18.5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "How many hours is 935 / 60?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please find the absolute difference: abs(48 - 113)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "7 pizzas at 13.75 each before tax",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "Tip me out at 18% on a 64.20 tab",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "We need 240 flyers, packs come in 25, how many packs if I use ceil(240/25)?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "Packets: floor(52/6) full boxes only",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "terse"
+  },
+  {
+    "prompt": "What's log(e^3)?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "Could you solve sqrt(49) * 1.5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I bought 3 shirts at 24 each and one hat at 19, total?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "How much is 17 miles times 1.60934",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversion"
+  },
+  {
+    "prompt": "Need 4000 minus 12.5%",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "If my rent is 1425 and utilities are 184.73, what's the subtotal?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "budget"
+  },
+  {
+    "prompt": "Can you figure out 91 / 7 + 13?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "sqrt(50) approx",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "pi*r^2 but with r=3.2",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Circle area for a 3.2 meter radius, no rounding yet",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's 88 multiplied by 0.45?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the remainder of 500 % 24",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you add 0.1 + 0.2 + 0.3",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much larger is 812 than 597?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you compute 150/(3+2)?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "log(1)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "log10(0.01)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "sin(pi)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "tan(0)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "Need to halve 987.6",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Quarter of 728 please",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "What is one third of 99?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need 14 people each paying 23.75, what's the total collected?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "Can you run 3600 / 24 / 60",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Oops typo hands, meant 45.5 + 2",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "uhh work out 17x19... wait just 17*19",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls calc 82/0.5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what's 18 percent off of 129.90 again",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "need 3.99*7 + 2.49*3",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "my check was 58 and i wanna leave 20% what is that",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "do the math on 512 % 7",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "How far did I go in 7 days if I walked 4.3 miles each day?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "Calories for 1.5 servings if one serving is 280",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "recipe"
+  },
+  {
+    "prompt": "Can you eval 2^(3+4)?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "figure out sqrt(16 + 9)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need pi/6 as a decimal",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "what is e",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "constant"
+  },
+  {
+    "prompt": "pi please as a number",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "constant"
+  },
+  {
+    "prompt": "Compute (2*pi*6371)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "If gas is 3.89 and I buy 11.7 gallons, total cost?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "I had 2500 in savings and added 125 each week for 8 weeks, total?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "budget"
+  },
+  {
+    "prompt": "Could you subtract 14:37 from 16:05? Actually do 16*60+5-(14*60+37)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What is 365 * 24 * 60?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "2.75 hours at 19.50/hr",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "payroll"
+  },
+  {
+    "prompt": "Need to know if 3 * (4 + 5) equals 27",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "ceil(17/4)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "floor(17/4)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "abs(-3.5) + ceil(2.1)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "sqrt(169) - 5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "Could you total 14.99 + 8.49 + 3.50 + 1.25",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "what's left from 500 after spending 127.84",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "budget"
+  },
+  {
+    "prompt": "4 roommates, internet bill 83.96, split evenly",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "How much paint for 3 walls if each needs 1.75 liters?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "home"
+  },
+  {
+    "prompt": "I need 925 * 1.07",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "finance"
+  },
+  {
+    "prompt": "What's 925 plus 7%?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Compute 1 - 0.27",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "I need the net after a 27% fee on 925, so 925*(1-0.27)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "finance"
+  },
+  {
+    "prompt": "What's the discounted price if 54 becomes 54 * 0.7?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "do 7.2 / .3",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls tell me 144 divided by 1.2",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need 5 miles in km, use 5*1.60934",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversion"
+  },
+  {
+    "prompt": "How many inches is 13 cm if I divide by 2.54?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversion"
+  },
+  {
+    "prompt": "I mixed 2.5 liters with 750 ml, total liters?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "Tank had 2.5 liters and I poured in another three quarters of a liter",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "Can you compare 3^4 and 4^3 by calculating both?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "run 3^4 - 4^3",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "terse"
+  },
+  {
+    "prompt": "sqrt(196)/2",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "Need the average speed: 156 miles over 2.5 hours",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "If I save 15 dollars a day for 30 days how much is that",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "what's 0.0833 * 60",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Could you work out 12.8 * 7.5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to add 1.2, 3.45, 6.789, and 0.01",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What is 400/(1.25)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "I want to know the markup from 80 to 116, so 36/80",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "business"
+  },
+  {
+    "prompt": "Calculate 250 * 0.06 * 3",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "Would 9^0.5 work out to 3?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please evaluate sqrt(9)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many dozens is 86 / 12",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find 11% of 58.25",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "90 minutes plus 1.75 hours in minutes = 90 + 1.75*60",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "What's 60000 / 3600",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "Calculate 44 * 44",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is 17 squared 289?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need 22 cubed",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "What's 22 raised to the third power?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much is 30% of 30% of 500?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "A second markdown of 30% after the first 30% on a 500 item",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "shopping"
+  },
+  {
+    "prompt": "pls calc sqrt(225)+15",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "ugh my brain is gone, 73.5 - 18.27?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need to know 6.022e23? wait no, just e * 23",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "If I multiply Euler's number by 23 what do I get?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pi * e",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "What's abs(-7) * abs(-8)?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I get 1 if I compute cos(0)^2 + sin(0)^2?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check the trig identity at zero for me",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the final total: 84.99 + 84.99 - 20",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "Figure out 19.99*1.0825",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "What's 25000 * 0.045 / 12 monthly interest",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "finance"
+  },
+  {
+    "prompt": "How much wood for 8 shelves at 1.25m each?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "home"
+  },
+  {
+    "prompt": "Can you divide 7 by 64 and give the decimal?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the perimeter of a square with side 13.5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Perimeter check for a square, side length 13.5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "If a class has 28 students and 75% showed up, how many came?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "3 for $5.49 means one is 5.49/3 right",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "Need to know whether 14% of 260 is 36.4",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'm blanking, what's fourteen percent of 260",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "How much is 1.5^5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "evaluate (2+3)^(1+2)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "Can you get me the remainder of 29 divided by 5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "29 mod 5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need sqrt(121) + floor(2.9) + ceil(2.1)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formula"
+  },
+  {
+    "prompt": "I have 3 packs of 12 and 5 loose batteries, total?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "word_problem"
+  },
+  {
+    "prompt": "what's 36/(9-3)",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Maybe I'm wrong but 0.07 * 850 should be what?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "please run abs(-18.2) - 4",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the difference between pi and 3",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How far above 3 is pi?",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you tell me 2*pi*3.5",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formula"
+  },
+  {
+    "prompt": "3 tacos at 4.25 and 2 sodas at 1.75",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "What multiplier turns 48 into 60? 60/48",
+    "labels": [
+      "calculator"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  }
+]

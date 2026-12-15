@@ -1,0 +1,67 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - config
+---
+# HP-031 to HP-045: Config happy path — sections, dropdowns, inputs
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+
+# HP-031 / HP-023: Provider dropdown opens
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- assertVisible: "PROVIDER"
+
+# HP-024: API key field accepts input
+- scrollUntilVisible:
+    element: "API KEY"
+    direction: DOWN
+- assertVisible: "API KEY"
+
+# HP-036: Temperature slider visible
+- scrollUntilVisible:
+    element: "TEMPERATURE"
+    direction: DOWN
+    optional: true
+
+# HP-025: Collapse section
+- scrollUntilVisible:
+    element: "How BAYMAX Thinks"
+    direction: UP
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+
+# HP-039/HP-040: Speaks & Listens section
+- scrollUntilVisible:
+    element: "Speaks"
+    direction: DOWN
+- tapOn: "Speaks"
+  optional: true
+- waitForAnimationToEnd
+
+# HP-041: What BAYMAX is allowed to do? section
+- scrollUntilVisible:
+    element: "What BAYMAX is allowed to do?"
+    direction: DOWN
+- tapOn: "What BAYMAX is allowed to do?"
+- waitForAnimationToEnd
+
+# HP-042: What BAYMAX Remembers section
+- scrollUntilVisible:
+    element: "What BAYMAX Remembers"
+    direction: DOWN
+- tapOn: "What BAYMAX Remembers"
+- waitForAnimationToEnd
+
+# HP-043: How BAYMAX Acts on Her Own
+- scrollUntilVisible:
+    element: "Acts on Her Own"
+    direction: DOWN
+- tapOn: "Acts on Her Own"
+- waitForAnimationToEnd

@@ -1,0 +1,43 @@
+{
+  "id": "ms-marco-MiniLM-L-6-v2",
+  "displayName": "MS MARCO MiniLM L6 v2",
+  "version": "xenova-a091443-q",
+  "revision": "a09144355adeed5f58c8ed011d209bf8ee5a1fec",
+  "runtime": "onnxruntime-android",
+  "modelFileName": "model_quantized.onnx",
+  "tokenizerFileName": "vocab.txt",
+  "manifestFileName": "manifest.json",
+  "maxSeqLength": 256,
+  "assets": [
+    {
+      "fileName": "model_quantized.onnx",
+      "url": "https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2/resolve/a09144355adeed5f58c8ed011d209bf8ee5a1fec/onnx/model_quantized.onnx",
+      "sha256": "e9d8ebf845c413e981c175bfe49a3bfa9b3dcce2a3ba54875ee5df5a58639fbe",
+      "sizeBytes": 23143499
+    },
+    {
+      "fileName": "vocab.txt",
+      "url": "https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2/resolve/a09144355adeed5f58c8ed011d209bf8ee5a1fec/vocab.txt",
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "sizeBytes": 231508
+    },
+    {
+      "fileName": "tokenizer_config.json",
+      "url": "https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2/resolve/a09144355adeed5f58c8ed011d209bf8ee5a1fec/tokenizer_config.json",
+      "sha256": "0b29c7bfc889e53b36d9dd3e686dd4300f6525110eaa98c76a5dafceb2029f53",
+      "sizeBytes": 1242
+    },
+    {
+      "fileName": "special_tokens_map.json",
+      "url": "https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2/resolve/a09144355adeed5f58c8ed011d209bf8ee5a1fec/special_tokens_map.json",
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "sizeBytes": 125
+    },
+    {
+      "fileName": "config.json",
+      "url": "https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2/resolve/a09144355adeed5f58c8ed011d209bf8ee5a1fec/config.json",
+      "sha256": "d827779a72d27ae68cf878a6fc2e954542663fe21ca515d9f4783fc96be2d37e",
+      "sizeBytes": 824
+    }
+  ]
+}

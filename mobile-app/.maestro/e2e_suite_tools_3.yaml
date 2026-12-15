@@ -1,0 +1,105 @@
+# E2E Suite: Tools batch 3 — Automation/Scheduling/Code tools
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+# Start fresh conversation
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# ── CRON_JOB ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use cron_job tool with name test_cron, interval_minutes 60, task_type notification, title CronTest, message hello"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "CRON_JOB"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── SET_REMINDER ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use set_reminder tool with delay_minutes 60 and message test_reminder"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SET_REMINDER"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── AUTO_REPLY ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Call auto_reply tool now with rule_id busy_rule, enabled true, message I am busy, channels sms. Just call it."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "AUTO_REPLY"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── GEOFENCE ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Call the geofence tool right now. Parameters: action add, latitude 52.52, longitude 13.405, radius 500, name Berlin. Do not explain, just call it."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "GEOFENCE"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── CODE_INTERPRETER ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use code_interpreter tool with language python and code print(2+3)"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "CODE_INTERPRETER"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── QR_CODE ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use qr_code tool with action generate, data test123"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "QR_CODE"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+- assertNotVisible:
+    text: "Agent execution failed"

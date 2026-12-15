@@ -1,0 +1,15 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-014: Command screen has header and sections
+- launchApp
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+- assertVisible: "Command Center"
+- assertVisible: "Active Tasks"
+- assertVisible: "Scheduled Jobs"

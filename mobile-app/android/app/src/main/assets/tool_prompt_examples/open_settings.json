@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Open Wi-Fi settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to the wifi page in Android settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Where do I change wireless internet settings? Open that.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Just drop me into the Wi‑Fi menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "My home network won't show up, bring up Wi-Fi settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you pull up the page for Wi-Fi connections?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need the main Wi‑Fi settings screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open wireless settings, the internet on my phone is acting weird.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "wifi menu",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Wanna check my Wi-Fi options—open that menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Bring me to the Android Wi‑Fi settings panel.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The cafe network keeps failing; show the wifi settings page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can I get to the WiFi setup screen from here?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open the settings page for wireless internet on this phone.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the Wi-Fi menu, not mobile data.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "wi fi settings pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Take me where I can look at available Wi‑Fi networks.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "My router changed names; open wifi settings so I can reconnect.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open Bluetooth settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to bluetooth settings so I can pair my earbuds.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Straight to the Bluetooth menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Where's the page for connected Bluetooth devices? Open it.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the bluetooth menu, my car isn't showing up.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Bring up the Bluetooth settings screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open Bluetooth settings?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "bluetooth page pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Show me the place where my phone manages wireless accessories.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open BT settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "My speaker won't reconnect—take me to Bluetooth.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I want the Android page for bluetooth devices.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull up bluetooth options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need to see previously paired devices; open Bluetooth settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you jump straight to the bluetooth panel?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "The watch sync is flaky, open bluetooth settings for me.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "blutooth settings",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Take me where I change Bluetooth connections.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open display settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "The screen is too dim—take me to display settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Show me brightness and screen options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the screen display menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up the display preferences page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the menu for screen brightness.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you open the screen settings panel?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "display menu pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Where do I adjust how the screen looks? Open that area.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Take me to the page for display and visuals.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the Android display page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "My text looks tiny; get me to display settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need the screen menu, not sound.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Can you pull up the brightness settings screen?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Show display options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I want the settings page that controls the phone screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open where I can tweak display behavior.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Screen settings, please.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Open sound settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to sound and vibration settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the page for ringtone and volume.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Jump to the sound menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up audio settings on my phone.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Where do I change the ringtone? Open that screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "The phone is too loud—show me sound settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "sound page pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can you jump to the menu for vibration and alert sounds?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open the Android sound panel.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the volume settings page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Take me where notification sounds and ringtones are adjusted.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Pull up sound options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I want the settings page for audio alerts.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open sound settings so I can stop the weird chime.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "snd settings",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can I get to the sound menu from here?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the sound controls in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open apps settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to the apps page in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the Android applications settings screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the apps section in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up the apps list in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Where do I manage installed apps? Open that page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you show the application settings menu?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open the page with all my installed apps.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "apps page pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Take me to app management settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the system page that lists applications.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Show me the settings area for installed applications.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open app settings, the general one.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Can you jump straight to Applications in settings?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the menu where Android keeps the apps list.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Pull up the apps section.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "My phone storage is weird; open the general apps settings page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "application settings",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Open battery settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the battery usage screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Take me to battery settings, my phone is draining fast.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Jump to the battery page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up the power usage page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the Android battery panel.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open the battery settings screen?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "battery page pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Where do I see what's eating my battery? Open that.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Pull up the phone's power settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the battery page in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the main battery usage screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "My battery's tanking by noon—show the battery settings page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can I get to battery info from here?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open where Android shows power consumption.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Show battery options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I want the settings area for battery and power use.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "battrey settings",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Open location settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to location settings, Maps can't find me.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Show me the GPS settings page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the location menu in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up location services settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the menu for phone location access.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you open the location page in Android settings?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "location page pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Where do I control GPS on this phone? Open that screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull up the location settings panel.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the page for location services.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "My ride-share app can't detect me; take me to location settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open the settings area for device location.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you jump to GPS options?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want the screen that handles location sources.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Maps is lost again—open location settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "locatoin settings",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Take me where I can deal with location services.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open date and time settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to date settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the page for date and time on Android.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the phone's date and time menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up the clock and time zone settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the menu where the phone date is configured.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you open date/time settings?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "date time page pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Where do I change the time zone? Open that settings page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull up the Android date and time screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the settings for the phone clock.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "My timestamps are wrong—take me to date and time settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open the main date and time settings page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can I get to time settings from here?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show the date/time menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I want the screen for clock and timezone preferences.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "dtae settings",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "Take me where Android handles the system date.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open developer options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to developer settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the developer options page in Android settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Android's developer options menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up the developer menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the page for dev options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you open developer settings for me?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "developer page pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Where do I find Android's advanced developer options? Open that.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull up the developer options screen.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the hidden-ish developer settings page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Take me to the settings area used for developer tools.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the page for Android development settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I jump to developer options from here?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "dev options",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Show the developer panel in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "develper settings",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "I want the system screen labeled developer options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open accessibility settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to accessibility options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the accessibility page in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the accessibility menu.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up accessibility settings, I need larger text.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need the menu for accessibility features.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you open accessibility settings for me?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "accessibility page pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Where do I find vision and accessibility options? Open that.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull up the accessibility panel.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the screen with accessibility tools.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "My mom needs easier reading settings—take me to accessibility.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open the Android accessibility page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you jump to the accessibility menu?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want the settings area for assistive features.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Show accessibility options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "accesibility settings",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Take me where text size and other accessibility stuff lives.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open the section of settings meant for accessibility support.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open notification settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please bring up the notification page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the notifications page in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the notifications menu in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring up notification settings, I'm missing alerts.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need the menu for notifications.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you open the notification settings screen?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "notification page pls",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Where do I manage phone alerts? Open that page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull up the notifications panel in settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the page for alert settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "My phone stopped showing alerts—take me to notification settings.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open the Android notification page.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you jump to notification options?",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want the settings area that controls alerts and notifications.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "notifcation settings",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Show notification options.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Take me where I deal with incoming alert behavior.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open the settings screen for phone notifications.",
+    "labels": [
+      "open_settings"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

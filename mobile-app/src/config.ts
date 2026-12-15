@@ -1,0 +1,63 @@
+import Constants from "expo-constants";
+import { Platform } from "react-native";
+
+const getRuntimeExtra = (): Record<string, unknown> => {
+  const expoConfigExtra = (Constants.expoConfig?.extra ?? {}) as Record<string, unknown>;
+  const manifestExtra = (Constants.manifest as any)?.extra as Record<string, unknown> | undefined;
+  const manifest2Extra = (Constants.manifest2 as any)?.extra as Record<string, unknown> | undefined;
+
+  return {
+    ...expoConfigExtra,
+    ...(manifestExtra ?? {}),
+    ...(manifest2Extra ?? {})
+  };
+};
+
+const requireEnv = (key: string, fallback?: string) => {
+  const value = process.env[key] ?? (getRuntimeExtra()[key] as string | undefined);
+  if (!value) {
+    if (fallback !== undefined) {
+      console.warn(`[config] Missing env var: ${key}, using fallback: ${fallback}`);
+      return fallback;
+    }
+    throw new Error(`Missing env var: ${key}`);
+  }
+  return String(value);
+};
+
+const optionalEnv = (key: string) => {
+  const value = process.env[key] ?? (getRuntimeExtra()[key] as string | undefined);
+  return value === undefined ? undefined : String(value);
+};
+
+const normalizeDevHost = (url: string) => {
+  // Android emulator cannot reach host services via localhost.
+  // Real devices must use LAN/tunnel URL and should not be rewritten.
+  if (Platform.OS !== "android") return url;
+  if (Constants.isDevice) return url;
+  return url
+    .replace("http://localhost", "http://10.0.2.2")
+    .replace("http://127.0.0.1", "http://10.0.2.2")
+    .replace("https://localhost", "https://10.0.2.2")
+    .replace("https://127.0.0.1", "https://10.0.2.2");
+};
+
+const derivedWsUrl = (httpUrl: string) => httpUrl.replace(/^http/, "ws");
+
+export const config = {
+  appName: "Baymax",
+  offlineOnly: optionalEnv("EXPO_PUBLIC_OFFLINE_ONLY") !== "false",
+  platformUrl: normalizeDevHost(requireEnv("EXPO_PUBLIC_PLATFORM_URL", "http://10.0.2.2:8000")),
+  wsUrl: derivedWsUrl(normalizeDevHost(requireEnv("EXPO_PUBLIC_PLATFORM_URL", "http://10.0.2.2:8000"))),
+  logLevel: requireEnv("EXPO_PUBLIC_LOG_LEVEL", "info"),
+  demoMode: optionalEnv("EXPO_PUBLIC_DEMO_MODE") === "true",
+  theme: {
+    primary: requireEnv("EXPO_PUBLIC_THEME_PRIMARY", "#FFB300"),
+    secondary: requireEnv("EXPO_PUBLIC_THEME_SECONDARY", "#00E5FF"),
+    accent: requireEnv("EXPO_PUBLIC_THEME_ACCENT", "#FF8C00"),
+    background: requireEnv("EXPO_PUBLIC_THEME_BG", "#020305"),
+    text: requireEnv("EXPO_PUBLIC_THEME_TEXT", "#FFF6E0"),
+    border: requireEnv("EXPO_PUBLIC_THEME_BORDER", "#FFB300"),
+    textMuted: requireEnv("EXPO_PUBLIC_THEME_TEXT_MUTED", "#C4A676")
+  }
+};

@@ -1,0 +1,21 @@
+appId: com.baymax.app
+tags:
+  - negative
+  - P3
+  - swarm
+---
+# NEG-029 to NEG-033: Swarm error handling
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+
+# NEG-030: Connect to invalid hub URL
+- assertVisible:
+    id: "swarm-connect-btn"
+# App should not crash even with invalid state
+- assertVisible:
+    id: "swarm-screen"

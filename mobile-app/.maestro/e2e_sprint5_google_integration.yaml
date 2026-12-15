@@ -1,0 +1,34 @@
+appId: com.baymax.app
+name: "Sprint 5: Google Integration Tile"
+tags:
+  - integrations
+  - google
+  - sprint5
+
+---
+# Test: Google integration card is visible in Integrations screen
+- launchApp:
+    clearState: false
+
+# Navigate to settings
+- tapOn:
+    id: "dock-tab-config"
+
+- scrollUntilVisible:
+    element:
+      text: "Integrations"
+    direction: DOWN
+
+- tapOn:
+    text: "Integrations"
+
+# Verify Google integration exists
+- scrollUntilVisible:
+    element:
+      text: "Google"
+    direction: DOWN
+    optional: true
+
+- assertVisible:
+    text: "Google"
+    optional: true

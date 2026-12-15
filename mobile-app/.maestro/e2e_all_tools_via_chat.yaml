@@ -1,0 +1,59 @@
+appId: com.baymax.app
+name: "E2E: All Tools Comprehensive Test — test multiple tools in sequence"
+tags:
+  - e2e
+  - tools
+  - comprehensive
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Test 1: Calculator
+- tapOn:
+    id: "chat-input"
+- inputText: "Calculate 15 * 7"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "105"
+    timeout: 30000
+
+# Test 2: Battery
+- tapOn:
+    id: "chat-input"
+- inputText: "What is my battery level?"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "battery|%"
+    timeout: 30000
+
+# Test 3: Date/Time
+- tapOn:
+    id: "chat-input"
+- inputText: "What time is it?"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "2026|time|AM|PM"
+    timeout: 30000
+
+# Test 4: System Info
+- tapOn:
+    id: "chat-input"
+- inputText: "Show device info"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Android|device"
+    timeout: 30000

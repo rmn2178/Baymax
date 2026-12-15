@@ -1,0 +1,109 @@
+appId: com.baymax.app
+name: "Voice language picker"
+tags:
+  - e2e
+  - voice
+  - multilang
+
+---
+# Tests the language picker on the voice screen
+
+# ── Phase 1: Voice screen with language pill ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertVisible:
+    id: "voice-screen"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- assertVisible:
+    id: "voice-lang-picker"
+
+- takeScreenshot: lang_01_pill
+
+# ── Phase 2: Open picker, see languages ──
+- tapOn:
+    id: "voice-lang-picker"
+- waitForAnimationToEnd:
+    timeout: 2000
+
+- assertVisible:
+    text: "Voice Language"
+
+- takeScreenshot: lang_02_modal
+
+# ── Phase 3: Select Spanish ──
+- tapOn:
+    id: "voice-lang-es-ES"
+- waitForAnimationToEnd:
+    timeout: 2000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: lang_03_spanish
+
+# ── Phase 4: Back to Auto ──
+- tapOn:
+    id: "voice-lang-picker"
+- waitForAnimationToEnd:
+    timeout: 2000
+
+- tapOn:
+    id: "voice-lang-auto"
+- waitForAnimationToEnd:
+    timeout: 2000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: lang_04_auto
+
+# ── Phase 5: Chat roundtrip ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Say exactly: LANG_OK"
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 5000
+- tapOn:
+    id: "chat-send-button"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*LANG_OK.*"
+    timeout: 60000
+
+- takeScreenshot: lang_05_chat
+
+# ── Phase 6: Voice stable ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- assertVisible:
+    id: "voice-lang-picker"
+
+- takeScreenshot: lang_06_stable

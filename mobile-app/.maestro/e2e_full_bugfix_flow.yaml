@@ -1,0 +1,174 @@
+appId: com.baymax.app
+name: "E2E: Full bugfix flow — STT idle, MD strip, TTS dedup, tab stability"
+tags:
+  - e2e
+  - voice
+  - tts
+  - bugfix
+  - full-flow
+
+---
+# Full end-to-end validation of all recent bugfixes:
+#
+# 1. Android STT state→idle on final result (allows processSpeech)
+# 2. FloatingTokens strips markdown via sanitizeForTTS
+# 3. TTS deduplication guard (lastProcessedTranscriptRef)
+# 4. tts.stop() before new speech prevents queue contamination
+# 5. Voice ↔ Chat tab switching stability
+# 6. Gyroscope axis fix (neuroswarm renders correctly)
+
+# ═══════════════════════════════════════════
+# PHASE 1: Voice screen — listening state
+# ═══════════════════════════════════════════
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertVisible:
+    id: "voice-screen"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: flow_01_voice_listening
+
+# ═══════════════════════════════════════════
+# PHASE 2: Chat baseline — agent responds
+# ═══════════════════════════════════════════
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Say exactly: ALPHA"
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 5000
+- tapOn:
+    id: "chat-send-button"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*ALPHA.*"
+    timeout: 60000
+
+- takeScreenshot: flow_02_chat_alpha
+
+# ═══════════════════════════════════════════
+# PHASE 3: Voice resumes listening after chat
+# ═══════════════════════════════════════════
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: flow_03_voice_resumed
+
+# ═══════════════════════════════════════════
+# PHASE 4: Rapid tab switching (TTS dedup test)
+#   Switch voice→chat→voice→chat→voice rapidly.
+#   If TTS dedup guard is broken, processSpeech
+#   would fire with stale transcript on return.
+# ═══════════════════════════════════════════
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 1500
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 1500
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 1500
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 1500
+
+# Voice should still be in listening state — not stuck, no crash
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: flow_04_voice_after_rapid_switch
+
+# ═══════════════════════════════════════════
+# PHASE 5: Second chat message (no stuck state)
+# ═══════════════════════════════════════════
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Previous response still visible
+- assertVisible:
+    text: ".*ALPHA.*"
+
+- tapOn:
+    id: "chat-input"
+- eraseText: 50
+- inputText: "Say exactly: BRAVO"
+- waitForAnimationToEnd:
+    timeout: 1000
+- runFlow:
+    when:
+      visible:
+        id: "chat-send-button"
+    commands:
+      - tapOn:
+          id: "chat-send-button"
+- runFlow:
+    when:
+      notVisible:
+        id: "chat-send-button"
+    commands:
+      - pressKey: Enter
+
+- extendedWaitUntil:
+    visible:
+      text: ".*BRAVO.*"
+    timeout: 60000
+
+- takeScreenshot: flow_05_chat_bravo
+
+# ═══════════════════════════════════════════
+# PHASE 6: Voice screen — final stability check
+# ═══════════════════════════════════════════
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: flow_06_voice_final
+
+# ═══════════════════════════════════════════
+# PHASE 7: Chat preserves all history
+# ═══════════════════════════════════════════
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertVisible:
+    text: ".*BRAVO.*"
+
+- takeScreenshot: flow_07_chat_history

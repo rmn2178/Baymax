@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Add Maria Gomez with 415-555-0182 to my contacts.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this number as Jordan Blake: 212-555-0144.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Create a new contact for Dr. Lee at 555-0199.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put Ben Harper in my address book with 646-555-0108.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Save contact for Priya Nair, 555-4412.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Add Chris Nolan with 310-555-0173 and email chris@example.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Store the plumber's number under Joe Plumbing, 718-555-0136.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Remember this number as Aunt Linda, 904-555-0127.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Keep Emma Carter 555-7788 in my contacts.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Log this cab driver's number as Raj Taxi, 917-555-0111.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "File the new hire's details: Alex Rivera, 555-2600, alex@company.com, Acme Corp.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Add Dr. Singh with 555-2020 to my contacts.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Create an entry for my landlord, Marcus Bell, 773-555-0121, note that he prefers texts.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Add contact with name Zoe Park and phone 555-8814.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Create address book entry for the babysitter, Nina Flores, 555-6302.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Call this person Tom from gym and save 555-3441.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Set up a new contact card for Bob from plumbing emergency, 555-9090.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep these details as a contact named Wedding Photographer, 555-7171.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Add Carla Mendez, 206-555-0193, carla@northbay.design.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Save Omar Haddad at 202-555-0180 in my phonebook.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please add Melissa Tran with mobile 408-555-0165.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need a contact for Devon, number 323-555-0126.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "New contact: Hannah Price, 555-4821, hannah.price@mail.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you save Pastor Williams at 615-555-0187?",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Add my mechanic as Luis Ortega, 555-7734.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Store Kendra Walsh with 917-555-0192 and company Brightline Media.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Make a contact for Theo Brooks, 555-3398, note: met at the AI meetup.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Add an address book card for Julie from HR, 555-8803, julie.hr@contoso.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Put Grandma Rose in contacts at 555-1450.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Create contact entry: Malik Johnson, 555-6684, Malik's Deli.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Remember Sofia Chen, 555-2148, sofia@atlas.dev.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Add contact named Erin Doyle with phone 555-7193 and note coworker from Denver office.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Save Reggie Cole, 555-9320, company North Peak Logistics.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you add Naomi with 555-8408 to my contacts?",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "I want to save Professor Anita Bose, 555-4819.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please make a contact for Samir Patel, 555-7772, samir@patellegal.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Add Tasha Green, 555-6281, note: neighbor in apartment 4C.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save contact for Ethan Miles at 555-1906.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Put Phoebe Lawson, 555-5629, into my address book.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Add contact Rowan Ellis, 555-7033, rowan@studio.io, company Studio IO.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Before I forget, save the dog sitter as Marisol Vega, 555-6308.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just met a contractor named Pete Han; add him with 555-3310.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Can you keep a contact for Kayla from yoga, 555-2688?",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "The realtor gave me her card, save Dana Mercer, 555-4105, dana@mercerhomes.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Add this florist as Bloom Room, 555-9142.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Store my son's coach as Coach Ramirez, 555-0834, note: best after 6 pm.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Create a contact for Jae Kim with 555-7318 and company Orbit Labs.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Save 'Airport Shuttle' with number 555-1040.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Put Bianca Russo in my contacts, 555-9546, bianca@russo.co.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add customer success rep Leah Owens, 555-2781.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Could you make a contact card for Ibrahim Noor, 555-6120, note we spoke about the lease renewal.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Save my cousin Niko's new number as Niko Petrov, 555-8471.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I need to keep the locksmith's info: SafeKey Mike, 555-3007.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Add contact for Aaliyah Brooks, phone 555-0284, email aaliyah.brooks@alder.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Remember Pastor Jen Morales at 555-6612.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Save the caterer as Olive Table Events, 555-4387, events@olivetable.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Create a new entry for Darren Moss, 555-9254, note: handles building permits.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put my kid's piano teacher in there as Elena Voss, 555-1190.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Add Greta Lin with 555-2473 and company Lin Tax Advisory.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Save contact named Victor Hale, 555-5831, victor@halefitness.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I got a referral for a therapist; save Dr. Maya Rosen, 555-7294.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you add Uncle Pete at 555-8642 with note only call on weekends.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Store Sienna Ford, 555-4706, company Blue Harbor Travel.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Add a contact for Noor Alvi, 555-9158, noor@civicstudio.org.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Save Andrea from daycare as Andrea Cruz, 555-2047.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please add 'Front Desk - West Clinic' with 555-3690.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Create contact Luna Reyes, 555-7485, note: sends invoices by email.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put Jerome Pike, 555-1862, in my address book.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Add Harriet Cole, 555-5114, harriet@maplelane.com, Maple Lane Realty.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save contact for Mo Aziz, 555-2983.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Can you store River & Stone Catering at 555-6416?",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I want an entry for Bella Nguyen, 555-0527, note met on the flight to Seattle.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Add contact 'Bike Shop Tony' 555-8240.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save Yasmin Haddad with 555-1735 and email yasmin@harborcreative.net.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Create a contact card for Owen Clark, 555-3901, company Clark Electric.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please remember Felicity Ward, 555-2609.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Add my insurance agent: Megan Holt, 555-9364, megan@coverageone.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Store contact Pavel Orlov at 555-1148.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Quick save: Rina Sato, 555-4830, note sushi class friend.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you add Brother Thomas, 555-6072, to my contacts?",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Make a phonebook entry for Cora Bell, 555-3419, cora@bellstudio.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add the handyman as Glenn Porter, 555-7591, note: brings his own ladder.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Save contact Priyanka Sen 555-8163 Priyanka@cloudnest.ai CloudNest.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "pls add jon perry 555-4419 to contacts",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "save new contact lisa from spin class 555-2704",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "can u store dr patel @ 555-6628",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "add 'mom's new caregiver' as Rosa Medina 555-0881",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "need this in my phone asap: Trevor Kim 555-7336",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "put in contacts: Nabil, 555-1940, nabil@oakrun.io",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "save car wash guy as Andre Shine 555-5012",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "new contact!! Maren Cole / 555-3847 / note only texts",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "add jules from bldg mgmt 555-9210",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "remember Keiko Tan, 555-0154, company Hinode Imports",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make a contact out of this: Avery Long 555-6825 avery@longaudio.com",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "yo save DeShawn Barber 555-4751",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "could you drop Elena Park into the address book, 555-2346, she runs Elm Street Dental",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "my dentist receptionist changed numbers again, save Karen Wells at 555-5640",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "put the PTA treasurer in as Monica Reeves, 555-8975, monica@pta.org",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "keep Gabe Torres 555-1018 with a note that he owes me the camping stove",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "add a contact for Suri and use 555-4226; email is suri.b@hey.com",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "save 'Studio Door Buzz' as 555-3080",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make a new contact named Calvin Price with 555-6402 and note freelance editor",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "I need Auntie Bev's landline saved: Beverly Jones, 555-2891",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "please add Yara Salem, 555-7509, company Crescent Advisory",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "save West End Vet at 555-1824 in contacts",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "create a contact called Mila Ortega with phone 555-9186 and email mila.ortega@northstar.dev",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "can you remember Chef Antoine, 555-3577, note wedding tasting next month",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "add contact for Jo from ceramics, 555-5368",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "store the school nurse as Nurse Calloway, 555-8651",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "save contact: Rene Dupont, 555-0471, company Dupont Consulting, note prefers mornings",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "put my tax preparer in the phone as Alma Richter 555-6990 alma@richtertax.com",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "add someone real quick: Leo Winters 555-4231",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I keep losing this number, save Tori Ames 555-2084",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "make contact for my son's tutor, Daniel Cho, 555-7860, note algebra and chem",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "add Hallie from reception 555-1349 hallie@stonegate.org",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "save the mural artist as Nico Vale, 555-9726",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "can you store Pastor Elena Ruiz 555-3195 with note Spanish service",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "add contact named Saffron Media with 555-4900 and email hello@saffronmedia.co",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "pls save rebecca new cell 555-7014",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "add contcat for mika tran 555-2863",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "save noah frm climbing gym 555-8115",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "put dr lopez in there, num is 555-0248",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "need a contact: jenna / 555-6630 / jennabakes@outlook.com",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "add 'garage remote guy' 555-4481 note came Tuesday",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "save samuel akins 555-5927 company west ferry storage",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "can ya add Lotte Meyer at 555-1766",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "new one for contacts, Aria Bloom 555-9002 aria@bloompr.com",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "save Amir from mosque 555-3140",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "contact pls: Hyejin Seo 555-7311",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "put evelyn's hospice nurse as Carla Dean 555-5806",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "add Omar's contractor, Wes Dalton, 555-8427",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "remember 'Dry Cleaner Pickup' 555-2390",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "save Celia Marks 555-6678 note met at probate court",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "add a phonebook entry for Briar & Co Accounting, 555-1106",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "save Mx. Rowan Tate 555-4921 rowan@tate.design",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "add 'furnace emergency' as Northline HVAC 555-9280",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "plz add devika 555-2559 devika@lotushealth.org Lotus Health",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you save Timo, the violin repair guy, at 555-3744",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "need contact for daycare pickup grandma: Evelyn Hart 555-6811",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "drop in 'Vendor - Kiosk 12' 555-1447",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "save Mila's pediatrician as Dr. Aaron Feld 555-7203",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "add contact, name: Selene Ortiz phone: 555-4098 notes: handles permits",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "could you keep Jiro Nakamura, 555-8637, email jiro@nami.studio, company Nami Studio",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "my brother's landlord finally texted back—save her as Dana Ko, 555-2470",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I promised I'd keep the choir director's info: Lena Price 555-6905",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "put in a contact for Theo's speech therapist, Maren Holt, 555-3188",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "save this vendor as Harbor Tent Rentals, 555-9561, note answered after one ring",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "add Priam Wells 555-0733 company Copper Finch",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "remember the woman from passport photos as Gina Faye, 555-5260",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "save Omar's soccer coach, Coach Benton, 555-8401",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "can you add Kelsey Vann 555-1632 kelsey@vannlaw.com Vann Law",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "quickly make a contact named Rabbi Stein with 555-4086",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "add contact for Ines Duarte, 555-7810, note: florist for lobby refresh",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "save 'Lost & Found Desk' 555-2295 in my contacts",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "put my old roommate's work number in as Adrian Moss 555-6149",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "add one for Petra Klein 555-3571 petra@atelierklein.de Atelier Klein",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "save Minh Tran from facilities, 555-9008, note badge issue",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "need to remember this travel nurse: Brielle Swan 555-2713",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "add contact called Sable Investigations, 555-6455",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "store contact for Father Dominic 555-4838",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "save Helena Quist 555-2164 helena@fjordanalytics.com Fjord Analytics",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "can u add marcos 555-9017 note sold me the stroller",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "plz save dr nguyen 555-3384 dr.nguyen@riversidecare.org",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "new contact for phone: Talia Pierce 555-7126",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "add 'late night pharmacy' 555-0972",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "save contact nora from volunteer desk 555-6564",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "put in Greg Houseman 555-2815 company Houseman Roofing",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "add cynthia reed 555-8406 note only call after school dropoff",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "save Bassem Koury, 555-1730, bassam@meridianfoods.com",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "remember the harp teacher as Colette Ames 555-7614",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "can you create a contact for Oren Vale 555-3228",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "save Kiki's dog walker under Tessa Bloom 555-4894",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "add Marnie Lopez 555-9337 Marnie@lopezinteriors.com Lopez Interiors",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "store Jonah from bike co-op at 555-2043",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Need a proper contact for the witness from yesterday: Carla Wynn, 555-1188, note courthouse hallway.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "The guy who fixes our espresso machine finally called back; save him as Paolo Espresso, 555-6021.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please add a contact for Sister Agnes, 555-9440, and note that visits are on Thursdays.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the night nurse in my phone as Darnell Reed, 555-3569.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Can you save the beekeeper from the farmers market as June Holloway, 555-7816?",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Add this person before I lose the napkin: Mira Solis, 555-2307, mira@solisworks.com.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Put 'Townhome Gate Service' into contacts with 555-4174.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save my nephew's debate coach as Lionel Burke, 555-6932, note regional finals in May.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Create a contact for Sana Qureshi at 555-5480 with email sana@brickandbeam.co and company Brick & Beam.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "The woman from the embassy desk gave me her number—please save Elena Morozova, 555-1752.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Add 'Pool Leak Emergency' with 555-8204 and a note that they answer 24/7.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you keep Brother Elijah 555-6410 in my contacts?",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Save Rafi Klein, 555-3048, note: cello teacher, cash only.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make an address book entry for Tamsin Roy, 555-8871, tamsin@roypr.net.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I need to remember the probate attorney: Celeste Ward, 555-2416, celeste@wardlegal.com, Ward Legal.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save this campaign volunteer as Imani Brooks, 555-7095.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Add my daughter's orthodontist as Dr. Paolo Ricci, 555-1604.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please store 'Community Garden Water Line' at 555-4783.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you add Ayako Mori with 555-9541 and note translation help for the Kyoto trip?",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save the violinist from last night's quartet as Elias Venn, 555-2667.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Add contact for Petra's seamstress, Lidia Voss, 555-8319, note fitting on Friday.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Keep this number under Harbor Chapel Office, 555-0977.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Put Quentin Hale in my contacts at 555-6508, company Hale Surveying.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save my coworker's husband as Marcus Ivey, 555-3422, marcus@iveymedical.org.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Please add 'After-hours locksmith' 555-5119.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I should probably save the conservatory registrar: Mae Lin, 555-7835.",
+    "labels": [
+      "add_contact"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  }
+]

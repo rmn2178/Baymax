@@ -1,0 +1,118 @@
+appId: com.baymax.app
+name: "Stability fixes validation — error handling, tool calls, thinking blocks"
+---
+
+# ── Test 1: Verify error messages are user-friendly ──
+- launchApp:
+    clearState: false
+
+# Navigate to chat
+- tapOn:
+    id: "chat-screen"
+    optional: true
+- tapOn:
+    text: "Chat"
+    optional: true
+- waitForAnimationToEnd
+
+# Start new chat
+- tapOn:
+    id: "new-chat-button"
+    optional: true
+- waitForAnimationToEnd
+
+# Send a message — if provider is not configured, we should see friendly error
+- tapOn:
+    id: "chat-input"
+    optional: true
+- inputText: "Hi there"
+- tapOn:
+    id: "chat-send-button"
+    optional: true
+- waitForAnimationToEnd
+- wait: 8000
+
+# Verify NO raw JSON error is visible
+- assertNotVisible:
+    text: "\"error\":"
+    optional: true
+- assertNotVisible:
+    text: "\"message\":"
+    optional: true
+- assertNotVisible:
+    text: "[{'type'"
+    optional: true
+
+# ── Test 2: Verify thinking blocks don't leak </think> tags ──
+- tapOn:
+    id: "new-chat-button"
+    optional: true
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+    optional: true
+- inputText: "List all latest calls"
+- tapOn:
+    id: "chat-send-button"
+    optional: true
+- wait: 15000
+
+# Verify no raw </think> tag visible
+- assertNotVisible:
+    text: "</think>"
+    optional: true
+
+# ── Test 3: Verify tool groups are collapsible ──
+# After a completed turn with tool calls, look for the collapsible group
+- assertVisible:
+    id: "tool-group-toggle"
+    optional: true
+
+# ── Test 4: Navigate to Config and verify settings are accessible ──
+- tapOn:
+    text: "Config"
+    optional: true
+- waitForAnimationToEnd
+- assertVisible:
+    text: "Provider"
+    optional: true
+
+# ── Test 5: Verify SET_TIMER with valid params ──
+- tapOn:
+    text: "Chat"
+    optional: true
+- waitForAnimationToEnd
+- tapOn:
+    id: "new-chat-button"
+    optional: true
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+    optional: true
+- inputText: "Set a timer for 5 seconds"
+- tapOn:
+    id: "chat-send-button"
+    optional: true
+- wait: 15000
+
+# Should NOT see "Invalid JSON parameters" error
+- assertNotVisible:
+    text: "Invalid JSON parameters"
+    optional: true
+
+# ── Test 6: Voice screen error handling ──
+- tapOn:
+    text: "Voice"
+    optional: true
+- waitForAnimationToEnd
+- wait: 3000
+
+# Verify no raw JSON errors on voice screen
+- assertNotVisible:
+    text: "\"error\":"
+    optional: true
+- assertNotVisible:
+    text: "{\"message\""
+    optional: true

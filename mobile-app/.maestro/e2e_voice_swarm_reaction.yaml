@@ -1,0 +1,46 @@
+appId: com.baymax.app
+---
+# Voice Mode: Swarm Reacts to Voice E2E Test
+# Tests that the neuroswarm visualization changes when voice input is detected
+
+# Navigate to Voice tab
+- tapOn:
+    point: "12%,94%"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 5000
+
+# Screenshot idle state (swarm in idle/neutral formation)
+- takeScreenshot: /tmp/voice_swarm_01_idle
+
+# Wait for auto-listen
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 5000
+
+# Screenshot listening state (swarm should pulse differently)
+- takeScreenshot: /tmp/voice_swarm_02_listening
+
+# Send audio through virtual mic
+- runScript:
+    file: scripts/generate_and_play.py
+    args: ["I love this app so much"]
+
+# Wait for transcript — emotion detection should trigger "love" + heart formation
+- extendedWaitUntil:
+    visible: ".*[Ll]ove.*"
+    timeout: 12000
+- takeScreenshot: /tmp/voice_swarm_03_emotion
+
+# Wait for processing state
+- extendedWaitUntil:
+    notVisible: "Listening"
+    timeout: 15000
+- takeScreenshot: /tmp/voice_swarm_04_processing
+
+# Wait for response/speaking state
+- extendedWaitUntil:
+    visible: ".*"
+    timeout: 25000
+- takeScreenshot: /tmp/voice_swarm_05_speaking

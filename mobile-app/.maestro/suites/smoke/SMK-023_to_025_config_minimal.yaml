@@ -1,0 +1,23 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-023 to SMK-025: Config minimal interactions
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+# SMK-023: Expand "How BAYMAX Thinks"
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- assertVisible: "PROVIDER"
+# SMK-025: Collapse and expand "How BAYMAX Sees"
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- tapOn: "How BAYMAX Sees"
+- waitForAnimationToEnd
+- assertVisible: "IMAGE UNDERSTANDING"

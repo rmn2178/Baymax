@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Open the document picker.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me pick a file from my storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the file chooser so I can select a PDF.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch the SAF picker filtered to images.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Let me browse and choose a document.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Pick a file.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Open the picker for image/* MIME type.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Let me select multiple files at once.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to attach something from my phone, open the picker.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show me the Android file browser so I can pick a doc.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to pick a CSV from my storage, open the chooser.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "browse for a file",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Open the system file selector.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me manually choose which file to use.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I don't know the path, just give me a picker to tap through.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Bring up the document selection dialog.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Open file picker with mime type application/pdf.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Ask me to pick a file — I'll tap which one I want.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Let me visually select the file instead of typing a path.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me a way to pick a document from Downloads or Drive.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need to attach last month's invoice PDF, open a picker limited to PDFs.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you pop open a chooser for image files only?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open the Android SAF so I can grab a spreadsheet.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Let me select a .txt file from storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need a file picker for audio/* please.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Choose a document for me? Well, really just open the picker and I'll choose.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I want to browse my phone and select a resume PDF.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open a chooser for application/json files.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can I pick multiple photos from Files? Open that.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Start the document picker with */* because I'm not sure what type it is.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to select a Word doc from Drive.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please show the file browser and let me choose a CSV export.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "open picker for pdf",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "lemme choose a file from downloads",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open file chooser for images and screenshots",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to browse to a backup file manually.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch a document picker filtered to application/zip.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you let me select more than one attachment?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Bring up the system UI to choose a file, not a typed path.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open the picker and allow multiple selection for PDFs.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want to choose a document from Google Drive.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show the file picker for a plain text note.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to grab a presentation file from storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open document picker for application/vnd.ms-excel.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I have no clue where the file lives, just let me browse for it.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you open a chooser for image/jpeg only?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pick something from the Files app.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "casual"
+  },
+  {
+    "prompt": "Open a document picker so I can attach my boarding pass.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Let me select two or three PDFs from Downloads.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need a file chooser that can return the selected URI.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the Android document picker for a file I can actually browse to.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you open the picker for a markdown file? mime type text/markdown maybe.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Choose file from storage",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need to attach an image from my phone storage via the system picker.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show me the place where I can tap through folders and pick a document.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open file selector for a single PDF.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to browse local storage for a GPX file.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you launch a chooser for application/octet-stream?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the file picker and don't restrict the type.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to select multiple screenshots for upload.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Let me choose a ringtone file from storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Bring up the system document picker for a CSV file.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need to pick an EPUB from my tablet.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open the picker for video/*.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can I choose several files in one go? Open that picker.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want the Android file chooser, filtered to text/*.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "please open the file thing so i can pick my tax pdf",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need a chooser for whatever file Mia sent me earlier that I saved in Downloads.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open the document picker for application/vnd.openxmlformats-officedocument.wordprocessingml.document.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me a picker for an ICS calendar file.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need to attach a ZIP archive from Drive, open the browser.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "let me pick multple images",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Open a chooser to select one file, any type, from storage providers.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you launch the file browser for a PDF in Downloads?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want to pick a DOCX from OneDrive through the system picker.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Bring up the SAF picker for multiple images.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to browse for a certificate file, probably .p12.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open the Android picker so I can choose a JSON config.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Let me pick a file from external storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a chooser for a scanned receipt photo.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show file picker for application/xml.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you ask me which file to use instead of assuming?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open picker for a music file, maybe mp3 or anything audio.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need to select a backup .zip before we continue.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Launch the system file browser; I need to pick a KML file.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "chooser pls, need pdf",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open a file chooser for multiple images from Drive.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Give me the Android document picker for text/csv.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want to browse to a file manually because the filename is weird.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pop the picker for application/pdf and let me tap one.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Need to choose a file from the Files app on this phone.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Let me select my passport scan image.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open a chooser for any openable document.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you open the picker and give me the selected file URI after I choose?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just need to browse and pick the attachment myself.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please open the system document UI for a PDF.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need to pick a TSV file from storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open file browser for invoice_2025_02.pdf.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Let me choose a file called budget-final.xlsx from wherever it is.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you bring up the file selector for a log file?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Use the document picker so I can choose the right attachment.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to select several screenshots and send them.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open a picker restricted to application/geo+json.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to grab a PDF from Downloads without typing the path.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "let me choose a file from gdrive",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "File picker for image/png please.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Could you show the chooser so I can pick my signed contract?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open the SAF document picker for a single CSV export.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to pick multiple documents for reimbursement.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Start a document selection flow for a file on device storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Browse for a file in Downloads.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the document picker for application/x-pkcs12.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a chooser for image files, probably screenshots.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can I pick a PDF from Dropbox via the system file picker? Open it.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need to manually choose a presentation deck file.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Launch the file chooser for an APK I downloaded.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open picker for text/plain and allow one file.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please let me choose the document from Drive, not the app guessing it.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to browse to meeting-notes.md.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open a chooser where I can pick several image attachments.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "show file picker any type",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you open the system picker for a PDF receipt from last night?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Let me select a file with the Android document picker UI.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a document picker for a .vcf contacts export.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open the file selector for a RAW photo.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I'd rather tap through folders and choose the file myself.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Bring up a picker for application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Choose multiple files from storage for upload.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you launch a chooser for a YAML config file?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Need to pick one image from Files.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a browser for docs on my phone.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "I want to attach my lab report PDF; open the picker.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Bring up the Android file chooser for a GPX track.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open a picker for any readable document URI.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "lemme browse for the file real quick",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please open the file picker with video/mp4 if possible.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need to choose a single PDF from Google Drive.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you let me select a text file called notes.txt?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open system picker, multiple images, I'll choose them.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to pick an attachment from Samsung My Files.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show document chooser for application/json and nothing else.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open file browser so I can pick the export Ana sent.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need to browse to a file from Downloads, Drive, or wherever.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you start the Android open-document picker for me?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to choose a PDF boarding pass from email downloads.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open the picker for a HEIC image.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Let me pick several PDFs for the claim.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open chooser for */* and I'll find it.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "want file picker for csv",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I need to select a patch file from storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you show the document picker for an ODT file?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Open the file selector with image/* because I need a screenshot.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Bring up a chooser for one document only.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to pick the lease agreement PDF from Drive.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please open a picker for multiple image attachments from local storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can I manually select a file for import?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open document picker for a subtitle file, maybe .srt.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Let me choose archive files from storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the Android picker for audio recordings.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pop open the chooser so I can grab my transcript PDF.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Open a system file picker for a PDF, and yes I want to choose it myself.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to select multiple receipts as images.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "show me the files app chooser",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "casual"
+  },
+  {
+    "prompt": "Could you launch the document picker for application/msword?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Need to pick a single markdown doc from storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open the file browser to select a config export.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want to browse for a file from Proton Drive through the Android picker.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you ask Android to open a document and let me choose a PDF?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open picker for image/*, maybe I’ll choose a screenshot or scan.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to choose a file from the system document picker.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Let me pick one file from Downloads and continue after that.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open a chooser for a MOBI ebook if Android can see it.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need to select several JPGs at once.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "bring up document picker rn",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please let me browse to my vaccination card PDF.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Start a file selection dialog for any document provider.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a picker for a DOC file from older Office stuff.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open system file chooser, filter text/*, single select.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you open the picker to choose my expense spreadsheet?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want to manually select the import file because there are two similar ones.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the file picker with MIME type application/pdf for one file.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to pick a downloaded APK bundle file.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Let me choose a playlist file from storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open the chooser for images from Drive or local files.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you pull up a file picker for a scanned contract?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need to select a single CSV attachment from the Files app.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Open picker, any file type, I’ll know it when I see it.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show me a document browser for application/rtf.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need a file chooser that supports selecting multiple PDFs.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "let me choose my file manually pls",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open the Android document picker so I can select a warranty photo.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to browse for a file from USB storage if Android exposes it.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you launch the system picker for a single image?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open chooser for import_data.json.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need to select my bank statement PDF from Downloads.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Bring up the file picker and allow me to choose multiple docs.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a picker for documents, not media capture.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to pick a plain text log from device storage.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can I browse and select an attachment from Drive myself?",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open document chooser for whatever file type, no filter.",
+    "labels": [
+      "document_picker"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  }
+]

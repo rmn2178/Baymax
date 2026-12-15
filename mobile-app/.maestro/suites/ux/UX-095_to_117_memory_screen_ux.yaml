@@ -1,0 +1,28 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+  - memory
+---
+# UX-095 to UX-117: Memory Screen UX
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Command → Memory Stats
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+
+# UX-108: Memory stats panel accessible
+- assertVisible:
+    id: "memory-stats-panel"
+    optional: true
+
+# UX-109: Entry count area
+- assertVisible: "Working Memory"
+  optional: true

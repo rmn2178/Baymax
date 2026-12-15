@@ -1,0 +1,31 @@
+appId: com.baymax.app
+name: "E2E: Network Info Tool — verify network status"
+tags:
+  - e2e
+  - tools
+  - network
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "What is my network connection status?"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "WiFi|connected|network|SSID"
+    timeout: 30000

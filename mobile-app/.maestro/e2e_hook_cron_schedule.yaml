@@ -1,0 +1,31 @@
+appId: com.baymax.app
+name: "E2E: Cron Job — verify scheduling a cron task"
+tags:
+  - e2e
+  - hooks
+  - cron
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Schedule a cron job to run every 5 minutes that checks battery level"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "scheduled|cron|every 5|battery"
+    timeout: 30000

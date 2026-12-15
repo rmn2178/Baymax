@@ -1,0 +1,41 @@
+appId: com.baymax.app
+---
+# Test: Tapping screen during TTS stops speaking and resumes listening
+
+- launchApp:
+    appId: "com.baymax.app"
+    clearState: false
+
+# Navigate to voice
+- tapOn:
+    point: "12%,94%"
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 10000
+
+# Send a question that will generate a long response
+- runScript:
+    file: scripts/generate_and_play.py
+    args: ["Tell me a long story about a dragon"]
+
+# Wait for speaking state
+- extendedWaitUntil:
+    visible: "Speaking"
+    timeout: 30000
+- takeScreenshot: /tmp/voice_interrupt_01_speaking
+
+# Tap to interrupt TTS
+- tapOn:
+    id: "mic-button"
+
+# Should go back to listening quickly
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 5000
+- takeScreenshot: /tmp/voice_interrupt_02_resumed
+
+# Debug log should show interrupt message
+- extendedWaitUntil:
+    visible: ".*interrupted.*"
+    timeout: 3000
+- takeScreenshot: /tmp/voice_interrupt_03_debug

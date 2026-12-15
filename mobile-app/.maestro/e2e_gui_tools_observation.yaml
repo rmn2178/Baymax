@@ -1,0 +1,18 @@
+appId: com.baymax.app
+name: "E2E: gui_get_elements — list interactable elements on screen"
+tags:
+  - e2e
+  - gui
+---
+- launchApp
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "new-chat-button"
+- tapOn:
+    id: "chat-input"
+- inputText: "First use gui_key to press HOME key, then use gui_get_elements to list interactable elements"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "interactable|elements|clickable|Button|EditText|Sent key"
+    timeout: 90000

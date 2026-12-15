@@ -1,0 +1,30 @@
+appId: com.baymax.app
+tags:
+  - feature-deep-dive
+  - P2
+  - voice
+---
+# FT-022 to FT-032: Voice screen always-on mic with VAD
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+
+# FT-022: Voice screen active
+- assertVisible:
+    id: "voice-screen"
+
+# FT-029: Mic stops when leaving Voice
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+# FT-030: Mic restarts when returning to Voice
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"

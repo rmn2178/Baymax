@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Delete /sdcard/Download/old.log.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove the file at /storage/emulated/0/Download/temp.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Erase that old screenshot at /sdcard/Pictures/Screenshots/scr_001.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trash this file: /sdcard/Download/receipt-draft.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wipe /sdcard/Download/installer.apk from disk, I already installed it.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "delete /sdcard/Download/temp.zip",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "get rid of /sdcard/Download/old-backup.db",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Remove the file I just downloaded by mistake: /sdcard/Download/movie_stub.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I don't need notes_draft.txt anymore, delete /sdcard/Documents/notes_draft.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Clean up /sdcard/Download/crash.log please.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Drop that bad video file at /sdcard/Movies/garbage.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Free up space by deleting the huge log file in Downloads: /sdcard/Download/debug-2026-03-11.log.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "The PDF at /sdcard/Download/expired-coupon.pdf is stale, kill it.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Permanently remove /sdcard/Music/ringtone_old.mp3.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This old file is hogging storage, delete /sdcard/Download/screenrecording_tmp.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I accidentally created a file — delete /sdcard/Download/typo-filename.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please wipe out /sdcard/Documents/report draft from yesterday.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Unlink /sdcard/Download/app-release.apk, I already installed it.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want this one file gone, here's the path: /sdcard/Download/extra_receipt.pdf",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /storage/emulated/0/Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Documents/invoice-copy.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path_heavy"
+  },
+  {
+    "prompt": "Can you remove /sdcard/Download/meeting_audio.m4a for me?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Nuke /sdcard/DCIM/Camera/IMG_20260414_184455.jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Please delete the CSV export at /sdcard/Download/contacts_export.csv.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need /sdcard/Download/tmp_auth_token.txt gone.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Erase /sdcard/Telegram/Telegram Documents/budget-v2.xlsx.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "That duplicate wallpaper file in Download can go: /sdcard/Download/wallpaper-final-final.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "remove /sdcard/Download/old_resume.pdf",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Delete the screenshot I took by accident at /sdcard/Pictures/Screenshots/Screenshot_2026-04-14-09-11-37.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Throw away /sdcard/Documents/scan_blurry.jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Please clear out the file /sdcard/Download/dev-notes.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Get rid of /sdcard/Movies/clip_failed_render.mov.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "I no longer need /sdcard/Podcasts/episode-test.mp3, delete it.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/receipt_8472.pdf before I send the wrong one.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Could you wipe /sdcard/Documents/old-lease-scan.pdf?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "The file /sdcard/Download/notes (copy).txt is just clutter now.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please remove /sdcard/Download/IMG_to_print_bad.jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need that temporary cache dump deleted: /sdcard/Download/webview_dump.bin.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "delete /sdcard/Download/faild_upload.mp4",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "pls erase /sdcard/Download/dupe_receipt(1).pdf",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "rm the file /sdcard/Download/meeting-notse.txt",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u trash /sdcard/Pictures/Screenshots/Screenshot_00123.png",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "need /sdcard/Download/aaa.tmp deleted asap",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please remove the APK I sideloaded from /sdcard/Download/com.example.beta.apk.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_install"
+  },
+  {
+    "prompt": "Delete the audio memo at /sdcard/Recordings/grocery-idea.m4a.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove /sdcard/Download/boardingpass-old.pdf, it's expired anyway.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Wipe the file /sdcard/Documents/tax_scan_blurred.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "That .log file from yesterday's crash can go: /sdcard/Download/app_crash_0413.log.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Please delete /sdcard/Movies/render_test_07.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Get this stray file off my phone: /sdcard/Download/unknown(3).bin.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Remove the duplicate contact backup /sdcard/Download/contacts_backup (2).vcf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trash /sdcard/Documents/coverletter_old.docx.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/photo-edit-export-bad.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you get rid of /sdcard/Music/mixdown_rough.wav?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I accidentally exported the wrong spreadsheet to /sdcard/Download/q2-budget-wrong.xlsx. Delete it.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please remove /sdcard/Download/readme-copy-copy.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The file /sdcard/Download/notes_share_me.txt shouldn't be here anymore.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Delete the draft contract scan at /sdcard/Documents/contract_draft_scan.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Would you erase /sdcard/Pictures/Edited/selfie_overprocessed.jpg?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Kill /sdcard/Download/sample-data.json.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "I want to remove /sdcard/Download/spotify_receipt_old.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /storage/emulated/0/Download/leftover_patch.apk.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "path_heavy"
+  },
+  {
+    "prompt": "Please trash /sdcard/Download/screenshot-share-crop.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "That mistaken PDF save in Documents needs deleting: /sdcard/Documents/form-empty.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Erase /sdcard/Download/zoom-chat-export.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you delete /sdcard/Download/gpx_test_route.gpx?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Remove the old epub at /sdcard/Books/draft_manual.epub.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "get rid of that file in Downloads called otp_backup.txt at /sdcard/Download/otp_backup.txt",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Delete /sdcard/DCIM/.thumbnails/thumb_9981.tmp if it's just a file.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Please wipe /sdcard/Download/mock_invoice_FINAL_v7.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need /sdcard/Download/voice-note-bad-take.ogg removed.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Delete the file I saved from Slack: /sdcard/Download/design-commentary.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Trash /sdcard/Download/QR_export_old.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you remove /sdcard/Documents/passport_scan_blurry.jpeg?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Delete /sdcard/Movies/VID_20260413_233010_corrupt.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "That failed firmware zip at /sdcard/Download/router_update_bad.zip can go.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please get rid of /sdcard/Download/testflight-notes.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove /sdcard/Download/delivery-label-old.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wipe the leftover podcast download /sdcard/Podcasts/episode42.part.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "delete /sdcard/Download/what_even_is_this.bin",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I sent myself the wrong file and now it's sitting at /sdcard/Download/sendme-copy.pdf. Delete that.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please erase /sdcard/Documents/recipe-notes-duplicate.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you remove /sdcard/Download/receipt_scan_dark.pdf?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Trash the file /sdcard/Download/release-notes-old.md.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete this junk attachment: /sdcard/Download/ATT00091.htm.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "email_context"
+  },
+  {
+    "prompt": "Need to wipe /sdcard/Download/video_trim_failed.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Get rid of /sdcard/Pictures/Screenshots/Screenshot_2026-04-12-21-07-09.png, I captured the wrong chat.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please remove the stale token dump /sdcard/Download/auth_state_debug.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Delete /sdcard/Documents/client-brief-old.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you trash /sdcard/Download/unzipped_manifest_copy.json?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "The file /sdcard/Download/fax_scan_skewed.pdf is useless now, remove it.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Erase /sdcard/Download/meeting-room-pass.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drop /sdcard/Download/holiday-plan-v1.docx.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "casual"
+  },
+  {
+    "prompt": "Delete the bad camera export in /sdcard/DCIM/Camera/IMG_20260414_190001_EDIT.jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "camera_context"
+  },
+  {
+    "prompt": "Please remove /sdcard/Download/transcript rough.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "kill /sdcard/Download/old_keys_backup.asc",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "security_context"
+  },
+  {
+    "prompt": "I don't want /sdcard/Download/printer-test-page.pdf on the phone anymore.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you delete /sdcard/Download/spotify-offline-cache.db.bak?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wipe /sdcard/Download/IMG_0021 (edited).jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please remove /sdcard/Documents/nda_scan_wrong_person.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/staging_config_old.json.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "yo trash /sdcard/Download/meme-template-copy.png",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Delete the file named maybe-final.txt from /sdcard/Download/maybe-final.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Erase the wrong ringtone file: /sdcard/Ringtones/beep_old.ogg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please wipe /sdcard/Download/photo_collage_failed.webp.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove /sdcard/Documents/travel-itinerary-outdated.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/obd-export-test.csv.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "automotive"
+  },
+  {
+    "prompt": "Can you get rid of /sdcard/Download/meeting_2026_04_14 (1).ics?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "That duplicate APK at /sdcard/Download/app-arm64-v8a-copy.apk should be deleted.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_install"
+  },
+  {
+    "prompt": "trash /sdcard/Download/tmp987654.tmp",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please remove the old boarding pass image /sdcard/Pictures/boardingpass_march.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/wrong-bank-statement.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get rid of /sdcard/Movies/clip_with_no_audio.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the accidental screen recording deleted: /sdcard/Movies/Screen recordings/screen-2026-04-14-14-02-05.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Would you erase /sdcard/Download/empty_form.docx?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "remove the file from Downloads called flightprice.png, path /sdcard/Download/flightprice.png",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/folder-listing.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you wipe /sdcard/Documents/scan-too-dark-2.pdf?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Please trash /sdcard/Download/compress-test-result.zip.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I don't need /sdcard/Download/IMG_20260414_090011_blur.jpg anymore.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete the single file /sdcard/Download/README.old, not a folder, just that file.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "disambiguating"
+  },
+  {
+    "prompt": "Get /sdcard/Download/accidental-share.txt off the device.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Please remove /sdcard/Download/scan_receipt_wrong_store.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Erase /sdcard/Documents/church-flyer-v1.pub.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/voice_clone_test.wav.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "That temporary export from CapCut can go: /sdcard/Movies/CapCut/Exports/temp_render_4.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "pls delete /sdcard/Download/notes_from_call.txt, don't need it anymore",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "rmv /sdcard/Download/corrupted-archive.rar, that download is busted",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "deletee /sdcard/Download/dupe_dupe.jpg i saved the same pic twice",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "cn u remove /sdcard/Documents/receipt_april.pdf, wrong scan",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "wipe /sdcard/Download/weird_temp_%%%_file.txt, it was a bad export",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/[old]client_invoice.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please remove the file /sdcard/Documents/empty-scan-page1.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trash /sdcard/Download/fit-export-test.fit.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fitness"
+  },
+  {
+    "prompt": "Get rid of /sdcard/Download/sales_leads_old.tsv.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want /sdcard/Download/sample_keystore.jks deleted from my phone.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "security_context"
+  },
+  {
+    "prompt": "Delete the file /sdcard/Download/cheatsheet copy.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please erase /sdcard/Download/signature-test.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you remove /sdcard/Download/README (conflicted copy).md?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "versioning"
+  },
+  {
+    "prompt": "Delete /sdcard/Pictures/Screenshots/Screenshot_2026-04-14-22-11-09.png before anyone sees it.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Wipe /sdcard/Documents/offer-letter-old-version.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please get rid of /sdcard/Download/csv-import-failed.csv.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove the useless file /sdcard/Download/0byte.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/packing-list-draft.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Erase /sdcard/Download/paystub_redacted_wrong.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need /sdcard/Download/aab-inspector-output.txt removed.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "android_dev"
+  },
+  {
+    "prompt": "Please trash /sdcard/Download/dead_link_webloc.url.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the duplicate photo at /sdcard/DCIM/Camera/IMG_20260410_173010 (1).jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "camera_context"
+  },
+  {
+    "prompt": "Can you remove /sdcard/Download/offline-map-old-region.mtiles?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "mapping"
+  },
+  {
+    "prompt": "Get rid of /sdcard/Documents/menu-scan-crooked.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please delete /sdcard/Download/lecture-notes-bad-ocr.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wipe /sdcard/Download/unneeded_patch_notes.html.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/resume_old_old_FINAL.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove /sdcard/Download/meeting-snippet.aac.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trash /sdcard/Download/airport_wifi_login.html.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "travel"
+  },
+  {
+    "prompt": "Please erase /sdcard/Documents/deposit-slip-blurry.jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete that one file from Telegram downloads: /sdcard/Telegram/Telegram Documents/spec-v1.docx.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "Can you wipe /sdcard/Download/wrong-qr-ticket.png?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I don't need the failed OCR output /sdcard/Download/scan_output_garbled.txt anymore.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Remove /sdcard/Download/podcast-ad-cut.mp3.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/IMG-2026-04-14-WA0007.jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messaging_context"
+  },
+  {
+    "prompt": "Please trash /sdcard/Documents/refund-form-empty.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get rid of /sdcard/Download/obsolete_api_response.json.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developerish"
+  },
+  {
+    "prompt": "Erase /sdcard/Download/stub_invoice_0000.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/thumbs.db if it's there.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Could you remove /sdcard/Download/zoom_recording_partial.m4a?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wipe /sdcard/Download/random-export-from-some-app.xml.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete the extra document scan /sdcard/Documents/utility_bill_page3_duplicate.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please remove /sdcard/Download/IMG_bad_crop_4x5.jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the file /sdcard/Download/shipping-label-test.png gone.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trash /sdcard/Movies/trimmed_intro_wrong_take.mp4.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "delete /sdcard/Download/old.todo",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please erase /sdcard/Download/provisioning-note-old.mobileconfig.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Remove /sdcard/Download/unnamed (12).jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /sdcard/Documents/scan_of_blank_page.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you trash /sdcard/Download/translated-menu-bad.txt?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wipe /sdcard/Download/car-insurance-quote-old.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "insurance"
+  },
+  {
+    "prompt": "Please remove /sdcard/Download/unpacked-listing.csv.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the wrong export from the notes app: /sdcard/Documents/notes_export_old.json.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "Get rid of /sdcard/Download/scan-2026-04-14-duplicate.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Erase the file /sdcard/Download/login_screenshot.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "security_context"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/audio_test_noise.flac.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please wipe /sdcard/Download/receipt-for-return-old.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you remove /sdcard/Documents/reading-list-copy.txt?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Trash /sdcard/Download/mockup-v3-rejected.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "design"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/statement_march_duplicate.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "finance"
+  },
+  {
+    "prompt": "Please remove the file /sdcard/Download/garmin-sync-error.log.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "I accidentally saved a web page to /sdcard/Download/article-offline-copy.mhtml; delete it.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Erase /sdcard/Download/blank-signature-field.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drop /sdcard/Download/wrong-address-label.pdf.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Delete the old config backup at /sdcard/Download/appsettings.old.json.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please trash /sdcard/Download/screenshot_temp_445.png.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove /sdcard/Documents/presentation-notes-rough.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you delete /sdcard/Download/draft-post-caption.txt?",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wipe /sdcard/Download/camera-roll-export-bad.zip.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete /sdcard/Download/final-v2-actually-final.docx.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "humanlike"
+  },
+  {
+    "prompt": "Get rid of /sdcard/Download/meeting-join-link.html.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please erase /sdcard/Download/err_report_502.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Trash /sdcard/Download/photo-booth-test-strip.jpg.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the wrong transcript file: /sdcard/Documents/interview_auto_transcript_bad.txt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove /sdcard/Download/unused-kotlin-snippet.kt.",
+    "labels": [
+      "delete_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "developerish"
+  }
+]

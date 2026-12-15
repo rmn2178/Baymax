@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Tap at 540, 1200.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Click at x=400, y=800.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Press coordinates 100,200.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Touch the screen at 300 450.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Issue an input tap at 720,1600.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap point 960, 540.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Click at x 540 y 1100.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the pixel point 800,300 directly.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Press coordinates 144, 987.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Touch 1110 by 2030.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the upper area at 512,180.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you hit 50,50?",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap 0,0 for me.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Quick tap at 1079,1919.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Press the lower-right corner around 1030,1820.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap dead center at 540,960.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Touch near the notch area, coords 540 90.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click the exact point 684,1276.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Please press x 22 y 1744.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Send a tap to 901,615.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire a tap at 333,1333.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Poke 768 1365.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap over here: 421,621.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Click the point I measured, 257 by 1188.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Touch coordinate pair 612,1044.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the screen at 999,401.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Just press 88 1550.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you click 640,360?",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Tap x=271 y=731.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Input tap 930 1770.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Touch 402,1499.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please tap 118,612.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Press point 845,221.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Tap 1000,1000 exactly.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Hit 719,719.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click straight on 256,256.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Tap 390,1730.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Touch 600,1222.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Press 73,1402.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you tap 552,888 right now?",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click element 3 from the list.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Tap element id 7.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click element #5.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Touch element number 2 on the screen.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click the element with ID 4 from gui_get_elements.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Press element 1 on the current view.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click on the element numbered 9 in the interactable list.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Press element index 6.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap element #12 from the annotation.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Touch item 8 from gui_get_elements.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click the 1-based element 10.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tap interactable element 14.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Press the control marked as element 11.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Hit element id 15.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap element 16 from the dumped UI.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Click annotation 13.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Choose element #18.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Touch the interactable with id 19.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Press element number 20.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you tap id 21 from the latest element scan?",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click element 22 in the current hierarchy.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Tap #23 in the numbered overlay.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Press element 24 from the visible list.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Hit interactable 25.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Touch the thing labeled 26 in gui_get_elements.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Click element id 27 please.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the 28th interactable entry.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Press UI element 29.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Select element #30 with a tap.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Tap element 31 on this screen.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click id 32 from the parser output.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tap element 33 from the accessibility dump.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Touch number 34 in the interactable results.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Click the button tagged as element 35.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Press element 36 from the numbered boxes.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tap annotation id 37.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Click on interactable 38.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Hit element #39 in the current dump.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Touch the 40th element in the list.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Press ID 41 from gui_get_elements.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tap the center of element 7's bbox.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Press the middle of the card listed as element 4.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Click whatever sits at the center point for element 6.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use the numbered overlay and tap box 2.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Tap the item I just identified as element 17.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Click the same element we found in the last gui_get_elements pass, id 3.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Press the interactable row whose id came back as 8.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Touch the element from the parser result with id 5.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tap the screen location for element 9, not raw coords.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Click the element whose center you computed, id 12.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Press the annotated target #14.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Touch the checkbox from the list, element 11.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tap the 1-based id for the login button, which was 13.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Click the entry marked 16 in the interactable overlay.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Press the center of element 18 instead of guessing coordinates.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tap the control I called out as id 24.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Touch id 27 from the current view dump.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Click the element returned as number 28.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Press the numbered chip 29.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Tap the overlay label 30 on screen.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Touch the bubble that was indexed as 33.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Click the interactable pill #34.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Press the menu item with element id 37.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tap the card numbered 42 in the latest scan.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Click target 43 from the interactable set.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Press element 44 from the numbered annotation.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tap the visible node id 45.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Touch the entry indexed 46 in the current hierarchy.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Click element 47, use its center point.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Press 48 from gui_get_elements, the last one I noted.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tap the blue button under Maya's profile picture.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Hit the top-right icon; I measured it at 1012,88.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you press the back arrow, coords 64,122?",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Touch the send button area at 990,1840.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tap the tiny close x in the corner around 1006,146.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Click the green CTA in the center, about 540 by 1510.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Press the floating action button near 972,1708.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tap the search bar result I marked as element 6.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Hit the second chip from the list, element 4 from gui_get_elements.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Touch the bottom nav home tab at 108,1872.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Tap the Allow button if that's element 2.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Click the notification row I tagged as 5 in the overlay.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Press the album art thumbnail at 250,640.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tap the checkout button in the dump, id 9.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Touch the hamburger menu area, x 72 y 126.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Click the map pin dead center at 540,960.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Press the dismiss button I identified as element 3.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tap the play icon near 536,1104.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Touch the red badge at 920,214.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Click the field that's annotated as element 7.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Press the continue button coordinates I scribbled down: 566,1662.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tap the little eye icon at 946,742.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Hit the toggle from gui_get_elements, id 10.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Press the profile tab at 814,1880.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Tap the first visible interactable, element 1.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Click the icon row item whose id is 12.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Touch the modal close button around 996,302.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tap the bottom sheet action labeled as element 15.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Press the camera shutter circle at 540,1735.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Click the dialog confirm button at 786,1298.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Just tap there.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you click on that spot at 477,903?",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Tap the place I mean, x 222 y 1180.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Press that exact screen point, 611 1460.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Give the current screen a tap at 358,522.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Touch where the tooltip arrow points, 742,412.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Click the highlighted box, it's element 8.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Tap the outlined target from the overlay, number 6.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Press the selected node from gui_get_elements, id 4.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Hit the thing we numbered 11 a second ago.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Tap the same button as before, element 5 in the current list.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Click the coordinate pair from my screenshot notes: 884,936.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Touch the upper card corner at 692,318.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Press the on-screen control located at 942,1588.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Tap the numbered badge 13 from the current annotation.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Click element 14, I don't want raw x/y.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use the interactable id instead and tap 16.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Press the center of element 19 from the dump.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Touch the coord I extracted from the bbox center: 487,1266.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Tap the overlay index 21.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Click point 321,1701, thanks.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Press the current view's element 22.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Touch 590,280 like an ordinary screen tap.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Hit element 23 from the latest parser result.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Tap at 777,777 and nowhere else.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Click the 24th interactable node.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Press the marked area near 432,155.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reference"
+  },
+  {
+    "prompt": "Touch id 25 from the screen scan.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tap the lower sheet button, element 26.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Click the exact center point for that card: 630,864.",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "pls tap 540 1200",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "clik elemnt 3 from gui get elems",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tap id seven from that list",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "press x400 y800",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "touvh 300,450",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "hit #5 on the overlay rn",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tap coordz 720,1600",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "click the elemnt w/ id 4",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "press pt 960,540",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "touch elmnt 1 current view",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u tap 800,300 directly",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "input-tap 540 1100",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "gui tap on 612,1044 pls",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tap the bbox center of elem 12",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "click num 9 interactable list",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "press idx 6",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "touch screen at 73,1402 asap",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tap el 18 from latest dump",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "click the thing labeled twenty one? actually id 21",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "press 118,612 ty",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tap that lil x at 1006,146",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "hit el#27 from gui_get_elements",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tap 0 0 lol",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "press the annotatd trg 37",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "click 1012,88 top right icon",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "touch card no. 42 from scan",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tap the modal close btn around 996,302",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "click the current hierarchy entry 46",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "press 552,888 right now please",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "use element 30 from the overlay and tap it",
+    "labels": [
+      "gui_tap"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  }
+]

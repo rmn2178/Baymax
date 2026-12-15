@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Which widgets here could be tapped, focused, checked, or scrolled?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the interactable inventory for the screen that is open.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Before I send anything in the login flow, list the controls on screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I do not care about plain text inside Slack; list only interactables.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Provide the current tap-ready controls.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "interactables pls",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Pull the actionables from this screen and leave out passive text.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "whats selectable here",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you tell which parts of this page are live controls and which are just text?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "tap options on screen",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "I want a quick list of screen elements that support interaction.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please surface the controls instead of the whole hierarchy.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Filter the current hierarchy to interactable nodes and show the compact list.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "buttons and inputs please",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "Which parts of this page are actually usable controls?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Just show the actionable parts of the screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "what can be tapped scrolled or typed into here",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "gimme the tap targets here",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what bits of this page are actually clickable tho",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show me the controls that could accept user input.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "List focusable, clickable, checkable, and scrollable elements only.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Before I hand the phone to Ava, list every tappable or editable element currently visible.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me the current screen's usable UI affordances.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "clickable nodes only",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "Lena is waiting on this confirmation screen; show me the tappable elements so I can move fast.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Reveal the controls available in this exact UI state.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the next tappable options in the login flow.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I want the current screen translated into a compact catalog of things the user can interact with, because I need to decide the next step.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Which visible items would respond to a tap, focus, toggle, or scroll?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "only the usable controls not the random text",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Before I choose the next step, what are my available actions on this screen?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "find the stuff that responds to touch",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What can the user act on in this view?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "I need element ids to continue in the ride booking app; what can be interacted with?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need the selectable things on this page so I can pick one.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "scan ui n list stuff i can press",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I am in the subway and only have a second; give me a short list of the controls I can actually tap.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the active controls for this page state.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "concise"
+  },
+  {
+    "prompt": "Dump the interactable UI elements right now.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the buttons and inputs in the banking app, not the whole layout dump.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Return the elements I can tap or focus in the current activity.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the UI hierarchy filtered down to controls with user actions.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Give me the current screen's tappable and scrollable elements.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What are the next possible taps from the current state?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Which nodes on this screen are actionable?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Maya only needs the current screen's buttons, fields, and toggles—what are they?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find all on-screen interactables in this view.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what are my options frm this screen",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Scan the UI and list every interactable widget in the app right now.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the reduced UI tree containing only actionable nodes.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "i need ids for gui tap thing",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I need to automate the next step on the checkout page; what interactables are visible?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "what can be pressed here",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "Tell me which controls are available here.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "visible controls only",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "Tell me which controls on the payment screen are tappable, editable, or scrollable.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Reduce the current page to its operable nodes.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want the actionable elements with ids, not a verbose hierarchy dump.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What are the usable widgets in Maps on the current screen?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "List the user-operable items shown right now.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "technical"
+  },
+  {
+    "prompt": "Which UI elements here are not just informational?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For automation on the sign-up form, show the clickable elements currently visible.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "show actionable elems",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Surface interactive controls from the active page.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you map out the controls I could press from here?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I am in the car and the glare is awful; can you list only the buttons and inputs that matter?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the current action choices from this UI, ideally as a neat list of interactables.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "If I wanted to navigate from this page, what controls exist?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What widgets are interactive in this view?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the widgets that are live on this view.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the current screen's interactable element list.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read the current UI inside the calendar app and return only actionable items?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Find every visible control with interaction potential.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "Skip labels and give me only interactables.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "List the actionable items on this page.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show only operable widgets from the present activity.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the element ids I can use with gui_tap on the phone right now.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the tap targets in the current activity.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Priya asked what she can press on this page; can you enumerate the interactable controls?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "get interactive elements",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "What are the live controls in front of me?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "available controls here",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "list tap targets",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "what can I tap here",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "Provide the interactable controls summary for this UI state.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you show me the things that accept interaction on the current screen so I can decide what to do next?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which checkboxes, switches, fields, or buttons are present on the permissions dialog?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Return the current screen's actionable elements in order.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I only want the actionable UI, not labels or decoration.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please read the current UI state and reduce it to a compact set of operable widgets that a person could press, type into, toggle, or scroll.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I am stuck in Settings; tell me what buttons or fields are available.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need the screen's usable controls before continuing.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "Return interactable nodes on the checkout page.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "need the tappable list",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "List interactable widgets and include the ids I would pass to gui_tap.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Only show elements with user actions available.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What can the user press or scroll in Settings right now?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "show buttons, fields, and other interactables",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "interactive stuff only",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "show controls",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "For the screen that is open right now, I only care about user-operable controls, not layout noise, so please enumerate the interactables.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Map the screen to actionable controls only.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "technical"
+  },
+  {
+    "prompt": "can u list focusable/clickable nodes",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "list focusable or clickable items",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "Give me the current UI controls as a numbered action list.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Return the current screen's buttons and inputs.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me the user-operable elements in the current view.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the current page reduced to tappable or focusable items only.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the current tap/focus targets.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What controls are exposed in the current interface?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "find scrollable or tappable widgets",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "I need the set of things the user can manipulate here.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "From the screen dump, keep only clickable, focusable, scrollable, or checkable elements.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "show clicky stuff only pls",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Help me figure out what is actionable on this page.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me a numbered list of controls on this page.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "buttons switches checkboxes etc on screen?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I need the app's current clickable controls.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Enumerate the controls I can interact with right now.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract the interactable portion of the visible hierarchy.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Give me a clean list of tap targets on the current screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "wht can i tap rn",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "The page looks busy, but what here is actually clickable or scrollable?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "dont dump all ui just the clickable bits",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what can I interact with",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "What controls should I consider for the next step?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "which widgets r interactive here",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I only need controls with user actions, not the whole dump.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "I am walking downtown and the glare is awful; can you list the controls that matter?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you isolate the interactive pieces of this interface?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show clickable elements",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "Return a concise list of on-screen controls I can interact with.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I can see the page but not the affordances; what is actually interactive?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "technical"
+  },
+  {
+    "prompt": "Return the numbered interactable node list from the active screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you narrow the screen down to only things a user can interact with?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "It is late and my eyes are tired; which controls on this screen are interactive?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Which parts of the app are touchable right now?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Which screen items are operable versus decorative?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "Surface the controls I can operate from this app state.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the interactable elements on this screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show actionable widgets now.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the control inventory for the visible screen state.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "current page controls??",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Extract only elements that can receive taps, focus, toggles, or scroll gestures.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you inventory the controls on screen for me?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List the controls on this page that are usable.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "I am about to automate this flow and I do not want the full UI dump, just a clean numbered list of anything on screen that a user could tap, focus, toggle, or scroll.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I am on a weird page in the photo picker; give me the actionable controls only.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What can I click on this page?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "give me interactables",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "What input-capable or clickable elements are available?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "concise"
+  },
+  {
+    "prompt": "I am trying to debug a mobile workflow; show me the present screen's clickable and focusable elements in a numbered list so I can reference them.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What can be activated from this screen?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me the usable widgets on this screen, not the static text.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What are the interactive affordances on screen?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "need btns n inputz on this screen",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What can I tap in WhatsApp right now?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I just need the action set for whatever is visible right now.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the visible items that would react to touch.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "concise"
+  },
+  {
+    "prompt": "Which visible elements have ids I could send to gui_tap?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "concise"
+  },
+  {
+    "prompt": "Produce the compact interactable-element summary for the current view.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you inspect the interface and list the visible buttons, text inputs, checkboxes, switches, and scrollable areas?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me what is operable here before I make a mistake.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please pull out the interactive widgets from the current screen state.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the things that accept input or taps right now.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Identify nodes with user interaction semantics on this screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What on this screen is interactive besides plain text?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "List the visible controls I could target next.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "concise"
+  },
+  {
+    "prompt": "Which controls are present for the user on this page right now?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What controls exist on the profile editor at the moment?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Return only the clickable or focusable nodes in this view.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please enumerate visible controls with ids.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scan WhatsApp and enumerate the controls.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What are the touchable or focusable parts here?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "what is actionable here",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "List the controls that a user could manipulate from this view.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me every control I could select on this page.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the set of interactive components in compact text form.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What buttons, inputs, and toggles are visible at this exact moment?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What UI controls are available from here?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "scan for controls",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "concise"
+  },
+  {
+    "prompt": "This app screen is cluttered. Which elements are real controls and not just labels?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I am trying to continue but I cannot tell what is interactive on the current screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get the current screen's operable elements.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What on this screen could the person holding the phone interact with?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please extract the tappable and focusable elements inside Gmail.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Show the actionable subset of the current accessibility hierarchy.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Print the visible interactive elements here.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show only elements that are clickable, focusable, or scrollable on this screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List every button, input, switch, or other tappable control on the current screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the selectable items inside the calendar app right now.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Before we continue, summarize the current screen as actionable controls only and give me the ids I would use for a tap.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to choose the next action programmatically, so please return the visible buttons, fields, switches, and other interactable elements instead of all nodes.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "need the control list asap",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I cannot tell what parts of this interface are live, so can you strip away the decorative text and list the interactive elements that are actually available?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show the clickable elements for the current UI state.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Return buttons, fields, toggles, and scrollables on the current screen.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you inspect the current page and tell me only the controls that matter for navigation or input, because the static labels are distracting me?",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the current screen's interactable element index.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a numbered list of interactables from this view.",
+    "labels": [
+      "gui_get_elements"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "technical"
+  }
+]

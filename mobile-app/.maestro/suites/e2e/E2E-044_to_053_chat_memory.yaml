@@ -1,0 +1,38 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+  - memory
+---
+# E2E-044 to E2E-053: Chat + Memory integration
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# E2E-044: Store memory via chat
+- tapOn:
+    id: "chat-input"
+- inputText: "Remember that my dog's name is Max"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible:
+      id: "message-assistant-0"
+    timeout: 30000
+    optional: true
+
+# E2E-053: Check working memory on Command
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "memory-stats-panel"
+    optional: true

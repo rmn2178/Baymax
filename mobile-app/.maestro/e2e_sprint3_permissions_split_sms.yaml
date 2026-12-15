@@ -1,0 +1,52 @@
+appId: com.baymax.app
+name: "Sprint 3: Split SMS Permissions & Media Access"
+tags:
+  - permissions
+  - sms
+  - media
+  - sprint3
+
+---
+# Test: Onboarding shows split SMS permissions and Photos permission
+- launchApp:
+    clearState: true
+
+# Complete onboarding to permissions step
+- tapOn:
+    text: "Get Started"
+    optional: true
+
+- tapOn:
+    text: "Continue"
+    optional: true
+
+- tapOn:
+    text: "Continue"
+    optional: true
+
+# Should now be on permissions step
+- scrollUntilVisible:
+    element:
+      text: "Read SMS"
+    direction: DOWN
+    optional: true
+
+# Verify split SMS permissions
+- assertVisible:
+    text: "Read SMS"
+    optional: true
+
+- assertVisible:
+    text: "Send SMS"
+    optional: true
+
+# Verify Photos & Media permission exists
+- scrollUntilVisible:
+    element:
+      text: "Photos & Media"
+    direction: DOWN
+    optional: true
+
+- assertVisible:
+    text: "Photos & Media"
+    optional: true

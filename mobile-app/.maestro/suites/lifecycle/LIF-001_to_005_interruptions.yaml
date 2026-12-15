@@ -1,0 +1,25 @@
+appId: com.baymax.app
+tags:
+  - lifecycle
+  - P4
+---
+# LIF-001 to LIF-005: App survives interruptions
+- launchApp
+- waitForAnimationToEnd
+
+# LIF-005: App backgrounded and returned
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "test state preservation"
+- hideKeyboard
+
+# Background
+- pressKey: home
+# Return
+- launchApp
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"

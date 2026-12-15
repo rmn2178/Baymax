@@ -1,0 +1,38 @@
+appId: com.baymax.app
+tags:
+  - boundary
+  - P3
+  - command
+---
+# BND-017 to BND-021: Command Center boundaries
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+# Expand all sections — verify no crash with various data states
+- tapOn: "Active Tasks"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Scheduled Jobs"
+    direction: DOWN
+- tapOn: "Scheduled Jobs"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Triggers"
+    direction: DOWN
+- tapOn: "Triggers"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Recent Sessions"
+    direction: DOWN
+- tapOn: "Recent Sessions"
+- waitForAnimationToEnd

@@ -1,0 +1,28 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+  - swarm
+---
+# E2E-079 to E2E-088: Swarm integration E2E
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+
+# E2E-079: Identity auto-generated
+- assertVisible:
+    id: "swarm-identity-card"
+    optional: true
+
+# E2E-084: Connect button present
+- assertVisible:
+    id: "swarm-connect-btn"
+
+# E2E-088: Verify disconnect state
+- assertVisible:
+    id: "swarm-status-badge"
+    optional: true

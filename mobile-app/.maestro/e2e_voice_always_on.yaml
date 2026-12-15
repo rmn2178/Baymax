@@ -1,0 +1,36 @@
+appId: com.baymax.app
+---
+# Test: Mic is always on when entering Voice screen (no taps needed)
+
+- launchApp:
+    appId: "com.baymax.app"
+    clearState: false
+
+# Wait for app to load
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 15000
+
+# Navigate to chat first, then back to voice to test re-activation
+- tapOn:
+    point: "30%,94%"
+- extendedWaitUntil:
+    visible: "Chat"
+    timeout: 5000
+
+# Go back to voice — mic should auto-start
+- tapOn:
+    point: "12%,94%"
+
+# Wait for listening state
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 8000
+- takeScreenshot: /tmp/voice_always_on_01
+
+# Verify debug log shows mic started
+- extendedWaitUntil:
+    visible: ".*Mic ON.*"
+    timeout: 5000
+- takeScreenshot: /tmp/voice_always_on_02

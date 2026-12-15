@@ -1,0 +1,117 @@
+# E2E: app_notifications is reusable across multiple calls in the same chat
+#
+# Regression test for: "Error: Tool app_notifications is not available on
+# this device right now. It may require hardware or a system feature that
+# isn't enabled" appearing on the 2nd call after the 1st call succeeded.
+#
+# Root cause: Tool.isAvailable() was double-prefixing
+# "baymax.special.NOTIFICATION_LISTENER" with "android.permission." so
+# AndroidPermissionUtils.isGranted() returned false. Only the first call
+# worked because it ran with forceApproval=true (bypassing isAvailable).
+#
+# This flow asks for notifications twice and asserts the unavailability
+# error never appears.
+#
+# Prerequisites:
+#   - App configured with valid AI provider + API key
+#   - Notification listener permission already granted for com.baymax.app
+#     (the test flow grants it on first prompt)
+
+appId: com.baymax.app
+name: "E2E: app_notifications repeat call"
+tags:
+  - e2e
+  - tools
+  - regression
+
+---
+
+- launchApp:
+    clearState: false
+
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 30000
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 10000
+
+# Start fresh.
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+
+# ══════════════════════════════════════════
+# Call 1: check notifications (may prompt for permission)
+# ══════════════════════════════════════════
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Use the app_notifications tool to list my current notifications."
+- pressKey: Enter
+
+# Wait for EITHER the tool-permission modal OR an agent response.
+- extendedWaitUntil:
+    visible: "Tool Permission Required"
+    timeout: 120000
+- tapOn:
+    text: "Run"
+- waitForAnimationToEnd
+
+# Allow plenty of time for the first run.
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 120000
+
+# ══════════════════════════════════════════
+# Call 2: ask for notifications AGAIN in the same chat.
+# With the buggy isAvailable() this call returned TOOL_UNAVAILABLE because
+# the session already held the approval grant (so forceApproval was false,
+# so isAvailable was consulted, so the mis-prefixed permission lookup
+# returned false). With the fix, the second call must succeed — or at worst
+# produce a normal agent reply that does NOT contain the unavailability
+# error string.
+# ══════════════════════════════════════════
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Great, now check my notifications one more time using the same tool."
+- pressKey: Enter
+
+# In the same session the approval should already be granted, so no modal
+# expected — but tolerate it if the agent's phrasing triggers a re-prompt.
+- runFlow:
+    when:
+      visible: "Tool Permission Required"
+    commands:
+      - tapOn:
+          text: "Run"
+      - waitForAnimationToEnd
+
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 120000
+
+# Core assertion: the spurious error must never appear anywhere on screen.
+- assertNotVisible:
+    text: "not available on this device"
+- assertNotVisible:
+    text: "It may require hardware"

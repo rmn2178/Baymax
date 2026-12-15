@@ -1,0 +1,49 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-006 to SMK-011: Navigate all tabs
+- launchApp
+
+# SMK-006: Voice
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+# SMK-007: Chat
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+# SMK-008: Command
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+# SMK-009: Swarm
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+
+# SMK-010: Config
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+
+# SMK-011: Return to Voice
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"

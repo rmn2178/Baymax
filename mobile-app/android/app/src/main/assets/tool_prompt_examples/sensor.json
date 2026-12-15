@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Read the accelerometer.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get gyroscope data.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the ambient light sensor showing right now?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check the proximity sensor.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many steps has the step counter logged?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read barometric pressure in hPa.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "accel data",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "lux reading",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "step counter",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "gyro reading",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Is it bright in this room? Check the light sensor.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me how much the phone is moving right now with the accelerometer.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I think my phone is tilted; what does the gravity sensor report?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Measure the magnetic field around the phone for interference.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is something close to the top of the phone? Check proximity.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the current atmospheric pressure reading.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Count the steps from the pedometer sensor.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Sample the accelerometer for 3 seconds and average it.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read the rotation vector so I can see device orientation.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check whether the light sensor says this place is dark.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Sample the gyroscope for 1 second and summarize x y z.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want the average acceleration over the next 2 seconds.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the phone's accelerometer numbers for a second.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab one quick gyroscope sample summary.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much light is hitting the screen side?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "See if the proximity sensor thinks my hand is covering it.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull the step counter value.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the magnetic field strength here in microteslas?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read gravity on all axes while the phone is flat on the desk.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me the pressure sensor value from this room.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "rotation vector please",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "proximity rn",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Is the room basically pitch black? use the light sensor",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need accel avg for 1500 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you sample the gyro for 2500 milliseconds?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Take a 5 second reading from the light sensor.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Check steps sensor after my walk.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "barometer now",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "mag sensor near my laptop charger?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "gravity sensor output, please.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "How close does the phone think an object is to the earpiece area?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "See whether the step counter has changed since earlier.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Collect proximity readings for one second.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Log ambient lux for 2 seconds and summarize it.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need accelerometer min max average, short sample.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the gyro while I rotate the phone slowly.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can the magnetic field sensor check for interference near these speakers?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pressure reading before the storm, please.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me the gravity vector, not just acceleration.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the last few rotation sensor values.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Phone in pocket right now? check proximity sensor",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is my desk lamp making this very bright? read lux",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the barometer sensor, just a quick hPa number.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Sample magnetic_field for 4 seconds.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a gravity reading for 1200 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "How many steps has the sensor counted on this device?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get rotation data for 800 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read light levels while I move from the hallway into sunlight.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need accelerometer data while I shake the phone a little.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the gyro saying while the device is still?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you capture the proximity sensor briefly and tell me the distance?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check if the magnetic sensor spikes near the induction stove.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "pressure sensr",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "gravty reading",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "acro meter lol I mean accelerometer",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "gyor scope data",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "prox sensr",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "lite sensor pls",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "magnatic feild around me",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "rotatn vector",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "step cnt",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need the accelerometer for half a second.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please sample the gyroscope for one sec and summarize it.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read the lux sensor for 700 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give me a pressure sample over 3.5 seconds.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get gravity values while I hold the phone upright.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Measure rotation for 2 seconds while I turn in a circle.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you inspect the step counter after I paced around the room?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How strong is the nearby magnet field according to the phone?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read proximity while I bring my palm near the top bezel.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a quick check of ambient brightness in lux.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the atmospheric pressure sensor returning at the moment?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take a sensor reading from the accelerometer and include min and max.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize gyroscope motion for the next 1800 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want the gravity sensor's x y z values.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "rotation sensor x y z please",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the latest light sensor readings, not an interpretation.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the proximity hardware and tell me the reported distance.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Sample the barometer for 2 seconds so I can compare rooms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need step counter value after climbing stairs.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Measure the magnetic field next to the elevator motor.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check the accelerometer when the phone is resting face up.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much angular movement does the gyro detect if I twist the phone once?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the device orientation vector.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Would the light sensor call this a dim hallway?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me whether proximity changes when I put the phone to my ear.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need gravity output while the device lies flat.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Collect accelerometer data for 10 seconds.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Collect gyroscope data for 100 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a 9 second light reading.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read pressure for 10,000 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Sample magnetic field for 100 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a rotation reading for 6 seconds.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "proximity for 300ms",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "steps sensor after this grocery trip",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you read the pedometer-style step counter, not GPS?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the phone's lux value because the auto brightness seems wrong.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check if the pressure sensor exists and read it if it does.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use gravity sensor instead of accelerometer; I only want the gravity component.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need magnetic field data to see if this case magnet is messing with things.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the rotation vector while I slowly point north.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can I get an accelerometer summary from the last second?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please grab the gyro summary while I spin in my chair once.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How dark is this closet according to the ambient light sensor?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "See whether something is covering the proximity sensor during this call.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the raw-ish last readings from the pressure sensor.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does the step_counter sensor report right now?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need barometer hPa because I think weather is changing.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read magnetometer values near the fridge door.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want gravity sensor numbers while the phone is screen-down.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "rotation vec check",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "accel for 2s while walking",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "gyro for 2s while walking",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "light sensor in my backpack pocket",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "prox while thumb over top speaker",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "mag field beside wireless charger",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "pressure in the stairwell",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "steps after treadmill session",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Grab accelerometer stats so I can compare gentle vs hard shake.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a gyroscope sample and show average, min, and max.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the light sensor; I'm testing a photography light box.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use proximity to see whether the phone thinks it's against fabric.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check the magnetic field sensor near the subway turnstile.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need a quick gravity vector before I calibrate a game.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Sample rotation values while I tilt from portrait to landscape.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Barometric pressure, short sample, thanks.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's my current step count according to the sensor hardware?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you read ambient lux under my desk?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much acceleration does the phone detect when it's just sitting there?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is the gyro basically zero when I'm not moving the phone?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me the proximity distance when I hover a finger near the selfie camera.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a magnetic field reading in the car to check for weird interference.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need pressure data at this altitude, just from the onboard sensor.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the gravity vector over one second and summarize it.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get orientation vector values from the rotation sensor.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "pedometer count pls",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "lux rn by window",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "gyro avg one sec",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "accel xyz 1s summary",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "gravity x y z now",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "rotation over 1500ms",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "pressure hPa noww",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "proximity distance pls",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "magnetometer check rn",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you check whether the light sensor spikes when I flash a torch at it?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take accelerometer readings while I tap the table the phone is on.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need gyroscope output during a quick wrist flick.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Measure proximity over 2 seconds while I move the phone toward my face.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read step counter after pacing exactly thirty seconds.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Sample the magnetic field for a moment near this metal shelf.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the barometer trend over 4 seconds.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want gravity sensor data while the phone is upside down.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Capture rotation vector values while I roll the device gently.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the lux value in direct sun versus indoors? start with a reading here.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the accelerometer because the motion controls feel laggy.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use the gyro so I can tell whether drift is happening.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to know if the proximity sensor is stuck on near.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check magnetic field levels around the phone mount magnet in my car.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read pressure because this app's altitude estimate seems off.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me the step counter sensor number after this commute.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you pull the gravity sensor when I'm holding the phone at a 45 degree angle?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "rotation vector while phone face up on desk",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "ambient light in the bathroom with lights off",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "proximity if I cover the top edge with a sticky note",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "accelerometer during elevator start",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "gyro during elevator turn maybe",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pressure before and after opening the balcony door",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "magnetic field near a bundle of charging cables",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "steps sensor after midnight walk",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "gravity sensor while balancing the phone on its side",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a short sensor read from the accelerometer, maybe 900 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please collect gyroscope data for 3200 ms and summarize it.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you read the light sensor for 1100 ms while I dim the lamp?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use proximity for 850 ms while I move my hand away.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a pressure reading for 2400 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Measure the magnetic field for 2600 ms near the router.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab gravity values for 5000 ms while I slowly tilt the device.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read rotation vector for 950 ms.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "step counter after lunch walk",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the ambient light value because auto-brightness just jumped.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Would the proximity sensor say something is near if the case flap is closed?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you capture accelerometer stats during a short bike ride bump?",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take gyro readings while I rotate the phone from flat to upright.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the magnetometer near my headphones case to see if its magnets show up.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pressure sensor check in the basement.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Gravity output while the phone rests against a wall.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Rotation vector sample while I point the phone at the ceiling.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check whether the kitchen light change shows up in lux.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "step counter after walking the dog",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read rotation values while I'm lying on the couch with the phone sideways.",
+    "labels": [
+      "sensor"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  }
+]

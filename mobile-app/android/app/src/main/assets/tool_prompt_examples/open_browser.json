@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Open example.com in the browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch Chrome and go to github.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to youtube.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open https://news.ycombinator.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Load wikipedia in my browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "browse to reddit",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "open google",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Visit this URL for me: https://anthropic.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pop up the browser on amazon.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to see this link in Chrome: https://stackoverflow.com/questions.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Fire up the browser and point it at my bank's login page.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a web page at stackoverflow.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me this website in the default browser: nytimes.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Surf to espn.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "launch a web page",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please open the URL I just dictated: docs.gradle.org.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take me to the documentation site in the browser: developer.android.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Kick off Chrome with this address loaded: x.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Navigate the browser to twitter.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just need the default browser opened with this link: https://www.nasa.gov.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you open bbc.com for me?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Go to openai.com/pricing in my browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull up https://m.wikipedia.org/wiki/Kotlin.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open maps.google.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send this into the browser: https://arxiv.org/abs/1706.03762.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the browser on the IRS site right now.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take me to my airline's check-in page, delta.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open the package docs at https://kotlinlang.org/docs/home.html.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Would you bring up imdb.com/title/tt0111161 in the browser?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "launch chrome to cnn.com",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this in whatever browser the phone uses by default: https://careers.google.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you load the login page at portal.office.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Go open weather.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up the link my coworker sent: https://notion.so.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I want the browser pointed at my router admin page 192.168.1.1.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "open github",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take me straight to https://calendar.google.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you browse to ikea.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show this website: https://www.reuters.com/world/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the article URL in a browser tab: https://www.theverge.com/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to visit coursera.org.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "please open browser at meet.google.com",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Hop over to archive.org for me.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the university portal, my.university.edu.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put this site on screen: https://www.figma.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Browser to https://gemini.google.com please.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take me to the package tracking page on fedex.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Start Chrome with https://chat.openai.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open proton.me in the browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "bring up medium.com",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you open the docs site for React Native? reactnative.dev",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'd like to see this URL: https://www.npr.org.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Go to Hulu.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Load this website in my browser window: https://www.canva.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the browser on a recipe page at allrecipes.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let's go to duckduckgo.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Point the browser at https://postgresql.org/docs/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open the Chrome app to facebook.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you navigate to dashboard.stripe.com/login?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open zoom.us.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get this site open for me: https://airtable.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to walmart.com in the browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I need to load the vendor portal from this link: https://vendors.acme.test/login.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "open the browser to docs.python.org/3/",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please bring up the page https://merriam-webster.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Go to the browser with this address: bitwarden.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch the web browser at https://flightradar24.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open webmd.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you open this weird URL: http://example.org:8080/test?x=1&y=2",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take me to the schedule page on my kid's school site.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "I just want to read https://longform.org right now.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Visit the browser version of WhatsApp at web.whatsapp.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a browser for https://www.gov.uk.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "please load chess.com",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you throw this into Chrome: https://drive.google.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the default browser to the CDC homepage.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring me to https://developer.mozilla.org/en-US/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Go open my insurance portal at member.kaiserpermanente.org.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need this site opened, stat: https://status.openai.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take me over to the Airbnb homepage.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Pop open the browser on linkedin.com/jobs.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this page with the phone browser, not inside the app: https://help.github.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Head to target.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open browser, URL is https://open.spotify.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Would you launch a webpage for me at savefrom.net?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to check docs on developer.apple.com, open it.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open the browser to my doctor's appointment portal.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you load substack.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take me to https://www.ecfr.gov.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Go to the Smithsonian website.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this support link in the browser: https://support.google.com/android.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me patreon.com in Chrome.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Fire up the default browser and hit https://www.reddit.com/r/android.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you open this address from the text message: shopify.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "browser pls open espncricinfo.com",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open browser for https://pypi.org/project/requests/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up the IRS payment page in the browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Visit https://calendar.proton.me.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to open a website called Letterboxd.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Put nasa.gov/live on screen.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch browser to https://repo.maven.apache.org/maven2/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "go 2 wikipedia.org",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take me to android-developers.googleblog.com in a browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open this raw URL: http://10.0.0.5/admin.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you bring up the browser to booking.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please navigate to the Firefox add-ons site.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want this webpage open: https://www.sec.gov/edgar/search/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open a link for me: arstechnica.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you go to bandcamp.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "launch browser with https://tailscale.com/kb",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me kubernetes.io/docs/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Get me to archive.ph.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this blog in the browser: https://waitbutwhy.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'd like the default browser to visit www.whitehouse.gov.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take me to a page on Rotten Tomatoes.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open browser to m.youtube.com/watch?v=dQw4w9WgXcQ.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can u open github.io docs page for me",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please open the browser to this host even though I forgot the protocol: jira.atlassian.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Load https://www.metmuseum.org.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the browser on issuetracker.google.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Pop this URL open: https://example.net/~alex/resume.pdf.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open browser and go to the CDC vaccine page.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to the login screen at auth0.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you open the Seattle transit website?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "bring me to bluesky.app",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "natural"
+  },
+  {
+    "prompt": "I'd like to view this in a web browser: https://huggingface.co.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Please load www.notion.so/help.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Go to the default browser with this page: https://sqlite.org/lang_select.html.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the browser on temu.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you point Chrome at protondb.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to visit the HMRC tax site.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open browser for my parcel tracking link: https://tools.usps.com/go/TrackConfirmAction.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to deepl.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open this address, it's probably missing https: docs.rs.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch the browser on nypl.org.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open a website for me, specifically https://suno.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to look at the FDA recalls page.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "please open ycombinator.com/jobs",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Bring up the browser at https://www.faa.gov/travelers.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Visit the Caniuse site.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open https://mastodon.social in the browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Go load this page from my notes: https://supabase.com/docs.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to the docs for Jetpack Compose.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open browser to this exact link: https://console.cloud.google.com/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to see zendesk.com, open it.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the browser with a page about train times on amtrak.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you navigate to protonmail.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "browser open www.consumerreports.org",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the browser to open my mortgage provider's website.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Go to the WHO website.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this page for me before the app swallows it: https://t.co/example.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch a browser for the site at npmjs.com/package/react.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to the Apple developer documentation page.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open browser with https://www.irs.gov/payments/direct-pay.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you bring up zillow.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please load https://www.noaa.gov in Chrome.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Get the browser to open the USPS informed delivery page.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the default browser to this article link: https://apnews.com/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open web browser and hit g.co/maps.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you take me to the Mozilla support page?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Visit the login page for Capital One in my browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just need a website opened: docs.gradle.org/current/userguide/userguide.html.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open kotlinlang.org/docs/coroutines-guide.html.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Would you open this local dev URL in a browser: http://localhost:3000.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need browser on the National Weather Service site.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "open chrome on bsky.app",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take me to the browser version of Gmail.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Could you open https://signal.org/blog/ ?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please go to scikit-learn.org.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open the page for my utility bill account.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you load this article in the browser: https://www.theatlantic.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Bring up the browser to read the RFC at https://www.rfc-editor.org/rfc/rfc9110.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "go open roblox.com",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to open a website from a QR code link: https://tickets.examplefest.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Launch browser, destination is www.nih.gov.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to the OpenStreetMap website.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please open the browser to my company's Confluence page.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open browser at https://keras.io/api/.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you show me the UN climate page?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Bring this address up in the default browser: https://perplexity.ai.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the browser to lego.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "lemme see archiveofourown.org",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you open the page at http://intranet.local/announcements",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take me to the transaction page on paypal.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open browser to https://developer.android.com/studio/releases.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please load craiyon.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the browser pointed at the New York Public Library homepage.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "open a site called discogs",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Go to this link in my browser please: https://eur-lex.europa.eu.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Could you launch a browser with maps.apple.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want the Chrome/browser thing open on the Costco site.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open the browser to tsa.gov/travel/security-screening/wait-times.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show this in web browser https://example.com/login?redirect=%2Fbilling",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open the AliExpress website?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Bring up npmjs.com in the browser.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "pls open the browser to web.archive.org",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I need to visit my state's DMV website right away.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take me to the browser page for Slack downloads.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open this address from an email footer: https://status.github.com.",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you load the browser with scholar.google.com?",
+    "labels": [
+      "open_browser"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  }
+]

@@ -1,0 +1,42 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - onboarding
+---
+# HP-001: Full onboarding — skip all optional steps
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+
+# Step 1: Welcome → Get Started
+- assertVisible: "BAYMAX"
+- tapOn: "Get Started"
+- waitForAnimationToEnd
+
+# Step 2: Provider Setup → Skip
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+
+# Step 3: Voice Setup → Skip
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+
+# Step 4: Permissions → Continue
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+- tapOn: "Continue"
+- waitForAnimationToEnd
+
+# Verify: main Voice screen reached with dock
+- assertVisible:
+    id: "floating-dock"
+- assertVisible:
+    id: "dock-tab-voice"

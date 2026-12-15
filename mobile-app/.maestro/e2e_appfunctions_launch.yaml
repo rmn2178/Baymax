@@ -1,0 +1,32 @@
+appId: com.baymax.app
+name: "E2E: AppFunctions — launch app with deep link"
+tags:
+  - e2e
+  - tools
+  - app_functions
+  - launch
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Open the Android Settings app"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Settings|launched|opened"
+    timeout: 30000

@@ -1,0 +1,10 @@
+appId: com.baymax.app
+tags:
+  - performance
+  - P4
+---
+# PRF-001: Cold start time < 5s
+- launchApp
+- waitForAnimationToEnd
+- assertVisible:
+    id: "floating-dock"

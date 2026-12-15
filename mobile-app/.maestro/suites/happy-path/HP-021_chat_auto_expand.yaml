@@ -1,0 +1,17 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - chat
+---
+# HP-021: Chat input auto-expands for multi-line text
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "Line 1\nLine 2\nLine 3\nLine 4\nLine 5"
+- assertVisible: "Line 1"
+- hideKeyboard

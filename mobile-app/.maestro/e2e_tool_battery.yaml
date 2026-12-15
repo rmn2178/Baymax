@@ -1,0 +1,14 @@
+appId: com.baymax.app
+---
+# E2E Test: Battery tool via chat
+- tapOn:
+    id: "dock-tab-chat"
+- assertVisible: "Chat"
+- tapOn:
+    id: "chat-input"
+- inputText: "What is my battery level?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "battery|Battery|%"
+    timeout: 30000

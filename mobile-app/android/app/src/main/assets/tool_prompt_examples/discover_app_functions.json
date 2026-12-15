@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Discover available app functions on this phone.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What AppFunctions do my installed apps expose?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "List the app-callable functions available right now.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the AppFunctions catalog for this device.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Browse every available AppFunction from installed apps.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scan the phone and tell me what app functions exist?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want an inventory of AI-callable actions from apps on this Android.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Before we execute anything, discover the available app functions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Look up which apps publish functions the agent can call.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Enumerate all self-describing app actions exposed through Android AppFunctions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Any AppFunctions available?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "app functions pls",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "what can installed apps do via AppFunctions",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "question"
+  },
+  {
+    "prompt": "scan for AI-callable app actions",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "command"
+  },
+  {
+    "prompt": "list callable app functions",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "command"
+  },
+  {
+    "prompt": "show app function ids + params + descriptions",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "schema"
+  },
+  {
+    "prompt": "find exposed app actions on device",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "command"
+  },
+  {
+    "prompt": "catalog installed AppFunctions",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "discover native app functions",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "which apps expose functions",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "question"
+  },
+  {
+    "prompt": "Find an AppFunction for creating a note.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search app functions for send message.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Which installed app exposes a calendar creation function?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Look for any function related to starting a timer.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Is there an app function to add a task?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me functions that include the word share.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Scan AppFunctions for shopping-related actions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Check whether any app exposes a function to order food.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Find app functions that sound like they create reminders.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Search the AppFunctions catalog for ride booking.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Find a native function for sending an email.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "intent"
+  },
+  {
+    "prompt": "Do any installed apps publish an AppFunction for making a playlist?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Search for functions about journaling or note capture.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "I need an app function that can start navigation.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "intent"
+  },
+  {
+    "prompt": "Look for AppFunctions matching 'scan document'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Find anything in the catalog related to meditation timers.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Search exposed functions for 'translate text'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Is there a function for logging water intake?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Find an app-published action for splitting a bill.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "intent"
+  },
+  {
+    "prompt": "Search AppFunctions for package tracking.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "List every AppFunction Spotify publishes.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package"
+  },
+  {
+    "prompt": "Enumerate exposed app functions for Gmail.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package"
+  },
+  {
+    "prompt": "Show me the AppFunctions for com.spotify.music.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Discover functions from package com.google.android.gm.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Only list functions exposed by com.google.android.calendar.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "What AppFunctions come from com.google.android.keep?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Search only inside com.whatsapp for callable actions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Give me the app function catalog for com.todoist.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Check package com.google.android.apps.maps for any AppFunctions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Browse agent-callable actions from com.spotify.music and nothing else.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you inspect com.google.android.apps.docs for exposed functions?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Show all published functions for the YouTube package if it has any.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package"
+  },
+  {
+    "prompt": "Look up AppFunctions for com.microsoft.todos.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "What functions does com.google.android.apps.messaging expose?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "List the AppFunctions available from the package com.duolingo.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Need the callable function list for com.instagram.android.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Search the schema for functions exposed by com.slack.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Give me app functions from com.google.android.apps.youtube.music.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Package filter: com.google.android.keep — what functions are there?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Find published actions from com.ubercab.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Show the function ids, parameters, and descriptions for what's installed.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "schema"
+  },
+  {
+    "prompt": "I need the schema for available app functions before calling one.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Can you list app function IDs with their parameter fields?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "schema"
+  },
+  {
+    "prompt": "Browse exposed functions and include what inputs they take.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "schema"
+  },
+  {
+    "prompt": "Look up the function definitions from installed apps.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "schema"
+  },
+  {
+    "prompt": "Tell me which app functions are discoverable and what arguments they expect.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "schema"
+  },
+  {
+    "prompt": "Fetch the callable app function catalog with metadata.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want the available functions plus descriptions so I can choose one.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Surface any app functions and show their parameter schemas.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "schema"
+  },
+  {
+    "prompt": "What callable app actions exist, and what data do they require?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Before using execute_app_function, list choices I can target.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Can you browse installed AppFunctions so we know the right function ID first?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Don't run anything yet, just discover the callable functions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "I need to see the app-side function catalog before execution.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Let's inspect available AppFunctions first, then we'll pick one.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Preflight step: discover AppFunctions on this device.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Find candidate app functions first; I'm not ready to invoke them.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Can we do discovery only, no execution, and show the options?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Please list what apps advertise through the AppFunctions API before proceeding.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Need a discovery pass over installed app actions, not a launch.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "Search for 'create note' in the AppFunctions catalog.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Find functions matching 'send message'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Look up AppFunctions for 'calendar'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Search available functions for 'share'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Any app functions matching 'order food'?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Query the catalog for 'start timer'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Search exposed functions for 'shopping'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Find functions related to 'add task'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Can you search the app-function list for 'ride home'?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Run a discovery query for 'scan receipt'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quoted_search"
+  },
+  {
+    "prompt": "Only show me the first 5 available app functions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Limit discovery results to 10 functions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Give me up to 3 AppFunctions for note-taking.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Search installed app functions for messaging, max 8 results.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Browse the catalog but cap it at 20 items.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Show at most 15 exposed functions from Gmail.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Find timer-related functions, limit 4.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Can you return no more than 12 AppFunctions from com.spotify.music?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Give me a quick top 6 matching app functions for shopping.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "I just need a small sample, maybe 7 discoverable functions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "What can Spotify expose to the agent through AppFunctions?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "Does Gmail publish any callable app functions on this device?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "See whether Google Calendar has a function for event creation.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "Check if Keep exposes note-creation through AppFunctions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "Find out whether Maps advertises any AI-callable actions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "Can WhatsApp be discovered through AppFunctions here?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "What AppFunctions does Todoist make available?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "Does YouTube Music expose a play-or-search function via AppFunctions?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "Look for callable functions from Slack.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "See if Uber has any exposed app actions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand"
+  },
+  {
+    "prompt": "I'm trying to automate my phone a bit — what functions do installed apps say they support?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Random question but can you peek at the Android AppFunctions registry and show what's available from my apps?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need the device's app-side action catalog, the one with IDs/params/descriptions, not shortcuts or intents.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Which third-party apps on here are advertising MCP-like functions to the system?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you inspect the phone for those self-describing app APIs Android added and dump the callable ones?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want to know what agent-visible capabilities my installed apps publish.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do a discovery sweep for app-declared functions, especially anything around messaging, notes, and shopping.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "What's in the native AppFunctions catalogue on this handset?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you check whether any apps have registered structured actions the assistant can invoke?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the built-in discovery results for app functions on this Android device.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "If this phone supports Android's AppFunctions thing, list what's discoverable.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Need to know whether API 36 app functions are even present and, if yes, what they are.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Is the AppFunctions API available here, and what actions do apps expose through it?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Check this device for Android 16 AppFunctions and show any results.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conditional"
+  },
+  {
+    "prompt": "Can you query the AppFunctionManager and tell me what's published?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "api_reference"
+  },
+  {
+    "prompt": "Use app-function discovery, not intent guessing, and list matches for reminders.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "api_reference"
+  },
+  {
+    "prompt": "I need whatever installed apps have declared through the AppFunctions API, preferably grouped by app.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "request"
+  },
+  {
+    "prompt": "Search the native app function index for food delivery actions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Are there any discoverable functions for boarding-pass check-in or flight status?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Find app functions related to parking payments.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Look for anything exposed that could log a blood glucose reading.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can any app on this phone publish a function for refilling a prescription?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Search AppFunctions for loyalty card lookup.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need an app function for reserving a tennis court, if any app exposes one.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Find callable app actions around expense reimbursement.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Are there AppFunctions for scanning VIN numbers or car service history?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Search the catalog for donation or charity-related actions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "any funcs for send msg??",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "discover appfuntions on my phone",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "wut app funcs are exposed rn",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "find note create fn pls",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "spotify appfunctions list plz",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "search 'share' in app funcs thx",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "gmail package funcs?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "show me appfunction schema b4 u call one",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "any calender creation appfunc",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "android 16 app functions avail or nah",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "com.spotify.music funcs max 5",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "lookup app fn for timerrrrr",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need appfunc id + params asap",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "whatsapp callable actions???",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "search appfns for shoping",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "list ai-callable stuff apps expose on this device, kinda curious because I keep hearing about AppFunctions and want to know if any of my installed apps actually publish something useful.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "Before you try any app automation, can you do the discovery step and show me the available function IDs, descriptions, and parameters so I don't guess the wrong one?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "I'm specifically hunting for a note-creation capability, but first I want the discoverable AppFunctions list filtered to anything that mentions notes, capture, memo, or jotting things down.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "Could you inspect only the Spotify package and tell me every AppFunction it exposes, ideally with enough schema detail that I can tell whether playback, queueing, or playlist creation is supported?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "Please search the installed app-function catalog for anything related to messaging my wife that could plausibly map to sending a text, chat, DM, or WhatsApp message.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "I'm on a newer Android build and want to know whether any apps have registered MCP-like functions with the system, especially productivity and travel ones.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "Show me a compact discovery result for package com.google.android.gm, maybe capped at 10 entries, because I just want to see whether Gmail exposes draft or send-style functions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "Can you query the native AppFunctions discovery layer for shopping-related actions from installed apps, not web services, and give me the first few matches?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "Need a preflight view of what app-published functions exist on this device before I decide whether to use execute_app_function or fall back to intents.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "If the OS supports it, enumerate app-declared functions from installed packages and let me know what inputs each one expects.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "longform"
+  },
+  {
+    "prompt": "Which apps on this phone expose structured actions for calendar, reminders, tasks, or notes through the AppFunctions API?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "Find any discoverable app functions in the communication space: texting, email, DMs, calling, or sharing.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "Search for app functions tied to media control like play, pause, queue, playlist, or radio.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "Look through AppFunctions for shopping, groceries, food delivery, or checkout actions.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "Any exposed functions around travel: book ride, navigate home, flight check-in, hotel reservation?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "Scan the catalog for health-ish actions like log workout, water, meds, or vitals.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "Find finance-related app functions, maybe pay bill, split expense, transfer, or track spending.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "Search installed apps for productivity actions such as create doc, create task, save note, or scan file.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "Do any apps expose education-related functions like start lesson, review cards, or translate phrase?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "Look for smart-home style AppFunctions, like toggle a device or run a scene.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clustered"
+  },
+  {
+    "prompt": "show me functions from package name com.google.android.keep",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "search query create reminder in app functions",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "discover with package_name=com.spotify.music and limit 3",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "app function discovery query=send message limit=5",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "filter the catalog by package_name com.whatsapp",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "run discovery for query 'calendar' package com.google.android.calendar",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "search available functions where query is 'share file'",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "need package_name com.todoist with maybe 8 results",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "use query order food and keep it under 6 hits",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "package_name com.ubercab, what AppFunctions are discoverable?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I vaguely remember Android 16 letting apps publish callable functions. Can you see which ones my installed apps actually expose?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "memory_based"
+  },
+  {
+    "prompt": "Instead of guessing intents, check whether some app has a proper declared function for starting a timer.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "What does the phone report as discoverable app functions for installed packages?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please inspect the available AppFunctions and summarize the choices by app package.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Can you browse the agent-callable catalog of installed apps and surface anything useful for tasks and reminders?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the device-local app function registry, not web APIs.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contrast"
+  },
+  {
+    "prompt": "See whether the system can discover any app-published functions at all.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check the installed apps for declarative functions I can call through the assistant.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show which packages advertise callable functions plus their IDs.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "schema"
+  },
+  {
+    "prompt": "Find discoverable app actions for 'add event' and 'invite people'.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Could you list package-filtered AppFunctions for com.google.android.apps.maps with maybe 5 results max?",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_limit"
+  },
+  {
+    "prompt": "Search the AppFunctions catalog for 'book table' or restaurant reservation.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Find whether any installed app publishes a function for scanning a business card.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Show me the callable app function catalogue on-device, because I want to know what the assistant can legitimately do without screen scraping.",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "rationale"
+  },
+  {
+    "prompt": "browse the agent-callable catalog of installed apps",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "example_like"
+  },
+  {
+    "prompt": "tell me which apps advertise AI-callable actions",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "example_like"
+  },
+  {
+    "prompt": "give me a quick inventory of appfunctions by package",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "example_like"
+  },
+  {
+    "prompt": "look up the function schema before you try to call it",
+    "labels": [
+      "discover_app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "example_like"
+  }
+]

@@ -1,0 +1,103 @@
+# E2E: Chat Keyboard & Input Field Visibility
+#
+# Validates that:
+#   1. Input field visible when focused
+#   2. Send button appears when text is entered
+#   3. Send button works correctly
+#   4. Input clears after sending
+#   5. Can send multiple messages in succession
+
+appId: com.baymax.app
+name: "E2E: Chat Keyboard & Input Field"
+tags:
+  - e2e
+  - chat
+  - keyboard
+  - input
+
+---
+
+- launchApp:
+    clearState: false
+
+# Skip onboarding if present
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+# Wait for app to fully load
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 30000
+
+# Navigate to Chat
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 10000
+
+# Clear chat
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+
+# ── Test: Input field visible when focused ──
+- tapOn:
+    id: "chat-input"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-input"
+
+# ── Test: Send button appears with text ──
+- inputText: "Say pong"
+- assertVisible:
+    id: "chat-send-button"
+
+# ── Test: Send via button ──
+- tapOn:
+    id: "chat-send-button"
+
+# Message should appear in chat immediately (no animation delay)
+- extendedWaitUntil:
+    visible: "Say pong"
+    timeout: 5000
+
+# Wait for agent to respond (input clears to placeholder)
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 90000
+
+# ── Test: Second message ──
+- tapOn:
+    id: "chat-input"
+- inputText: "Say hello"
+- tapOn:
+    id: "chat-send-button"
+
+- extendedWaitUntil:
+    visible: "Say hello"
+    timeout: 5000
+
+# Wait for response
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 90000
+
+# ── Test: Third message (no stuck state) ──
+- tapOn:
+    id: "chat-input"
+- inputText: "Say ok"
+- tapOn:
+    id: "chat-send-button"
+
+- extendedWaitUntil:
+    visible: "Say ok"
+    timeout: 5000

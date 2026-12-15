@@ -1,0 +1,118 @@
+appId: com.baymax.app
+---
+# E2E: Select Local provider → download model → verify no crash → verify config saved
+# Uses onboarding flow (Maestro can interact with onboarding UI reliably)
+- launchApp
+
+# Complete onboarding with Local provider
+- extendedWaitUntil:
+    visible: "Get Started"
+    timeout: 30000
+- tapOn: "Get Started"
+
+# Provider Setup — select Local
+- extendedWaitUntil:
+    visible: "PROVIDER"
+    timeout: 10000
+- tapOn:
+    id: "wizard-provider-dropdown"
+- extendedWaitUntil:
+    visible:
+      text: ".*Local.*on-device.*"
+    timeout: 5000
+- tapOn:
+    text: ".*Local.*on-device.*"
+
+# Download the model
+- scrollUntilVisible:
+    element:
+      text: "Download selected model"
+    direction: DOWN
+    timeout: 10000
+- tapOn: "Download selected model"
+
+# Wait for download to complete
+- extendedWaitUntil:
+    visible:
+      text: ".*Model ready.*"
+    timeout: 900000
+
+# Tap Continue
+- scrollUntilVisible:
+    element:
+      text: "Continue"
+    direction: DOWN
+    timeout: 10000
+- tapOn: "Continue"
+
+# Skip voice
+- extendedWaitUntil:
+    visible:
+      id: "onboarding-skip-voice"
+    timeout: 5000
+- tapOn:
+    id: "onboarding-skip-voice"
+
+# Permissions
+- extendedWaitUntil:
+    visible: "Permissions BAYMAX needs"
+    timeout: 5000
+- scrollUntilVisible:
+    element:
+      id: "onboarding-continue"
+    direction: DOWN
+    timeout: 10000
+- tapOn:
+    id: "onboarding-continue"
+
+# ── App should NOT crash — verify main UI appears ──
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 30000
+
+# ── Test chat with local model ──
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 15000
+- tapOn:
+    id: "chat-input"
+- inputText: "Hello"
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 5000
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Hello"
+    timeout: 5000
+
+# Wait for AI response
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 180000
+
+# ── Navigate to Config and verify Local is still selected ──
+# Dismiss keyboard by tapping on empty area
+- tapOn:
+    point: "50%,50%"
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-config"
+    timeout: 15000
+- tapOn:
+    id: "dock-tab-config"
+- extendedWaitUntil:
+    visible:
+      id: "config-screen"
+    timeout: 15000
+
+# All sections should be collapsed
+- assertVisible: "How BAYMAX Thinks"
+- assertVisible: "How BAYMAX Sees"
+- assertVisible: "How BAYMAX Speaks & Listens"

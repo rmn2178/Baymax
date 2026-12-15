@@ -1,0 +1,129 @@
+appId: com.baymax.app
+---
+# E2E Test: Telegram Integration — Configure + Create Trigger + Verify
+
+# ═══ Launch app ═══
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 10000
+
+# ═══ STEP 1: Navigate to Config screen ═══
+- tapOn:
+    id: dock-tab-config
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# ═══ STEP 2: Configure Telegram ═══
+- scrollUntilVisible:
+    element:
+      text: "How BAYMAX Connects"
+    direction: DOWN
+    timeout: 15000
+
+- tapOn:
+    text: "How BAYMAX Connects"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- scrollUntilVisible:
+    element:
+      text: "Telegram"
+    direction: DOWN
+    timeout: 8000
+
+- tapOn:
+    text: "Telegram"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Enter bot token
+- scrollUntilVisible:
+    element:
+      text: "Bot Token"
+    direction: DOWN
+    timeout: 8000
+
+- tapOn:
+    text: "123456:ABC-DEF..."
+    optional: true
+- eraseText:
+    charactersToErase: 200
+- inputText: ${BAYMAX_TG_BOT_TOKEN}
+
+# Enter chat ID
+- scrollUntilVisible:
+    element:
+      text: "Chat ID"
+    direction: DOWN
+    timeout: 8000
+
+- tapOn:
+    text: "530732407"
+    optional: true
+- tapOn:
+    text: "Chat ID"
+    optional: true
+- eraseText:
+    charactersToErase: 200
+- inputText: ${BAYMAX_TG_CHAT_ID}
+
+# Wait for autosave + dismiss keyboard
+- waitForAnimationToEnd:
+    timeout: 3000
+- pressKey: back
+- waitForAnimationToEnd:
+    timeout: 2000
+
+# ═══ STEP 3: Navigate to Chat and create trigger ═══
+- tapOn:
+    id: dock-tab-chat
+- waitForAnimationToEnd:
+    timeout: 5000
+
+- tapOn:
+    id: new-chat-button
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 2000
+
+- tapOn:
+    id: chat-input
+- inputText: "When somebody calls me, send me a notification message to Telegram with the caller phone number. Use the manage_trigger tool to create an incoming_call trigger."
+- tapOn:
+    id: chat-send-button
+
+# Wait for agent to process — poll until "trigger" text appears (up to 3 min)
+- retryUntilVisible:
+    visible:
+      text: "trigger"
+    maxRetries: 36
+    timeout: 180000
+
+# ═══ STEP 4: Navigate to Command Center and verify trigger ═══
+- tapOn:
+    id: dock-tab-command
+- waitForAnimationToEnd:
+    timeout: 5000
+- assertVisible:
+    id: command-screen
+
+# Expand Triggers section
+- scrollUntilVisible:
+    element:
+      text: "Triggers"
+    direction: DOWN
+    timeout: 15000
+
+- tapOn:
+    text: "Triggers"
+    index: 0
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Verify built-in incoming call hook is visible
+- scrollUntilVisible:
+    element:
+      text: "Incoming Call Hook"
+    direction: DOWN
+    timeout: 10000

@@ -1,0 +1,24 @@
+appId: com.baymax.app
+tags:
+  - performance
+  - P4
+---
+# PRF-012: Pull-to-refresh spam — 10 refreshes on Command
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+
+# Rapid scroll up (simulates pull-to-refresh)
+- repeat:
+    times: 10
+    commands:
+      - scroll:
+          direction: DOWN
+      - scroll:
+          direction: UP
+
+# Verify no crash
+- assertVisible:
+    id: "command-screen"

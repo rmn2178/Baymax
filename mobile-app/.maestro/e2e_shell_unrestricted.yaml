@@ -1,0 +1,18 @@
+appId: com.baymax.app
+name: "E2E: shell_unrestricted — run uiautomator dump via shell"
+tags:
+  - e2e
+  - gui
+---
+- launchApp
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "new-chat-button"
+- tapOn:
+    id: "chat-input"
+- inputText: "Use shell_unrestricted to run: date && echo SHELL_DATE_TEST"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "SHELL_DATE_TEST|2026"
+    timeout: 60000

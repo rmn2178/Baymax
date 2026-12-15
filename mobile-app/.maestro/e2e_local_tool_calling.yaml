@@ -1,0 +1,22 @@
+appId: com.baymax.app
+name: "Local model with tool calling — force restart + verify"
+---
+# Force fresh start so agent picks up localToolCalling=true
+- launchApp:
+    clearState: false
+    stopApp: true
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What day is today?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 180000

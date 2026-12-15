@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Show me my recent notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's in my notification shade right now?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read my latest WhatsApp notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Any new alerts from Gmail?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "List the last 10 notifications on my phone.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Did I get any messages I missed?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Check notifications from Slack.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me all current Instagram notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Any ongoing notifications right now?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just picked the phone back up after being away for a bit, so summarize the notifications that are currently active and waiting in the shade for me.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "long"
+  },
+  {
+    "prompt": "Tell me about the notifications that are currently posted.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Read the newest active notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Summarize what's on my notification drawer.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Check for pings from Teams.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Are there any Messenger notifications waiting?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I was in a meeting; what notifications are active right now?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Show the notifications that are posted right now.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull active notifications from the system tray.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Give me a quick rundown of posted notifications sorted by newest.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Peek at ongoing and active notifications for com.spotify.music.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Do I have anything new from Telegram?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open up my current notifications list.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Grab the latest 5 alerts on this phone.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Any alerts from com.whatsapp?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Read notifications for com.google.android.gm.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "What's the freshest thing in my status bar?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Can you check if Uber sent me anything?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show only Spotify notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "List active notifications from com.spotify.music.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Is there a current DoorDash notification showing?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I think Discord buzzed me, can you verify from notifications?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "How many notifications are sitting there right now?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read out the last few notifications, maybe 3 or 4.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the newest 20 notifications across all apps.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Any persistent notifications still hanging around?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Which current notifications are marked ongoing?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Check if there's anything from Microsoft Teams.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Look at my notification tray and tell me what apps are yelling at me.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a quick recap of current notifications before I unlock the phone.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull notifications just from Signal?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me signal alerts from org.thoughtcrime.securesms.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Read notifications posted by com.facebook.orca.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Anything from Messenger in the shade?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Did I get a package update from Amazon Shopping?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Find recent notifications from com.amazon.mShop.android.shopping.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show me the latest phone notifications sorted newest first.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Only check notifications from one app: com.google.android.apps.messaging.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Have I missed any texts according to notifications?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read my latest SMS notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you see whether Instagram has any active alerts?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "What's in the notification drawer from com.instagram.android?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Get the current alerts from Reddit.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Filter notifications to com.reddit.frontpage.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Any recent pings from X or Twitter?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show notifications for com.twitter.android.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Please list no more than 8 recent notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull the top 1 newest notification only.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show the last 50 notifications if there are that many.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Give me a snapshot of all active notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What is the most recently posted notification right now?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What app sent the most recent notification?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Display current notification entries with titles and text.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you inspect the notification shade for me?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I'm about to make a payment and want to avoid surprises, so please check my current notifications and tell me whether any banking app alerts are sitting there right now.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "long"
+  },
+  {
+    "prompt": "Check notifications from com.chase.sig.android.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Read my Capital One alerts if there are any.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Anything posted by com.konylabs.capitalone?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "See whether YouTube has sent me anything lately.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Show me notifications from com.google.android.youtube.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What's on the phone tray from Google Calendar?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Filter to com.google.android.calendar notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Do I have any calendar reminders showing?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look for ongoing playback notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "question"
+  },
+  {
+    "prompt": "Show active media notifications only if they're there.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Read current alerts from com.spotify.music.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Can you check if Lyft left a notification?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Did Airbnb send me anything?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read out my phone's notifications like a little inbox.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What notifications are still active on Android right now?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the last 7 notifications, nothing older.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the newest couple notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Recent alerts from WhatsApp please, not everything else.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Anything from com.whatsapp in the past batch of active notifications?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "See if Gmail dropped a new mail alert while I was driving.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I'm catching up after a flight, summarize all current notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I'm trying to see if anyone messaged me without opening every app, so scan the current notifications and point out anything that looks like a chat or messaging alert.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "long"
+  },
+  {
+    "prompt": "At least tell me what notifications are visible right now.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Phone shade check.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "notifcations pls",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show notifs",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "read latest notif",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "short"
+  },
+  {
+    "prompt": "did slack ping me",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "what in notif drawer rn",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "teams alerts?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "gmail notis",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "whatsapp pings??",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "insta notif pls",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "any notfication from discord",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show com.spotify.music notifs",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "top 6 notifications",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "latest notif only",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "short"
+  },
+  {
+    "prompt": "ongoing notifcations",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "check notification listener output for current alerts.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read the currently posted notifications for package com.duolingo.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Any Duolingo reminders waiting?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me notifications from com.zhiliaoapp.musically.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Did TikTok notify me about anything?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Filter recent notifications to com.snapchat.android.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Any Snapchat alerts hanging around?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you show the last 12 notifications from all apps?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the oldest thing in the current active notification list?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "List every active notification up to the max.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get my notification tray contents before I clear them.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I'm about to wipe notifications; give me a summary first.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Check whether there are missed call notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Do I have any voicemail notifications?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Before I call back anyone I missed, check the current notification tray and tell me whether the phone or dialer app has any active notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "long"
+  },
+  {
+    "prompt": "Show notifications from com.google.android.dialer.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Pull recent alerts from LinkedIn.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Any LinkedIn notifications on deck?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read notifications for com.linkedin.android.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Check whether Outlook sent me a mail alert.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Show active notifications from com.microsoft.office.outlook.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "I'm off the clock but I need to know what work-related notifications are currently posted, especially anything from Outlook, Slack, or similar work apps.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "long"
+  },
+  {
+    "prompt": "I muted my phone during a presentation, so please read the current work-chat style notifications that are active right now and keep it brief.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "long"
+  },
+  {
+    "prompt": "Please check Slack notifications only; if you need a package filter, use the Slack app rather than scanning every other notification first.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "long"
+  },
+  {
+    "prompt": "Look for alerts from com.Slack.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Any pings from Zoom?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me notifications from us.zoom.videomeetings.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Did Google Meet leave any reminders?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Read notifications from com.google.android.apps.meetings.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Can you check all apps and tell me how many notifications there are total?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What are the titles of my latest notifications?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Give me notification titles and snippets from the last few posts.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the most recent alerts because I missed the banners.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What notifications are active right now after Do Not Disturb?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you see my current Android notifications if permission is already set?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read notifications from the package name com.paypal.android.p2pmobile.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Did PayPal ping me?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Any reminders from Todoist?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Show notifications for com.todoist.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I'm trying not to forget errands, so look at the notifications currently posted and call out any reminder-style alerts that are active right now.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "long"
+  },
+  {
+    "prompt": "Check for alerts from com.google.android.keep.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Any Google Keep reminders showing?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inspect all currently active notifications and summarize them in plain English?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I don't need emails, just tell me the app names and titles of current notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Which app owns the newest notification?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the latest notification text from Messenger.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Only Messenger, please check com.facebook.orca.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take a look at the notifications that are still posted and tell me which apps currently have background-style notifications sitting there.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "long"
+  },
+  {
+    "prompt": "Show every ongoing notification and any recent normal ones too.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I'm waiting on dinner, so check the active notifications and tell me whether any food delivery app notification is currently showing.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "long"
+  },
+  {
+    "prompt": "Look for notifications from com.ubercab.eats.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Anything from Uber Eats in the tray?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Check if com.discord sent anything.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Show current Discord notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Any alerts from com.discord?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read my most recent 2 notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Limit it to 15 notifications and show me what's there.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Fetch notifications from all apps, cap at 25.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read notification entries without opening the apps?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What's still posted in status bar land?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Before I get distracted shopping, scan the current notifications and tell me whether any shopping app alerts are posted right now.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "long"
+  },
+  {
+    "prompt": "Check notifications from Etsy.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Show me com.etsy.android notifications.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "My trip is later today, so please inspect the active notification panel and tell me whether any airline-related alert is currently posted.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "long"
+  },
+  {
+    "prompt": "Read notifications from com.delta.mobile.android if there are any.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Did Delta send me a gate change notification?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find current notifications from com.google.android.apps.maps.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Any Maps navigation notification still ongoing?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "See whether navigation is still running as an ongoing notification.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What active notifications have is_ongoing true, basically?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you pull the current notification list for all packages?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I only care about package com.amazon.avod.thirdpartyclient.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Any Prime Video notifications?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read active alerts from com.netflix.mediaclient.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Has Netflix notified me lately?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show current notifications from com.google.android.apps.docs.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Anything from Google Drive or Docs in my tray?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check app notifications for com.dropbox.android.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Do I have a Dropbox sync notification?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Before I start screen sharing, tell me what notifications are visible.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Quick sanity check: what notifications would someone see if they glanced at my phone?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I haven't looked at my phone in a while and I'm about to clear everything, so give me a concise summary of the notifications that are currently active right now.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "long"
+  },
+  {
+    "prompt": "Read my Android notifications like you're skimming a lock screen.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you look up recent alerts from package com.bsb.hike?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Need current notifications from com.google.android.apps.docs.editors.sheets.",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "Any Sheets collaboration notifications?",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "show me the notifcation shdae contents",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "slcak notifcations",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "did i get any gmial alerts",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "mesenger notif pls",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pull notifs for com.google.android.gm and keep it short",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "what stuff is still in my notif bar after lunch",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "if spotify is still showing that now playing thing, tell me",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "lemme know if there are any ongoing map/navigation notifications",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "fragment"
+  },
+  {
+    "prompt": "check latest app alerts, max ten, newest first",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read notifications from whichever app package is com.whatsapp please",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_filter"
+  },
+  {
+    "prompt": "are there any app alerts still showing on my phone",
+    "labels": [
+      "app_notifications"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  }
+]

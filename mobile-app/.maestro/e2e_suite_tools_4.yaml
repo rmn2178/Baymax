@@ -1,0 +1,205 @@
+# E2E Suite: Tools batch 4 — Communication/Social/Media tools
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# ── SEND_SMS ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use send_sms tool to send hello to number 5551234567"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SEND_SMS"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── READ_SMS ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use read_sms tool to read last 3 messages"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "READ_SMS"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── ADD_CONTACT ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use add_contact tool with name Test User and phone 5559999999"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "ADD_CONTACT"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── GET_CONTACTS ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use get_contacts tool to list all contacts"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 90000
+
+# ── READ_CALL_LOG ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use read_call_log tool to get last 3 calls"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "READ_CALL_LOG"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── CALENDAR ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use calendar tool with action list to show upcoming events"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "CALENDAR"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── EMAIL_COMPOSE ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use email_compose tool with to test@example.com, subject Test, body Hello"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 15000
+# Gmail may open — go back to app
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── NOTIFICATION ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use notification tool with title TestNotif and message hello notification"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── SHARE_TEXT ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use share_text tool with text hello_share_test"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 15000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── LAUNCH_APP ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use launch_app tool with package com.android.calculator2"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 15000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── OPEN_BROWSER ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use open_browser tool with url https://example.com"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 15000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertNotVisible:
+    text: "Agent execution failed"

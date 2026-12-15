@@ -1,0 +1,50 @@
+appId: com.baymax.app
+tags:
+  - accessibility
+  - P4
+---
+# ACC-006 to ACC-011: Screen-specific testIDs
+- launchApp
+- waitForAnimationToEnd
+
+# ACC-006: Voice screen testID
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+# ACC-007: Command screen testID
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+# ACC-008: Memory stats panel testID
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "memory-stats-panel"
+    optional: true
+
+# ACC-009: Empty states have testIDs
+- scrollUntilVisible:
+    element: "Active Tasks"
+    direction: UP
+- tapOn: "Active Tasks"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "tasks-empty-state"
+    optional: true
+
+# ACC-011: Neural swarm testID
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "neural-swarm"
+    optional: true

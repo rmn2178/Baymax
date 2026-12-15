@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "I uploaded a photo of a printed notice—pull out every word you can read.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please read all text from /sdcard/DCIM/receipt.jpg and return it as plain text.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the writing in this photo for me.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me what the storefront sign says in this picture?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Transcribe the handwritten note from the photo I attached.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "ocr the attached pic",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "read the text in this screenshot",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I snapped a pic of the lunch menu—can you pull the wording out?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Digitize the receipt photo I just took at the store.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This scanned page is just an image now—turn the printed content back into text.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I can't select anything in this screenshot; extract the text for me.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read the notes written on the whiteboard in this photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need editable text from this page snapshot, not just the image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you pull the ingredients panel off this product-label photo so I can paste it elsewhere?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "There's a device sticker in this picture—read the serial text from it.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please do text recognition on the attached image and send back the raw text.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Even if only fragments are legible, extract whatever characters you can from this photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This handwritten scan is hard to read—can you type out what it says?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I took a photo of the bus timetable at the stop; can you read the times off it?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Turn my photo of handwritten notes into plain text I can copy.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read the flyer in /storage/emulated/0/Download/event_poster.png and paste the text here?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please transcribe everything visible in this screenshot from my bank app.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the text off a blurry label photo, whatever you can make out.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "What words are visible on this package image?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take the image at /sdcard/Pictures/whiteboard.webp and extract the writing.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the note in this pic from Maya.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I just photographed a parking sign, tell me exactly what it says.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Grab the text from this scanned lease page.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you decipher the handwriting in the attached notebook photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me a plain text version of the poster I uploaded.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the code shown on this shipping label image?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please OCR /storage/emulated/0/DCIM/Camera/IMG_20260414_101122.jpg",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "There's a screenshot with an error message, read the text from it.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Convert this image of a utility bill into text so I can search it.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_oriented"
+  },
+  {
+    "prompt": "I can't copy from the photo, so just read all the text in it.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Extract the writing from a classroom whiteboard photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does the menu board in this restaurant photo say?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Transcribe the medicine instructions from the bottle label pic.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the serial sticker in the image I attached.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you pull the text from /sdcard/Download/boarding_pass_screenshot.png?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the words from this screenshot of a tweet.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Tell me what this document photo says line by line if possible.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "layout_aware"
+  },
+  {
+    "prompt": "Get all readable text from the image, even partial bits.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the handwriting on this birthday card photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "what does this image say",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "pls read the text in the pic I sent",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u read txt from that screenshot",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "pull words off image /sdcard/Download/form.jpg",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I photographed a receipt in dim light; extract the text anyway.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Turn this picture of my grocery list into text.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the address from the package label photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What wording is on the protest sign in this image?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make a text transcript of the conference slide screenshot.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read the subtitles visible in this frame grab?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "The image has a QR code label and some printed numbers; I only need the text.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Extract text from /storage/emulated/0/Pictures/IMG-note-2.png",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Read the chalkboard specials from this café photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's on the handwritten sticky note in the image?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please digitize this photographed contract page.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the words from a screenshot of my 2FA backup codes.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me what the label says in this jar photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Extract the caption text from this meme screenshot.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I took a picture of a train timetable, can you read it?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Read every visible word from the attached scan, don't summarize.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Get me the printed text from this insurance card photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you transcribe the certificate in /sdcard/Documents/cert_photo.jpg?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the tiny text on this electronics box photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "ocr the receipt photo from tonight's dinner",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "What does my mechanic's handwritten invoice photo say?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Copy all the text from this Android screenshot.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the words from a photo of a courthouse notice.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_oriented"
+  },
+  {
+    "prompt": "Please read the event details from this poster image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Pull the lot number and expiry text off this package picture.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Get the writing from the envelope photo, especially the return address.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you read this scanned PDF page image and output the text?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "That photo of the monitor has an error dialog on it; extract the message.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the text painted on the storefront in this street photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need a transcript of what's written on the flipchart image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This picture has mixed print and handwriting; extract all the text you can.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "mixed_content"
+  },
+  {
+    "prompt": "transcribe image pls",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "attached pic has some writing on it—can you pull that out?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you OCR a photo at /mnt/sdcard/Docs/application_form.png?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want the text from the warning label in this photo before I throw the box away.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What's the Wi-Fi password card in this image say?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the appointment time from the clinic slip photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please extract all visible text from the screenshot named Screen_0414.png.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "The whiteboard pic from today's standup has action items on it; transcribe them.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you make out the name on this badge photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me the exact wording from the sign I photographed in the subway.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need to search inside this photographed page, so first convert it to text.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_oriented"
+  },
+  {
+    "prompt": "Pull the poem text from this notebook picture.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the dosage instructions from the prescription label image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's printed on the PCB sticker in this hardware photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Extract all characters from /sdcard/DCIM/Camera/scan_001.webp",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Can you read the faded fax page I photographed?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "ocr /storage/emulated/0/Movies/frame_with_subtitles.jpg",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need the text from a photo of my kid's school notice.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Read the username shown on this screenshot.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me exactly what's written on the protest banner in the image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please pull out the ingredients and allergen text from this cereal box photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you transcribe the handwritten recipe card photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Get the text off this museum placard picture.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I photographed a customs form, extract the text fields for me.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "What does the stamp on this parcel image say?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the text message conversation visible in this screenshot.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Turn the photo of the legal notice into plain text without summarizing.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Please OCR the image in /storage/emulated/0/WhatsApp/Media/receipt_7.jpg",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Can you pull the room number off this hotel sign photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the engraving text from this jewelry close-up.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I only need the handwritten annotations from this scanned page, but just extract all text if that's easier.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "nuanced"
+  },
+  {
+    "prompt": "Find the text in this screenshot from a flight booking app.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "what's written on that tiny sticker lol",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "casual"
+  },
+  {
+    "prompt": "could you read the words on img_8871.jpg",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "need txt out of pic asap",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "convert the writing in this photo to text please",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Read the school bus route notice from this photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Extract the article text from a newspaper clipping image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you read the terminal output shown in this screenshot?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I have a label photo with a long model number; pull the text exactly.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Give me the text from the attached invitation card image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Transcribe this image of a church bulletin.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the text on the roadside detour sign in my photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please extract everything legible from this crumpled receipt image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you OCR an image of an old typewritten letter?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "What does the label under the plant in this photo say?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the comments written in red pen on this document photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Get the wording from the digital signboard in this night photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Turn /sdcard/Books/page_photo.jpg into text.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Need the text from my passport photo page screenshot for a form draft.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you transcribe the code snippet visible in the whiteboard image?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pull all readable text from this package insert photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the apartment number on this buzzer panel photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the text from this photo of a handwritten apology note.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Extract the heading and bullet points from the slide image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I took a pic of a memorial plaque, can you read the inscription?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "OCR the screenshot with the verification code before it disappears from chat history.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Read the warning message shown on the thermostat screen photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please transcribe the entire printed page from the photo, preserving line breaks if possible.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "layout_aware"
+  },
+  {
+    "prompt": "Can you get the text from the food truck menu pic?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "there's text in this image can you grab it",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "really need the words from this scan",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "read everything on this paper pic",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "pull text from screenshot of instagram story",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What does this handwritten postcard say?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Extract the voter information from the mailer photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you read the lot code etched onto this bottle image?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Grab the text from the assembly instructions photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "The app screenshot has a coupon code on it—read the text exactly.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please OCR the image /sdcard/Telegram/telegram_docs/note_scan.png",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Read the handwritten margin notes from this textbook page photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's visible on the LED display in this appliance photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Make a text transcript of this screenshot from Slack.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the document title and first paragraph from the image I uploaded.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_oriented"
+  },
+  {
+    "prompt": "Can you pull the text from a photo of a tombstone inscription?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Extract the text from this signboard even if parts are cut off.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the chalk notes from /storage/emulated/0/Pictures/math_board.jpg",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "ocr the attached invoice image and keep the item names",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What does my kid's permission slip photo say?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Read the words on the conference badge in this selfie crop.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Get the visible text from this e-reader screen photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you transcribe the menu taped to the window in this street pic?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I photographed a return label, pull the tracking text from it.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need all the writing from a screenshot of an app crash popup.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please read the donor plaque names in this image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Take the text off this scanned worksheet.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what does the note on the fridge say in this pic",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "extract txt from /sdcard/tmp/photo1.png",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "ocr this blurry poster maybe??",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "casual"
+  },
+  {
+    "prompt": "can u make out the text on that screen photo",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "Read the invoice number from the photographed paperwork.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pull the text from this comic panel screenshot, speech bubbles included.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you read the tiny care instructions on this clothing tag photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Extract the lyrics written on the notebook page in the image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's written on the taped note in this office-door photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please transcribe the prescription bottle image exactly.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Get the text from the screenshot of the refund confirmation page.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the words from a photo of a seminar agenda slide.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "goal_oriented"
+  },
+  {
+    "prompt": "Read the badge ID from this warehouse photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you OCR the words printed on this shipping-carton photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Extract everything legible from this multilingual notice photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the writing on the cake topper in this picture.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Pull the text from this scanned census form image.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me what the departure board screenshot says.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need text from image of a handwritten grocery receipt, not sure it's very clear.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please read the title page from /sdcard/Documents/thesis_photo.jpg",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "What words can you make out on this faded street poster?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Extract the text from a screenshot of my notes app.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you transcribe the labels in this chemistry lab setup photo?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Get the exact message from this screenshot of a payment failure.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the table text in the photographed report page.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please OCR the attached image of a visa appointment slip.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "what's on the handwritten sign outside the bakery",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "need all readable chars from this pic of a scratched serial plate",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "read the text from image /storage/emulated/0/Download/screen-44.webp",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "pull words from pic of motel rules sign",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you get the text from this screenshot of a code review comment?",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Transcribe the sermon notes from this folded paper photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the text on this restaurant receipt photo, especially the total and tip lines.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the wording from the emergency exit diagram photo.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Extract the text from a game screenshot with dialog boxes.",
+    "labels": [
+      "ocr"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  }
+]

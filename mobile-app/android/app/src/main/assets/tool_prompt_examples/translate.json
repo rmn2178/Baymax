@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Translate 'hello' to French.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How do you say good morning in Japanese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Convert this paragraph to Spanish: I missed the train so I'll be ten minutes late.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put 'please call me when you arrive' into German.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the Italian word for beautiful?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Translate this Chinese menu item into English: 红烧牛肉面",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm meeting a client from Paris tomorrow, can you turn 'nice to finally meet you in person' into French?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Render this sentence in Portuguese: The package should arrive before noon.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make this email readable for my Korean colleague: We need the revised budget by Friday.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Say 'where is the bathroom' in Arabic.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only speak English but this note is in Russian — what does 'Спасибо за помощь' say?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "en espanol por favor: I can't find gate B12.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "to french: dinner starts at seven",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Translate these lyrics to English: 明日はきっと晴れる",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "My grandma only understands Vietnamese, rewrite 'I got home safe, don't worry' in Vietnamese for her.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Swap this text into Hindi: The clinic opens again at 2 pm.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm traveling to Thailand next week and need 'no peanuts please' translated into Thai.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Give me the Dutch version of this sign: Wet floor, use side entrance.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn this recipe step into Turkish so my friend can follow it: simmer until the sauce thickens.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Quick, how do locals in Greece say thank you?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you translate 'meeting moved to 3:30' into Brazilian Portuguese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need this in Polish: Your prescription is ready for pickup.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "What is 'slow down, children crossing' in Swedish?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Translate from English to Ukrainian: The elevator is out of service.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you take 'I attached the signed contract' from English into Romanian?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "business"
+  },
+  {
+    "prompt": "Arabic please: my phone battery is dead.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Translate 'do you accept card?' to Czech.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need 'the wifi password isn't working' in Indonesian.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you convert this to Hebrew: We already paid online.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What's 'boarding begins in twenty minutes' in Korean?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "French translation for 'I left my charger at the hotel'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "searchlike"
+  },
+  {
+    "prompt": "Please translate from English to Japanese: Sorry for the short notice.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "How would you say 'cash only' in Mandarin Chinese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Put 'the file is in the shared drive' into European Portuguese.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Translate this from English into Farsi: Please keep the receipt.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a Norwegian version of 'the museum is closed on Mondays'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Could you make 'I have a reservation under Chen' understandable in Cantonese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Translate from Spanish to English: La farmacia está frente al banco.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "From German to English, what does 'Zutritt verboten' mean?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you turn this into English from French: Je serai en retard de quinze minutes.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Translate this Arabic text to English: ممنوع الوقوف هنا",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "English please for '駅はどこですか'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What does this Portuguese message say in English: Sua entrega saiu para entrega.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Translate from Korean to English: 회의가 취소되었습니다.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This note is in Italian — 'torno subito' — can you tell me in English?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need English for this Thai sentence: ห้องน้ำอยู่ชั้นสอง",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please translate from Russian into English: Мы уже выехали.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What is this in English from Dutch: alleen personeel?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you decode this Greek into English: Η στάση είναι κλειστή σήμερα.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Translate the Vietnamese phrase 'Cảm ơn bạn rất nhiều' into English.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the English meaning of this Turkish line: Lütfen sıranızı bekleyin.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Into English from Hindi: कृपया दरवाज़ा बंद रखें",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "English translation for the Hebrew text 'החשבון כבר שולם'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchlike"
+  },
+  {
+    "prompt": "I got a text that says 'وصلت الشحنة' — what's that in English?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Translate from Mandarin to English: 请在这里签字",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does 'Ponte el cinturón' mean in English?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you translate this to English from Indonesian: kereta terakhir berangkat jam sebelas",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "fr -> en: Je n'ai pas reçu votre facture.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "abbrev"
+  },
+  {
+    "prompt": "es to en, 'mañana confirmamos la hora'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "abbrev"
+  },
+  {
+    "prompt": "Translate this from English to French: Hi Marie, the venue changed, we're now meeting at 18 Rue Cler at 7:15.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "message"
+  },
+  {
+    "prompt": "Please put this babysitter text into Spanish: Ethan already ate, but he may ask for another bottle before bed.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "message"
+  },
+  {
+    "prompt": "Turn my Slack reply into German: I merged the patch but staging still fails on login.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Can you translate this line to Japanese for customer support: We issued the refund to the card ending in 0421.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "business"
+  },
+  {
+    "prompt": "Need this wedding RSVP note in Italian: We'd love to come, and our daughter Sofia will join us.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Make this text message Polish: running 5 min late, start without me if you need to.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "message"
+  },
+  {
+    "prompt": "Translate my apology into Korean: Sorry I missed your call, I was in the subway.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "I need to send my landlord a note in Portuguese: the washing machine is leaking again.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you put this into Arabic for our driver: we're outside terminal 2 near pillar C.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Translate to Dutch: If the package arrives, please leave it with the neighbor in 4B.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write this in Turkish so my cousin understands: Aunt Leyla's train gets in at 21:40.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Can you make this invitation line Greek: casual dinner at our place this Saturday around eight?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Translate this note for a babysitter into Romanian: Nora is allergic to strawberries.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "I'd like 'please text me when you're downstairs' in Ukrainian.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make this event update readable in French: doors open at 6, show starts at 7:30 sharp.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "event"
+  },
+  {
+    "prompt": "Can you translate this clinic reminder to Spanish: don't eat anything after midnight before the scan.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Need a Japanese version of 'we can reschedule for next Tuesday if that's easier'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "business"
+  },
+  {
+    "prompt": "Please convert this invoice note to German: payment due within 14 days of receipt.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "business"
+  },
+  {
+    "prompt": "Translate for my in-laws into Vietnamese: the baby finally slept through the night.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Can you turn this into Hebrew: your table will be ready in about twenty minutes?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "hospitality"
+  },
+  {
+    "prompt": "Portuguese please — 'the movers are delayed because of traffic on the bridge'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need this translated to French for Airbnb: the key is in the lockbox beside the blue gate.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Turn 'we found your passport at the front desk' into Thai.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you translate my support message into Indonesian: please clear the app cache and try signing in again.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need 'Julia sent the revised deck this morning' in Swedish.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Write this package handoff note in Czech: fragile glass inside, do not tilt.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shipping"
+  },
+  {
+    "prompt": "Can you put this school absence note into Italian: Leo has a fever and won't attend class today.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "school"
+  },
+  {
+    "prompt": "Need Arabic for 'my daughter is sleeping in the stroller'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Translate to Korean: the code is in the email I sent at 9:12 am.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "For a museum guide, how would 'photography without flash is allowed' sound in French?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make 'I'll meet you by the red sculpture near the fountain' Portuguese.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Can you translate a sentence into Serbian for me: the hostel kitchen closes at midnight.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "travel"
+  },
+  {
+    "prompt": "Need this rendered in Malay: your appointment has been moved to room 304.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "medical"
+  },
+  {
+    "prompt": "Translate 'the app keeps logging me out after Face ID' into German.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can u translate 'i'm at the back entrance' into french real quick",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "spanish pls: forgot my wallet at ur place",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need japanese for 'table for 2 under Mason' thx",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "translate to arabic dont ring bell baby sleeping",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "french?? 'train delayed bc of strike'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "plz put this in korean: send location when u land",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "german version of 'invoice attached'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "italian for 'kitchen closes in 10 mins'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what's 'we're already inside' in greek lol",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "into english pls: merci pour votre patience",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "cn u translate this russian sign to english: вход только для персонала",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "portuguese por favor 'wifi cuts out after 11'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "hindi pls, 'dad is waiting in the car'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "translate this to dutch asap: package left in lobby",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "english? 'Aufzug außer Betrieb'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need turkish for 'can i get the check' ty",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "romanian version: sorry phone was on silent",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u make this thai: no shellfish, allergy issue",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "ukrainian plz 'mom is out of surgery and doing okay'",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "translateeeee to french: i'll send the qr code in a sec",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How would a barista in Seoul understand 'oat milk, no syrup' in Korean?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I'm on a train in Prague and need 'is this seat taken?' in Czech before the conductor comes by.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "For a hotel in Tokyo, translate 'could I get two extra towels for room 814?' into Japanese.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Make this sound right in Spanish for a taxi driver: please drop me near the side entrance, not the main gate.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Need German for 'the stroller folds if you pull this latch'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Can you translate 'we're celebrating her birthday tonight' into Greek?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "For a pharmacist in Lisbon, what's 'these tablets make me dizzy' in Portuguese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "I need to ask my Airbnb host in French: does the heater work in the bedroom?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Translate this for a food allergy card into Italian: contains sesame and may contain nuts.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "How do I say 'the baby needs warm water for the bottle' in Arabic?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Turn 'I think I got on the wrong bus' into Vietnamese.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Could you make this note Swedish: please leave the parcel behind the planter if nobody answers.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "delivery"
+  },
+  {
+    "prompt": "Need this translated into Korean for school pickup: I'm Emma's uncle, not her dad.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Translate 'we only have a peanut-free option left' to Thai.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "hospitality"
+  },
+  {
+    "prompt": "What's 'please keep your receipt for customs' in Japanese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you convert 'the charger is in the top drawer beside the sink' into Dutch?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need Turkish for 'our table is under the name Aylin'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "hospitality"
+  },
+  {
+    "prompt": "Translate for my neighbor into Polish: the plumber will come between 1 and 3.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "home"
+  },
+  {
+    "prompt": "I'd like this sentence in Indonesian: tap the screen twice to wake the device.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please put 'the conference room moved to level minus one' into French.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Translate 'we can split the bill three ways' into Spanish.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "For a bike shop in Berlin, how would you say 'the rear brake is rubbing' in German?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need Romanian for 'the child seat clicks into place here'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Translate this to Japanese for a coworker: deploy is blocked until the migration finishes.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you phrase 'the dog is friendly but nervous around loud noises' in Italian?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "home"
+  },
+  {
+    "prompt": "Need a natural-sounding Korean version of 'we're seated on the patio'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What would 'I'm here to pick up order 5482' look like in Portuguese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Translate from English to French: The SIM tray opens with the pin in the box.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you put this in German from English: the update installs overnight while the tablet is charging.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need Spanish for 'press and hold the side button until the logo appears'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Translate this setup step to Japanese: connect the sensor cable before powering on the unit.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "French translation please: the CSV export omits archived records by default.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you make this Linux-ish note readable in Korean: run the script with sudo after editing config.yaml.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Turn 'the app asked for Bluetooth permission to find the printer' into Dutch.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need Italian for 'the QR scanner works only in landscape mode'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Translate this device warning into Turkish: low battery may interrupt firmware update.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put this support line into Arabic: please uninstall version 3.2.1 before installing the beta.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you translate into Portuguese: the camera permission is required to scan the receipt?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Japanese for 'tap Settings > Notifications > Critical alerts'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Translate from English to German: package com.example.sync failed to compile after the SDK bump.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need French version of 'share logs from the TestFlight build if the crash happens again'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you put 'please restart the router, then reopen the app' into Hindi?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Translate this from English to Korean: the access code expires after one use.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "security"
+  },
+  {
+    "prompt": "How do I say 'the NFC reader isn't detecting my card' in Japanese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need Swedish for 'screenshot the error banner and send it to support'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Translate into Spanish: this USB-C hub gets hot but that's expected under load.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you turn this into Japanese from English: the hearing aid app pairs only after location is enabled.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Translate 'the MRI starts in about fifteen minutes' into Arabic.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Please put this discharge note into Spanish: call us right away if the fever goes above 38.5.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Need Korean for 'take one tablet after dinner for five days'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Can you translate this clinic check-in phrase to French: my insurance card is in the car.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "How would 'I'm allergic to penicillin' be said in German?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Turn 'please sanitize your hands before entering' into Italian.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Translate from English to Japanese: the sample must stay refrigerated.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Need Portuguese for 'the doctor is running about half an hour behind'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Can you make this sentence Thai: does this cream contain any steroids?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Translate this prescription label into English from Spanish: tomar con comida",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "What's 'the results will be uploaded to the patient portal tonight' in Polish?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Could you put 'please breathe normally and stay still' into Vietnamese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Need Turkish for 'the bandage should stay dry for 24 hours'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Translate to Arabic: the nearest urgent care is two blocks east.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Can you make this Romanian: your next dose is tomorrow morning after breakfast.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Need Hindi for 'this medicine may cause drowsiness'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Translate from English to French: emergency exit only, alarm will sound.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "signage"
+  },
+  {
+    "prompt": "What is 'keep refrigerated after opening' in Japanese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Could you translate 'mind the closing doors' into German?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "transit"
+  },
+  {
+    "prompt": "Need the Spanish wording for 'maximum occupancy 12 persons'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "signage"
+  },
+  {
+    "prompt": "Turn 'employees must wash hands before returning to work' into Korean.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "signage"
+  },
+  {
+    "prompt": "Translate into Italian: no outside food or drink beyond this point.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "signage"
+  },
+  {
+    "prompt": "What's the French translation of 'quiet zone, phone calls prohibited'?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please put this elevator notice into Portuguese: use stairs during fire alarm.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "signage"
+  },
+  {
+    "prompt": "Need Dutch for 'do not feed the animals'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "signage"
+  },
+  {
+    "prompt": "Translate to Thai: platform changes are announced overhead.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "transit"
+  },
+  {
+    "prompt": "Can you make 'returns accepted within 30 days with receipt' Greek?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "retail"
+  },
+  {
+    "prompt": "Need Ukrainian for 'slippery when wet'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "signage"
+  },
+  {
+    "prompt": "Translate from English to Swedish: pull to open in case of emergency.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "signage"
+  },
+  {
+    "prompt": "How do you say 'authorized personnel only' in Romanian?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Put 'wait behind the yellow line' into Malay.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "transit"
+  },
+  {
+    "prompt": "Translate this warning into Arabic: contents may be hot.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "signage"
+  },
+  {
+    "prompt": "Need French for 'scan ticket here'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you convert 'please queue on the right' to Japanese?",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Translate 'left luggage closes at 22:00' into German.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "transit"
+  },
+  {
+    "prompt": "I have a poem line in Welsh, can you tell me what it means in English: Byddaf yma hyd y bore.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "literary"
+  },
+  {
+    "prompt": "Translate this Icelandic caption to English: Veðrið breyttist allt í einu.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you put 'The sea keeps its own counsel' into Spanish? It's for a zine.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "literary"
+  },
+  {
+    "prompt": "Need an English translation of the Latin phrase 'per aspera ad astra'.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Translate this old-timey sentence into French: Tonight the lanterns burn low.",
+    "labels": [
+      "translate"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "literary"
+  }
+]

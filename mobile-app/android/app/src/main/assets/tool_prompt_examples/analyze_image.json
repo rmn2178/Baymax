@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Describe what's in this photo I just took.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you analyze the image at /sdcard/DCIM/Camera/IMG_0042.jpg?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What do you see in this screenshot?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Look at this picture and tell me what's happening.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Identify the objects in this photo for me.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What breed of dog is in this picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Is there any text visible in this image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Read the label in this photo.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Can you tell me what plant this is from the photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I took a picture of my fridge, tell me what ingredients are in it.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check the picture and tell me if the baby looks asleep.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Analyze this photo of my receipt and tell me the total.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Vision check on this image please.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Look at the outfit in this picture and tell me the main clothing pieces and colors.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "From this dashboard photo, which warning lights are visible and what text can you read?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the handwriting in this scanned note.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Describe the scene in this image as accessibility alt text.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "accessibility"
+  },
+  {
+    "prompt": "I took a photo of a menu in Italian, tell me what dishes it lists.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "translation_like"
+  },
+  {
+    "prompt": "What monument is in this photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Analyze image_url https://images.example.com/cat-window.jpg and say what you notice.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "For /storage/emulated/0/Pictures/Plants/leaf_77.png, describe any visible spots, holes, or discoloration on the leaves.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me if this screenshot shows an error message and what it says.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Can you read the serial number from this equipment photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Please inspect this whiteboard photo and summarize the handwritten tasks.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Is the shirt in this pic navy or black?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "What visible features does this sneaker have? photo attached",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "look at /sdcard/Download/receipt_march.jpg and pull out the total + date",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Could you caption this image for someone who can't see it?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "accessibility"
+  },
+  {
+    "prompt": "Do you see any mold in this bathroom picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please analyze the attached screenshot and tell me which app this is.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What kind of bug is on this windowsill photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you read the dosage instructions on this medicine bottle image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "I snapped my circuit board, can you spot any burnt component?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What food is on this plate?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Is this banana bread underbaked from the photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Question about image_url: https://cdn.example.org/menu/rome-lunch.jpeg — can you translate the visible items?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Tell me whether the person in this photo is wearing glasses.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "specific"
+  },
+  {
+    "prompt": "In this screenshot, which button or tab looks selected?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Read the receipt image and tell me how much I spent on coffee.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Can you inspect this plant photo and say if it's a monstera or philodendron?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Analyze my pantry picture and list anything that looks expired or dented.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What does the handwritten sticky note in this image say?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "In this photo of my dashboard, which warning icon is lit?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Do you recognize the landmark in this vacation pic?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "What's in the image at file path /data/user/0/com.app/cache/share/sign.png?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Image analysis requested: /sdcard/Pictures/outfit_today.jpg. What clothing items are visible?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you describe the cat's posture in this photo and whether it looks relaxed or tense?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I uploaded a screenshot of a chat, can you tell me the unread count?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What breed does this dog look like from the picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please examine this photo and count the oranges on the table.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "counting"
+  },
+  {
+    "prompt": "What text is visible on the road sign in this picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Can you analyze the image and tell me whether it's day or night?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "there's a pic of a wasp nest on my porch. can you describe how big it looks and where it's attached?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read this scanned form and tell me the appointment date.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What hairstyle is the person in this image wearing?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "See attached photo of my fridge door magnets — can you read the phone number on the note?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What app is open in this screenshot from my Android phone?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Analyze /sdcard/DCIM/Screenshots/IMG_7788.png and summarize the visible error.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you identify the flower in this picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Does this receipt photo show a tip line, and if so what amount is written?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Describe the room style in this photo and mention the most noticeable furniture.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "subjective_visual"
+  },
+  {
+    "prompt": "Tell me what's going on in this CCTV still.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you read the expiration date on this yogurt lid photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "I have an image of a store shelf, which cereal boxes are on the top row?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "inventory"
+  },
+  {
+    "prompt": "Question for the image: are the baby's eyes open or closed?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What kind of car is this from the front grille photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please inspect this handwritten recipe card and type out the ingredients.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Do you see any cracks in this bike helmet photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "safety"
+  },
+  {
+    "prompt": "What city skyline is shown in this image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Analyze the attached photo and tell me if the steak looks medium rare.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Is there a QR code visible in this screenshot?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Look at this image and tell me the main colors in the outfit.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fashion"
+  },
+  {
+    "prompt": "Can you figure out what brand logo is on this shoe photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "What animal left these tracks? photo attached",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I sent a photo of my thermostat display — what temperature does it show?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Could you analyze this conference slide screenshot and tell me the chart title plus the legend categories?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What's written on the postcard in this image? handwriting is messy",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Check if this image contains any visible email address.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Can you tell whether the traffic light in the photo is red or green?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's the monument/building in the background of this selfie?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please describe this meme screenshot in plain words.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "There's a photo of a rash on my arm — can you describe what it looks like?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "sensitive"
+  },
+  {
+    "prompt": "Read the ingredients label from this cereal box picture.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "On this trading card photo, can you read the card name and HP?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Can you look at this invoice photo and find the invoice number?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What does the warning banner in this screenshot say?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "photo url is https://img.example.net/uploads/dashboard-light.webp, which warning icon is visible and what text appears near it?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need an alt-text style description of this family beach photo.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "accessibility"
+  },
+  {
+    "prompt": "Analyze this pantry shelf image and list the canned goods you can see.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "inventory"
+  },
+  {
+    "prompt": "Does the image show a cracked phone screen or just reflections?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you identify the insect in /sdcard/Pictures/bugs/IMG_9090.jpg?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "In this chart screenshot, which bar is tallest and what label is under it?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What's displayed on this smartwatch screen screenshot?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Could you tell me if the person in the picture is wearing a uniform?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What fruit tree is this from the leaves and blossoms in the photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Analyze this image for me: do the clouds look stormy?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "weatherish"
+  },
+  {
+    "prompt": "Can u read this note from the pic? my camera was kinda blurry",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tell me what is in https://example.com/uploads/fridge-inside.png",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What logo is on the truck in this picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Is there any handwriting on this whiteboard photo, and what does it say?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Please inspect the screenshot and tell me whether the app is in dark mode or light mode.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What kind of mushroom is this in the forest photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you describe the facial expression in this portrait?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Analyze the image_path /storage/emulated/0/Download/menu_italian.jpg and tell me what desserts are listed.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "In this kitchen photo, which object is closest to the sink?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "spatial"
+  },
+  {
+    "prompt": "Does this photo show a filled-out form or just a blank sheet of paper?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you count how many pills are visible in this blister-pack photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "counting"
+  },
+  {
+    "prompt": "I'm sending a screenshot of a login page error, can you read the exact message?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What species of bird is on this feeder photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the tattoo text in this image.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What kind of plant pot style is this from the picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "design"
+  },
+  {
+    "prompt": "Check the attached picture and tell me whether the stove burner is on.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "safety"
+  },
+  {
+    "prompt": "Can you see if there are peanuts listed on this ingredient label photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What place is shown in this postcard scan?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Analyze this screenshot and tell me if it's from WhatsApp or Telegram.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "help me w this pic — is that mold on the bread or just flour?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Could you inspect the image and read the room number on the door placard?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "In this microscope photo, describe the main shapes, colors, and patterns you can see.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "This is a screenshot of my banking app; which account card is selected and what balance is visible?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What kind of cheese is this from the rind and color in the photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please analyze the attached image and tell me if anyone is wearing a helmet.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you transcribe the handwritten grocery list from this image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Describe this image in one clean sentence for alt text.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "accessibility"
+  },
+  {
+    "prompt": "What's the error code in the screenshot I attached?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Can you tell if this avocado looks ripe from the cut-open photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "image_path=/sdcard/Movies/frame_0012.png what scene is this frame showing?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read the boarding pass photo and tell me the gate number.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What team logo is on the cap in this picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you identify the pastry in this bakery case photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Look at this screenshot and say whether location services are on.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What's the name of the medicine shown on this bottle photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "I have a photo of a monument at night, do you know which one it is?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you inspect this apartment photo and point out the furniture you see?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "inventory"
+  },
+  {
+    "prompt": "Please read the date on this prescription label image.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "In this desk photo, is the blue mug to the left or right of the laptop?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "spatial"
+  },
+  {
+    "prompt": "Is the dog in this image a husky or malamute?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Analyze my screenshot and tell me which settings page I'm on.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Can you read the wifi password written on this cafe sign photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What painting is printed on this museum postcard image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "There's a photo of my sink plumbing, can you spot where it's leaking?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please look at the attached room photo and say if the window is open.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "what's this flower? pic from my mom's garden",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Tell me if this screenshot has a two-factor code visible.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Can you examine the image and tell me what language the sign appears to be in?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "translation_like"
+  },
+  {
+    "prompt": "What kind of pastry/dessert is in this pic?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Read the score shown on this scoreboard photo.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "I attached a photo of my closet, which jackets are visible?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "inventory"
+  },
+  {
+    "prompt": "Could you describe this landscape photo for a blind friend?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "accessibility"
+  },
+  {
+    "prompt": "From the coin photo showing both sides, can you read the year and denomination if visible?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Analyze this image URL and tell me if there is any readable street name: https://maps.example.com/snaps/intersection-44.jpg",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you read the hotel bill photo and tell me the checkout date?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Which warning light is on in this motorcycle dashboard pic?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "In this ultrasound screenshot, what text labels or measurements are visible on the image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "sensitive"
+  },
+  {
+    "prompt": "Look at this screenshot and tell me the song title and artist shown on screen.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Can you identify the tree from this bark-and-leaf photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "please tell me what this handwritten note says, the cursive is awful",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What menu items can you read from this food truck photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Analyze the picture and tell me if anyone is holding an umbrella.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What's the make of the car in this emblem close-up?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the text in this screenshot popup.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Can you tell whether this bread loaf is burnt from the image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "I'm sharing a screenshot of package tracking, what's the current status?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What is the object circled in red in this photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you analyze this shelf photo and count the wine bottles?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "counting"
+  },
+  {
+    "prompt": "What brand is this handbag from the logo plate in the image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the calorie info on this nutrition label picture.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Do you see a stop sign anywhere in this dashcam image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Describe the mountain in the background of this hike photo, including whether the peak looks snowy or rocky.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "what does the note on the package say? image is kinda tilted",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Look at /sdcard/Pictures/Camera/plant_bug.jpeg and tell me what pest is on the leaf.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Tell me whether this screenshot is showing battery saver mode.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Please inspect the photo and tell me if the eggs look cracked.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you read the headline in this newspaper photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What style of dress is shown in this image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fashion"
+  },
+  {
+    "prompt": "Analyze the attached receipt pic and tell me the merchant name.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What's on the computer screen in this photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you describe the room layout from this apartment listing image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "design"
+  },
+  {
+    "prompt": "What species is this succulent from the close-up photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the text from this handwritten thank-you card image.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "Is this screenshot from Gmail or Outlook?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What can you tell me about the damage in this bumper photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you analyze this image and tell me if the traffic lane is blocked?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the name badge in this conference photo if it's legible.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "I sent a picture of a spice jar — what spice does the label say?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What landmark is shown on this postcard from Paris?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you look at the screenshot and tell me how many browser tabs are open?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Describe this attached picture briefly.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Is there any visible bruising on this apple in the photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "What does the banner text say in the top of this screenshot?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "Analyze the image_url https://cdn.shop.example/items/shoe123.jpg and identify the shoe style.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you tell me what's written on the chalkboard menu in this cafe photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What breed might this cat be, based on the picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "i attached a pic of my dashboard, which light is freaking out lol",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you transcribe the note stuck on the refrigerator from this image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What fruit is in this image?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Please analyze this screenshot and tell me whether Bluetooth is on.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "screenshot"
+  },
+  {
+    "prompt": "What ingredients can you spot in this soup photo?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Read the address visible on this parcel label image.",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ocr_like"
+  },
+  {
+    "prompt": "What's happening in the image from /storage/emulated/0/DCIM/Camera/20260413_221455.jpg?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you identify the logo in this blurry storefront picture?",
+    "labels": [
+      "analyze_image"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  }
+]

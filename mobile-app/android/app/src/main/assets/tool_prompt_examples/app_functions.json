@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Which installed apps match podcast and what launcher activity or deep-link scheme does each one expose?",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find installed apps matching music and include any supported deep-link schemes.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have anything installed for boarding passes or airline check-in?",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search my apps for package names containing chrome",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "any app here that looks like a habit tracker",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Discover installed apps matching 'bank'.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you see whether I have more than one notes app installed",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "look for apps with telegram in the package or title",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I need something on the phone that can open PDFs, what's installed?",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Find launcher apps related to fitness or running",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me apps whose package starts with com.google.android",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Do I have a scanner app or anything named scan?",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Search installed apps for 'wallet'",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which apps here look like they handle food delivery?",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you discover apps matching the word camera",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need all launcher apps that mention maps",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Find anything installed for meditation, sleep sounds, or mindfulness",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "indirect"
+  },
+  {
+    "prompt": "apps w/ package name com.whatsapp or similar?",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "technical"
+  },
+  {
+    "prompt": "See if this phone has an app for parking meters",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "List apps matching 'photo' and include what activity they'd open with",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "which installed app names contain alexa",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I'm trying to remember the package for Instagram, can you search installed apps for insta",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Discover every launcher app related to messaging",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What on this device looks like a VPN app?",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "find apps for grocery lists maybe todo maybe shopping idk",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "messy"
+  },
+  {
+    "prompt": "Search local apps for reader, kindle, books, that sort of thing",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you scan installed apps for package fragments 'org.telegram'",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want anything with crypto in the title or package",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do we have a weather app installed or am I imagining it",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Find apps matching the query 'edu'",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "show launcher apps that could maybe open mailto links",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a quick discovery pass for apps related to music lessons",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Check whether com.android.settings is present among launchable apps",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "hmm search apps for spotify / music / audio stuff",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Launch the Spotify package directly via an Android intent.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Google Maps through a navigation deep link to the airport.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch the WhatsApp package with an Android intent.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start the calculator package from Android app functions.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "natural"
+  },
+  {
+    "prompt": "Deep-link into the Uber app to request a ride.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this URI in the browser: https://example.com/reset?token=9x2",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Fire an ACTION_VIEW intent for tel:5551234",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch Spotify with spotify:playlist:37i9dQZF1DXcBWIGoYBM5M",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Launch Android Settings straight to the Bluetooth screen via intent.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you open youtube to https://youtube.com/watch?v=dQw4w9WgXcQ",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Launch com.android.chrome",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open geo:37.7749,-122.4194 in whatever app handles maps",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the app screen for package com.google.android.gm",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open mailto:support@baymax.com using an intent",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Jump into Instagram if its deep link instagram://camera works",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use android.intent.action.VIEW for tg://resolve?domain=durov",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch the Chrome activity com.google.android.apps.chrome.Main",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open the notes app to a new-note screen if it has one",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "start google maps on navigation mode to 1 Infinite Loop cupertino",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Can you deep link into YouTube Shorts for this URL",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open settings with an android.settings action for Wi-Fi",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch the package com.whatsapp and target Main if possible",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Just open Pocket to save mode for this article",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Open the Calendar app using whatever deep link or package launch it supports for events.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "hedged"
+  },
+  {
+    "prompt": "Need Chrome on this exact page, don't just search it: https://news.ycombinator.com",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Tap me into the phone dialer for tel:18005551212",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "launch this custom scheme pls whatsapp://send?text=hey",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "messy"
+  },
+  {
+    "prompt": "Go to maps with geo:0,0?q=coffee+near+union+square",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Try opening vnd.youtube://dQw4w9WgXcQ in the YouTube app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open com.google.android.apps.maps/com.google.android.maps.MapsActivity",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want to jump straight into a specific screen of an app instead of the home screen",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "start browser intent for http://192.168.1.1",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "pls open android settings bluetooth page",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Launch whatever can handle google.navigation:q=JFK Airport",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send structured extras to my notes app to create a note titled Groceries with body eggs and milk",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Push this article to Pocket app with the URL and title",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Send text/plain data to com.whatsapp with message 'running 10 late'",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you pass extras into the reminder app: title dentist, time tomorrow 9am",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use ACTION_SEND to send JSON-ish data to my automation app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send a boolean extra named urgent=true to the package com.example.notes",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to open a to-do app and hand it task=buy batteries, list=errands",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send this PDF URI and mime application/pdf to my printer app package",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Route a subject and body into Gmail via intent extras",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pass song=Holocene and artist=Bon Iver into a music app that accepts extras",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you send structured data to com.baymax.notes so it drafts a note for tomorrow's standup",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "ACTION_SEND to Telegram with text hello from the app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Give my scanner app an extra for output_format=pdf and auto_crop=true",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "send extras to app package com.example.todo pls title=pay rent priority=1 pinned=true",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "messy"
+  },
+  {
+    "prompt": "Open the journaling app with fields mood=tired and text='long day but okay'",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I want to hand an image/* uri to Instagram using an intent, not just generic share",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send package com.google.android.gm a draft with EXTRA_SUBJECT set to invoice and some body text",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you pass lat and lng extras into a ride app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need to populate another app with customer_id 4821 and vip false",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use android.intent.action.SEND with mime text/plain and extras note=call mom",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send a share intent directly to Slack package with channel-ish text in the payload",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Put together intent extras for a QR app: text=wifi:S:guest;T:WPA;P:hello123;;",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "weird"
+  },
+  {
+    "prompt": "Can you feed this URL and title to my read-later app instead of opening it",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "pass 'dark mode bug' plus severity=2 into the feedback app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Send a note creation request to whatever package is com.evernote with title Meeting and body attached",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need an intent with mime type text/calendar and extras for an .ics receiving app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Push the contact card URI to my CRM app package",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send text and a couple of numeric extras to an Android app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "broad"
+  },
+  {
+    "prompt": "ship this data to com.example.fieldapp: site_id=77, offline=true, worker=maya",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "send structured extras to the recipe app so it opens imported ingredients",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Need to prefill a support ticket app with category billing and customer 99801",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "uh send this plain text blob to my notes package, don't use chooser",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "messy"
+  },
+  {
+    "prompt": "Query the contacts content provider for all names.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read rows from content://sms/inbox",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you query content://contacts/people and just return display names",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me the first 10 rows from content://com.android.calendar/events",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pull recent SMS inbox entries from the content provider",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Query content://call_log/calls where type = missed",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want to inspect what columns come back from content://contacts/phones",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read my calendar provider for today's events",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you hit content://downloads/my_downloads and list a few rows",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Query content://media/external/images/media for the latest images",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "read contacts provider names + phone numbers if available",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Run a content query on content://sms with projection address,body,date",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Search a content provider URI for entries matching Maya",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you query content://browser/bookmarks maybe, if Android still exposes it",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "hedged"
+  },
+  {
+    "prompt": "Need rows from content://com.android.calendar/reminders with a small limit",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the first twenty records from content://contacts/ and show all columns",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Use selection display_name = ? against the contacts provider for Alex",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read content://sms/inbox but only a few, I'm debugging something",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "query provider uri content://com.whatsapp.provider.media/items",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you inspect content://settings/system",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "I need a content resolver style read from content://media/external/audio/media",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Look up all contact rows where the display name contains Priya",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "run query on content://call_log/calls projection number,date,duration limit 5",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pull from content://com.android.contacts/data and don't overdo it",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can we read content://sms/draft to see if anything is there",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Query this provider URI and use selection args for date > yesterday somehow: content://com.android.calendar/events",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "messy"
+  },
+  {
+    "prompt": "Show rows from a content provider for my images, probably under media external",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "content query pls content://contacts/phones filter name Sam",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Read from content://com.android.calendar/ with default sort order",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you probe a provider URI for installed contacts data without opening the contacts app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to dump a few rows from content://sms/sent",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Try querying content://downloads/all_downloads; I know permission might fail",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "aware"
+  },
+  {
+    "prompt": "Fetch a limited sample from content://media/external/video/media",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Would content://com.android.contacts/raw_contacts give us anything useful? query that",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Share this text to Telegram.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send this photo to Instagram.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share this image to the chooser so I pick the target.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you send this article URL to Pocket",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share 'running late, start without me' directly to WhatsApp",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need this PDF sent to Gmail as an attachment",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Share this text with the Android chooser so I can pick the destination app.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Push this meme image to Discord app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Share the file content://media/external/images/media/551 to Slack",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Send this snippet to whichever messaging app can handle it",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Share plain text 'gate changed to B12' to com.whatsapp",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you send a screenshot URI to Telegram, not just text",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "chooser share for this receipt photo pls",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Share my boarding pass image with my wife through any app I choose",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Share this caption and image straight to the Instagram package if it can accept them.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Send this markdown-ish text to my notes app via share",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use ACTION_SEND with mime text/plain to target package org.telegram.messenger",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you share this mp3 file to Drive",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want the chooser for this URL so I can pick Chrome or Pocket or whatever",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share this contact card file to Gmail",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "Send the text 'table for 4 at 8?' to Messages",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Quick share this png to Signal",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Share to chooser: https://baymax.com/invite/abc123",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "push this epub file over to Kindle app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you route this image/* URI into Instagram Stories",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "share this to x/twitter app if installed",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "Need to hand off a .vcf file to Contacts or whoever can import it",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send this long apology text to Telegram because SMS will mangle it",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Share this document uri with the chooser, I don't know the app yet",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "ACTION_SEND a JPEG to com.instagram.android",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you share a text quote straight into Slack package",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "send file:///sdcard/Download/menu.pdf to Gmail maybe",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "messy"
+  },
+  {
+    "prompt": "Open share sheet for this note so I can pick Keep or Drive",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Share both the text and target app if possible: send this message to WhatsApp",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "List launchable activities in com.android.chrome.",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What activities does com.whatsapp expose?",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show all activities for package com.google.android.apps.maps",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the activity names inside com.instagram.android",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you enumerate activities for com.google.android.gm",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get every activity class in com.android.settings",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List exported activities for package org.telegram.messenger",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Which activity would Chrome launch with? inspect the package",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the launcher/activity inventory for com.spotify.music",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "show activities in package com.google.android.youtube pls",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "messy"
+  },
+  {
+    "prompt": "Can you inspect package com.google.android.contacts and dump activity labels too",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Tell me whether com.android.chrome has a Main activity I can target",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Read activity metadata for com.google.android.apps.chrome",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want all activity class names from the Maps app before I try a component launch",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "List package activities for com.google.android.calendar",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you check if package com.example.fakeapp even has registered activities",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Need activity_count for com.android.settings",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What screens are available in com.spotify.music from the package manifest side",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "show me the activities in com.google.android.apps.photos",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Enumerate all activities for package com.google.android.apps.docs",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to know the exact activity class inside the Gmail app",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "package inspect -> activities for com.twitter.android",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you list activities for com.x.android if that's the installed package now",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check com.android.chrome for exported=false stuff too",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "List activity names and labels in com.google.android.keep",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "specific"
+  },
+  {
+    "prompt": "Before launching by component, show me what activities exist in com.whatsapp",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "get activities for package com.google.android.apps.messaging",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need an activity list from com.google.android.apps.maps because package-only launch is being weird",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "com.android.settings activity dump",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you inspect the package com.google.android.calculator for launchable screens",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me every Activity class under org.mozilla.firefox",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What are the available activities in the Chrome package on this device?",
+    "labels": [
+      "app_functions"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  }
+]

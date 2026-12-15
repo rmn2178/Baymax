@@ -1,0 +1,79 @@
+appId: com.baymax.app
+---
+# E2E: Smoke test — skip onboarding, config sections collapsed, chat works
+- launchApp
+
+# Handle onboarding — skip through all steps
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      # Step 0: Welcome
+      - tapOn: "Get Started"
+      # Step 1: Provider Setup
+      - extendedWaitUntil:
+          visible: "Skip for now"
+          timeout: 5000
+      - tapOn: "Skip for now"
+      # Step 2: Voice Setup
+      - extendedWaitUntil:
+          visible:
+            id: "onboarding-skip-voice"
+          timeout: 5000
+      - tapOn:
+          id: "onboarding-skip-voice"
+      # Step 3: Permissions — need to scroll to find Continue
+      - extendedWaitUntil:
+          visible: "Permissions BAYMAX needs"
+          timeout: 5000
+      - scrollUntilVisible:
+          element:
+            id: "onboarding-continue"
+          direction: DOWN
+          timeout: 10000
+      - tapOn:
+          id: "onboarding-continue"
+
+# Wait for main app
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 30000
+
+# ── Navigate to Config ──
+- tapOn:
+    id: "dock-tab-config"
+- extendedWaitUntil:
+    visible:
+      id: "config-screen"
+    timeout: 15000
+
+# All CollapsibleSections should be collapsed by default
+- assertVisible: "How BAYMAX Thinks"
+- assertVisible: "How BAYMAX Sees"
+- assertVisible: "How BAYMAX Speaks & Listens"
+
+# ── Navigate to Chat ──
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 15000
+
+- tapOn:
+    id: "chat-input"
+- inputText: "ping"
+
+# Wait for send button
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 5000
+- tapOn:
+    id: "chat-send-button"
+
+# Verify user message appears
+- extendedWaitUntil:
+    visible: "ping"
+    timeout: 5000

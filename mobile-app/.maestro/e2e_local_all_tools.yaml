@@ -1,0 +1,84 @@
+appId: com.baymax.app
+name: "Local Qwen3.5-0.8B — all tools one by one"
+---
+- launchApp:
+    clearState: false
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# ═══ 1. Battery ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What is my battery percentage right now?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 2. Date/time ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What time is it?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 3. System info ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "Tell me my phone model and Android version"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 4. Volume ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What is the current volume?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ 5. Storage ═══
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "How much disk space is free?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ═══ No garbage on screen ═══
+- assertNotVisible:
+    text: "<|tool_call_end|>"
+- assertNotVisible:
+    text: "[{'type'"

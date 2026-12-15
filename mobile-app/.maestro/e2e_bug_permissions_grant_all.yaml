@@ -1,0 +1,39 @@
+appId: com.baymax.app
+---
+# TEST: Permissions panel shows correctly, Allow All works
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 15000
+
+# Go to Config
+- tapOn:
+    text: "Config"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# Expand Permissions section
+- tapOn:
+    text: "Permissions"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Scroll to show permissions content
+- swipe:
+    direction: UP
+    duration: 500
+
+# When all granted: should show checkmark, not a broken toggle
+- assertVisible:
+    text: ".*Permissions Granted.*"
+    optional: true
+
+# Individual permissions should be visible
+- assertVisible:
+    text: "Microphone"
+- assertVisible:
+    text: "Notifications"
+
+- takeScreenshot: /tmp/perm_test_final

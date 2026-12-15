@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "My hands are full and I just need com.google.android.gm opened from the package, not by tapping around the launcher.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Before we record the demo for Nina, put com.google.android.apps.maps on screen so the route is already visible when the capture starts.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'm testing a flow on a Pixel in the kitchen and need com.spotify.music launched first because the next step assumes the app is already in front.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For the support call in ten minutes, can you bring com.microsoft.teams to the foreground using the app package?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please open com.android.chrome directly; the home screen is cluttered and I don't want to hunt for the icon again.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "We paused the automation after login, so now just start io.sample.notes.debug and leave it in the foreground for the next tap sequence.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you get org.mozilla.firefox open from its package identifier? I'm comparing it side by side with Chrome on this device.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I dropped the phone stand and don't want to fumble through folders — just launch com.google.android.youtube.music for me.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "The tester in Berlin said the next case begins in Settings, so open com.android.settings before I hand the device over.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you start com.reddit.frontpage straight from the package name? I want the app up before the screen share reconnects.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please bring us.zoom.videomeetings to the front again; it got buried after a notification and I need it visible before 3 pm.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open com.whatsapp programmatically because the digitizer is acting up and tapping icons is a pain right now.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need io.acme.wallet.staging launched on the spare phone in the lab so the QA checklist can continue.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Before we run the monkey-based smoke test, open com.amazon.mShop.android.shopping and keep it on screen.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you launch com.google.android.apps.docs? Mara sent me a file and the app needs to be ready when I unlock the screen.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "My thumb is bandaged, so please start com.netflix.mediaclient from the package directly and save me the swiping.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Bring ch.protonmail.android forward; I was in another app and now I need the mailbox visible for a verification code.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "When you get a second, open com.ubercab by package name so I can show the pickup screen during the call.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "The next regression step references the debug build, so start dev.example.camera.qa now and don't open anything else.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you put com.google.android.apps.walletnfcrel in front? I'm at the checkout line and want the Wallet app up immediately.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open com.todoist from the package because I only need it launched, nothing fancy, just ready on the main screen.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "We just rebooted the emulator; please start com.google.android.apps.messaging so the messaging scenario can resume where it left off.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need com.trello visible before Priya joins the call, so launch it straight from the installed package.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Would you open app.revanced.android.youtube from the package name? I'm checking whether the patched build survives a cold start.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you get io.homeassistant.companion.android onto the screen? The lights workflow test starts there.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please launch com.google.android.apps.translate; I'm about to show someone the camera translation mode in the station.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open org.openvpn.openvpn from its package identifier so I can confirm it still comes up cleanly after the update.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need com.brave.browser in front again; the browser got backgrounded when I answered a call and I want it back without tapping around.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "The script's waiting on the app to exist in the foreground, so open com.foo.bar.dev and leave it there until I say otherwise.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you launch com.soundcloud.android? I was halfway through testing media controls and the app disappeared after the device rotated.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Before I pass the phone to Jordan, start com.google.android.contacts so the first screen they see is the contact list.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please bring com.google.android.vending to the foreground; I'm about to verify the store listing and need Play Store open now.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I only need the launcher activity for com.google.android.apps.recorder, because the demo starts the second that app becomes visible.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open com.paypal.android.p2pmobile for me; I’m standing in line and want the app ready before my turn comes up.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you start com.google.android.youtube? The kids are yelling and I need it open fast without hunting through folders.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Launch com.discord from the package directly — the touch response is flaky and I'm trying to avoid missed taps.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get com.sec.android.app.camera running before the tripod shot starts; I don't want to waste another take unlocking the phone.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For this screenshot set, please open com.google.android.apps.photos and keep it frontmost until I'm done cropping images.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open org.thoughtcrime.securesms using the package name; I need Signal up before the verification SMS expires.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you bring com.android.dialer to the front? I have a number written down already and just need the phone app open.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "We’re about to scan a boarding pass, so start com.google.android.apps.walletnfcrel before the gate agent looks over.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put com.notion.id on screen please; the meeting notes are there and I want the app ready before everyone sits down.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Just so the handoff goes smoothly, launch com.google.android.apps.chromecast.app on the living room tablet now.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open com.cisco.webex.meetings from the installed package because the meeting link is about to hit my inbox.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you start org.videolan.vlc? I plugged in headphones and only need the player opened to the library view.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Bring com.google.android.apps.nbu.files forward; I'm sending a PDF in a minute and need the file manager ready.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "pls open com.spotify.music",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "start com.google.android.gm thx",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open package com.whatsapp rn",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "bring up com.netflix.mediaclient real quick",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "opne com.google.android.apps.maps",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "launcch com.spotify.music",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "strt com.google.android.gm",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "open chrom by pkg com.android.chrome",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "run the pakage org.telegram.messenger",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "pls opne com.google.android.gm i just need gmail up",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "yo can u launch com.android.chrome real quick the icon moved again",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "start com.whatsapp pls my screen protector is messing w taps",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need com.spotify.music open b4 i drive off",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open com.google.android.apps.maps rn traffic is bad",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "launc com.microsoft.teams before the call starts",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u get com.google.android.youtube.music up thx",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "strt org.mozilla.firefox from pkg",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "open pakage com.paypal.android.p2pmobile pls",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Use the launcher intent for com.spotify.music.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Kick off Settings via monkey using com.android.settings.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want Gmail opened programmatically, package com.google.android.gm.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch the target app so we can begin the GUI automation: com.target.app.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start the launcher for de.danoeh.antennapod.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open WhatsApp programmatically.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Run the launcher category for Spotify.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you start Instagram before the test script continues?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Fire up our staging app package io.acme.wallet.staging.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch the debug build io.sample.notes.debug.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the launcher intent for app.lawnchair.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the camera app launched programmatically.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Kick open Chrome using the package identifier.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "start launcher for com.reddit.frontpage",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Start whichever launcher activity belongs to com.android.chrome and leave it visible.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Before the automation continues, get com.example.shop.beta into the foreground.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run monkey against com.google.android.gm so the app opens.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the app package to start YouTube, not a deeplink.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you launch the package_name com.ubercab?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just need the app opened from its package identifier: org.mozilla.firefox.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please open io.github.muntashirakon.AppManager.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Launch the app org.openvpn.openvpn.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start the app package app.revanced.android.youtube.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please run org.schabi.newpipe.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you boot org.fdroid.fdroid?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Open io.homeassistant.companion.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please launch karaoke app com.smule.singandroid.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "Fire up com.xingin.xhs.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you run org.telegram.plus?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Please run io.nekohasekai.sagernet.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "launch pakg io.homeassistant.companion.android",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch com.twitter.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you start the app with package com.google.android.gm?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open Spotify by package name: com.spotify.music.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire up WhatsApp from its package, com.whatsapp.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch the app whose package is com.instagram.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Boot up the YouTube app, package com.google.android.youtube.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Chrome for me with com.android.chrome.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch com.amazon.mShop.android.shopping.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start Calculator with package com.google.android.calculator.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring Maps into the foreground with com.google.android.apps.maps.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start com.myapp.example before we do anything else.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open com.tencent.mm, the WeChat package.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Boot the package com.android.chrome into view.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start app com.netflix.mediaclient.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the app for me — package name com.reddit.frontpage.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you launch com.duolingo right now?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need Slack open, package com.Slack.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please start com.zhiliaoapp.musically so TikTok is on screen.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open com.discord and leave it in the foreground.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run the Android app with package com.ubercab.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up com.lyft.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open com.microsoft.office.outlook please.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Launch the package org.mozilla.firefox.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need com.microsoft.emmx opened.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pop open com.pinterest.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram from package org.telegram.messenger.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you boot com.facebook.katana?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Start Signal, package org.thoughtcrime.securesms.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please launch com.airbnb.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wake up com.google.android.keep so I can jot something down.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring com.dropbox.android onto the screen.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the PayPal app, com.paypal.android.p2pmobile.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start com.adobe.reader.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch Etsy, package com.etsy.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get com.google.android.apps.photos running.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open VLC: org.videolan.vlc.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please run com.google.android.apps.docs.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you start com.google.android.contacts?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open the Recorder app by package, com.google.android.apps.recorder.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch Google Home, package com.google.android.apps.chromecast.app.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire up Pocket Casts: au.com.shiftyjelly.pocketcasts.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the package com.todoist started.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you open com.strava for me?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Bring com.waze into the foreground.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open com.google.android.apps.walletnfcrel.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch the app package tv.twitch.android.app.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please start com.roblox.client.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Run com.linkedin.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the Kindle app, com.amazon.kindle.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start package com.nianticlabs.pokemongo.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put com.google.android.youtube.music on screen.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open com.google.android.apps.translate?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Launch Microsoft Teams with com.microsoft.teams.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up Zoom, us.zoom.videomeetings.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the app com.skype.raider.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need com.google.android.apps.tachyon started.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Samsung Internet via com.sec.android.app.sbrowser.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get com.sec.android.app.camera running.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open OneNote, package com.microsoft.office.onenote.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start com.notion.id.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up com.evernote.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run the package com.fsck.k9.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Proton Mail with ch.protonmail.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch the weather app package com.weather.Weather.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open accuweather.android?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Start com.calm.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need headspace on screen — com.getsomeheadspace.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please boot com.fitbit.FitbitMobile.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open Garmin Connect, com.garmin.android.apps.connectmobile.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run com.yelp.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring TripAdvisor up: com.tripadvisor.tripadvisor.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you start com.booking?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Launch the app package com.expedia.bookings.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open com.hopper.mountainview.play.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get Airbnb back in front with com.airbnb.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start the package com.bumble.app.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Tinder, com.tinder.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire up hinge.app.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you launch com.coffeemeetsbagel?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open the app whose package name is com.okcupid.okcupid.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need Venmo running, package com.venmo.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start Cash App: com.squareup.cash.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Revolut, com.revolut.revolut.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please bring up the app com.coinbase.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Launch Binance with com.binance.dev.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start Kraken, package com.kraken.invest.app.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Robinhood: com.robinhood.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you run com.fidelity.android?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Bring up com.chase.sig.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Bank of America, com.infonow.bofa.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need com.citi.citimobile started.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch com.google.android.apps.nbu.files so Files opens.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the package com.rhmsoft.fm.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring com.mixplorer up.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run CX File Explorer, com.cxinventor.file.explorer.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start com.termux.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you launch jackpal.androidterm?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open AIDA64 by package, com.finalwire.aida64.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get CPU-Z running: com.cpuid.cpu_z.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open WireGuard, com.wireguard.android.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please start com.cloudflare.onedotonedotonedotone.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Bring up the package com.google.android.vending.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Play Store for me.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start YouTube Music by package name.",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you open Gmail without tapping the icon?",
+    "labels": [
+      "gui_start_app"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  }
+]

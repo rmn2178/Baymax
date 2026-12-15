@@ -1,0 +1,26 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+  - cron
+---
+# E2E-059 to E2E-065: Cron jobs & scheduled tasks lifecycle
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Command Center → Scheduled Jobs
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+- scrollUntilVisible:
+    element: "Scheduled Jobs"
+    direction: DOWN
+- tapOn: "Scheduled Jobs"
+- waitForAnimationToEnd
+
+# E2E-060: Verify scheduled jobs section exists
+- assertVisible:
+    id: "schedules-empty-state"
+    optional: true

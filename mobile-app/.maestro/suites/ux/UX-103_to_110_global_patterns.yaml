@@ -1,0 +1,52 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+---
+# UX-103 to UX-110: Global UX patterns
+- launchApp
+- waitForAnimationToEnd
+
+# UX-103: Glass design language — verify all screens render
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+
+# UX-108: Smooth tab transitions — rapid switching
+- tapOn:
+    id: "dock-tab-voice"
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "dock-tab-voice"
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"

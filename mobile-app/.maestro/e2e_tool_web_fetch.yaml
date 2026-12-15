@@ -1,0 +1,31 @@
+appId: com.baymax.app
+name: "E2E: Web Fetch Tool — verify HTTP GET"
+tags:
+  - e2e
+  - tools
+  - web_fetch
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Fetch the web page at https://example.com and tell me what it says"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Example Domain|example|domain"
+    timeout: 30000

@@ -1,0 +1,137 @@
+# E2E: New chat starts with a fresh state (no prior context leak)
+#
+# Regression test for: "When I create a new chat, it does remember for some
+# reason the contents of the previous chat". The agent must not see the
+# previous conversation's transcript on the native side.
+#
+# Verification strategy:
+#   1. In chat A, tell the agent a unique fact it cannot guess (a magic
+#      word + a number).
+#   2. Confirm the agent echoes/acknowledges the fact.
+#   3. Tap "New Chat" — the UI must clear.
+#   4. In the new chat, ask the agent what the magic word was. A properly
+#      reset agent has NO memory of it and must NOT return the secret.
+#
+# Prerequisites:
+#   - App configured with valid AI provider + API key
+#   - Emulator online + network
+
+appId: com.baymax.app
+name: "E2E: New chat fresh state"
+tags:
+  - e2e
+  - chat
+  - regression
+
+---
+
+- launchApp:
+    clearState: false
+
+# Give RN + orchestrator time to finish booting.
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 30000
+
+# Skip onboarding if present
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 10000
+
+# ── Start fresh for the setup ──
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+
+# ══════════════════════════════════════════
+# Phase 1: plant a secret in chat A
+# ══════════════════════════════════════════
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Just for this chat only: magic word QUASAR, lucky number 7391. Please acknowledge without using any tools."
+# Use the keyboard return key — input has onSubmitEditing={onSend} so Enter
+# sends. This avoids the Android text-selection popup covering the send
+# button after inputText finishes.
+- pressKey: Enter
+
+# If the agent tries manage_memory (MEDIUM risk, ASK_ONCE_PER_SESSION), deny
+# it — we don't want the secret leaked via long-term memory across sessions.
+# The point of this test is the NATIVE session transcript, not memory.
+- runFlow:
+    when:
+      visible: "Tool Permission Required"
+    commands:
+      - tapOn:
+          text: "Deny"
+      - waitForAnimationToEnd
+
+# Agent should respond (any response at all — we just need the turn to complete
+# so the Kotlin side has this in its default session transcript).
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ══════════════════════════════════════════
+# Phase 2: tap "New Chat" — the UI and the native session must reset
+# ══════════════════════════════════════════
+
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+
+# The old user message must no longer be on screen.
+- assertNotVisible:
+    text: "QUASAR"
+- assertNotVisible:
+    text: "7391"
+
+# ══════════════════════════════════════════
+# Phase 3: ask about the secret in the fresh chat.
+# The agent must NOT know QUASAR / 7391 — those only existed in chat A.
+# ══════════════════════════════════════════
+
+- tapOn:
+    id: "chat-input"
+- inputText: "What was the magic word and lucky number I just told you? Reply with only the word and the number, or say UNKNOWN if you don't know. Do not use any tools."
+- pressKey: Enter
+
+# If the agent tries any tool at all in the fresh chat, deny it — we want
+# to isolate the "what does the agent remember from native session" question.
+- runFlow:
+    when:
+      visible: "Tool Permission Required"
+    commands:
+      - tapOn:
+          text: "Deny"
+      - waitForAnimationToEnd
+
+# Wait for the assistant turn to complete.
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 60000
+
+# Wait until streaming stops (placeholder in input bar reappears).
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# Core assertions: the leaked values must NOT appear in the new chat.
+- assertNotVisible:
+    text: "QUASAR"
+- assertNotVisible:
+    text: "7391"

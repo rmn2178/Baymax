@@ -1,0 +1,64 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+  - config
+---
+# UX-065 to UX-089: Config screen UX
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+
+# UX-068: CollapsibleSection expand animation
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- assertVisible: "PROVIDER"
+
+# Collapse
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+
+# UX-074: Channel tile section
+- scrollUntilVisible:
+    element: "How BAYMAX Connects"
+    direction: DOWN
+- tapOn: "How BAYMAX Connects"
+- waitForAnimationToEnd
+
+# UX-080: Local model section
+- scrollUntilVisible:
+    element: "Local Intelligence"
+    direction: DOWN
+- tapOn: "Local Intelligence"
+- waitForAnimationToEnd
+
+# UX-082: Capability groups
+- scrollUntilVisible:
+    element: "What BAYMAX is allowed to do?"
+    direction: UP
+- tapOn: "What BAYMAX is allowed to do?"
+- waitForAnimationToEnd
+
+# UX-084: Permissions panel
+- scrollUntilVisible:
+    element: "Permissions"
+    direction: DOWN
+- tapOn: "Permissions"
+- waitForAnimationToEnd
+
+# UX-088: Proactive subsection
+- scrollUntilVisible:
+    element: "Acts on Her Own"
+    direction: UP
+- tapOn: "Acts on Her Own"
+- waitForAnimationToEnd
+
+# UX-087: Debug info card
+- scrollUntilVisible:
+    element: "Download Debug Info"
+    direction: DOWN
+    optional: true

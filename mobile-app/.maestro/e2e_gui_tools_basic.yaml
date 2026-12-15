@@ -1,0 +1,18 @@
+appId: com.baymax.app
+name: "E2E: shell_unrestricted — run command via chat"
+tags:
+  - e2e
+  - gui
+---
+- launchApp
+- tapOn:
+    id: "dock-tab-chat"
+- tapOn:
+    id: "new-chat-button"
+- tapOn:
+    id: "chat-input"
+- inputText: "Use shell_unrestricted tool to run: echo SHELL_UNRESTRICTED_OK"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "SHELL_UNRESTRICTED_OK"
+    timeout: 90000

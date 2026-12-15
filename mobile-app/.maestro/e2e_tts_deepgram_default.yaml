@@ -1,0 +1,63 @@
+# E2E: TTS defaults to Deepgram
+#
+# Verifies that when the app launches, the Voice screen uses
+# Deepgram for both STT and TTS (visible in debug panel).
+
+appId: com.baymax.app
+name: "E2E: TTS Deepgram Default"
+tags:
+  - e2e
+  - tts
+  - voice
+
+---
+
+- launchApp:
+    clearState: false
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+# Wait for app to fully load
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-voice"
+    timeout: 30000
+
+# Navigate to Voice screen
+- tapOn:
+    id: "dock-tab-voice"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 10000
+
+# Verify Deepgram STT is selected (implies Deepgram key is present)
+- extendedWaitUntil:
+    visible:
+      text: ".*Deepgram.*"
+    timeout: 15000
+
+# Verify "Voice engine ready (Deepgram)" appears in debug panel
+- assertVisible:
+    text: ".*Voice engine ready.*Deepgram.*"
+
+# Verify mic starts
+- extendedWaitUntil:
+    visible:
+      text: ".*Mic ON.*"
+    timeout: 15000
+
+# Verify audio is being sent (VAD bypass / streaming)
+- extendedWaitUntil:
+    visible:
+      text: ".*sent:[1-9].*"
+    timeout: 15000
+
+# Debug panel should be visible
+- assertVisible:
+    id: "voice-transcript-area"

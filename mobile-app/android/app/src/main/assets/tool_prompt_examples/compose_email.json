@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Compose an email to sarah@example.com.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Draft an email to mike@acme.com about moving Friday's meeting to 2pm.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a new email to support@netflix.com with subject \"Billing question\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write an email to hr@company.com saying I'll be out sick tomorrow.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Email john@acme.com with the subject \"Invoice #443\" and body \"Could you confirm receipt?\"",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Start a mail to mom@example.org just saying I landed safely.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "New email to alumni@school.edu thanking them for the event invite.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you compose a message to recruiter@jobs.io with subject \"Following up\"?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Fire up my mail app addressed to landlord@building.co about the kitchen leak.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create an email to team@project.dev titled \"Weekly update\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to email billing@utility.com and ask why this month's charge doubled.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please write to professor.chen@uni.edu saying I'll submit the lab on Sunday.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open an email draft for travel@airline.com about my delayed bag.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Mail alex@gmail.com a quick hello from me.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Draft a thank-you email to interviewer@startup.io after yesterday's call.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "professional"
+  },
+  {
+    "prompt": "Compose a formal email to insurance@guardian.com asking about claim 18-4472.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "professional"
+  },
+  {
+    "prompt": "Start an email to customer@northwind.biz with subject \"Quote for next week\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open a message to pastor@oakchurch.org letting him know we'll miss Sunday service.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Write an email to daycare@sunnykids.com asking if they have a spot for Maya in June.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you make a new mail to press@festival.org requesting a media pass?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Compose an email to team@project.dev and cc pm@project.dev about the release slipping to Monday.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Email client@designco.com, copy finance@designco.com, subject \"Updated estimate\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Start a new email to legal@vendor.com and bcc counsel@mycompany.com.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "bcc"
+  },
+  {
+    "prompt": "Write to board@nonprofit.org, cc director@nonprofit.org, saying the venue changed.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Open an email to devs@app.io with cc qa@app.io and subject \"Hotfix instructions\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Draft a note to samantha@example.com and blind copy dan@example.com on it.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "bcc"
+  },
+  {
+    "prompt": "Compose a mail to ops@warehouse.net, cc dispatch@warehouse.net, bcc me@home.net.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc_bcc"
+  },
+  {
+    "prompt": "Need an email to payroll@company.com with cc manager@company.com about my missing overtime.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Send an email draft to donors@museum.org and cc chair@museum.org thanking them for the auction turnout.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Open my email app to sales@printerhub.com, cc office@printerhub.com, asking for toner pricing.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Write to support@bankingapp.com and BCC records@me.com so I keep a copy.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "bcc"
+  },
+  {
+    "prompt": "Can you compose an email to hi@podcast.fm, cc producer@podcast.fm, with the subject \"Guest idea\"?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Mail landlord@elmstreet.apts and cc roommate@elmstreet.apts about the broken heater.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Create an email for events@hotel.com, copy chef@hotel.com, asking about vegan menu options.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Draft to admissions@college.edu, cc counselor@school.edu, subject \"Transcript delay\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "New email to ceo@startup.io with bcc assistant@startup.io and subject \"Rescheduling\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "bcc"
+  },
+  {
+    "prompt": "Open a mail to family@example.com, cc grandma@example.com, saying dinner is at 6 instead of 7.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "I need an email to editor@magazine.com and cc pitch@magazine.com about a story idea on heat pumps.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Compose a message to vendor@audio.co, bcc purchasing@myshop.com, body \"Please resend the quote.\"",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "bcc"
+  },
+  {
+    "prompt": "Address a new email to teachers@school.org, cc principal@school.org, about tomorrow's snow closure plan.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Start an email to anna@example.com, ben@example.com with subject \"Road trip plan\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "Write to founders@saas.dev, investors@fund.io asking if Tuesday 10am works for the check-in.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "Open a mail for maria@studio.art, juan@studio.art, and lila@studio.art about the gallery setup.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "Compose an email to help@carrier.com, claims@carrier.com with body \"Both tracking numbers are stalled.\"",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "Create a new email to amy@example.com, dad@example.com, and uncle.lee@example.com for the reunion details.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "Email procurement@city.gov, finance@city.gov, subject \"Bid clarification\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "Start a message to hr@firm.com, benefits@firm.com about adding my spouse to insurance.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "Open an email addressed to press@band.com, mgmt@band.com requesting interview availability.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "Draft a note to room101@hotel.com, concierge@hotel.com asking for a late checkout.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "New email to registrar@college.edu, bursar@college.edu so I can sort out the hold on my account.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multi_recipient"
+  },
+  {
+    "prompt": "Can you email support@widget.ai about my login loop? Subject should be \"Can't sign in on Pixel 8\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to reach out to cousin@family.net in writing and tell her the photos came out great.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please open a mail to coach@riversidefc.org asking if practice is still on in the rain.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Help me draft something to nurse@clinic.org to ask whether I should keep taking the antibiotics.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put together an email for editor@paper.com saying I need one more day on the draft.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you start an email to hello@bakerylane.com asking if they make gluten-free birthday cakes?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need to email propertytax@county.gov because I think my bill has the wrong square footage.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open up a new message to choir@stmark.org letting them know I'm losing my voice and can't sing tonight.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make an email to mentor@bootcamp.dev with the subject \"Portfolio review\" and a short note asking for feedback.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Write a polite email to returns@shopline.com asking for an exchange to size 9.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "professional"
+  },
+  {
+    "prompt": "Can you draft an email to bookings@seasidehotel.com to ask whether pets are allowed?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please compose a message to pastor.james@oak.org saying thank you for visiting the hospital.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "I need a formal email to grants@artsfund.org requesting the application timeline.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "professional"
+  },
+  {
+    "prompt": "Start an email to media@conference.io asking if virtual press access is still available.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open my mail client to billing@streambox.com and tell them I was charged after canceling.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Compose a quick note to neighbor@maplecourt.com about the package that got delivered to me by mistake.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Please write to volunteer@foodbank.org saying I can cover the Saturday shift after all.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "Can you make a new email to dean@lawschool.edu to request a meeting about my appeal?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Email membership@museum.org to ask whether my guest passes expire this month.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want to send a written complaint to service@ridehail.com about the driver taking the wrong route.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Open an email draft to jules@example.com with subject \"Forgot to say this\" and body \"I'm proud of you.\"",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "Could you start a mail to janitor@officehub.com about the coffee spill in conference room B?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make me a new email to bookings@tattoostudio.co asking if they have openings next Thursday.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Write to customs@shipfast.com because my package says held for inspection and I don't know what they need.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you open a message to repair@bikegarage.cc asking for an estimate on a wheel true and brake bleed?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please draft an email to principal@lincolnms.edu with subject \"Absence for Ava\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open a new email to roomservice@grandhotel.com asking if breakfast can be delivered before 6am.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Start an email to support@cloudnote.app saying the shared notebook keeps disappearing on Android.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Can you write to owner@dogdaycare.net and ask if they separate big dogs from little ones?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Compose a message to hello@coachingpractice.com asking about rates for premarital counseling.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "pls email sarah@example.com and say i'm running 15 mins late",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "new mail 2 boss@company.com subj sick day tmw",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "email support@shopapp.io cant log in after reset",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "draft msg to mom@example.org subject made it body landed ok",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "send an email to hr@company.com re: pto balance looks wrong",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open mail for dean@college.edu asking if my waiver went thru",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "mail landlord@apt.co abt heater still dead in unit 4b",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "compose email to coach@club.org can't make practice tnite",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "email cousin@family.net subj reunion maybe body can we do aug 3 instead",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u start email to legal@vendor.com + cc ops@vendor.com about the contract dates",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need mail to payroll@company.com, manager@company.com missing OT again",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "bcc me@proton.me on email to support@bank.com about locked card plz",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "write email 2 registrar@college.edu hold on acct makes no sense",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "mail dr.lee@clinic.org ask if i should keep taking this med",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "email billing@utility.com why is this month crazy high??",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "new email to team@project.dev cc pm@project.dev release moved monday",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls compose to customer@northwind.biz subj quote nxt week",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "make mail to support@netflix.com i canceled but still got billed",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "compose emial to anna@example.com subject photos from sat",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "can you do an email for travle@airline.com about my bag not arriving",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "email alumni@school.edu thx for invite sorry late reply",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open mailto for devs@app.io cc qa@app.io hotfix steps inside",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "need a note to support@widget.ai: pixel 8 signin loop still happening after update",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "draft to investors@fund.io + founders@saas.dev tuesday 10 works?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "mail choir@stmark.org voice gone cant sing tonight",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "start email to auntie.mei@example.com just checking in after surgery",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "write to hola@viajes.es asking if they have airport pickup from MAD after midnight",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "international"
+  },
+  {
+    "prompt": "compose an email to élise@atelier.fr with subject \"Devis pour mai\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "international"
+  },
+  {
+    "prompt": "Open a new message to müller@werk.de asking whether invoice 7841 was paid.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "international"
+  },
+  {
+    "prompt": "Draft an email to saoirse@agency.ie saying the logo files look great and we're approved to proceed.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "international"
+  },
+  {
+    "prompt": "Write to jose.niño@escuela.mx asking if classes resume on lunes after the holiday.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "international"
+  },
+  {
+    "prompt": "Start an email to support@mañana.app because notifications stopped after I changed phones.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "international"
+  },
+  {
+    "prompt": "Compose a mail to café@roasters.co with subject \"Reservation for 6?\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "special_chars"
+  },
+  {
+    "prompt": "Email finance@company.com with subject \"Q2 close: AP & AR mismatch\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "special_chars"
+  },
+  {
+    "prompt": "Open an email to devrel@api.io titled \"401 on /v1/users?limit=50\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Write a note to dns-help@hoster.net saying our domain example.app shows SERVFAIL intermittently.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Create an email to support@camera.co about error code E-17 on startup.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Compose a message to forms@city.gov asking if permit #A-1197 needs a second signature.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "special_chars"
+  },
+  {
+    "prompt": "Open mail to aid@relief.org subject \"Donation receipt for 2025-12-31\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "special_chars"
+  },
+  {
+    "prompt": "Draft an email to service@evcharger.com about charger SN-44A9 tripping the breaker.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Email it@school.edu saying Wi-Fi SSID \"Dorm-5G\" rejects my password on Android but not on my laptop.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Start a message to lab@clinic.org asking whether result code TSH-3 needs fasting.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Write to archives@townlibrary.org asking if they have 1987 microfilm for the Gazette.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open an email to marina@harboroffice.gov about renewing berth permit B-12.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Compose a note to falconry.club@county.org asking whether visitors can attend the September meet.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Draft an email to cemetery.records@city.gov requesting the plot location for Ruth Ellison, section C.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Email observatory@stateu.edu and ask if the public viewing is canceled for cloud cover tonight.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Start a mail to herbaria@museum.edu asking who to contact about donating pressed specimens.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Write to fisheries@province.ca asking whether shore permit 22B covers smelt at night.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Compose an email to luthier@violinworks.com asking for a bridge adjustment estimate.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open a message to api-support@maps.io saying geocoder requests started returning 429s after noon UTC.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Draft to compliance@brokerage.com subject \"W-8BEN status\" body \"Can you confirm it's on file?\"",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "financial"
+  },
+  {
+    "prompt": "Can you email support@streambox.com and put \"refund?\" in the subject with \"I canceled on March 2 but was charged March 9\" in the body?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please open a new email to parentgroup@school.org, cc principal@school.org, and say the fundraiser table still needs two volunteers.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "I need an email to host@podsummit.io that says I'd like a quiet room because I'll be taking a remote interview that morning.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a draft to warranty@applianceco.com explaining that the fridge is warm but the freezer is fine and the serial is 91K22.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Write an email to editor@journal.net telling them I found a typo in my byline and the accent mark on my surname is missing.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "professional"
+  },
+  {
+    "prompt": "Can you start a message to support@kidstablet.com asking how to remove a broken profile from parental controls?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Open mail to chaplain@hospital.org to thank her for stopping by room 614 yesterday.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "Draft an email to thesis@gradschool.edu with subject \"Committee availability\" and ask for the scheduling link.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Compose a note to ops@farmbox.com asking whether next week's CSA box can skip beets and double carrots.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Email support@einkreader.co saying highlights are syncing out of order between my phone and the tablet.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Can you write to hostfamily@exchange.org to ask if they have any pets or cigarette smoke in the home?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open a new email to registrar@danceacademy.com and tell them Nora will miss Wednesday because of a fever.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please compose an email to care@petinsurance.io asking whether dental cleaning counts toward preventive coverage.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Start an email to office@orthodontics.com asking if I can switch Thursday's adjustment to the first appointment of the day.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Write to hello@makerspace.org asking if a day pass includes the laser cutter orientation.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Could you open a mail to service@espressofix.com saying the steam wand sputters and leaks after 20 seconds?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Compose an email to transitlostfound@city.gov because I left a navy backpack on the 7:10 express bus.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "complaint"
+  },
+  {
+    "prompt": "New email to curator@gallery.org saying the sculpture base arrived with a crack on the back-left corner.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a message to hello@midwifeclinic.com asking whether partners can attend the 32-week appointment.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open an email to support@budgetapp.io with cc me@icloud.com so I have the ticket details in my inbox too.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Write to facultyhousing@university.edu because the washing machine in building C has been flooding the floor again.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Please draft an email to organizer@hacknight.dev saying I can mentor beginners on Kotlin and Android if they still need volunteers.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "professional"
+  },
+  {
+    "prompt": "Start a note to room-reservations@library.org asking whether study room 4 has a whiteboard and HDMI.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Compose a message to choirparentrep@school.org telling them I can bring orange slices for Saturday's game.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "Open a new email to passport@consulate.gov asking if a child renewal needs both parents present.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you write to service@carshare.io saying the app ended my trip but the car was still locked to me for another hour?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Email editor@newsletter.co with subject \"Quick correction\" and body \"The event starts at 5:30, not 6:30.\"",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make an email to treasurer@pta.org, cc president@pta.org, asking where to submit reimbursement receipts from the bake sale.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "cc"
+  },
+  {
+    "prompt": "Start a message to housing@citycollege.edu about my roommate assignment showing blank in the portal.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Write to careteam@oncologyclinic.org asking if mild chills after infusion are expected overnight.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Open a draft for records@vetclinic.com asking them to send Luna's vaccine history to daycare@sunnypaws.com.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Compose a mail to founders@bookclub.app saying the latest update hides all my finished books on Android 15.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Email hello@flooringco.com about a squeak that came back three weeks after installation in the hallway.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Create a new email to grants@sciencecamp.org asking whether homeschooled students are eligible to apply.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please open a message to neighbors@maplelane.org with subject \"Power outage food\" and ask if anyone wants the thawing ice cream.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "I need a mail to admin@chessclub.net telling them my daughter is vegetarian for the overnight tournament meals.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start an email to support@taxprep.app because the app keeps deleting my Schedule C entries when I go back a screen.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Write to stationmanager@communityradio.fm and ask if guests can join by Zoom for the Friday segment.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Compose an email to weddings@cedarhouse.com requesting pricing for 80 guests on October 11.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "professional"
+  },
+  {
+    "prompt": "Open a note to dispatch@courier.net saying the driver marked delivery attempted but nobody came to the door.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "complaint"
+  },
+  {
+    "prompt": "Could you draft a mail to support@languageapp.io saying streak freezes at 243 even after completing lessons?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Email archive@labelrecords.com asking whether they can confirm the release date of a cassette from 1994.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Start an email to beekeeper@orchardfarm.com asking if local spring honey is available yet.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Write a message to harbormaster@portcity.gov because our mooring invoice lists the wrong vessel name.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Open mail to support@smartlock.io saying guest codes work on iPhone but fail on my Pixel after yesterday's firmware push.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Compose an email to ordinations@diocese.org asking what paperwork is needed for the August ceremony guests.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Make a draft to trailpermits@parks.gov asking if overnight parking is allowed at the north lot for permit H-44.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "outdoors"
+  },
+  {
+    "prompt": "Please write to circulation@rarebooks.org and ask whether they provide scans from out-of-state requests.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Start a new email to service@hearingaids.co because the left aid chirps whenever Bluetooth reconnects.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Email office@karatestudio.com to say Leo will be late because the school bus route changed this week.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open an email to support@sleeptracker.app with subject \"missing data after DST\".",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Write to hello@communitygarden.org asking if plot 17 has access to a water key or if I need to bring one.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Compose a note to donorservices@publicradio.org asking how to switch my monthly gift from $10 to $15.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Start an email to laborders@clinic.org because the portal says my requisition expired before the blood draw date.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you make a mail to support@ticketing.co saying I bought two seats but only one QR code shows up?",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Draft an email to hello@coworkinghub.com asking whether phone booths can be reserved for the whole afternoon.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Open a message to safety@rideshare.com, bcc records@me.com, explaining that the driver kept texting while moving.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bcc"
+  },
+  {
+    "prompt": "Compose an email to accounthelp@freelancepay.com because a payout has been pending since April 2.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "financial"
+  },
+  {
+    "prompt": "Open a draft to aidoffice@college.edu and cc counselor@school.edu asking whether my FAFSA correction has been processed.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "cc"
+  },
+  {
+    "prompt": "Write to support@vpnservice.com because split tunneling stopped working after version 6.2.1.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Email host@writersretreat.org to ask whether cabins have desks sturdy enough for a laptop and monitor.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Start an email to dentist@brightsmiles.com with subject \"Post-op question\" and say the numbness still hasn't worn off on one side.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a mail to support@groceryapp.io; body should say the shopper substituted peanuts even though my allergy note is saved.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open a new email to care@fertilityclinic.org asking whether tomorrow's bloodwork should be fasting or not.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Write to hello@potterycollective.com asking if beginners can glaze pieces on the same night as the intro class.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Compose an email to events@sciencecenter.org because the birthday booking page spins forever after I choose a Saturday.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Start a message to support@citybike.app saying the ride map is blank but the timer kept charging me.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "bug_report"
+  },
+  {
+    "prompt": "Email archives@newspaper.com and ask if obituaries from June 1972 are searchable online yet.",
+    "labels": [
+      "compose_email"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  }
+]

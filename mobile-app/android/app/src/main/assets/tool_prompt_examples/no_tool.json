@@ -1,0 +1,7562 @@
+[
+  {
+    "prompt": "Write a playful bit about a horoscope for someone whose main trait is needs a nap.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "Hey, can we just chat for a second? I need to stop doom-looping before I answer this text.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "What's a memorable way to explain technical debt to someone else?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Give me a short version of a bedtime story about a brave pigeon.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Give me three ways to say “I need more time to think about it” that sound calm, not evasive.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Explain impostor syndrome like you are talking to a competent person who is tired of hearing buzzwords.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "explanation"
+  },
+  {
+    "prompt": "What are some specific self-reflection prompts for why small chores suddenly feel impossible?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "What are some decent ideas for fundraiser ideas for a school band?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you turn a realistic morning routine for a night owl into a checklist?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "I'm trying to learn French sentence corrections. Give me a memory trick or two.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "I want a thoughtful opinion on whether productivity culture has broken people's sense of rest.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I pasted a mess of notes from a meeting. How would you turn it into something clear and useful?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Give me a balanced take on whether productivity culture has broken people's sense of rest.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Help me reason through whether to move closer to work even if rent jumps.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Help me write a boundary message about saying no to unpaid quick favors.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "I want fresh ideas for icebreakers for a remote team meeting.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Could you help with compressing a memo into three bullets?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Please tighten this up for clarity but keep it casual.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Help me think of writing prompts set in a lighthouse; practical beats flashy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Does this reply feel too blunt or just clear?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "What would be a strong version of a follow-up note after an interview?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "How would you phrase checking in on someone who seems off?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Roast Wi-Fi network names that aren't cringe but keep it affectionate.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "journal prompts for when I'm annoyed at everyone and it might just be hunger",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you compare confirmation bias to something ordinary?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Make this funnier: ridiculously dramatic names for my houseplants.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "What do you think about the strongest case for and against remote work?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Break down changing my name after marriage into manageable steps.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "I need help seeing the upside and downside of a stable job and a risky exciting one.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I keep hearing about what inflation means in everyday life. Can you explain it like I'm 10?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Teach me boundaries using an everyday example, not textbook language.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Give me ideas for hooks for a presentation on resilience.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I want journal prompts that help me separate actual burnout from just needing a nap.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "How do I make this sound like a person talking instead of a student trying to impress a textbook?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Can you pitch some names for a parent support podcast? I want playful energy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "What's a memorable way to explain anxiety spirals to someone else?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Turn my grocery list as a heroic quest into a joke.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you clean up the run-on sentences in this once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "I need a sane, low-drama plan for a Sunday reset routine.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I want a cleaner version of answering tell me about yourself without sounding rehearsed.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Please make this thank-you note sound warm without tipping into wedding-font energy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "I need a pile of ideas for a side project cleaned up into a structure I can use.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Please tighten this up for run-on sentences without making it longer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "I understand things better with analogies. What's a good one for boundaries?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "How do I ask for clarification in a meeting without sounding like I was not paying attention?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Teach me grief using an everyday example, not textbook language.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Write a noir monologue about a broken vending machine.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Can you break down how heat pumps work like I'm 10?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Quick math: i walked 2.4 miles a day for 5 days. About how many miles is that?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Which sounds like the better tradeoff: buying used or leasing new?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I need help making a long explanation into a quick text.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "How would you think through whether to move closer to work even if rent jumps?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "can you give me 8 bakery names that are cozy not twee",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you explain burnout through a simple metaphor?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "How would you word asking a neighbor to stop smoking by my window?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "Give me a step-by-step outline for a Sunday reset routine.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Help me think of small rewards that don't involve spending money; practical beats flashy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Help me think on paper about why I'm avoiding one specific task.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "I need language for asking for more notice next time without starting a whole thing.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Can you sort a brain dump about a project into themes and priorities?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Help me practice basic algebra; keep it medium difficulty.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Map out a realistic morning routine for a night owl in a way I might actually follow.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Write three versions of congratulating a coworker I'm secretly jealous of.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Can you sort a long rant that has one actual point into themes and priorities?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Can you help me journal about whether I'm tired, sad, or just overstimulated without being vague?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "I want to finally understand how GPS works at a high level. Start simple.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Can you make me a mini study plan for anatomy terms?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Could you sketch a realistic plan for changing my name after marriage?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Please organize feedback from three people into something readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Can you turn my rambling thoughts into three clear points and one ask?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Write a tiny pep talk for the moment right before I hit send on something scary.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I need help turning bullet points into a smooth paragraph.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "I need some better alternatives to “sorry for the delay” because I have typed it 900 times.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "Give me a step-by-step outline for changing my name after marriage.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Give me a respectful script for stepping back after an argument.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Quiz me on anatomy terms one question at a time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "How would you phrase telling a friend I need a little space?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "I need a text for asking a neighbor to stop smoking by my window.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "First date tonight and my nerves are doing backflips. Can you steady me without sounding like a coffee mug quote?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I need a non-cringey analogy for technical debt.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I need a non-cringey analogy for grief.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Can you sort a chaotic to-do list into themes and priorities?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Please help with compressing a memo into three bullets.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Can you break down why bread dough rises in plain English?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Give me 3 versions for reintroducing myself to someone I should remember: soft, neutral, and firm.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "Help me write a boundary message about telling my boss I can't keep taking weekend calls.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "What are five questions that help you tell whether a goal still matters to you?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Compare taking the early flight or the red-eye in a balanced way.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Write a bedtime story about a brave pigeon.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "How would you phrase telling someone I appreciate them without getting mushy?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "I need a message for telling a friend I need a little space.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "I need a compassionate kick in the pants. Can you help me calm down enough to think?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "This sentence feels muddy to me. Can you make it clearer without making it stiff?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Give me 10 journaling prompts about feeling jealous of someone I care about.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "I'm overwhelmed by tiny tasks. Give me a practical reset, not a speech.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Help me turn feedback from three people into bullets, decisions, and follow-ups.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "What's your read on whether productivity culture has broken people's sense of rest?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Give me a plain-language explanation of why eclipses happen.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Help me think about whether convenience is making people less patient without turning it into fake neutrality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Map out preparing for a half marathon while working full time in a way I might actually follow.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Give me a respectful script for asking for more notice next time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Give me some original-sounding names for a parent support podcast.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me an analogy for technical debt that actually makes sense.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Give me a few playful names for a neighborhood cat-sitting business.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Turn messy meeting notes into clear next actions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Brainstorm names for a rescue dog who is sweet, clingy, and shaped like a loaf of bread.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Help me with a resignation note that is gracious but not gushy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "I'm stuck. Toss me some ideas for ways to make my home office less depressing.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I have bullet points that need to become one clean paragraph. What would be a good way to shape them?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Spot any flow in the paragraph I'm about to drop here.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "I'm naming a handmade candle shop and I want it to feel cool but not try-hard.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you explain the difference between stress and pressure in plain language?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I need an edit pass for repetition without changing my voice.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "I'm about to paste something; I need rewriting a paragraph as a checklist.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "transform"
+  },
+  {
+    "prompt": "What would be a strong version of answering tell me about yourself without sounding rehearsed?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "can you make this shorter without making it colder",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you draft a brief text for telling my boss I can't keep taking weekend calls?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "What would be a strong version of questions to ask at the end of an interview?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "Help me think about when a white lie is kind vs cowardly without turning it into fake neutrality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "What would be a strong version of describing my work without buzzwords?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "I am about to paste a draft complaint. Help me make it firm without sounding like a supervillain.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "How would you politely tell someone they answered a question I did not ask?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Make this sentence more readable for someone skimming on their phone.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "How would you word asking if an event is kid-friendly?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Give me some better journal prompts for the end of a rough month than the usual generic stuff.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Can you do a noir monologue about a broken vending machine in a playful style?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "creative"
+  },
+  {
+    "prompt": "What are some good titles for a cozy mystery set by the sea?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Roast Monday morning as a nature documentary but keep it affectionate.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Give me a simple framework for deciding whether to repair my old car again.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "I need a calm message for asking for more notice next time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "I want journal questions that dig into whether I'm tired, sad, or just overstimulated.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "I want fresh ideas for conversation starters for Thanksgiving.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me a kind but clear way to handle congratulating a coworker I'm secretly jealous of.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "I need a calm message for asking a friend not to dump every crisis on me at midnight.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Help me fix the tone of this announcement: I want it more persuasive, and don't use exclamation points.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "Could you sketch a realistic plan for hosting 12 people in a tiny apartment?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "I want fresh ideas for small rewards that don't involve spending money.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you invent a rom-com opening set in a hardware store?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Can you turn hosting 12 people in a tiny apartment into a checklist?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Give me a respectful script for telling a client I don't answer messages after 6.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "I want something weird but charming: a fake review of the moon as a hotel.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Can you make a playful version of Monday morning as a nature documentary?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "Would you read this apology as calm or passive-aggressive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "Make up a rom-com opening set in a hardware store and keep it readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "What's your read on when a white lie is kind vs cowardly?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Make up a bedtime story about a brave pigeon and keep it readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "I'm about to paste a brain dump about a project. Can you organize them into something useful?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Give me 3 versions for declining an invite: soft, neutral, and firm.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Check this for wordiness but keep my voice.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Can you brainstorm openers for a difficult conversation that don't sound generic?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Brainstorm a few names for a tiny ceramics studio. Make them playful.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need a short script for asking a friend to stop sending me voice notes at midnight.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "What's a firm but kind way to handle saying no to extra work politely?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Can you help me compare the pros and cons of whether to move closer to work even if rent jumps?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Please ask me four questions that would help me figure out why I keep putting this off.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Can you clean up the unintentional harshness in this once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "I need an edit pass for clarity while keeping the facts intact.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "ask me a few questions so I can figure out what I'm actually upset about",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "Can you explain boundaries through a simple metaphor?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Give me a plain-language explanation of why the sky changes color at sunset.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Can you draft questions to ask at the end of an interview?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "Turn a serious warning label for a chaotic toddler into a joke.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you help me word asking my sibling about money they owe me like a normal person?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Can you tell me if this breakup text reads as too blunt or just clear once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "I keep going in circles about a stable job and a risky exciting one. Help.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Give me some better journal prompts for what success would look like this season than the usual generic stuff.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "I cannot get traction today. What's a grounded way to restart without blowing up my whole schedule?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Spot any unintentional harshness in the paragraph I'm about to drop here.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "What's a firm but kind way to handle stepping back after an argument?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "What's a memorable way to explain burnout to someone else?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Help me make a simple plan for preparing for a half marathon while working full time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "pep talk pls, I have to send the email in 4 minutes and I keep rewriting the first line",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you sort scattered class notes into themes and priorities?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "I need a bunch of ideas for cheap date ideas for a rainy Saturday.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Could you help with rewriting a paragraph as a checklist?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "I understand things better with analogies. What's a good one for introversion?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Write a myth about why socks vanish in the dryer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "What's a gentle way to do responding to we should hang out sometime when I don't mean yes?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "what are some smart but not try-hard questions for a first date",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "I'm stuck on whether to quit freelancing and go back salaried. Walk me through it without telling me what to do.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Can you draft a resignation note that is gracious but not gushy?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "How would you say stepping back after an argument like an adult?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Could you sketch a realistic plan for cleaning my apartment before guests arrive in two hours?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Make me a quick self-test on behavioral interview questions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Give me a balanced take on when a white lie is kind vs cowardly.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "What's the simplest useful explanation of what an API is?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I'm stuck on whether to stay in a job that pays well but drains me. Walk me through it without telling me what to do.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Turn scattered class notes into clear next actions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "organize"
+  },
+  {
+    "prompt": "Map out a Sunday reset routine in a way I might actually follow.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "Would you read this apology as warm, neutral, or cold?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "I had a rough day and need a gentle reset. I need reassurance, but the realistic kind.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Can you help me compare the pros and cons of which of three apartments makes the most sense?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "What's the simplest useful explanation of the difference between RAM and storage?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Would you read this reply as professional or stiff?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "Give me an analogy for anxiety spirals that actually makes sense.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Give me a simple framework for deciding whether I'm bored or actually burned out.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Please organize my thoughts after a hard conversation into something readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "I'm spiraling before an interview. Ask me a couple of useful questions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Can you brainstorm low-effort ways to celebrate finishing a brutal week?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you make this group chat message sound less awkward? make it sound like a real person.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "Turn a long rant that has one actual point into clear next actions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "I want help turning a rant into two calm paragraphs.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "transform"
+  },
+  {
+    "prompt": "Make this funnier: my habit of opening 40 tabs.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "I need help asking if an event is kid-friendly without sounding awkward.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "I need a text for asking if an event is kid-friendly.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Give me a plain-language explanation of what inflation means in everyday life.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Can you draft a message for reintroducing myself to someone I should remember that sounds like a normal adult?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "Help me come up with captions for a low-key anniversary post.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me ideas for taglines for a tiny coffee shop.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need a bunch of ideas for small rewards that don't involve spending money.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need a sane, low-drama plan for preparing for a half marathon while working full time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "What is a fair way to divide chores when one person works from home and the other does not?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I need a decision lens for whether a friendship is worth repairing.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "If you were building a pros/cons list for a shorter commute but a smaller apartment, what would be on it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Can you break down why bread dough rises with one simple analogy?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I need a clean version of this paragraph for people who skim everything",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "planning"
+  },
+  {
+    "prompt": "I want to finally understand what inflation means in everyday life. Start simple.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Can you do a voicemail from a dragon who missed jury duty in a playful style?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Help me make a simple plan for a weeknight dinner routine for someone who hates elaborate cooking.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Write two opening lines for a mystery story set in a sleepy aquarium town.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Roast my habit of reorganizing my desk instead of starting the assignment.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "What's a gentle way to do canceling plans because my social battery is dead?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Please organize a pile of ideas for a side project into something readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "organize"
+  },
+  {
+    "prompt": "I need puppy names that sound cheerful without sounding like I named him after a startup.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me a kind but clear way to handle canceling plans because my social battery is dead.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "my brain is soup; ask me 3 questions that would help me prioritize",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I want a thoughtful opinion on how honest to be in a performance review.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Help me think on paper about why small chores suddenly feel impossible.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "I need a calm message for stepping back after an argument.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Give me a short version of a fake review of the moon as a hotel.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "creative"
+  },
+  {
+    "prompt": "What's a firm but kind way to handle telling a client I don't answer messages after 6?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Turn a brain dump about a project into clear next actions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "What's a memorable way to explain boundaries to someone else?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Can you make a playful version of a horoscope for someone whose main trait is needs a nap?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "I'm about to paste a long rant that has one actual point. Can you organize them into something useful?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "I need a text for ending a phone call with a talker.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Can you make me a mini study plan for mitosis vs meiosis?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "What do you think about how honest to be in a performance review?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I need a kind way to say not this time to my cousin without a full essay",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "question"
+  },
+  {
+    "prompt": "I need a cleaner version of this Slack message that still sounds like a human being.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "Quick gut check: is this note to a client sincere or defensive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "Help me turn scattered class notes into bullets, decisions, and follow-ups.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "What do you think about whether it's okay to leave a party early without saying goodbye to everyone?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I need 10 options for titles for a cozy mystery set by the sea.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Help me name a mobile dog-grooming van. Nothing generic please; think funny without being cringe.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me a kind but clear way to handle telling someone I appreciate them without getting mushy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Can you help me figure out what part of this argument is fact and what part is me spiraling?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Could you help me phrase asking for a raise?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "I need a text for thanking someone for hosting.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "I need help thanking someone for hosting without sounding awkward.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "I need 10 options for openers for a difficult conversation.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you make me a mini study plan for Spanish travel phrases?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "I need language for stepping back after an argument without starting a whole thing.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "does this sound needy or just normal? gonna paste the text",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need something silly: Wi-Fi network names that aren't cringe.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you brainstorm hooks for a presentation on resilience that don't sound generic?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me 5 funny takes on a horoscope for someone whose main trait is needs a nap.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you argue both sides of when a white lie is kind vs cowardly?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Walk me through taking the early flight or the red-eye without pretending there's one obvious answer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "What's a polite script for ending a phone call with a talker?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Quiz me on mitosis vs meiosis one question at a time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Can you argue both sides of specializing deeply or staying broad?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Give me a balanced take on whether convenience is making people less patient.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I want a thoughtful opinion on the difference between privacy and secrecy in relationships.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "What's a good way to warm up a sentence that technically works but feels emotionally dead?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "I feel stuck and need momentum. Help me reset for five minutes.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Can you make a playful version of a serious warning label for a chaotic toddler?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "What are some good titles for a workshop about burnout?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Help me phrase reintroducing myself to someone I should remember.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Can you make a playful version of ridiculously dramatic names for my houseplants?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "I'll paste this note to a client. Does it come across as too blunt or just clear?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "What's the simplest useful explanation of why the sky changes color at sunset?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "If dinner was $86 and tip is 18%, what's the total?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "How would you think through which of three apartments makes the most sense?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "I need email subject lines that say gentle nudge, not desperate follow-up.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Help me think on paper about feeling jealous of someone I care about.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Can you brainstorm opening lines for a wedding toast that don't sound generic?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me some reflection prompts for when I feel left out but do not know if anything actually happened.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Please draft canceling plans because my social battery is dead for me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Help me think of cheap date ideas for a rainy Saturday; practical beats flashy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "What are some kind ways to say “I am not available for that” without a huge explanation?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Can you break down how credit scores work in broad strokes like I'm 10?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Turn my thoughts after a hard conversation into clear next actions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Help me come up with opening lines for a wedding toast.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "rewrite this so it sounds calm even though I wrote it mad",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you argue both sides of more money but worse hours?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I want reflective questions for whether I'm tired, sad, or just overstimulated.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Would you read this follow-up email as calm or passive-aggressive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "Explain diminishing returns using everyday examples, not finance ones.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I'm trying to learn behavioral interview questions. Give me a memory trick or two.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "I need help asking for a raise and keeping it natural.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "I need 10 options for captions for a low-key anniversary post.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "What's the simplest useful explanation of why we get jet lag?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I need something silly: instant noodles described like fine dining.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "This reads weird to me. Can you rewrite this group chat message so it feels more persuasive? Also keep it suitable for work.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "What do you think about what makes an apology feel real?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I need a non-cringey analogy for anxiety spirals.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Please draft telling someone I appreciate them without getting mushy for me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Teach me supply and demand using an everyday example, not textbook language.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I want help making a long explanation into a quick text.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "transform"
+  },
+  {
+    "prompt": "What are some specific self-reflection prompts for why I'm avoiding one specific task?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Can you explain introversion through a simple metaphor?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Give me 3 options for answering tell me about yourself without sounding rehearsed.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "I want to sound confident in this intro, not like I am apologizing for existing.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "I want journal questions that dig into how I want next week to feel.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Can you tell me if this thank-you message reads as warm, neutral, or cold once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "I keep going in circles about moving sooner or waiting six months. Help.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Help me think about whether productivity culture has broken people's sense of rest without turning it into fake neutrality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Give me 3 versions for asking if an event is kid-friendly: soft, neutral, and firm.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Does this text to my roommate feel flirty or just friendly?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "I need help seeing the upside and downside of taking the early flight or the red-eye.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Help me reason through whether a friendship is worth repairing.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "If you were building a pros/cons list for moving sooner or waiting six months, what would be on it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I need a bunch of ideas for birthday themes for a 7-year-old who loves space.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you unpack when a white lie is kind vs cowardly a little?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Walk me through a stable job and a risky exciting one without pretending there's one obvious answer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Can you tell me if this note to a client reads as warm, neutral, or cold once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "I need a message for responding to we should hang out sometime when I don't mean yes.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "I need an edit pass for unintentional harshness but keep it casual.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Help me make a mini plan for getting unstuck tonight without pretending tomorrow will be perfect.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "I need the kind of pep talk that gets me moving, not the kind that gets printed on a sunset poster.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Could you give me a few title ideas for a workshop about recovering from perfectionism?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need an edit pass for run-on sentences without changing my voice.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "Give me 3 versions for thanking someone for hosting: soft, neutral, and firm.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "I keep going in circles about specializing deeply or staying broad. Help.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I need a message for congratulating a coworker I'm secretly jealous of.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Help me name a cozy neighborhood bookstore. Nothing generic please; think clever.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "what's a normal person way to follow up on unpaid money",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "I need help talking about a weakness without self-sabotaging and keeping it natural.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "Can you draft a message for replying to a compliment without getting weird that sounds like a normal adult?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "I'm weirdly angry and don't know why. Ask me a couple of useful questions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Can you turn cleaning my apartment before guests arrive in two hours into a checklist?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "I want reflective questions for what success would look like this season.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "I want help turning messy notes into a clean agenda.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Which sounds like the better tradeoff: more money but worse hours?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "When you read this opening paragraph, does it sound confident or insecure?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "Can you draft a brief text for asking a friend not to dump every crisis on me at midnight?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Give me a respectful script for asking a friend not to dump every crisis on me at midnight.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Give me ideas for fundraiser ideas for a school band.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Quiz me on French sentence corrections one question at a time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "I need interview questions that reveal whether a team is calm or secretly on fire.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "What would be a strong version of a 30-second self-introduction for networking?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Can you explain compound interest through a simple metaphor?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I need a fake review of the moon as a hotel but not too corny.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "I'm spiraling before an interview. Talk to me like a calm friend.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Give me 3 options for describing my work without buzzwords.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Help me phrase asking if an event is kid-friendly.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "What are some decent ideas for icebreakers for a remote team meeting?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Turn my habit of opening 40 tabs into a joke.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Write a ghost story set in a laundromat.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "creative"
+  },
+  {
+    "prompt": "Can you do a bedtime story about a brave pigeon in a playful style?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Break down a realistic morning routine for a night owl into manageable steps.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "I need a sane, low-drama plan for cleaning my apartment before guests arrive in two hours.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I'll paste this apology. Does it come across as assertive or aggressive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "Quick gut check: is this text to my roommate professional or stiff?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "I need help replying to a compliment without making it awkward.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Does this breakup text feel warm, neutral, or cold?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "Help me make a simple plan for hosting 12 people in a tiny apartment.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Teach me behavioral interview questions without making it miserable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Roast instant noodles described like fine dining but keep it affectionate.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "When you read this follow-up email, does it sound too blunt or just clear?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "Please tighten this up for repetition while keeping the facts intact.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Make up a fake luxury description for an extremely average office chair.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you explain supply and demand through a simple metaphor?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I'm stuck on whether to repair my old car again. Walk me through it without telling me what to do.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "I made a dumb mistake at work. Help me recover like an adult instead of marinating in shame.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Can you make me a mini study plan for French sentence corrections?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Could you help with turning messy notes into a clean agenda?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "I want reflective questions for how I want next week to feel.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Can you brainstorm taglines for a tiny coffee shop that don't sound generic?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I keep hearing about why eclipses happen. Can you explain it in plain English?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Compare moving sooner or waiting six months in a balanced way.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "What's a gentle way to do saying thank you after staying with a friend?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Can you explain boundaries without using the phrase “protect your peace” even once?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Can you brainstorm fundraiser ideas for a school band that don't feel obvious?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I want to finally understand the difference between RAM and storage. Start simple.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Which sounds like the better tradeoff: a stable job and a risky exciting one?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Make this funnier: my grocery list as a heroic quest.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "I want a few ways to text “got home safe” that do not sound robotic.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "social"
+  },
+  {
+    "prompt": "I need a sane, low-drama plan for packing for a 4-day beach trip.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you teach me how credit scores work in broad strokes without making it sound like homework?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Can you invent a noir monologue about a broken vending machine?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "creative"
+  },
+  {
+    "prompt": "I want fresh ideas for things to do on a 6-hour layover.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you pitch some names for a parent support podcast? I want cool but not try-hard energy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Please help me turn this brain dump into “do now,” “wait,” and “not actually important.”",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "What's a polite script for asking a neighbor to stop smoking by my window?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Can you brainstorm captions for a low-key anniversary post that don't sound generic?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Please help with rewriting a paragraph as a checklist.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "I'm about to paste my thoughts after a hard conversation. Can you organize them into something useful?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "I keep hearing about how compound interest works. Can you explain it with one simple analogy?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I need meeting notes turned into something my tired brain can read tomorrow",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "ugh can you untangle my thought here before I send it to Maya",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Help me think on paper about what success would look like this season.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "I'm trying to learn world capitals. Give me a memory trick or two.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Give me an analogy for burnout that actually makes sense.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Can you give me a few subject lines for checking in without sounding like I am hovering?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I want journal questions that dig into the end of a rough month.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Turn instant noodles described like fine dining into a joke.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you draft a brief text for saying no to unpaid quick favors?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "I need an edit pass for clarity but don't sand off my personality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Give me 8 names for a bookstore café that feel cozy and a tiny bit clever.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I want a realistic plan, not a life makeover fantasy",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "planning"
+  },
+  {
+    "prompt": "Please draft congratulating a coworker I'm secretly jealous of for me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Quiz me on the cranial nerves one question at a time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "is just checking in too annoying here?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "planning"
+  },
+  {
+    "prompt": "How would you word thanking someone for hosting?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "I need a real pep talk for starting the task, not a speech about believing in myself.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I need 10 options for titles for a workshop about burnout.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Please organize a chaotic to-do list into something readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Make up a fake review of the moon as a hotel and keep it readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Write a playful bit about ridiculously dramatic names for my houseplants.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Give me a step-by-step outline for a weeknight dinner routine for someone who hates elaborate cooking.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you help me word canceling plans because my social battery is dead like a normal person?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "What's your read on whether it's okay to leave a party early without saying goodbye to everyone?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Write three versions of canceling plans because my social battery is dead.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Can you invent a children's story title that sounds classic but isn't real?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "creative"
+  },
+  {
+    "prompt": "Give me 3 versions for ending a phone call with a talker: soft, neutral, and firm.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "I need a bunch of ideas for ways to use leftover rice besides fried rice.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Walk me through more money but worse hours without pretending there's one obvious answer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Turn a chaotic to-do list into clear next actions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "organize"
+  },
+  {
+    "prompt": "I need help a 30-second self-introduction for networking and keeping it natural.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "Can you argue both sides of how honest to be in a performance review?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I'm about to paste something; I need compressing a memo into three bullets.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "I need a noir monologue about a broken vending machine but not too corny.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "If you were building a pros/cons list for living alone or having roommates, what would be on it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I'm stuck. Toss me some ideas for fundraiser ideas for a school band.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "What does a healthy apology include besides the words “I am sorry”?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Can you unpack how honest to be in a performance review a little?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Write a playful bit about my habit of opening 40 tabs.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "I understand things better with analogies. What's a good one for confirmation bias?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I need something silly: my habit of opening 40 tabs.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Please tighten this up for grammar without changing my voice.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "Turn Monday morning as a nature documentary into a joke.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Help me reason through whether to stay in a job that pays well but drains me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "write me a very short bedtime story about a stubborn little cloud",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you write a bedtime story opening about a stubborn lighthouse keeper and a gull?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "I need a non-cringey analogy for introversion.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I need a message that says “thanks for thinking of me, but I am passing” without sounding cold.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Make me a quick self-test on French sentence corrections.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "I need a text for following up on money someone owes me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Teach me the cranial nerves without making it miserable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Proofread this for run-on sentences but keep it casual.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "Would you read this text to my roommate as assertive or aggressive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "I want a thoughtful opinion on whether it's okay to leave a party early without saying goodbye to everyone.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I need a voicemail from a dragon who missed jury duty but not too corny.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Give me a plain-language explanation of how heat pumps work.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I need a compassionate kick in the pants. Talk to me like a calm friend.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I need to shrink a memo into the version people will actually read. How would you do that?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "I'll paste this apology. Does it come across as professional or stiff?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "Can you draft a brief text for saying no to extra work politely?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "I keep hearing about why we get jet lag. Can you explain it in one short paragraph?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Help me tell whether this paragraph is repetitive or whether I have just stared at it too long.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "explain inflation like I'm grocery shopping with a calculator and getting sad",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Give me 3 options for a follow-up note after an interview.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "I need a myth about why socks vanish in the dryer but not too corny.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Talk me down for sixty seconds; I am reading too much into one weird email.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Give me a step-by-step outline for packing for a 4-day beach trip.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "help me turn panic into bullet points",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want something weird but charming: a bedtime story about a brave pigeon.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Turn Wi-Fi network names that aren't cringe into a joke.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "I wrote a huge explanation and need a text-message version of it. What structure would you use?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "I need language for muting a chaotic family group chat without drama without starting a whole thing.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "I want reflective questions for the end of a rough month.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Give me some better journal prompts for how I want next week to feel than the usual generic stuff.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Give me some original-sounding names for a community garden newsletter.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Write a rom-com opening set in a hardware store.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Roast a horoscope for someone whose main trait is needs a nap but keep it affectionate.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Spot any weird transitions in the paragraph I'm about to drop here.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "I need help seeing the upside and downside of more money but worse hours.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I'm spiraling before an interview. I need reassurance, but the realistic kind.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Throw me some ideas for titles for a workshop about burnout.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Quick gut check: is this follow-up email too blunt or just clear?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "Give me a simple framework for deciding whether a friendship is worth repairing.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Give me ideas for birthday themes for a 7-year-old who loves space.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "What are some specific journal prompts for figuring out what “enough” looks like for me right now?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "If I save $125 a month, about how much is that in a year? Keep it simple.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Help me with this in your head: i walked 2.4 miles a day for 5 days. About how many miles is that?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Make this funnier: a serious warning label for a chaotic toddler.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Help me think on paper about whether I'm tired, sad, or just overstimulated.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Help me come up with openers for a difficult conversation.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you help me compare the pros and cons of whether to repair my old car again?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Can you compare sunk cost fallacy to something ordinary?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Please help with expanding a dry sentence into something warmer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "transform"
+  },
+  {
+    "prompt": "Does this thank-you message feel professional or stiff?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "I want a thoughtful opinion on the strongest case for and against remote work.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Help me name a community garden newsletter. Nothing generic please; think clever.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I want to finally understand why eclipses happen. Start simple.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Can you smooth out the flow here?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "I'm stuck. Toss me some ideas for writing prompts set in a lighthouse.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "This reads weird to me. Can you rewrite this apology so it feels more human? Also make it sound like a real person.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "I feel stuck and need momentum. Can you help me calm down enough to think?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I need 8 name ideas for a community garden newsletter that feel funny without being cringe.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me 10 journaling prompts about whether I'm tired, sad, or just overstimulated.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Please help with making essay English sound like spoken English.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Can you smooth out the repetition here?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "Can you unpack the strongest case for and against remote work a little?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "What are some good opening lines for a wedding toast?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you sort feedback from three people into themes and priorities?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "organize"
+  },
+  {
+    "prompt": "I need a decision lens for whether to stay in a job that pays well but drains me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "I want a thoughtful opinion on what makes an apology feel real.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Could you sketch a realistic plan for preparing for a half marathon while working full time?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "Throw me some names for a handmade candle shop; keep them playful.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need a bunch of ideas for fundraiser ideas for a school band.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I'm naming a mobile dog-grooming van and I want it to feel memorable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me 3 options for talking about a weakness without self-sabotaging.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Quiz me on world capitals one question at a time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "I need help seeing the upside and downside of buying used or leasing new.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Make me a quick self-test on the cranial nerves.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Give me a plain-language explanation of why cats knead blankets.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I keep hearing about how credit scores work in broad strokes. Can you explain it in plain English?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Can you draft asking for a raise?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "What questions should I ask myself about whether to stay in a job that pays well but drains me?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Help me with a 30-second self-introduction for networking.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "I made a dumb mistake at work and can't stop replaying it. Ask me a couple of useful questions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I'll paste this follow-up email. Does it come across as sincere or defensive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "I'm naming a mobile dog-grooming van and I want it to feel cool but not try-hard.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need a message for telling someone I appreciate them without getting mushy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Give me a balanced take on how honest to be in a performance review.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Help me practice the cranial nerves; keep it medium difficulty.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Give me a simple framework for deciding whether to stay in a job that pays well but drains me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "How would you phrase congratulating a coworker I'm secretly jealous of?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Give me some better journal prompts for why small chores suddenly feel impossible than the usual generic stuff.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "I need language for saying no to unpaid quick favors without starting a whole thing.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "What do you think about when a white lie is kind vs cowardly?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I'm about to paste messy meeting notes. Can you organize them into something useful?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "organize"
+  },
+  {
+    "prompt": "How would you phrase asking my sibling about money they owe me?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Make up a children's story title that sounds classic but isn't real and keep it readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Can you help me phrase a reminder to someone senior to me without sounding meek or bossy?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "Make up a voicemail from a dragon who missed jury duty and keep it readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Teach me French sentence corrections without making it miserable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "I want something weird but charming: a myth about why socks vanish in the dryer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Throw me some name ideas for a dog who looks noble until he trips over his own paws.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "make this less HR and more me",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Give me a decision checklist for whether to say yes to a new commitment this month.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I want titles for a cozy mystery set by the sea with personality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I'm stuck. Toss me some ideas for birthday themes for a 7-year-old who loves space.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need a message for saying thank you after staying with a friend.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "I'm about to paste a paragraph. Can you spot anything confusing in it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "What's the simplest useful explanation of why cats knead blankets?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I'm trying to learn anatomy terms. Give me a memory trick or two.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Can you teach me how compound interest works without making it sound like homework?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I want a couple of analogies for emotional bandwidth that are not too precious.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I want a thoughtful opinion on when a white lie is kind vs cowardly.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Compare buying used or leasing new in a balanced way.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "tell me if this message sounds passive aggressive bc I truly can't tell",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I messed up at work and my brain keeps replaying the scene like it owes rent. Help me get perspective.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Can you compare boundaries to something ordinary?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I need something silly: a horoscope for someone whose main trait is needs a nap.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you work this out: if I save $125 a month, about how much is that in a year?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Could you help me phrase a resignation note that is gracious but not gushy?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Help me turn my thoughts after a hard conversation into bullets, decisions, and follow-ups.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "organize"
+  },
+  {
+    "prompt": "Can you explain confirmation bias through a simple metaphor?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Could you help me phrase talking about a weakness without self-sabotaging?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "I keep hearing about the difference between RAM and storage. Can you explain it like a patient teacher?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Walk me through specializing deeply or staying broad without pretending there's one obvious answer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Give me ideas for titles for a workshop about burnout.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Please rewrite this bio so it sounds competent and warm instead of weirdly formal.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "Can you help me journal about the end of a rough month without being vague?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Please help with turning bullet points into a smooth paragraph.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "What are some decent ideas for small rewards that don't involve spending money?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I want something weird but charming: a noir monologue about a broken vending machine.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "creative"
+  },
+  {
+    "prompt": "Give me ideas for cheap date ideas for a rainy Saturday.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need help following up on money someone owes me without sounding awkward.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Brainstorm a few names for a women's hiking club. Make them trustworthy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Help me judge the tone here: is this opening paragraph professional or stiff?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "What are three thoughtful questions to ask myself before I send a confrontational message?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Write three versions of saying thank you after staying with a friend.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Can you teach me why the sky changes color at sunset without making it sound like homework?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Proofread this for punctuation but keep it casual.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "I need an edit pass for clarity without making it sound corporate.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Can you brainstorm rewards for finishing a task that do not involve buying anything?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you help me journal about feeling jealous of someone I care about without being vague?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "How would you think through whether to stay in a job that pays well but drains me?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "What questions should I ask myself about whether a friendship is worth repairing?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Could you help with expanding a dry sentence into something warmer?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Throw me some ideas for titles for a cozy mystery set by the sea.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I'm irritated enough to send a bad text. Help me come down one notch first.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversation"
+  },
+  {
+    "prompt": "What's a polite script for thanking someone for hosting?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "Can you draft a 30-second self-introduction for networking?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "I'm in a foul mood for no obvious reason. Can you help me cool down before I start snapping at people?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Give me a respectful script for telling my boss I can't keep taking weekend calls.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Help me name a very enthusiastic puppy whose whole personality is friendship.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need 10 options for opening lines for a wedding toast.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need a chaotic to-do list cleaned up into a structure I can use.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "I need a decision lens for whether to move closer to work even if rent jumps.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "I want a cleaner version of a resignation note that is gracious but not gushy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "I keep going in circles about taking the early flight or the red-eye. Help.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Can you handle expanding a dry sentence into something warmer once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Make me a quick self-test on world capitals.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Help me turn messy meeting notes into bullets, decisions, and follow-ups.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "I need rainy-day date ideas that are cheap and not painfully predictable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you clean up the repetition in this once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "Help me write a boundary message about asking for more notice next time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Could you sketch a realistic morning routine for a night owl who is not trying to become a different species?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "If I save $125 a month, about how much is that in a year?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "What questions should I ask myself about which of three apartments makes the most sense?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Help me think of ways to use leftover rice besides fried rice; practical beats flashy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Help me reason through whether I'm bored or actually burned out.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Write a fake warning label for a person who says “quick question” and means 45 minutes.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "need a script for asking my roommate to buy toilet paper this century",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "Proofread this for wordiness while keeping the facts intact.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Could you coach me through mitosis vs meiosis like a patient tutor?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Write three versions of responding to we should hang out sometime when I don't mean yes.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Make this funnier: instant noodles described like fine dining.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "I'm about to paste something; I need turning bullet points into a smooth paragraph.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "transform"
+  },
+  {
+    "prompt": "Can you make a playful version of my grocery list as a heroic quest?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "Could you coach me through anatomy terms like a patient tutor?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Help me think about whether it's okay to leave a party early without saying goodbye to everyone without turning it into fake neutrality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Help me make a simple plan for cleaning my apartment before guests arrive in two hours.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I'm excited and nervous about a first date. Can you help me calm down enough to think?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Please draft checking in on someone who seems off for me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Give me ideas for conversation starters for Thanksgiving.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I'm overwhelmed by tiny tasks. I need reassurance, but the realistic kind.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversation"
+  },
+  {
+    "prompt": "How would you word reintroducing myself to someone I should remember?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "I have a rant that needs to become two calm paragraphs. How would you tackle that?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Mental math check: i walked 2.4 miles a day for 5 days. About how many miles is that?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Can you draft a brief text for muting a chaotic family group chat without drama?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Can you turn a weeknight dinner routine for someone who hates elaborate cooking into a checklist?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you break down how GPS works at a high level without jargon?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Give me a simple framework for deciding whether to move closer to work even if rent jumps.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "I need a graceful way to say “that joke did not land for me” without becoming the villain.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Quick gut check: is this opening paragraph professional or stiff?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "Explain the difference between privacy and secrecy like we are debriefing after brunch.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Please help with making a long explanation into a quick text.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "transform"
+  },
+  {
+    "prompt": "Can you teach me what inflation means in everyday life without making it sound like homework?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "What questions should I ask myself about whether I'm bored or actually burned out?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Proofread this for grammar without making it sound corporate.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "I keep going in circles about living alone or having roommates. Help.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Can you draft a message for declining an invite that sounds like a normal adult?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "Give me 3 versions for following up on money someone owes me: soft, neutral, and firm.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Can you brainstorm ways to use leftover rice besides fried rice that don't feel obvious?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Make up a ghost story set in a laundromat and keep it readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "I need a text for replying to a compliment without getting weird.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Help me write a boundary message about stepping back after an argument.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "roast my habit of buying notebooks instead of using notebooks",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Roast ridiculously dramatic names for my houseplants but keep it affectionate.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "I want openers for a difficult conversation with personality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Mental math check: if I save $125 a month, about how much is that in a year?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Could you help with turning a rant into two calm paragraphs?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "transform"
+  },
+  {
+    "prompt": "I'm weirdly angry and don't know why. Help me reset for five minutes.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I'm naming a community garden newsletter and I want it to feel trustworthy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Teach me technical debt using an everyday example, not textbook language.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I want fresh ideas for writing prompts set in a lighthouse.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Write a playful bit about instant noodles described like fine dining.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "pls fix the tone, this sounds mean and I do not want it to",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you draft a message for asking if an event is kid-friendly that sounds like a normal adult?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "Can you come up with a few dog names that feel classic but not overused?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "What's a polite script for following up on money someone owes me?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "What's your read on whether convenience is making people less patient?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Help me write follow-up subject lines that feel polite, brief, and slightly human.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Break down cleaning my apartment before guests arrive in two hours into manageable steps.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "Give me some better journal prompts for whether I'm tired, sad, or just overstimulated than the usual generic stuff.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Explain why the sky changes color at sunset in one short paragraph.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Could you help with turning bullet points into a smooth paragraph?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Can you organize my thoughts into “what happened,” “what I felt,” and “what I need now”?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Map out cleaning my apartment before guests arrive in two hours in a way I might actually follow.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Can you handle turning messy notes into a clean agenda once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Quick gut check: is this text to my roommate too blunt or just clear?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "If you were building a pros/cons list for buying used or leasing new, what would be on it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I'm about to paste something; I need making a long explanation into a quick text.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "I'm overwhelmed by tiny tasks. Help me reset for five minutes.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I need a bunch of ideas for things to do on a 6-hour layover.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I'm about to paste something; I need turning a rant into two calm paragraphs.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "transform"
+  },
+  {
+    "prompt": "Write a voicemail from a dragon who missed jury duty.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "What are some good taglines for a tiny coffee shop?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me 3 options for questions to ask at the end of an interview.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "give me a nicer version of per my last email because growth",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Help me with talking about a weakness without self-sabotaging.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Brainstorm 8 names for a cozy neighborhood bookstore. Make them memorable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Rewrite this cover letter opening to sound less stiff; keep it suitable for work.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "Would you read this reply as flirty or just friendly?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "Teach me mitosis vs meiosis without making it miserable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Help me judge the tone here: is this apology warm, neutral, or cold?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "I'm trying to learn mitosis vs meiosis. Give me a memory trick or two.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Can you tell me if this apology reads as too blunt or just clear once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "Write a playful bit about a serious warning label for a chaotic toddler.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "How would you word declining an invite?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Help me practice French sentence corrections; keep it medium difficulty.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Could you help me phrase answering tell me about yourself without sounding rehearsed?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Give me ideas for small rewards that don't involve spending money.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Throw me some names for a handmade candle shop; keep them trustworthy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need 10 options for hooks for a presentation on resilience.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "What's a memorable way to explain compound interest to someone else?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "help me decide if I'm actually busy or just avoiding this",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "planning"
+  },
+  {
+    "prompt": "I keep going in circles about buying used or leasing new. Help.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Teach me anxiety spirals using an everyday example, not textbook language.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Make this funnier: Monday morning as a nature documentary.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you draft describing my work without buzzwords?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Make me a quick self-test on anatomy terms.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "I need names for a puppy that are cute now and still work when he is an 80-pound doofus.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need feedback from three people cleaned up into a structure I can use.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Can you smooth out the run-on sentences here?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "explain sunk cost fallacy like we are in a Target parking lot",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "Write three versions of telling someone I appreciate them without getting mushy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "I want a cleaner version of talking about a weakness without self-sabotaging.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "career"
+  },
+  {
+    "prompt": "I feel stuck and need momentum. Ask me a couple of useful questions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Give me a short version of a noir monologue about a broken vending machine.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Can you unpack whether it's okay to leave a party early without saying goodbye to everyone a little?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "When you read this opening paragraph, does it sound too blunt or just clear?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "Map out hosting 12 people in a tiny apartment in a way I might actually follow.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "planning"
+  },
+  {
+    "prompt": "I want taglines for a tiny coffee shop with personality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Please tighten this up for punctuation without making it sound corporate.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "If you were building a pros/cons list for taking the early flight or the red-eye, what would be on it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I want journal questions that dig into what success would look like this season.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Give me five first-date questions that feel curious, not podcast-host intense.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "What's a polite script for asking if an event is kid-friendly?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "social"
+  },
+  {
+    "prompt": "I feel stuck in that annoying way where everything seems possible and impossible at the same time. Talk me through it.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "conversation"
+  },
+  {
+    "prompt": "What are some good openers for a difficult conversation?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I'm about to paste scattered class notes. Can you organize them into something useful?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "I want journal questions that dig into why I'm avoiding one specific task.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "What would be a strong version of a resignation note that is gracious but not gushy?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Can you tell me if this opening paragraph reads as warm, neutral, or cold once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "Can you work this out: i walked 2.4 miles a day for 5 days. About how many miles is that?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Can you compare compound interest to something ordinary?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "What are some decent ideas for things to do on a 6-hour layover?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I keep hearing about why we get jet lag. Can you explain it with one simple analogy?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I need a ghost story set in a laundromat but not too corny.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "I made a dumb mistake at work and can't stop replaying it. Talk to me like a calm friend.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Teach me confirmation bias using an everyday example, not textbook language.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "If you were turning a dense paragraph into a checklist, what would you keep and what would you cut?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "transform"
+  },
+  {
+    "prompt": "Proofread this for unintentional harshness but don't sand off my personality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Help me write a boundary text to someone who keeps trying to turn every coffee into free consulting.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "I'm excited and nervous about a first date. Help me reset for five minutes.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Could you help me phrase a follow-up note after an interview?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "I'm excited and nervous about a first date. I need reassurance, but the realistic kind.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I need a sane, low-drama plan for a realistic morning routine for a night owl.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "What's a firm but kind way to handle asking for more notice next time?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Proofread this for run-on sentences but don't sand off my personality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "I feel stuck and need momentum. I need reassurance, but the realistic kind.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I'm trying to learn Spanish travel phrases. Give me a memory trick or two.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "When you read this reply, does it sound calm or passive-aggressive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "I'll paste this note to a client. Does it come across as sincere or defensive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "What's a firm but kind way to handle telling my boss I can't keep taking weekend calls?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Give me 10 journaling prompts about the end of a rough month.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Could you help me phrase a 30-second self-introduction for networking?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Can you smooth out the wordiness here?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "Can you draft a message for ending a phone call with a talker that sounds like a normal adult?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "I'm overwhelmed by tiny tasks. Can you help me calm down enough to think?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I am about to paste a paragraph. Tell me if it sounds defensive and how to soften it.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "What's the simplest useful explanation of how heat pumps work?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Can you smooth out the weird transitions here?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Help me come up with titles for a workshop about burnout.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Which sounds like the better tradeoff: living alone or having roommates?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "How would you think through whether I'm bored or actually burned out?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Can you handle turning bullet points into a smooth paragraph once I paste it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Can you smooth out the unintentional harshness here?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "Walk me through living alone or having roommates without pretending there's one obvious answer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I want help making essay English sound like spoken English.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "transform"
+  },
+  {
+    "prompt": "Can you compare technical debt to something ordinary?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I'll paste this reply. Does it come across as assertive or aggressive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "I want to finally understand how heat pumps work. Start simple.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "Compare specializing deeply or staying broad in a balanced way.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I need help seeing the upside and downside of a shorter commute but a smaller apartment.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "What are some decent ideas for writing prompts set in a lighthouse?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Quiz me on Spanish travel phrases one question at a time.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Teach me Spanish travel phrases without making it miserable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Help me with answering tell me about yourself without sounding rehearsed.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Help me think about what makes an apology feel real without turning it into fake neutrality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Can you argue both sides of a shorter commute but a smaller apartment?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Help me think of things to do on a 6-hour layover; practical beats flashy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Help me think of birthday themes for a 7-year-old who loves space; practical beats flashy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I had a rough day and need a gentle reset. Talk to me like a calm friend.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Help me phrase declining an invite.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Today chewed me up a little. Can you give me a calm reset for the next hour?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Give me a respectful script for saying no to unpaid quick favors.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Please tighten this up for grammar without making it longer.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "Please tighten this up for run-on sentences but don't sand off my personality.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "editing"
+  },
+  {
+    "prompt": "Help me reason through whether to repair my old car again.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "What are some specific self-reflection prompts for the end of a rough month?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "Could you sketch a realistic plan for a weeknight dinner routine for someone who hates elaborate cooking?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Help me judge the tone here: is this apology assertive or aggressive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "Can you break down the difference between RAM and storage like I'm smart but brand-new to it?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "explanation"
+  },
+  {
+    "prompt": "What's a firm but kind way to handle saying no to unpaid quick favors?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "When you read this text to my roommate, does it sound confident or insecure?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "classification"
+  },
+  {
+    "prompt": "I'm weirdly angry and don't know why. Can you help me calm down enough to think?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "I need a bunch of ideas for writing prompts set in a lighthouse.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Give me ideas for openers for a difficult conversation.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Teach me compound interest using an everyday example, not textbook language.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Can you make a playful version of Wi-Fi network names that aren't cringe?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Quick math: if dinner was $86 and tip is 18%, what's the total?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Turn a pile of ideas for a side project into clear next actions.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "Please draft asking my sibling about money they owe me for me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "If dinner was $86 and tip is 18%, what's the total? Keep it simple.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "How would you phrase canceling plans because my social battery is dead?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "What are some subject line ideas for a follow-up that has already been followed up once?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you do a rom-com opening set in a hardware store in a playful style?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Please organize scattered class notes into something readable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "organize"
+  },
+  {
+    "prompt": "I'm naming a tiny ceramics studio and I want it to feel trustworthy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you help me journal about why small chores suddenly feel impossible without being vague?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reflection"
+  },
+  {
+    "prompt": "can you quiz me on spanish travel stuff, tiny chunks pls",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you break down why the sky changes color at sunset in one short paragraph?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "explanation"
+  },
+  {
+    "prompt": "I'm about to paste feedback from three people. Can you organize them into something useful?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "organize"
+  },
+  {
+    "prompt": "Help me name a women's hiking club. Nothing generic please; think cozy.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you argue both sides of taking the early flight or the red-eye?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Help me come up with titles for a cozy mystery set by the sea.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Can you help me compare the pros and cons of whether I'm bored or actually burned out?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "What questions should I ask myself about whether to quit freelancing and go back salaried?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "Can you help me word saying thank you after staying with a friend like a normal person?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "relationships"
+  },
+  {
+    "prompt": "I want something weird but charming: a ghost story set in a laundromat.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "I need a calm message for saying no to unpaid quick favors.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Help me with asking for a raise.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "I need a sane, low-drama plan for a weeknight dinner routine for someone who hates elaborate cooking.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "Map out a weeknight dinner routine for someone who hates elaborate cooking in a way I might actually follow.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I understand things better with analogies. What's a good one for burnout?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Proofread this for repetition without changing my voice.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "editing"
+  },
+  {
+    "prompt": "Quick gut check: is this text to my roommate calm or passive-aggressive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "classification"
+  },
+  {
+    "prompt": "How would you think through whether to quit freelancing and go back salaried?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "reasoning"
+  },
+  {
+    "prompt": "I need help rewriting a paragraph as a checklist.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "transform"
+  },
+  {
+    "prompt": "Write a playful bit about Monday morning as a nature documentary.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Can you argue both sides of whether convenience is making people less patient?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Can you argue both sides of a stable job and a risky exciting one?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I want something weird but charming: a rom-com opening set in a hardware store.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Please draft responding to we should hang out sometime when I don't mean yes for me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Help me practice anatomy terms; keep it medium difficulty.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Help me write a boundary message about saying no to extra work politely.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Can you make me a mini study plan for basic algebra?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "study_help"
+  },
+  {
+    "prompt": "I need a few name ideas for a handmade candle shop that feel playful.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "Help me write a boundary message about telling a client I don't answer messages after 6.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Break down preparing for a half marathon while working full time into manageable steps.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I want something weird but charming: a voicemail from a dragon who missed jury duty.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  },
+  {
+    "prompt": "Could you coach me through French sentence corrections like a patient tutor?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "Can you turn changing my name after marriage into a checklist?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "planning"
+  },
+  {
+    "prompt": "I'm excited and nervous about a first date. Talk to me like a calm friend.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Can you help me word congratulating a coworker I'm secretly jealous of like a normal person?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "What do you think about the difference between privacy and secrecy in relationships?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "I want a cleaner version of questions to ask at the end of an interview.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "career"
+  },
+  {
+    "prompt": "Can you argue both sides of the difference between privacy and secrecy in relationships?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Rough day. Can you help me land the plane emotionally instead of pretending it was all character building?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "long",
+    "style": "conversation"
+  },
+  {
+    "prompt": "Can you argue both sides of moving sooner or waiting six months?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "How would you say asking for more notice next time like an adult?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Can you argue both sides of the strongest case for and against remote work?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "opinion"
+  },
+  {
+    "prompt": "Help me phrase asking a neighbor to stop smoking by my window.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Throw me some ideas for captions for a low-key anniversary post.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "brainstorm"
+  },
+  {
+    "prompt": "I need a calm message for saying no to extra work politely.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "boundaries"
+  },
+  {
+    "prompt": "Teach me world capitals without making it miserable.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "study_help"
+  },
+  {
+    "prompt": "What's a memorable way to explain confirmation bias to someone else?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Can you make this apology sound more grown-up and less defensive?",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "rewrite"
+  },
+  {
+    "prompt": "I need something silly: my grocery list as a heroic quest.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "short",
+    "style": "playful"
+  },
+  {
+    "prompt": "Write three versions of asking my sibling about money they owe me.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "relationships"
+  },
+  {
+    "prompt": "Give me a short version of a ghost story set in a laundromat.",
+    "labels": [
+      "NO_TOOL"
+    ],
+    "split": "no_tool",
+    "difficulty": "normal",
+    "style": "creative"
+  }
+]

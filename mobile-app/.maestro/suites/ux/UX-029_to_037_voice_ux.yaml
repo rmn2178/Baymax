@@ -1,0 +1,36 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+  - voice
+---
+# UX-029 to UX-037: Voice screen UX
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+
+# UX-029: Voice screen visible
+- assertVisible:
+    id: "voice-screen"
+
+# UX-036: Voice status text visible
+- assertVisible:
+    id: "voice-status-text"
+    optional: true
+
+# UX-037: Neural swarm full opacity on voice
+- assertVisible:
+    id: "neural-swarm"
+    optional: true
+
+# UX-035: Phase transitions — switch away and back
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"

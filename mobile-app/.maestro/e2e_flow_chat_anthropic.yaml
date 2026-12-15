@@ -1,0 +1,42 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- tapOn:
+    point: "80%,94%"
+- extendedWaitUntil:
+    visible:
+      text: "Configuration"
+    timeout: 8000
+- assertVisible: "PROVIDER"
+
+# Switch to Anthropic
+- tapOn:
+    id: "provider-dropdown"
+- extendedWaitUntil:
+    visible:
+      text: "Anthropic"
+    timeout: 5000
+- tapOn: "Anthropic"
+- extendedWaitUntil:
+    visible:
+      text: "Signed in via subscription"
+    timeout: 8000
+
+# Chat
+- tapOn:
+    point: "30%,94%"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 5000
+- tapOn:
+    id: "chat-input"
+- clearText
+- typeText: "Reply with exactly: ANTHROPIC_OK"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "ANTHROPIC_OK"
+    timeout: 60000

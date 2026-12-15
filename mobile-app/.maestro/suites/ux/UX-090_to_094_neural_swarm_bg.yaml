@@ -1,0 +1,36 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+---
+# UX-090 to UX-094: Neural swarm background UX
+- launchApp
+- waitForAnimationToEnd
+
+# UX-090: Swarm canvas always alive — visit all tabs
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "neural-swarm"
+    optional: true
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# UX-091: Verify app is stable after visiting all screens
+- assertVisible:
+    id: "config-screen"

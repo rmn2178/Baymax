@@ -1,0 +1,36 @@
+appId: com.baymax.app
+tags:
+  - config-e2e
+  - P2
+---
+# CFG-001 to CFG-010: "How BAYMAX Thinks" section E2E
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# Open thinks section
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+
+# CFG-001: Provider dropdown exists
+- assertVisible: "PROVIDER"
+
+# CFG-002: API key field exists
+- scrollUntilVisible:
+    element: "API KEY"
+    direction: DOWN
+- assertVisible: "API KEY"
+
+# CFG-006/007: Temperature slider visible
+- scrollUntilVisible:
+    element: "TEMPERATURE"
+    direction: DOWN
+    optional: true
+
+# CFG-009: Max gen tokens visible
+- scrollUntilVisible:
+    element: "MAX"
+    direction: DOWN
+    optional: true

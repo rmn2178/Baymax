@@ -1,0 +1,41 @@
+appId: com.baymax.app
+name: "E2E: Memory Fact Extraction — verify facts are stored from conversation"
+tags:
+  - e2e
+  - memory
+  - facts
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Tell agent a fact about ourselves
+- tapOn:
+    id: "chat-input"
+- inputText: "My name is Alex and I live in Berlin"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Alex|Berlin|noted|remember"
+    timeout: 30000
+
+# Now ask agent if it remembers
+- tapOn:
+    id: "chat-input"
+- inputText: "What is my name and where do I live?"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Alex|Berlin"
+    timeout: 30000

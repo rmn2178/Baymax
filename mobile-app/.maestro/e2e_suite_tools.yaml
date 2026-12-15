@@ -1,0 +1,203 @@
+# E2E Suite: Test all emulator-safe tools via chat
+# Pre-req: App configured with a tool-calling model
+
+appId: com.baymax.app
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── T1: Calculator ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use the calculator tool to compute 17 * 23. Reply with the number only."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "391"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T2: Date/Time ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use the date_time tool to get the current date. Reply with the year."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "DATE_TIME"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T3: Battery ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use get_battery tool. What is the battery percentage?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "GET_BATTERY"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T4: System Info ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use system_info tool. What Android version is this?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SYSTEM_INFO"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T5: List Apps ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use list_apps tool. Is Settings installed? One word answer."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "LIST_APPS"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 120000
+
+# ── T6: Network Info ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use network_info tool. Is WiFi connected?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "NETWORK_INFO"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T7: Storage Info ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use storage_info tool. How much total storage?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "STORAGE_INFO"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T8: Clipboard ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use clipboard tool to copy CLIP42 to clipboard."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "CLIPBOARD"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T9: Write File ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use write_file tool to write HELLO to /data/data/com.baymax.app/cache/e2e.txt"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "WRITE_FILE"
+    timeout: 90000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T10: Vibrate ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Vibrate the phone for 200ms using vibrate tool."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "VIBRATE"
+    timeout: 90000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T11: Volume Control ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Check current volume using volume_control tool."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "VOLUME_CONTROL"
+    timeout: 90000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T12: Package Info ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Get package_info for com.baymax.app"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "PACKAGE_INFO"
+    timeout: 90000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T13: Web Fetch ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Fetch https://httpbin.org/get using web_fetch tool."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "WEB_FETCH"
+    timeout: 90000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── Verify no errors ──
+- assertNotVisible:
+    text: "Agent execution failed"

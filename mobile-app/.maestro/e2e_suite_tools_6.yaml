@@ -1,0 +1,156 @@
+# E2E Suite: Tools batch 6 — Media/Social/Remaining tools
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# ── PLACE_CALL ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use place_call tool to call 5551234567"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 20000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── CAMERA ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use camera tool with action photo"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 20000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── AUDIO_RECORD ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use audio_record tool with duration_seconds 2"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "AUDIO_RECORD"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── DOWNLOAD_FILE ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use download_file tool with url https://example.com/index.html, filename test.html"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "DOWNLOAD_FILE"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── FILE_SEARCH ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use file_search tool with directory /data/data/com.baymax.app/cache and pattern *.txt"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "FILE_SEARCH"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── OCR (will fail gracefully — no image) ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use ocr tool with image_path /data/data/com.baymax.app/cache/test.png"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── SOCIAL_SHARE ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use social_share tool with platform twitter, text hello from baymax"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 20000
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 2000
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── GENERATE_IMAGE ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use generate_image tool with prompt a blue cat"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 90000
+
+- assertNotVisible:
+    text: "Agent execution failed"

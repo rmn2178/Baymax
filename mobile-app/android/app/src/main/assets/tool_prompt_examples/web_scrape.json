@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Scrape the h1 from https://example.com and give me the text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull every a link href from https://news.ycombinator.com.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the src attributes of all img tags on this page: unsplash.com.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Extract the meta description content from a page using meta[name=description].",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab the #price block from this product page and return just the text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scrape all li.job-item entries from this careers URL?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the first .headline on the page for me.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Need all the table rows from a stats page, selector tr, as a list.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Fetch this URL and extract the title tag text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the page and return the outer HTML for the main article container.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "From this blog post, collect every a[href] href value.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scrape the author name from .author on the page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me the publish date from time[datetime] as the datetime attribute, not the visible text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want the html for #content, untouched.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Extract all image URLs from img.gallery-item please.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take this store page and pull span.price text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you harvest the hrefs from every a.nav link on that page?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Scrape the .subtitle text from the page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Pull the content attribute from meta[property=\"og:title\"].",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get all the quote text blocks from div.quote.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract the src from img#hero on this URL.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find #main and give me its plain text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I only need the first h2 from the documentation page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Return every .post-title element as html so I can inspect the markup.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you scrape ul.menu li? actually no, just the li.menu-item elements.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check this page and pull the href values from a.footer-link tags.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a quick scrape: .price, .sku, and .availability from this product URL.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get the text inside article from the page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract every iframe src on this landing page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you fetch the page and return the raw html for all script[type=\"application/ld+json\"] tags?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scrape all meta tags with name=description and give me the content attr.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please pull #headline and #subheadline from the page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need every img src from a gallery page, list form.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "What are the text values of all option tags in this select menu page?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fetch this URL and extract a.button hrefs.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me the outer html of div.product-card elements.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scrape the text of p.summary from that article page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull all h3 headings from the URL, not the whole page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you parse this page for #email and #phone?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want the alt text from every img on the page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take example.org/blog and extract .tag labels as a list.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the canonical link href from link[rel=canonical].",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the raw HTML for table#results.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Pull li[data-id] text from this page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Extract all rows from tbody if there are any.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "short"
+  },
+  {
+    "prompt": "Get #app text from localhost docs mirror? Actually from https://docs.example.dev.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you scrape the page for button text labels?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Return the src values of source[type=\"image/webp\"] on this page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need div.notice html for a support article.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull every .job-title from the careers page and make it a list.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's inside #faq as text?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Extract the content attr from meta[name=robots].",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Scrape h1, h2, and h3 text from this page so I can see the heading structure.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find all .speaker-card blocks and return their html.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Collect hrefs from a.sponsor on this conference page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get every a.nav-link href on the page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Check this server status page once and extract #status.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you fetch this storefront and grab span[itemprop=price] text?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please extract img[loading=lazy] src values.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "scrape the #availability text plz",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "gimme all a hrefs off this page",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "pull h1 from https://example.com/docs",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "need meta desc from site, content attr",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "get .headline html not txt",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u scrape img srcs from this gallery url",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "grab every .post-title on page as list",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "take this url and extract #main text pls",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "find link[rel=icon] href",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "pull time[datetime] datetime attr from article page",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can you scrape .price and .old-price from this product URL?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For this docs page, return the first code block's outer HTML if code tags exist.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract all .city-name values from the weather page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please read this listing page and pull every .address as text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the href from the first a.cta button on that landing page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the text in div#summary.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Scrape .episode-title and .episode-date from the podcast archive.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull every img thumbnail src from this product grid?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need all .review-body text snippets from the page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch the page and extract the outer HTML of form#signup.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get every input[name=email] element as html.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please collect option[value] values from this select element page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need the srcset attr from source[media] tags if present.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's the text inside .error-message right now on that status page?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract all faq question headers from h3.question.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scrape span.username from the profile page?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull every meta[property=\"og:image\"] content value.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get the text from #shipping-info and #returns.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need all .event-card blocks as raw html so I can diff them.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read this page and return the href of link[rel=alternate].",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I just want the first p.lead paragraph from the article.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you check whether there are any .badge-new elements and give me their text?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Extract text from every td in the first table-ish page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Harvest the src from all video tags on this page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me the html for #map-container.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Could you scrape all strong tags from this announcement page?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull the text from span.stock-level.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need hrefs from a.download-link on this releases page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read https://arstechnica.com and give me headline text from h2.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "On this page, extract every img.figure src value.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you fetch the URL and grab the html for blockquote elements?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need all .quote-author names from the page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scrape the content of meta[name=\"twitter:description\"].",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull all link[rel=preload] href values.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get div.notice-box text from that docs site.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you extract every label[for] as html?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take this recipe page and pull .ingredient text entries.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the text of #availability from this product page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's in .hero-copy? plain text is fine.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Fetch this article page and pull time.published text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please return all .author-link hrefs as a list.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab the text from button.subscribe on that marketing page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract the outer HTML for nav#main-nav.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you scrape a[href] hrefs from the resources page?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the content attr from meta[property=\"og:description\"].",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get li.feature-item text from this pricing page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find all img[alt] and return the alt attr values.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "pull div id=content? sorry, selector is #content, just text",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "scrape span.price and span.currency from page",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "need html of form.login-box",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "get all .news-card titles from this url",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "a.manual-link hrefs pls",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "extract meta[property=\"og:site_name\"] content from site",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "look up img srcset attr from source tags on page",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "grab #bio text from profile url",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "want every li breadcrumb text",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "fetch the page n give first h3 only",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "From this ecommerce page, collect .product-name, .price, and .buy-label text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need the text from all span.category-pill nodes.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the page logo URL from img.site-logo.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scrape the outer HTML of section#specs?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull the contact links from a.contact-link on that footer.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract every h4 from the FAQ page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the HTML for .promo-banner because the styling matters.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please fetch this URL and give me link[rel=stylesheet] href values.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get all .timeline-item text from the company history page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you return the value of data-id from div[data-id] cards?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find .rating-score on this page and extract its text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I only care about #download-button href.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Pull all .comment-body blocks as text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract img.avatar src values from a forum thread.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need span.version text from the release notes page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you scrape link[rel=manifest] href from this site?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the page and get every .faq-answer as html.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get the href attributes from all a.repo-link tags.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take this article and return em text fragments.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the src from iframe.video-embed.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scrape #product-title and #product-subtitle?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Extract all .member-name values from the team page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the text from .alert-error on the page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need a list of all h2.section-title entries.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Return the html for details.panel if the page has one.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you pull every source src from the page?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check this docs page for pre blocks and give me the html.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need all .language-name texts from the comparison table.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me the href of a.cta-primary.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Extract the text from .countdown-label on this event page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you scrape the content attr of meta[name=viewport]?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull all .sku rows as text from the inventory page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the first .warning box from the docs site.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Grab every img.carousel-image and return src attrs.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Find the text in #cookie-banner.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract option text from select#country.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need a list of all a.external hrefs on this page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scrape .profile-stat values from the member page?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the outer html of aside#sidebar.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please pull all h1 tags from these docs.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch the page and extract span.read-time text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need every .plan-card as html, not text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you return the href from link[rel=next]?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get #author text from the profile page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull all .message-snippet texts from the inbox view.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the raw html of svg? if that's messy, just scrape svg tags as html.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the text of span.current-temp on that weather page?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract every .city-card name from the travel page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you scrape the hrefs from a.top-link tags?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get the h1 movie title from this page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want the text for all .bullet-item entries.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please fetch the URL and return #summary html.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you grab the content attr from meta[property=\"article:published_time\"]?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the src of img[data-src]? Actually the normal src attr from img[data-src] tags.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Scrape every .release-name from the changelog page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the text from li.step on the tutorial page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pull all .tab-labels? sorry .tab-label text from url",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "need href from link[rel=amphtml] thing",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "get meta viewport content pls",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "scrape .ingredient and .amount from recipe page",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "want img hero src from site",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "extract all td values from stat table url",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u fetch #login-error text",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "need ul.faq-list html",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "pull a.button hrefs from page",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "get the first .topic-title off this forum",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "From the event page, extract .venue-name, .event-date, and .ticket-label text.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please collect every img.screenshot src from the app listing.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the text in #mission-statement.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you scrape all .download-size labels?",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the html for .accordion-item blocks.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull the href attr from a.author-link tags on this blog page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Extract all .metric-value texts from the dashboard page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the .site-tagline text from this page.",
+    "labels": [
+      "web_scrape"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  }
+]

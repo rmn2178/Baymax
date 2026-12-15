@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Message @alice on Telegram that I'm downstairs.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a Telegram to bob_smith saying the build finally passed.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram with \"call me when you land\" ready for +14155551234.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram @joanna_qhndoe: dinner moved to 8:30.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use Telegram to tell +442071234567 I'm outside the station.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ping @teamlead on Telegram with \"the deploy broke again, rollback finished\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start a Telegram chat with @marky5 and prefill \"happy birthday man\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Draft \"running 15 min late\" to @sarah in Telegram.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the Telegram app to message this phone number: +819012345678 with \"landed safely\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Shoot a quick Telegram to @dev_friend saying I pushed the hotfix.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire up Telegram for @katya with a simple hey, are you awake.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Compose a Telegram message for +33142685300 saying merci for tonight.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram to @marina_edit with \"can you review the draft\" typed in.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send \"are you free for a quick call\" over Telegram to @pavel.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use official Telegram to text @mama_anna \"train delayed, don't wait up\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to message a Telegram username, not SMS: nina_codes, text is \"check your email\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch Telegram with \"I'm at table 6\" for @usernate.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Reach @peter via Telegram and open the chat with \"sent the invoice\" prefilled.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me pick a Telegram recipient, but preload \"meeting starts now\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram and drop \"happy anniversary ❤️\" into the compose box for @alice.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tee up a Telegram to @maria saying the client approved it?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a Telegram drafted to +4915112345678: \"gate changed to C12\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a Telegram message to @oleg77 with \"wifi password is 834912\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send @rhea_g a Telegram that the rehearsal is canceled.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Prefill Telegram to +5511999988888 with \"bom dia, on my way\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @noah_h on Telegram: don't sign anything until I get there.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need Telegram opened for @lena_k with \"package is in the lobby\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text this on Telegram to +971501234567: \"made it through security\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram share sheet with \"look at this when you wake up\" so I can choose who gets it.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get Telegram ready for @samir and type \"the NDA is attached now\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "tg @anya_q \"send me the address pin\"",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "telegram +12025550190 \"i'm here\"",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Message @zoe_88: coffee shop is packed, try the one next door. Use Telegram.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram to username moonlitivan with \"check the repo tags\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a Telegram to +358401234567 saying the sauna booking is confirmed.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open Telegram for @coach with \"ankle still hurts, skipping practice\"?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Draft a Telegram to @megan: landlord called back, looks promising.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start a Telegram message for +61412345678 with \"I'll be in Sydney tomorrow\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to ping @arun_dev on Telegram that prod is stable again.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Put \"left your charger with reception\" into Telegram for @mina_k.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram @chiefeditor that I filed the copy and the photos folder too.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "For +2348031234567 on Telegram, prefill \"please send the account number again\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set up a Telegram note to @elian5 saying I can't talk, text only.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a Telegram draft for @sofia with \"flight delayed two hours, sorry\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send through Telegram to +5215512345678: \"the driver is wearing a blue cap\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram chat for @rafa_gt and prewrite \"did you feed the cat\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you tee up a Telegram to @hannah that says \"we switched the venue to the back patio\"?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Telegram message to @liam_k, text: the sample rate should be 48k not 44.1.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch Telegram for +447700900123 with \"be there in 6 mins\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need Telegram for @daria with \"is your passport still with me or did you take it back\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you draft \"please buzz apartment 5B\" in Telegram for this number +14155552671?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open Telegram and let me choose the recipient, but preload \"photos came out great\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @qa_jen on Telegram that the crash only happens on Android 14.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I have to send @brooke a Telegram: vet appointment is at 4, don't forget the papers.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put a Telegram together for +393331234567 saying arrivo tra dieci minuti.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start Telegram to @kareem with \"your parcel is with the doorman\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "telegram to @viktor saying the spare keys are under the plant pot",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need a message opened in Telegram for @amylou: code freeze starts tonight.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send \"we're seated near the window\" to +46701234567 in Telegram.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram to @nori_s with \"forgot to mention, invoice excludes VAT\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you message @fatima on Telegram \"school pickup is handled, no need to rush\"?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Get a Telegram ready for username riverstone with \"meeting room changed to Cedar\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start a Telegram draft saying \"I found your ring\" and let me pick the recipient.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Message +6281234567890 on Telegram: package arrived but the box is dented.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram for @nikki and put in \"we need one more extension cable\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please prep a Telegram to @omarx5 with \"bring the red folder only\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send via Telegram to +270821234567: \"game starts at seven, south entrance\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to reach @juliette on Telegram with \"grandma is asking for your recipe\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Make a Telegram message to @benji saying the landlord will show up around noon.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram to this username: inkwellfox. Message should say \"can you proofread page 3\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram +8613812345678 \"customs held the package again\"",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Draft in Telegram for @maya_q: I left the signed forms in your locker.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you queue a Telegram to @stefan saying the rehearsal room smells like paint?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start Telegram with \"tap once when you're outside\" for +48600123456.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @ivyrose on Telegram that the dog walker already came.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram share with \"can someone cover my shift tonight\" and let me choose a contact.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need @hugom5 on Telegram to get \"bank transfer sent, please confirm\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Prefill a Telegram to +353851234567 with \"the taxi can't find the lane\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send @celine a Telegram saying the tailor asked for the old measurements too.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put \"there's soup in the fridge\" into Telegram for @dadjokesdan.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram to +918527001122 and type \"your OTP is 661204\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start a Telegram draft for @irina: looked everywhere, your notebook is in my car.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you write a Telegram to @sergio saying tomorrow's shoot starts before sunrise?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Telegram @lulu_x with \"pharmacy says the prescription is ready\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram for username deniz_art and prefill \"use the matte paper, not gloss\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a Telegram to +37129123456: \"ferry delayed, maybe after 11\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get me a Telegram chat to @paige with \"did the electrician ever come\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch Telegram and draft \"good luck today, you've got this\" for @littlebro.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to text +639171234567 in Telegram that the parcel needs a signature.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set up Telegram to @wren_b saying the projector adapter is in drawer two.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put together a Telegram message for @yusuf: please avoid the tunnel, huge traffic jam.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram chooser with \"movie starts in 20, grab seats if you're there first\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @ria_22 on Telegram with \"the florist is closing early, go before 5\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Send in Telegram to +254712345678: \"clinic moved my appointment to Friday\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Draft a Telegram for @jules with \"the backup drive is labeled April-final-FINAL\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message username maxgram on Telegram: \"your badge is at security\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "telegram @ashwin7 pls check the stroller in the trunk",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tg @rona_q \"keys w concierge\"",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open telegram for +447911123456 say im at the side gate not front",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "send telegram @matttt 'u left ur laptop charger here'",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need telegram to @alisa, text is \"dr said 2 pills after dinner\"",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you open a Telegram message for +380671234567 with \"train from Kyiv is on time\"?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send @miloz5 a Telegram: we got upgraded to row 2 somehow.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get Telegram ready for @sonia with \"please water basil on the balcony\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch Telegram to phone +212612345678 and type \"meet beside gate 4, not arrivals\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a Telegram draft to @andres saying the museum line is insanely long.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram and let me send \"don't tell her yet, it's a surprise\" to whoever I choose.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Message @hr_lucy on Telegram that I uploaded the revised contract.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put \"milk is already in the pantry somehow\" into a Telegram for @roomieemma.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram this number +50760001234: \"boat leaves from dock B now\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start a Telegram chat with @reza_k and preload \"your guitar is still in my back seat\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to tell @bella on Telegram that the babysitter can stay another hour.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open Telegram to username fourleafclio with \"please resend the PDF without comments\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Prepare a Telegram to +420777123456 saying zpozdím se asi o 20 minut.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram @ianjay that the sprinkler guy turned off the main valve.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Draft \"I left your umbrella at reception\" to @keiko in Telegram.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram for @nabil with \"client wants the blue mockup, not the green\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you prefill Telegram to +995599123456 with \"landed, but bags are delayed\"?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start a Telegram message to @carla: the cat sitter needs the alarm code.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @evan_b on Telegram that the roast is still in the oven, 12 more mins.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "tg to @sydney_q \"printer jammed again on 3rd floor\"",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "telegram chooser with text 'anyone near the venue? parking is impossible'",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Open Telegram and type \"I can hear the baby monitor from my room too\" for @marta.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use Telegram to send +6581234567 \"the courier asked for unit number\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need @debs_x on Telegram to see \"cash box is short by twenty\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set up Telegram for @rowan with \"dentist says no coffee for 24h, tragic\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @uncletom on Telegram: the barbecue's on the roof, elevator B.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open a Telegram draft to +972501234567 with \"ETA 19:05 if traffic behaves\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open Telegram for username kira_maps and write \"pin the quiet entrance please\"?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send @davey a Telegram saying the rehearsal pianist is stuck in snow.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put \"conference badge says Dr. not Mr. lol\" into Telegram for @simran.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram and let me choose someone for \"we switched to patio table under the heater\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a Telegram to @fran_m with \"chef comped dessert because service was slow\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send to +8801712345678 via Telegram: \"please bring exact change for the driver\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram @sven77 that the ski locker code is 5521.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Draft a Telegram message for @louise7: pediatrician moved us to room 4.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram to +213550123456 and prefill \"we're at the old cafe, not the mall one\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to nudge @priya on Telegram with \"server patch window starts in 5\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start Telegram for @gwen_k and type \"your painting dried crooked but kinda works\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram username littlecomet with \"heads up, auditor came by unannounced\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message +96550012345 on Telegram that the driver should use the service entrance.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can u open telegram to @joanna_q and put 'still in waiting room, doc is late'",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tg +15554443333 'wifi's back, reboot if still stuck'",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "telegram @mikaru we got table near window ask for me at host stand",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open Telegram for @oaklane and write \"look under the sink for the spare fuse\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send @tariq a Telegram saying customs wants another invoice copy.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Prefill Telegram to +992987654321 with \"snow chains required after checkpoint\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get Telegram ready so I can send \"please call before you ring the bell\" to a contact I pick.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open Telegram chat with @zara_home and type \"laundry room key is hanging by the meter\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start a Telegram draft to @brian: if the sample leaks again, bin it immediately.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use Telegram to text +593991234567 \"we're in cabin 14, lights are on\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @nurseamy on Telegram that grandma ate lunch and took the blue tablet.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you draft Telegram for @teodoro with \"your package got redirected to parcel shop\"?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open Telegram for username polarisjay with \"need the clean logo, transparent background\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram +201001234567 saying the mechanic found a cracked hose.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a Telegram to @ellagr with \"school bus is 25 minutes behind\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put together a Telegram for @finneas: your passport is in the inner pocket of my tote.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I already walked away from the band because it was too loud; open Telegram with \"found a quieter corner by the bar\" so I can pick who to send it to.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Message @aj_code on Telegram that the git tag should be v2.3.1-hotfix, not v2.3.1.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send via Telegram to +6738123456: \"embassy appointment ended early\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Draft \"please don't park in bay 17, they're towing\" to @monica using Telegram.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get a Telegram open for @rafa_gtel with \"I stuck the receipt inside the cookbook\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need Telegram to +998901234567 saying the AC installer is here already.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram and message @hazel that the toddler finally fell asleep.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "telegram @peregrine \"venue changed again, now upstairs in oak room\"",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Start a Telegram to phone +12425551234 with \"bring a sweater, ferry deck is freezing\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you set up Telegram for @linh_t so it says \"use the side spreadsheet tab, totals are fixed\"?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open Telegram to @abigail9 and prefill \"left your earrings in the bathroom tray\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @cousinray on Telegram: grandma says call after 6, she's napping.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Prepare a Telegram to +994501234567 with \"meeting point is beside the giant clock\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need @jenny in Telegram with \"turns out the theater has no coat check\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use Telegram to write @mattia \"the sourdough starter survived somehow\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram share for \"just parked on level P3 near the blue pillar\" so I can choose the person.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send @rita_m a Telegram saying the notary needs your middle name exactly as on passport.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram to +37477123456 and type \"careful, road past the bridge is flooded\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram username tinyorbit with \"found your sketchbook under the stage riser\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you message @jaycee on Telegram that the flowers were delivered to the neighbor by mistake?",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Start a Telegram to @ops_mina: db migration is done, watch logs for 10 mins.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a Telegram drafted for +59899123456 saying llego en cinco, espérame afuera.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram and put \"security says use wristband line B\" for @harper.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @tomas on Telegram that the violin case is in the green room.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram +85512345678 \"cashier forgot to stamp the form\"",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Make a Telegram to @celia with \"your tea is on the windowsill, don't let me forget\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram chooser with \"they seated us near the aquarium somehow\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need Telegram for @rami_x saying the movers wrapped the lamp separately.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a Telegram to +590690123456: \"the dive shop wants shoe size before 4\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram for @beatrix and write \"your package requires an ID at pickup\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pls tg @neonjay \"left the tickets in glovebox\"",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "telegram this to +447500111222: forgot badge, meet me at loading dock",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need to message @sacha on Telegram with \"the daycare app is down again\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Prep Telegram to username arcticmoth saying \"switch the stream key after lunch\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram and prefill \"I grabbed the wrong suitcase, mine has a yellow tag\" to +35699123456.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you draft a Telegram for @leah_m: the bakery sold out of the sesame loaf.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Set up Telegram to @vince with \"don't buzz, baby's asleep on my chest\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message @orla_s on Telegram that the storage unit is aisle C, locker 118.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm standing in the wrong building, the signs are useless, and I just need to ask someone where check-in moved; open Telegram with \"anyone know where the registration desk moved\" and let me choose the recipient.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send via Telegram to +50371234567: \"doctor says cast comes off next Tuesday\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Telegram @nina_k that the antique mirror fit in the hatchback, barely.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need Telegram for @phoebe saying the choir rehearsal moved to the chapel basement.",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Telegram to +37061234567 and type \"your boarding pass printed at seat 14A\".",
+    "labels": [
+      "telegram_send"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

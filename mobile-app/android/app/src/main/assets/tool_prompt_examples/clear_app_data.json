@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Clear the cache for Chrome.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wipe the data for com.spotify.music.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Reset the TikTok app data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to Instagram's app info page so I can clear the cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the system settings for WhatsApp to clear its storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Facebook is acting weird, help me clear its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "My banking app is bugged out, let me wipe its storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "clear data chrome",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "The Reddit app is eating gigabytes, help me clean it out.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to factory-reset just this one app without uninstalling it.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the app details screen for YouTube so I can hit clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This app is full of old downloads I don't need — wipe them.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Spotify is stuck on login, clear its data so I can start fresh.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Free up some space by clearing the cache of the Maps app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open app info for com.android.chrome.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I don't want to uninstall it, I just want to reset it.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Reset Gmail data, it keeps failing to sync.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "nuke the cache on this app",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "The settings in this app got corrupted, clear its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Take me to where I can clear storage for the Netflix app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open app settings for com.discord so I can clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you pull up Snapchat's app info screen? I need to wipe its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Telegram keeps crashing after the update; I want to clear its app storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Bring up the app details page for Amazon Shopping so I can purge cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me reset Pinterest without uninstalling it.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open settings for com.zhiliaoapp.musically and let me clear everything.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Need to clear cache for Google Photos.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open app info for Duolingo? I need a clean slate.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "DoorDash is frozen on the splash screen, take me to clear its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "storage wipe for Uber Eats",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Take me straight to the Android app page for Slack so I can clear storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to empty the junk cache from Spotify Lite.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Reset com.google.android.youtube please.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "This weather app is showing old data; help me wipe its local storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Clear app data for Signal Private Messenger.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to Bumble's system settings page so I can clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I just want to flush the app state for CapCut.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open package settings for com.facebook.katana.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can we reset Etsy? The cart is all messed up.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "bring me to app info for walmart",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Clear cache on Waze before my road trip.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let me wipe the saved junk from Adobe Acrobat Reader.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open app settings for com.microsoft.teams so I can clear data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "My transit app won't load schedules anymore; I want to reset its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Can you show the Android app page for Airbnb? I need to clear storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete the app's cached stuff for Twitch.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to app info for com.amazon.avod.thirdpartyclient.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I need the clear cache screen for Samsung Internet.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Reset my Starbucks app locally, not my account.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the settings page for com.whatsapp.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you help me nuke all local data for Notion on this phone?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "The app remembers bad settings; let me wipe its storage area.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "TikTok drafts are glitched, open app info so I can clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "clear cache disney plus",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Take me to com.instagram.android in system settings.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Google Drive is stuck syncing forever; I want to clear its app data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Open app details for Venmo so I can reset it.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to purge the temp files from Canva.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me where to clear storage for the Target app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up app info for com.google.android.gm.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "This meditation app keeps booting me out; I want a fresh start without reinstalling.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please open the app settings page for Zoom so I can clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "reset data for outlook",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Open the Android details screen for com.reddit.frontpage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I want to blow away the local files for Audible and start over.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Take me to the app info page for LINE so I can wipe storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This recipe app has corrupted downloads; help me clear its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Open settings for com.ubercab so I can clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you get me to Shazam's app storage screen?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to reset the app, not uninstall it, just clear everything it saved.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Twitter/X is acting haunted; let me wipe its app data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "show app info for temu",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Open app settings for com.paypal.android.p2pmobile.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Maps keeps rerouting weirdly — I want to clear its stored data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Take me where I can clear cache for YouTube Music.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to scrub local app storage for Robinhood.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open package page for com.snapchat.android.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "The language app keeps forgetting lessons; I need to reset its local state.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Can you bring up app details for Microsoft OneDrive?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "clear storage brave browser",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Open the Android app info page for Cash App so I can clear data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "My parcel tracking app is full of stale info; wipe its cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Take me to com.netflix.mediaclient settings.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I want to flush the saved state for Pocket Casts.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can we clear storage for the Walgreens app? It's looping on sign-in.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Open app settings for com.google.android.apps.maps.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Need to wipe app data on Expedia before I book again.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "take me to clear cache for fitbit",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I need the system page for Microsoft Authenticator so I can clear its storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Reset com.dropbox.android please, it's not uploading.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "This crossword app is hoarding space, help me clean out its app data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Open the app details screen for Booking.com.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to zero out the local data for Twitch Studio's mobile app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "bring up settings for com.spotify.music to clear cache",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you get me to the app info page for Khan Academy?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "The launcher for this smart-home app got weird after a beta update; I need to clear storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Clear data on Discord and let me log in fresh.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open package settings for com.pinterest.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I need to wipe the app's local baggage for Headspace.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Take me to app info for Google Home so I can clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The school app won't show assignments anymore; help me reset its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "clear cache on app package com.duolingo",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Open settings for Todoist — I want to clear its app storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show the Android app details page for VLC?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "My grocery app keeps using old coupons; wipe its cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Reset local app data for Proton Mail.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take me to com.google.android.apps.photos so I can clear data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I want to drop-kick the cached junk from the Zillow app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "slang"
+  },
+  {
+    "prompt": "This note-taking app has a broken offline database; I need to clear app data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "show me tiktok app settings",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Open package info for com.google.android.apps.youtube.music.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Let me clear storage for the McDonald's app; it won't load offers.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Please bring up app details for Trello.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need a fresh local start for Signal, not an uninstall.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the Android settings page for com.discord.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "This prayer times app is glitching after travel; clear its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Need to clear cache for Hulu.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you take me to app info for the Chipotle app?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "wipe app storage for com.twitter.android",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I want to purge all the local leftovers from Strava.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open app settings so I can clear the saved files for Adobe Lightroom.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This karaoke app won't stop crashing on launch, let me reset its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "clear data uber",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Take me to app info for com.zhiliaoapp.musically.go.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Show me the system page for Google Calendar so I can clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to wipe the app's private storage for Calm.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open settings for com.microsoft.office.outlook.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "My podcast app keeps resuming the wrong episode; I want to clear its app data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Can we reset the local data for Etsy Seller without deleting the app?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open package settings for com.google.android.apps.docs.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Take me where I can clear storage for the IKEA app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The app is stuck with an old account session; I need to clear its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "bring up cache settings for opera",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Open the Android details page for Microsoft Lens.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to clean out local files for the NBA app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Reset com.google.android.apps.walletnfcrel and open its app page.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_name"
+  },
+  {
+    "prompt": "This airline app won't refresh boarding passes anymore; help me wipe its storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Take me to app info for Twitch so I can clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you open the package page for com.airbnb.android?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want to blank out the local state of the Kindle app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open system app settings for Google News.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The smart scale companion app has stale device data; I need to clear app storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "clear storage for proton vpn",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Show app details for com.linkedin.android.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Please take me to the app info screen for Canva.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to flush all cached bits from the weather channel app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open settings for com.microsoft.skydrive so I can clear data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "This scanner app's temp files have gotten ridiculous; let me clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Reset app data for Yelp.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up the Android app page for com.waze.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you get me to where I clear storage for Reddit?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to dump the local config for my budgeting app and start over.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open app details for com.microsoft.emmx.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Google Meet is being weird; I need to clear its cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "show settings for capcut app",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Take me to the system settings page for the Costco app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please open app info for com.adobe.reader.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I need to wipe app data for Garmin Connect.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The baby monitor app keeps reconnecting to an old camera; clear its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Open the Android app info screen for SoundCloud.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Reset local storage for com.fitbit.FitbitMobile.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Can you help me clear cache on Letterboxd?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to vaporize the app's saved junk for Expedia.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "slang"
+  },
+  {
+    "prompt": "This bus tracker app still shows my old city; I want to reset its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "clear data package com.google.android.keep",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Take me to the app details page for Threads.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I don't need to remove the app, just clear its cache and data screen please.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open package settings for com.duckduckgo.mobile.android.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_name"
+  },
+  {
+    "prompt": "My food delivery app won't update the address list; wipe its storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Show me app info for the LEGO Builder app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to clear app cache for Google Translate.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "take me to com.whatsapp.w4b app info",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_name"
+  },
+  {
+    "prompt": "This file manager has bad thumbnails cached everywhere; help me clear its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Open the app info page for Microsoft To Do.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to wipe the app's local memory for Bandcamp.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you open settings for com.shazam.android?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "calendar app cache clear",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Take me to app storage for the Southwest app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "My fishing forecast app keeps crashing after download sync; I need to clear its data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Open package details for com.google.android.apps.translate.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Let me reset all local data for the Coursera app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please show the Android app details screen for Philips Hue.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to flush out cached junk from the Webtoon app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "clear storage for com.microsoft.todos",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "package_name"
+  },
+  {
+    "prompt": "This scanner app signed into the wrong workspace; I want to clear app data.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Open app info for the Chase app so I can clear cache.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull up system settings for com.robinhood.android?",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I want to reset the local state of my sleep tracker app.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the app details page for Discord Beta.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "The museum guide app downloaded broken content; wipe its storage.",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "please clr app data for spotify",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open info page 4 com.android.chrome so i can clear cache",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tiktok keeps bugging out, wanna wipe its stuff",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "lemme reset whatsapp app data not uninstall",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need storage page for com.snapchat.android asap",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yt music cache is huge, open the clear-data screen",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "my banking app is cooked lol take me to app info",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "clear data on gmail its sync is borked",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u open netflix app settings so i can nuke cache",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "reddit app hoarding space, where do i wipe it",
+    "labels": [
+      "clear_app_data"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Open Instagram with /sdcard/DCIM/Camera/IMG_20260414_091233.jpg ready to share.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share /sdcard/Pictures/beach-sunrise.png on Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send /storage/emulated/0/DCIM/Camera/2026-04-14 09.12.33.jpg to IG.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Put /sdcard/Download/meme_final.webp on my Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Launch Instagram sharing for /storage/emulated/0/Pictures/Bruna/birthday cake.JPG.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you hand /sdcard/DCIM/Screenshots/recipe reel idea.png off to Instagram?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need /storage/emulated/0/Movies/poster.jpg opened in Instagram's share flow.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Share this image file to Instagram: /sdcard/Pictures/dog at the lake.jpeg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Instagram this for me: /storage/emulated/0/Download/outfit_inspo_03.png",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Open the IG share sheet with /sdcard/WhatsApp/Media/WhatsApp Images/IMG-20260414-WA0012.jpg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send /sdcard/DCIM/Camera/IMG_7777.PNG to Instagram and copy the caption \"late lunch in tokyo\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share /storage/emulated/0/Pictures/trip/kyoto-night.jpg to Instagram, caption \"lanterns everywhere ✨\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open Instagram for /sdcard/Download/render_v12.png with caption \"draft 3 but make it art\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/DCIM/Camera/selfie_2026_04_14.jpg into Instagram and put \"felt cute, might delete\" on the clipboard.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Post path /sdcard/Pictures/cafe window.jpg to Insta, caption \"rainy afternoon\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you open Instagram with /storage/emulated/0/Pictures/Meals/ramen.webp and copy \"slurp season\" as the caption?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Share /sdcard/Download/art-export-4k.png on IG; caption should be \"commission slots open\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Use Instagram share for /storage/emulated/0/DCIM/Camera/IMG_1001.jpg and copy \"no filter today\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send /sdcard/Pictures/cat nap.PNG to Instagram with \"office supervisor hard at work\" as the caption.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/Download/flyer-final.jpg in Instagram and copy \"see you friday @ 8\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want to share /sdcard/DCIM/Camera/IMG_2030.jpg on Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put /storage/emulated/0/Pictures/paintings/oil-study-7.png on Insta.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Send /sdcard/Pictures/Receipts/not a receipt actually.jpg to my Instagram share screen.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Bring Instagram up for /storage/emulated/0/Download/concept-board.jpeg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open IG with /sdcard/DCIM/Screenshots/Screenshot_2026-04-14-10-42-18.png.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you tee up /storage/emulated/0/Pictures/Family/grandma_90th.JPG for Instagram?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Share /sdcard/Download/cover art draft.webp using Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Push /storage/emulated/0/Pictures/Plants/monstera_new_leaf.png into the Instagram share intent.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Let me post /sdcard/DCIM/Camera/IMG_4044.jpg to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Pass /storage/emulated/0/Download/April moodboard final.png over to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need this in Instagram: /sdcard/Pictures/flea market find.jpg",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Instagram share /storage/emulated/0/Pictures/pottery/class_glaze_test_2.png",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Use IG for /sdcard/DCIM/Camera/IMG_2026-04-14-WA0001.jpg",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Open Instagram with /storage/emulated/0/Pictures/Screenshots/Screenshot from Finch app.png ready to send.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get /sdcard/Download/lookbook page 6.jpg into Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Share /storage/emulated/0/DCIM/Edited/portrait_final_FINAL.jpg on Instagram for me.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Put /sdcard/Pictures/food/ube pancakes.png on my gram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "Can you launch Instagram sharing for /storage/emulated/0/Pictures/Pets/ferret-in-sweater.jpeg?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need /sdcard/DCIM/Camera/IMG_8123.jpg handed off to com.instagram.android.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Route /storage/emulated/0/Pictures/riso-poster.webp into Instagram's image share flow.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Share /sdcard/DCIM/Camera/IMG_9124.jpg to Instagram and copy \"sunburnt but happy\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open IG for /storage/emulated/0/Pictures/Travel/rome-window.png, caption \"tiny balcony, huge espresso\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Send /sdcard/Download/collage 02.jpg to Instagram with caption \"march dump\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Launch Instagram with /storage/emulated/0/Pictures/Art/zine-cover.PNG and copy \"issue one is live\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Instagram this image path: /sdcard/Pictures/DIY/shelf-build-final.jpeg with caption \"weekend project finally done\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the Instagram share screen for /storage/emulated/0/DCIM/Camera/IMG_5502.jpg and put \"accidentally matched the wall\" on the clipboard.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Share /sdcard/Download/sticker_pack_preview.png to IG; caption text is \"new pack out now\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please hand /storage/emulated/0/Pictures/Kids/lego_castle.jpg to Instagram and copy \"he built it himself\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Use Instagram for /sdcard/Pictures/Events/open mic poster.JPG with caption \"tonight at 7, don't be shy\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/Download/album_art_v3.webp in Instagram, caption \"midnight bus\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you share /sdcard/DCIM/Camera/IMG_6670.jpg on Instagram?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need to send /storage/emulated/0/Pictures/Food/truffle_fries.png to Insta.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Put /sdcard/Download/announcement-card.jpeg into Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want Instagram to open with /storage/emulated/0/Pictures/Design/logo reveal final.png.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start an Instagram image share for /sdcard/DCIM/Camera/IMG_0013.JPG.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/Pictures/Garden/tomatoes_day48.jpg to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "IG share this: /sdcard/Pictures/Screenshots/Screenshot_1713081829.png",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Open insta w /storage/emulated/0/Download/fit check mirror.jpg",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "send /sdcard/DCIM/Camera/IMG_9901.jpg 2 instagram",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "put /storage/emulated/0/Pictures/nails set april.PNG on ig pls",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "share /sdcard/Download/final menu board.jpeg to insta n copy \"soft launch tonight\"",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo send /storage/emulated/0/Pictures/doodles/page_17.webp to insta",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "insta this /sdcard/Pictures/Travel/airport-window.jpg",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "i need /storage/emulated/0/DCIM/Camera/IMG_7712.png on my gram rn",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "open ig share w /sdcard/Download/poster draft 2.jpg and caption \"drop tomorrow\"",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "/storage/emulated/0/Pictures/Coffee/latte-art.jpeg to instagram pls",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "/sdcard/DCIM/Camera/IMG_3344.JPG caption \"finally friday\" and open in IG",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you open Instagram for /storage/emulated/0/Download/brand-shot-clean.png so I can finish posting it?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I made a graphic at /sdcard/Pictures/Canva/export 14.jpg — send it to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "That flyer I exported to /storage/emulated/0/Download/community_cleanup.webp should go to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please pass /sdcard/DCIM/Edited/IMG_2026_crop.jpg into Instagram; I'll handle the rest there.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you open the Instagram composer with /storage/emulated/0/Pictures/Makeup/soft-glam.png?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Move /sdcard/Pictures/Crafts/beaded_bag_final.jpg into an Instagram send intent.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Hand /storage/emulated/0/Download/poem-card.jpeg to the Instagram app.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share /sdcard/Pictures/Cats/mochi_sleeping.webp and copy caption \"do not disturb unless snacks\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open Instagram using /storage/emulated/0/Pictures/Hike/trail-marker.jpg with \"got a little lost, worth it\" copied.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Send /sdcard/DCIM/Camera/IMG_1288.png to IG and put \"tiny wins count too\" on the clipboard.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Launch Insta for /storage/emulated/0/Download/fundraiser_poster_final.jpg, caption \"link in bio later\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share /sdcard/Pictures/Workbench/ceramic_mug_3.jpeg on Instagram with \"still a little wonky but I love it\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/Pictures/Baby/first_steps.PNG in Instagram and copy \"we are not okay 🥹\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Use Instagram share for /sdcard/Download/before_after_landscape.jpg with caption \"same place, different year\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/Pictures/Concert/neon-stage.webp to Instagram and copy \"my ears are still ringing\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you send /sdcard/DCIM/Camera/IMG_2381.jpg to Instagram with caption \"found light in the laundry room\"?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open Instagram for /storage/emulated/0/Pictures/Studio/clay-hands.jpeg and copy \"messy hands, clear head\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share /sdcard/Download/quote-card-2.png on IG, caption \"needed this reminder today\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please Instagram-share /storage/emulated/0/Pictures/Fitness/5k_medal.jpg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want to hand /sdcard/Pictures/Bedroom/new sheets.webp over to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/DCIM/Camera/IMG_8711.JPG in Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Queue /sdcard/Download/sketchbook spread 08.png for Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Make Instagram pick up /storage/emulated/0/Pictures/Pets/rabbit-ears.jpg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you route /sdcard/Pictures/Thrift/vase find.jpeg into the IG app?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the Instagram app for /storage/emulated/0/Download/campaign-mockup.PNG.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send /sdcard/Pictures/Graduation/family_after_ceremony.jpg over to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need /storage/emulated/0/Pictures/Music/pedalboard update.webp shared through Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open Instagram with /sdcard/DCIM/Camera/IMG_7420.jpg and copy \"hair survived the humidity somehow\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share /storage/emulated/0/Pictures/Baking/cherry_pie.png to IG, caption \"lattice got a little chaotic\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Send /sdcard/Download/patch-notes graphic.jpeg to Instagram with caption \"v2.1 is out now\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Launch Instagram using /storage/emulated/0/Pictures/Street/art-wall.JPG and put \"walked the long way home\" on the clipboard.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open IG for /sdcard/Pictures/Hair/new fringe.webp with caption \"maybe i regret this tomorrow\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please share /storage/emulated/0/Pictures/Office/desk reset.png on Instagram and copy \"trying to trick my brain into productivity\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you open Instagram with /sdcard/DCIM/Screenshots/Screenshot_2026-04-14-11-01-44.png?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/Pictures/Skincare/shelfie.jpg to Insta.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Share /sdcard/Download/invite-final-final-really-final.png to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Put /storage/emulated/0/Pictures/Running/sunrise_route.jpeg on IG.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "Need Instagram for /sdcard/Pictures/Dogs/park_zoomies.JPG",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Get /storage/emulated/0/Download/spare-room-makeover.webp into Instagram share.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the Instagram app with /sdcard/DCIM/Camera/IMG_0032.png so I can post it.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you prep /storage/emulated/0/Pictures/School/science_fair_board.jpg for Instagram?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Share /sdcard/Pictures/Fashion/linen set cream.jpeg on Instagram with caption \"keeping it easy today\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open Instagram with /storage/emulated/0/Pictures/Travel/lisbon_tiles.png and copy \"every wall was prettier than me\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Take /sdcard/Download/app teaser art.webp into IG, caption \"shipping this week if nothing catches fire\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Send /storage/emulated/0/Pictures/Cycling/muddy_shoes.jpg to Instagram and copy \"worth the cleanup\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share /sdcard/Pictures/Cooking/garlic noodles.PNG with Instagram; caption \"made extra, somehow still gone\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open IG share for /storage/emulated/0/Download/room-plan-v2.jpeg and put \"still moving furniture in circles\" on the clipboard.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Put /sdcard/DCIM/Camera/IMG_20260414_132900.jpg on Instagram with caption \"sun came back\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please use Instagram to share /storage/emulated/0/Pictures/Knitting/first_sock_finished.jpg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Send /sdcard/Pictures/Comics/panel-test-inked.webp to IG.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open Instagram with /storage/emulated/0/Pictures/Gym/deadlift_pb.png ready to go?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Instagram share intent for /sdcard/Download/zine-spread-05.JPG",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Route /storage/emulated/0/DCIM/Camera/IMG_6024.jpeg into the Instagram package.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Hand /sdcard/Pictures/Birds/cardinal_on_fence.jpg off to Insta.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/Pictures/Plants/propagation update.png in Instagram with caption \"she finally rooted\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share /sdcard/Download/launch-banner.webp to Instagram, caption \"we're live 🎉\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you send /storage/emulated/0/Pictures/Workshop/chair_refinish_before_after.jpg to IG?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need Instagram to open for /sdcard/Pictures/Sewing/linen dress hem.jpeg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use Instagram on /storage/emulated/0/Download/donut-box-mockup.png.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Pass /sdcard/Pictures/Aquarium/new shrimp.JPG to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/Pictures/Make/pcb-photo-final.webp into Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open Instagram with /sdcard/DCIM/Camera/IMG_1818.jpg and copy caption \"proof I left the house\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share /storage/emulated/0/Pictures/Nails/chrome set 02.jpeg on Insta, caption \"these took forever\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Get /sdcard/Download/teacher appreciation card.png into Instagram share flow.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "launch instagram for /storage/emulated/0/Pictures/Room/plants corner.jpg",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open ig with /sdcard/Pictures/Bike/new pedals.webp caption \"small upgrades count\"",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls send /storage/emulated/0/DCIM/Camera/IMG_0909.PNG to instagram",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "/sdcard/Download/farmers market haul.jpeg on insta please",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "share /storage/emulated/0/Pictures/Tattoo/healed linework.jpg to ig and copy \"month 2\"",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "ig /sdcard/Pictures/Crochet/blanket almost done.png",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "put /storage/emulated/0/Download/mockup_home_screen_final.webp on the gram",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "send /sdcard/DCIM/Camera/IMG_7171.jpg with caption \"golden hour did all the work\" to insta",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open insta share for /storage/emulated/0/Pictures/Piano/new piece practice.jpeg",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo can u instagram /sdcard/Pictures/Fish/tank-clean-day.JPG",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "The image at /storage/emulated/0/Download/event recap collage.png needs to be handed to Instagram, not emailed.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Rather than texting it, open Instagram with /sdcard/Pictures/Cafe/cinnamon roll cross-section.jpg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I saved a render to /storage/emulated/0/Pictures/3D/chair-turntable-frame12.webp; send that into Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you pass /sdcard/Download/promo still FINAL 7.png to Instagram so I can add filters there?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open Instagram with /storage/emulated/0/Pictures/Choir/concert-night.jpeg so it's ready for me.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I want the photo in /sdcard/DCIM/Camera/IMG_4545.jpg to open inside Instagram's share UI.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/Pictures/Museum/tiny-painting.JPG to Instagram and copy \"wish i had this on my wall\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Share /sdcard/Pictures/Boardgames/game-night-table.png to Insta, caption \"we argued about rules for 40 minutes\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/Download/podcast-cover-v5.jpg in Instagram with caption \"new episode up\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Send /sdcard/Pictures/Yard/lemon-tree-first-fruit.webp over to IG.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "Can you launch Instagram for /storage/emulated/0/Pictures/Books/marginalia_page.jpeg?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Move /sdcard/Download/rehearsal_snap.PNG into Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put /storage/emulated/0/Pictures/Kitchen/new backsplash.jpg on Instagram and copy \"worth every tile cut\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open IG with /sdcard/Pictures/Outdoors/foggy trail.webp caption \"quietest morning ever\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Share /storage/emulated/0/Download/ecom-product-shot-03.png using Instagram share.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Instagram-share /sdcard/Pictures/Stationery/bullet journal spread.jpeg with caption \"starting over, again\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pass /storage/emulated/0/Pictures/Baking/focaccia closeup.JPG to Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get /sdcard/DCIM/Camera/IMG_2626.jpg into the Instagram app.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Send /storage/emulated/0/Pictures/Watercolor/palette mess.png to Instagram and copy \"the painting was okay, this part was the fun part\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open Instagram for /sdcard/Pictures/Home/entryway-after.webp.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share /storage/emulated/0/Pictures/Snow/first-snowfall.jpg to IG, caption \"every year like i've never seen it before\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you hand /sdcard/Download/book-cover-reveal.png to Instagram?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Launch IG with /storage/emulated/0/Pictures/Golf/18th_green.jpeg and copy \"the one good shot all day\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Use Instagram for /sdcard/Pictures/Tea/matcha whisk.JPG.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/Pictures/Kids/drawing taped to fridge.webp in Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Share /sdcard/Download/charity-run-poster-final.jpg on Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/Pictures/Architecture/stairwell-shadow.png to Insta with caption \"lines on lines\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need /sdcard/Pictures/Embroidery/backstitch progress.jpeg opened in Instagram, caption copied as \"slow work, good night\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open Instagram with /storage/emulated/0/Download/sale-card-vertical.webp.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send /sdcard/DCIM/Camera/IMG_3131.jpg to Instagram and copy \"caught the train somehow\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Put /storage/emulated/0/Pictures/Friends/picnic_blanket.JPG on my gram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "Can you share /sdcard/Pictures/Candle/pour_day.png to Instagram with caption \"this scent is ridiculous\"?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open IG for /storage/emulated/0/Pictures/Surf/board_repair_before_after.jpeg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Route /sdcard/Download/conference badge photo.webp into Instagram share.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please send /storage/emulated/0/Pictures/Clay/tiny-vase-lineup.jpg to Instagram and copy \"little army\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Use Instagram with /sdcard/Pictures/Windows/rain on glass.png.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Get /storage/emulated/0/Download/portfolio teaser 1.JPG ready in Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hand /sdcard/Pictures/Pets/gecko-shed-day.jpeg to IG with caption \"look at this tiny dragon\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open Instagram for /storage/emulated/0/Pictures/Camping/lake-at-dusk.webp and copy \"phone at 3%, soul at 100%\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Share /sdcard/DCIM/Camera/IMG_9090.png on Instagram, caption \"new haircut, no idea how to style it\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/Pictures/Pool/reflection-shot.jpg into Instagram with \"accidentally artsy\" copied.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you open Instagram with /sdcard/Pictures/Piano/keys-in-morning-light.jpeg?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Post this via Instagram share: /storage/emulated/0/Download/meeting doodle turned poster.png",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need /sdcard/Pictures/Bread/sourdough-crumb-shot.JPG in IG.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "launch ig on /storage/emulated/0/Pictures/Pool/first swim.webp",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "instagram /sdcard/Download/new sticker sheet.png and copy \"shop update\"",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "open insta share w /storage/emulated/0/Pictures/Coding/homeoffice-night.jpg",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls put /sdcard/Pictures/Violin/bow rehair.jpeg on instagram",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "send /storage/emulated/0/DCIM/Camera/IMG_4200.JPG to ig so i can finish it there",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need the file /sdcard/Download/thumbnail_test_04.webp surfaced in Instagram specifically.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pipe /storage/emulated/0/Pictures/Fabric/block-print-scarf.png into Instagram's image sender.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Invoke Instagram sharing for /sdcard/Pictures/Keyboard/new keycaps.jpg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Target com.instagram.android with /storage/emulated/0/Pictures/Film/contact-sheet-frame.jpeg.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use an ACTION_SEND style handoff to Instagram for /sdcard/DCIM/Camera/IMG_5151.png.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open Instagram and grant it access to /storage/emulated/0/Pictures/Maps/route screenshot.jpg so I can post it.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Share /sdcard/Pictures/Notes/whiteboard after meeting.PNG to Instagram with caption \"chaos but productive\".",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you open Instagram for /storage/emulated/0/Download/microbakery_menu.jpeg and copy \"sold out by noon again\"?",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Send /sdcard/Pictures/Jewelry/silver-ring-stack.webp to Insta.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Put /storage/emulated/0/Pictures/Forest/mushroom log.jpg on Instagram.",
+    "labels": [
+      "instagram_share"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  }
+]

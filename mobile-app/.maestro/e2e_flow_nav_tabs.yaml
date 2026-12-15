@@ -1,0 +1,31 @@
+appId: com.baymax.app
+---
+# Test: All five dock tabs are navigable
+# Dock positions (% of screen): Voice=12%, Chat=30%, Command=48%, Swarm=65%, Config=80%
+- launchApp:
+    clearState: false
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 15000
+
+# Voice (already there — just verify screen loaded)
+- assertVisible:
+    id: "voice-screen"
+
+# Chat tab
+- tapOn:
+    point: "30%,94%"
+- assertVisible:
+    id: "chat-input"
+
+# Command tab
+- tapOn:
+    point: "48%,94%"
+- assertVisible:
+    id: "command-screen"
+
+# Config tab
+- tapOn:
+    point: "80%,94%"
+- assertVisible: "Configuration"

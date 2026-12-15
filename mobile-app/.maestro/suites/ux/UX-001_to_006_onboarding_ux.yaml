@@ -1,0 +1,46 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+  - onboarding
+---
+# UX-001 to UX-006: Onboarding UX
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+
+# UX-001: Step indicator visible
+- assertVisible: "BAYMAX"
+- assertVisible: "Your AI companion"
+
+# UX-003: Feature list layout
+- assertVisible: "Chat naturally with any AI model"
+- assertVisible: "Control your device with voice"
+- assertVisible: "Connect to the World Wide Swarm"
+
+# UX-005: Skip button visible on step 2
+- tapOn: "Get Started"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- assertVisible: "Skip for now"
+
+# UX-006: Complete button on final step
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+- assertVisible: "Continue"
+
+# Complete onboarding
+- tapOn: "Continue"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "floating-dock"

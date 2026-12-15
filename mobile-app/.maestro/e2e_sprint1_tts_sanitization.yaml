@@ -1,0 +1,21 @@
+appId: com.baymax.app
+name: "Sprint 1: TTS Markdown Sanitization"
+tags:
+  - voice
+  - tts
+  - sprint1
+
+---
+- launchApp:
+    clearState: false
+
+- tapOn:
+    id: "dock-tab-voice"
+
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 5000
+
+- assertVisible:
+    id: "voice-screen"

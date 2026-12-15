@@ -1,0 +1,29 @@
+appId: com.baymax.app
+tags:
+  - regression
+  - P2
+  - swarm
+---
+# REG-032 to REG-035: Swarm regressions
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+
+# REG-032: Swarm identity persists
+- assertVisible:
+    id: "swarm-identity-card"
+    optional: true
+
+# REG-033: Swarm offline status
+- assertVisible:
+    id: "swarm-connect-btn"
+
+# REG-034: Pull-to-refresh swarm
+- scrollUntilVisible:
+    element:
+      id: "swarm-connect-btn"
+    direction: UP

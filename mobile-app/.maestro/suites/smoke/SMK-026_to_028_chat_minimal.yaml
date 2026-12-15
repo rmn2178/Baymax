@@ -1,0 +1,25 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-026 to SMK-028: Chat minimal interactions
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+# SMK-026: Input accepts text
+- tapOn:
+    id: "chat-input"
+- inputText: "hello"
+- assertVisible: "hello"
+# SMK-027: Send button visible with text
+- assertVisible:
+    id: "chat-send-button"
+# SMK-028: Input bar icons - check before typing (keyboard may hide some)
+- hideKeyboard
+- assertVisible:
+    id: "chat-pick-image"

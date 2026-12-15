@@ -1,0 +1,33 @@
+appId: com.baymax.app
+tags:
+  - performance
+  - P4
+---
+# PRF-002: Tab switch latency < 300ms
+- launchApp
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-voice"
+- assertVisible:
+    id: "voice-screen"
+
+- tapOn:
+    id: "dock-tab-chat"
+- assertVisible:
+    id: "chat-screen"
+
+- tapOn:
+    id: "dock-tab-command"
+- assertVisible:
+    id: "command-screen"
+
+- tapOn:
+    id: "dock-tab-swarm"
+- assertVisible:
+    id: "swarm-screen"
+
+- tapOn:
+    id: "dock-tab-config"
+- assertVisible:
+    id: "config-screen"

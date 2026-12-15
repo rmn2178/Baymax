@@ -1,0 +1,54 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+  - tools
+---
+# E2E-010 to E2E-043: Chat + Tool execution tests
+# Tests that tool-triggering messages work (requires configured provider)
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+# E2E-010: Calculator tool
+- tapOn:
+    id: "chat-input"
+- inputText: "What is 347 * 29?"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+# Wait for response
+- extendedWaitUntil:
+    visible: "10063"
+    timeout: 30000
+    optional: true
+
+# E2E-012: Date/time tool
+- tapOn:
+    id: "chat-input"
+- inputText: "What time is it right now?"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible:
+      id: "message-assistant-1"
+    timeout: 30000
+    optional: true
+
+# E2E-011: Battery status tool
+- tapOn:
+    id: "chat-input"
+- inputText: "What is my battery level?"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible:
+      id: "message-assistant-2"
+    timeout: 30000
+    optional: true

@@ -1,0 +1,26 @@
+appId: com.baymax.app
+---
+# Config screen test — verifies capability sections
+- launchApp
+- tapOn:
+    id: "dock-tab-config"
+
+# Verify all capability sections exist
+- assertVisible: "How BAYMAX Thinks"
+- assertVisible: "How BAYMAX Sees"
+- assertVisible: "How BAYMAX Speaks"
+- assertVisible: "What BAYMAX is allowed to do?"
+- assertVisible: "What BAYMAX Remembers"
+- assertVisible: "Local Intelligence"
+- assertVisible: "Permissions"
+- assertVisible: "Download Debug Info"
+
+# Expand "How BAYMAX Thinks"
+- tapOn: "How BAYMAX Thinks"
+- assertVisible: "Temperature"
+
+# Scroll to bottom
+- scrollUntilVisible:
+    element: "Download Debug Info"
+    direction: DOWN
+- tapOn: "Download Debug Info"

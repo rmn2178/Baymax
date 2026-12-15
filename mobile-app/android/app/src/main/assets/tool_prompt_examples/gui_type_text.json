@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Type hello world into the focused field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Enter john.doe@example.com in the input that's already selected.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write my password as WinterSun!42 in the current box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fill the search field with best pizza near me.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Type the message on my way into the chat input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Input my username alex.rivera into the form.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Clear the field first, then type fresh content.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Replace what's in the textbox with Invoice #42.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Enter 12345 in the focused input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Write into the currently selected text box: canceled.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Key in my name, Priya Natarajan, in the highlighted field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Type 221B Baker Street into the search bar.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put npm install in the focused editor and stop there.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Feed the text ok into the prompt.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Erase whatever is there and type blueberry pancakes recipe.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The cursor is already in the right place, just type draft message.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you put maria+travel@outlook.com into the email field that's focused?",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "In the selected box, enter Apt 5C, 118 W 72nd St.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Type the title Team sync moved to 3:30 PM in the current field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put RX-9081-B in the serial number field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Replace the current text with 17.50 exactly.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Type @milo.dev into the username box that's already active.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Enter +1 415 555 0188 in the phone field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write San Sebastián in the focused input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Clear the existing value and type café con leche.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Input the note Call landlord about the leaking sink tomorrow.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Type order_4937_refund into the box with the cursor.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you overwrite that field with 08/17/2026 14:45?",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Enter this in the selected field: https://baymax.app/invite/alpha",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Type no onions, extra cilantro into the special instructions box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The field is focused already — write M. Chen there.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Swap out whatever text is there for pending-review.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Put Best ramen open now in the active search input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Type 742 Evergreen Terrace, Springfield into the address line.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Enter CASE-2026-04-14-A in the focused field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please fill the selected input with I'd like to reschedule for Friday.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Type 4x oat milk, 2x bananas in the note box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Replace the contents with Chloe's birthday dinner.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write 90210 in the zip code field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Enter the tag urgent_client_followup in the current text field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Type gg see you at 8 in the focused chat bar.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Drop the text LATAM-Q3-forecast into the selected box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Clear it first and enter 555 Pine St Suite 400.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put vegan-friendly brunch spots in the active search field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Write AA-19-Zebra in the currently focused input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Type my reply as Sounds good, I can make that work.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you enter 31 rue des Rosiers in the address field?",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "In the selected field, type brunch at Nopalito?",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Replace the current value with alex_backup_2026.zip.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Type €24,90 into the amount field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Enter mañana 7pm if that still works for you.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Write naïve Bayes tutorial in the search box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Put product-launch-retro in the focused title field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Type B12, folate, ferritin into the notes area that's active.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Overwrite the field with 16:30 UTC.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Enter this exactly: ACCT-00491-NY",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write don't forget the charger in the current input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Type résumé draft v2 in the selected field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Replace whatever is in the box with José Alvarez.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put 3.14159 in the focused input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "The cursor is blinking in the field — type help me reset my password.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Type hey, parking's impossible here 😅 into the message box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Enter crème brûlée near me in the search input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Write 日本の天気 in the active field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Put مرحبا يا سارة in the focused text box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Type नमस्ते राहुल in the current input field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Enter 안녕하세요 민지 in the selected box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Replace the field with São Paulo - GRU.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Write Łódź itinerary in the search bar that's active.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Type smörrebrød recipe into the current field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Put façade repair estimate in the focused input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Enter niño's school pickup note in the text field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Clear the field and type déjà vu.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Type 🚕 running 10 min late into the active chat box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Enter ✅ paid on Apr 14 in the notes field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Write budget: £480 max in the selected input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Replace the current text with München Hbf.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Put Kraków coffee roasters in the focused search field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Type Dvořák cello concerto in the current box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Enter Beyoncé renaissance vinyl in the active search input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Write Zoë's passport copy in the field with focus.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Type François Dupont into the selected name field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Overwrite it with mañana, si puedes.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Type ping me when you're downstairs in the message field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you fill the focused box with 7:15 train from Penn?",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "In the active comment field, write Loved the food, service was slow though.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Type 12B-7F-91-CC into the currently selected input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Replace the text with npm ERR! code ERESOLVE.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Write com.baymax.app.debug in the focused field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Enter ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAA into the box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Type user_agent=android_mobile_v5 in the active input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put report.final.v3.pdf in the filename field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fill the current field with https://maps.google.com/?q=37.7749,-122.4194.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Type SELECT * FROM orders WHERE status='paid'; into the editor that's focused.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Enter git cherry-pick a1b2c3d in the selected input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Overwrite the field with api_key_live_redacted_example.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Type room 408, east wing, after MRI in the note field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Put Call Me By Your Name soundtrack into the active search bar.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Write Gate C23 changed from B11 in the focused note box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Enter table for 2 at 8:15 under Kim in the reservation field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Type the promo code SPRING-25 in the current input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Replace the field with Please leave package with the doorman.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Write avocado, lime, cilantro, jalapeño in the grocery note.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Put 2 adults, 1 child in the focused booking field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Type Looking for a dog-friendly place nearby in the active search input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Enter Unit 14 / Building C in the address field that's selected.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "type hey im downstairs",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "put sara.ochoa+beta@gmail.com in there",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "clear it n write 404 not found",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "enter 6pm tmrw works for me",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "type \"be there in 5\" in the msg box",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "replace w/ 19 west 34th st",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "write pls call before u arrive",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "need this in the field: ref-77-kappa",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "the cursor's already there, just type otw now",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "swap the current text for jules.martin@proton.me",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "fill the box w 2 venti americanos",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "put \"late bc traffic\" where i'm typing",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "write apt. 12 rear entrance",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "clear first then enter 998877",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "type baymax test build 17",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "plz put no peanuts in that field",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "in the active box type i'm outside",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "replace whats there w/ A-17-44",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "enter ben's wifi: maple-house-5g",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "write 3 tacos al pastor, no salsa roja",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "The box already has focus; please type Meeting moved, check email for details.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I only need text entered here: 500 Terry Francine St, San Francisco, CA.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you replace the current value with support+vip@company.co.uk?",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Use the focused field and write We should probably postpone until next week.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the selected input to say Jasper's dry cleaning pickup.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you put 14 kg carry-on only in the active note field?",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Please overwrite that field with avocado toast calories.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "The cursor is sitting in the form already, enter marisol.vega_89.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "That highlighted box should contain 18-04-2026 by end of this step.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Make the current text field read no shellfish allergy, just peanuts.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Type 44.981,-93.263 in the focused input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Enter what3words style joke text: planet.coffee.window",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Write RFC 9110 section 15.5 in the active field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Replace it with ISBN 978-1-60309-452-8.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Type E=mc^2 but in plain text exactly like that.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put the phrase blue-green deployment checklist into the selected box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Enter 0x7f4a9c in the current input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Write llm-router-ablation-03 in the focused field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Type org.example.alpha/.MainActivity in the active text box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Overwrite it with CIDR 10.42.0.0/16.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put this into the field: bring extension cord + HDMI dongle + clicker",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "listlike"
+  },
+  {
+    "prompt": "Type emergency contact: Lena Park, +44 7700 900123.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Enter seat 14A, vegetarian meal if possible in the notes box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Replace the current text with 3 boxes, fragile, ring bell twice.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Write park on Oak St, not in the garage in the delivery field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Type convert HEIC to JPG on Android into the search field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Put dermatologist near Mission Bay in the active search box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Enter toddler rain boots size 7 in the current search input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Write how to descale a Breville kettle in the focused search field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Replace it with jazz bars open late brooklyn tonight.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Type best stroller for subway stairs in the selected search box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Enter cheap flights SFO to OGG September in the active field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Write laptop stand with adjustable height in the search bar.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Put nearest 24 hour pharmacy in the focused input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Type recipes with chickpeas and spinach in the current search field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "searchy"
+  },
+  {
+    "prompt": "Enter yes in the selected field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Type no.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Put TBD in the active box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Write N/A in the focused input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Enter 0 in the current field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Type XL in the selected size field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Replace it with maybe.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Write ok in the active text box.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Put J. in the focused field.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Enter 2B in the current input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "yo type 11:11",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "can u put 8th floor left door",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "need the box to say i'll venmo you tonight",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "clear that and write BRING UMBRELLA",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "type where r u rn",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "put \"sry phone died\" in the message field",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "swap it for apt code 2468#",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "write meeting's in conf room b",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "drop in lemme check and get back to you",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "type 1 latte, oat, no foam",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "tyep hello from gate a6",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "entter mia.wong@icloud.com in the feild",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "clr the box first then put 77 king st w",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "rite back friday works better for me",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "pls tipe café 22 wifi",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "inpt this text: i can pick it up after lunch",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "putt BKG-44192 in the currnt input",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "replce whats there w Marina district studio",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "type 20% tip pls",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "wrtie no sesame, severe allergy",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "For the field that's already active, enter If the buzzer doesn't work, call my cell and I'll come down.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Please replace the current contents with Trying to find a quiet cafe with outlets that's open past 9 near downtown.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Type this whole note into the selected input: Met with contractor, quote was higher than expected, follow up next Tuesday.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "The box has focus already; write I can do Monday after 4, Wednesday before noon, or anytime Thursday evening.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "In the current text field, put Looking for a pet-friendly one-bedroom under $2400 with laundry nearby.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Overwrite the field with Reminder to submit passport renewal photo, utility bill, and signed application form.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Can you type We landed safely, baggage is taking forever, probably home in about an hour into the message box?",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Enter exactly this sentence in the focused field: The replacement filter is the small square one, not the round charcoal insert.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "Put Thanks again for hosting last night — food was amazing and I owe you the brownie recipe in the active input.",
+    "labels": [
+      "gui_type_text"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  }
+]

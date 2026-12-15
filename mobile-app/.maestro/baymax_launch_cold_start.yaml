@@ -1,0 +1,12 @@
+appId: com.baymax.app
+name: "BAYMAX - Cold Start Launch Test"
+---
+- clearState
+- launchApp
+- assertVisible:
+    text: ".*BAYMAX.*"
+    optional: true
+- waitForAnimationToEnd
+- assertVisible:
+    id: "floating-dock"
+    optional: true

@@ -1,0 +1,32 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 15000
+- assertVisible:
+    id: chat-input
+- tapOn:
+    id: chat-input
+- inputText: "Open Twitter application and reply to all not-replied comments under my 5 recent posts. My Twitter username is @QML_RU"
+- hideKeyboard
+- tapOn:
+    id: chat-send-or-voice
+- waitForAnimationToEnd:
+    timeout: 120000
+# No errors
+- assertNotVisible:
+    text: "Backend error"
+- assertNotVisible:
+    text: "Network request failed"
+- assertNotVisible:
+    text: "disabled"
+- assertNotVisible:
+    text: "not available"
+# Agent acknowledged the Twitter request
+- assertVisible:
+    text: "Twitter"
+    optional: true
+- assertVisible:
+    text: "QML_RU"
+    optional: true

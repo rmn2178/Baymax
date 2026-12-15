@@ -1,0 +1,64 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - command
+---
+# HP-046 to HP-055: Command Center happy path
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+- assertVisible: "Command Center"
+
+# HP-046: Active Tasks section — expand and check empty state
+- tapOn: "Active Tasks"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "tasks-empty-state"
+    optional: true
+
+# HP-047: Scheduled Jobs section — empty state
+- scrollUntilVisible:
+    element: "Scheduled Jobs"
+    direction: DOWN
+- tapOn: "Scheduled Jobs"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "schedules-empty-state"
+    optional: true
+
+# HP-048: Triggers section — empty state
+- scrollUntilVisible:
+    element: "Triggers"
+    direction: DOWN
+- tapOn: "Triggers"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "triggers-empty-state"
+    optional: true
+
+# HP-049: Memory Stats panel
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "memory-stats-panel"
+    optional: true
+
+# HP-052: Recent Sessions section
+- scrollUntilVisible:
+    element: "Recent Sessions"
+    direction: DOWN
+- tapOn: "Recent Sessions"
+- waitForAnimationToEnd
+
+# HP-054: Pull-to-refresh Command
+- scrollUntilVisible:
+    element: "Command Center"
+    direction: UP

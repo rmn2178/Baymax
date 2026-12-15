@@ -1,0 +1,28 @@
+appId: com.baymax.app
+---
+# Test: Config screen loads with first section expanded by default
+- launchApp:
+    clearState: false
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 15000
+# Use coordinate tap for dock (more reliable than ID tap after animation)
+- tapOn:
+    point: "80%,94%"
+- extendedWaitUntil:
+    visible:
+      text: "Configuration"
+    timeout: 8000
+
+# First section "How BAYMAX Thinks" should be expanded by default
+- assertVisible: "PROVIDER"
+- assertVisible: "CONTEXT WINDOW"
+- assertVisible: "MAX GENERATION TOKENS"
+
+# Expand second section — "How BAYMAX Sees"
+- tapOn: "How BAYMAX Sees"
+- extendedWaitUntil:
+    visible:
+      text: "Vision provider"
+    timeout: 5000

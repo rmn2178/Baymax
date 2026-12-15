@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Remind me in 20 minutes to take the laundry out.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set a reminder for 9 AM tomorrow to send the invoice.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Poke me in an hour to stretch.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Nudge me at 5 PM to call the doctor.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ping me tomorrow at 07:15 to pack a lunch.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Remind me at 21:00 tonight to pay the rent.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "remind me in 10 mins to switch the dryer",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "5pm reminder to text Maya back",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "nudge in 30 to check the oven",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "wake me up to the idea of coffee in 15 minutes",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Before I forget, set a reminder to email the client at 3pm today.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to remember to water the plants, ping me in two hours.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Don't let me forget to take the chicken out of the freezer after an hour.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Set a one-time alert 45 minutes from now so I don't oversleep my nap.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Ping my phone at 8:30 tonight to take my meds.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm heading into a meeting — remind me to follow up with Dan when it's over in 40 minutes.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Schedule a notification for tomorrow at 07:00 labeled morning run.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trigger a notification in 90 minutes so I remember dinner is in the oven.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bug me to stand up and stretch every hour is too much, just do one in 50 minutes.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fire off a reminder at 2027-04-12 18:30 to pick up the kids.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "Can you remind me at 14:15 to join the Zoom room?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a reminder tomorrow at 6:45am: leave early for the airport.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "In 7 minutes, remind me to pull the pasta.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set an alert for 11:55 so I don't miss the standup.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please remind me in 3 hours to move the car for street cleaning.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Later tonight at 22:00, remind me to lock the balcony door.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I always forget this — reminder for tomorrow noon to cancel the trial.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "At 08:10 tomorrow, tell me to bring the passport.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Hey, can you ping me in 25 min to check on the soup?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Set reminder: call Grandma at 4:30 pm.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "command"
+  },
+  {
+    "prompt": "Need my phone to yell at me in 12 minutes to swap the laundry.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Could you set a reminder for 19:30 to pay the electricity bill?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "remind me tmrw 9 to grab the gym shoes",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "alert me in 5 mins about the parking meter",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Tomorrow at 13:00, remind me to call the embassy.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a reminder for next thing I need: dentist at 16:20 today.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "messy"
+  },
+  {
+    "prompt": "At 7 tonight remind me to marinate the tofu.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a one-off reminder in 55 minutes to send the build.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Set a reminder called Hydration Check for 3:05 PM to drink water.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "Add a reminder with title Pharmacy and message pick up prescription at 18:10.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterish"
+  },
+  {
+    "prompt": "Please schedule a reminder notification for 2026-11-03 09:40 to renew my passport photos.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "Can you remind me in 120 minutes to leave for soccer?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Ping me after 35 minutes to take the brownies out.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Set something for tomorrow at 07:10 so I remember my laptop charger.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "At midnight, remind me to submit the fantasy lineup.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a reminder at 23:45 to put the bins out.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drop me a notification in 2 minutes that says check the gate.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "Reminder in 75 min to call the babysitter.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Don't let me forget the sourdough starter in 4 hours.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can I get a reminder tomorrow at 5 to bring cash for the school trip?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "When it's 6:15 pm, remind me to start the rice cooker.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "set reminder 18 mins take vitamins",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo remind me at 8 tonight to answer Leo",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "Schedule one reminder for 06:30 titled Airport with message call cab.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterish"
+  },
+  {
+    "prompt": "I need to remember to check the fermentation jar in 36 hours — actually just remind me tomorrow at 8am.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "self_correction"
+  },
+  {
+    "prompt": "Tomorrow at 18:40 remind me to bring wine to Sara's.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please ping me in 14 minutes to flip the salmon.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Reminder for 15:00 today: upload the signed PDF.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set a one-time reminder at 2027-01-05 07:15 for first train.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "In half an hour remind me to feed the cat.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Need a nudge at 12:15 to message Priya.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you set a reminder with the title Bills for tomorrow at 09:00 to pay water?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "I have to remember my interview at 1:20 PM tomorrow, so set the reminder for 12:50.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound_but_single"
+  },
+  {
+    "prompt": "Actually just set a reminder in 30 minutes about the interview.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "followup"
+  },
+  {
+    "prompt": "Tomorrow at 18:00 remind me to send Mom the train ticket screenshot.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Alert me at 07:45 to defrost the berries.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make sure I remember to call the plumber in an hour.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "need reminder 21:10 check if the kid's uniform is dry",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Give me a notification in 8 minutes saying rotate the trays.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "command"
+  },
+  {
+    "prompt": "Set a reminder for tomorrow 10:30 titled Vet with message bring vaccination card.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "In 95 minutes, bug me about the sour cream dip.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "Remind me at 15:10 to print the boarding pass.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Put a reminder on for 4pm to call my landlord.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Can you do a reminder tomorrow at 21:10 for charging the drill batteries?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "At 2026-08-19 22:05, remind me to check in for the flight.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "Set alert 07:05 take thyroid pill",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I forget everything lol, ping me in 11 minutes to grab the package downstairs.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please remind me at 16:00 to send the APK to Marco.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you throw a reminder on for tomorrow at 8:20 to renew parking?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Need my phone to pop up a reminder in 200 minutes: check the roast.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remind me later to text the dog sitter — make it 7:40 pm.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "self_correction"
+  },
+  {
+    "prompt": "Set a reminder message 'buy AA batteries' for tomorrow at 17:25.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterish"
+  },
+  {
+    "prompt": "at 6 remind me sunscreen for the hike",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "In 62 mins remind me to move the sprinkler.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need a reminder at 21:45 tonight to submit my expense report before midnight.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "I want a one-time notification at 12:05 called Meds telling me to take the tablet.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "Please set a reminder in 17 minutes so I check whether the 3D print is done.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "tmrw 7:15 remind me lunchbox",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Remind me at 5:55 tomorrow to log into the webinar.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "After 10 minutes, remind me to call back the unknown number.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set a reminder for 2026-05-01 at 18:00 to return Jules's camera.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "I need an alert in 48 minutes to stop steeping the tea concentrate.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you remind me tomorrow at 11 to pay the preschool deposit?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me a nudge at 20:30 to send my sister the recipe.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Schedule a reminder titled Birthday Gift for 2026-07-18 at 14:00 to buy Nora's present.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "Hey, in 27 minutes remind me to switch meeting rooms.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you remind me at 18:30 about the library books?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set reminder for 2026-12-24 16:00 buy ice on the way.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "one reminder only, 30 min from now, check the basement leak",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emphatic"
+  },
+  {
+    "prompt": "At 22:30, remind me to plug in the e-bike battery.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to remember Sam's birthday call tomorrow at 08:30. Remind me.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "remnder 9pm put beans to soak",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Set me an alert in 6 minutes to mute the sprinkler.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "At 18:45 remind me to leave for pottery class.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you create a reminder with title Taxes and message send accountant the mileage sheet at 19:10?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterish"
+  },
+  {
+    "prompt": "In an hour and a half, remind me to call the hotel.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Make a reminder for tomorrow at 15:30 to pick up dry cleaning.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please ping me at 07:50 so I don't miss the blood test slot.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need a reminder in 13 minutes to check if the charger brick is overheating.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tomorrow at 6 remind me to bring the poster tube.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set notif for 4:05 call insurance",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Later today at 14:05, remind me to email the lease addendum.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Reminder titled Mom at 17:00: ask about the casserole dish.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "Drop a reminder in 52 minutes to rotate the seedlings toward the sun.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Can you remind me tomorrow at 20:45 to freeze the bread dough?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a phone alert at 8:05 am to take the vitamin D.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "In 33 minutes, tell me to call the pharmacy back.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set a reminder for 21:30 labeled lockup checklist to check the back door and windows.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "Please remind me at 2026-05-09 05:30 to leave for the marathon bus.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "Can you make sure I remember to shut the windows in 25 mins?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "I need to remember to upload the reimbursement form at 20:10 tonight.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "bug me tomorrow 6:40 to put the bins out",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "At 13:35, remind me to jump on the client call.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Please schedule a one-time reminder in 70 minutes for checking the yeast dough.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set reminder tomorrow 07:10 - turn off guest room heater.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Remind me in 44 minutes to take the pizza stone out.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you ping me at 4 tomorrow to bring the signed waiver?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want a reminder notification called Groceries for 18:25 to buy milk and onions.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "Need a nudge in 9 min to join the code review.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "technical"
+  },
+  {
+    "prompt": "this is random but remind me at 20:50 tonight to move the car seat back",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Set a reminder at 07:00 tomorrow that says sunscreen and hat.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Later, when it's 5:10, remind me to call Aunt Bev.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can I get a reminder in 22 minutes to drain the chickpeas?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Need an alert tomorrow at 15:45 to check the school portal.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "At 6:05 pm remind me to bring in the washing.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set reminder title passport msg photocopy docs time 20:20",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterish_noisy"
+  },
+  {
+    "prompt": "Please remind me after 80 minutes to restart the router.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Tomorrow at 9:30 remind me to take cupcakes to the office.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Ping me at 15:20 about calling the roofer.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "In 16 minutes remind me to pull the casserole foil off.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you set a one-time notification for 11:10 called School Run to leave for pickup?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "Need reminder 18:55 send venue deposit",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Remind me tomorrow at 08:10 to take the library donation box.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "At 22:15 tonight, remind me to put the phone on charge.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please set a reminder in 31 minutes so I remember the parking app expires.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "When it's 7:25 tomorrow, tell me to wake Noah.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need a reminder at 12:05 to check if the package got delivered.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "hey can u remind me in 4 mins abt the tea",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Set a reminder with title Cat and message flea meds on 2026-07-14 at 18:00.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterish"
+  },
+  {
+    "prompt": "Can you ping me at 3 today to file the bug report?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "In 140 minutes remind me to leave for the parent-teacher meeting.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Schedule a reminder tomorrow at 08:35 to bring my access badge.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "At 11:40, remind me to call the dentist office.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need an alert in 29 minutes to stir the risotto.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set reminder 06:55 tomorrow refill dog's water bowl",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Remind me at 17:50 to mail the return label.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a one-time ping at 21:20 tonight for charging the camera batteries.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Could you set a reminder for tomorrow at 12:40 called Lunch with Erin to head to the café?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "In 58 minutes, nudge me to go downstairs for the grocery delivery.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please remind me at 19:15 to order the birthday candles.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "At 10:10 remind me to send the revised contract.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Need a reminder in 18 minutes that says check the kiln temp.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "tmr 8pm remind me return Carla's tupperware",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "set a reminder for 2026-09-01 07:00 to renew my transit card",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "Can you alert me in 24 minutes to pull the cookies?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Tomorrow at 18:15, remind me to print the concert tickets.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I keep forgetting — 3:30 pm reminder to call the mechanic.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Set a reminder title Payroll for tomorrow 09:15 to approve timesheets.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "Need ping in 63 min: move laundry to dryer",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "At 7:55 tomorrow, remind me to bring the science fair poster.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Please make a reminder for 23:00 tonight to lock the shed.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you remind me in 21 minutes to check the pie crust edges?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Set a one-time alert for 16:45 to send Nina the venue address.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a reminder tomorrow at 06:20 to leave for the sunrise hike.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "later remind me pay for parking, 1 hour from now",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "At 12:25, ping me to refill the hummingbird feeder.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Could you set a reminder with message 'backup laptop' for tonight at 9?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterish"
+  },
+  {
+    "prompt": "Need a reminder after 47 minutes to check the pressure cooker.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "remind me at eight thirty tomorrow to send teacher note",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "spoken_style"
+  },
+  {
+    "prompt": "Schedule a reminder notification titled Passport for 14:50 today to bring the renewal form.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "In 26 minutes, remind me to call the internet provider.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please nudge me tomorrow at 14:20 to switch the guest towels.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set reminder 19:35 buy lemons",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can I get a one-time reminder at 05:45 for the train station run?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need my phone to remind me in 38 minutes to pick up the laundry card.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "At 18:15 tomorrow remind me to bring the raffle tickets.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Reminder for 19:40 this evening: send Ben the GitHub link.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "pls remind me 12 mins from now to check the garlic bread",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Set a reminder titled Keys at 07:30 saying check jacket pocket.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "title_explicit"
+  },
+  {
+    "prompt": "Tomorrow at 11:50, remind me to join the pediatrician call.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "health"
+  },
+  {
+    "prompt": "Need a little nudge in 73 minutes to take the lasagna out.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you remind me at 17:40 to grab the headset before I leave work?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "At 20:55 set a reminder to put out the recycling.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set reminder for 2027-03-18 13:05, message: sign field trip form.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "precise"
+  },
+  {
+    "prompt": "I want an alert in 41 minutes so I remember to switch the crockpot to warm.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tomorrow 6:50am reminder: thaw the puff pastry.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Ping me at 15:20 to review the PR before standup.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need reminder at 22:05 tonight charge watch + headphones",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you set a reminder for tomorrow at 17:35 to call the moving company?",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "In 54 minutes, remind me to turn the compost.",
+    "labels": [
+      "set_reminder"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  }
+]

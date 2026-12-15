@@ -1,0 +1,29 @@
+appId: com.baymax.app
+tags:
+  - negative
+  - P3
+  - integrations
+---
+# NEG-029a to NEG-029j: Integration & channel errors
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# Navigate to How BAYMAX Connects
+- scrollUntilVisible:
+    element: "How BAYMAX Connects"
+    direction: DOWN
+- tapOn: "How BAYMAX Connects"
+- waitForAnimationToEnd
+
+# Verify channel section renders without crash
+- assertVisible:
+    id: "config-screen"
+
+# NEG-029h: Channels present even if not configured
+- assertVisible: "Telegram"
+  optional: true
+- assertVisible: "Discord"
+  optional: true

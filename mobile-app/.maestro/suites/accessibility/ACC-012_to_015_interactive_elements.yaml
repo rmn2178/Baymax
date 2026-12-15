@@ -1,0 +1,38 @@
+appId: com.baymax.app
+tags:
+  - accessibility
+  - P4
+---
+# ACC-012 to ACC-015: Interactive element accessibility
+- launchApp
+- waitForAnimationToEnd
+
+# ACC-012: Toggle switches in Config
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "What BAYMAX is allowed to do?"
+    direction: DOWN
+- tapOn: "What BAYMAX is allowed to do?"
+- waitForAnimationToEnd
+
+# ACC-014: Touch targets — verify buttons are tappable
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-input"
+- assertVisible:
+    id: "chat-mic-button"
+- assertVisible:
+    id: "chat-pick-image"
+- assertVisible:
+    id: "chat-take-photo"
+
+# ACC-015: Navigation order — screens in expected sequence
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"

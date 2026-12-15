@@ -1,0 +1,104 @@
+appId: com.baymax.app
+---
+# E2E: Full local inference flow — use onboarding to set up Local provider
+- launchApp
+
+# ── Onboarding: select Local provider ──
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      # Step 1: Provider Setup — change from OpenRouter to Local
+      - extendedWaitUntil:
+          visible: "PROVIDER"
+          timeout: 10000
+      # Tap the provider dropdown in onboarding
+      - tapOn:
+          id: "wizard-provider-dropdown"
+      - extendedWaitUntil:
+          visible: ".*Local.*on-device.*"
+          timeout: 5000
+      - tapOn:
+          text: ".*Local.*on-device.*"
+      # Download model
+      - scrollUntilVisible:
+          element:
+            text: "Download selected model"
+          direction: DOWN
+          timeout: 10000
+      - tapOn: "Download selected model"
+      # Wait for download + validation (~530MB) — shows "✓ Model ready" when done
+      - extendedWaitUntil:
+          visible:
+            text: ".*Model ready.*"
+          timeout: 900000
+      # Tap Continue (enabled after model ready)
+      - scrollUntilVisible:
+          element:
+            text: "Continue"
+          direction: DOWN
+          timeout: 10000
+      - tapOn: "Continue"
+      # Skip voice setup
+      - extendedWaitUntil:
+          visible:
+            id: "onboarding-skip-voice"
+          timeout: 5000
+      - tapOn:
+          id: "onboarding-skip-voice"
+      # Permissions
+      - extendedWaitUntil:
+          visible: "Permissions BAYMAX needs"
+          timeout: 5000
+      - scrollUntilVisible:
+          element:
+            id: "onboarding-continue"
+          direction: DOWN
+          timeout: 10000
+      - tapOn:
+          id: "onboarding-continue"
+
+# Wait for main app
+- extendedWaitUntil:
+    visible:
+      id: "dock-tab-chat"
+    timeout: 30000
+
+# ── Test: Chat with local inference ──
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 15000
+- tapOn:
+    id: "chat-input"
+- inputText: "What is your name?"
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 5000
+- tapOn:
+    id: "chat-send-button"
+# Verify message sent
+- extendedWaitUntil:
+    visible: "What is your name?"
+    timeout: 5000
+# Wait for AI response (local inference on emulator can be very slow)
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 300000
+
+# ── Verify: Config shows all sections collapsed ──
+- tapOn:
+    id: "dock-tab-config"
+- extendedWaitUntil:
+    visible:
+      id: "config-screen"
+    timeout: 15000
+- assertVisible: "How BAYMAX Thinks"
+- assertVisible: "How BAYMAX Sees"
+- assertVisible: "How BAYMAX Speaks & Listens"
+- assertVisible: "How BAYMAX Connects"

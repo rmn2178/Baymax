@@ -1,0 +1,35 @@
+appId: com.baymax.app
+name: "E2E: Incoming SMS Hook — verify SMS trigger dispatches to agent"
+tags:
+  - e2e
+  - hooks
+  - incoming_sms
+
+---
+
+# This test simulates an incoming SMS using adb and verifies the agent reacts
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Simulate incoming SMS via emulator console
+- runScript:
+    script: |
+      adb emu sms send "+15559876543" "Meeting at 3pm tomorrow"
+
+# Wait for agent to process the trigger
+- extendedWaitUntil:
+    visible: "SMS|message|Meeting|3pm|received"
+    timeout: 30000

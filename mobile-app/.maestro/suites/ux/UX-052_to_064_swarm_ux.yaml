@@ -1,0 +1,31 @@
+appId: com.baymax.app
+tags:
+  - ux
+  - P4
+  - swarm
+---
+# UX-052 to UX-064: Swarm screen UX
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+
+# UX-052: Disconnected state — rotating globe or similar
+- assertVisible:
+    id: "swarm-connect-btn"
+
+# UX-061: Identity card visible
+- assertVisible:
+    id: "swarm-identity-card"
+    optional: true
+
+# UX-063: Connect button visible
+- assertVisible:
+    id: "swarm-connect-btn"
+
+# UX-064: GlassCard components
+- assertVisible:
+    id: "swarm-screen"

@@ -1,0 +1,26 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - chat
+---
+# HP-016 to HP-019: Chat image attachment flow
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# HP-016: Tap image picker icon — verify it exists
+- assertVisible:
+    id: "chat-pick-image"
+
+# HP-017: Tap camera icon — verify it exists
+- assertVisible:
+    id: "chat-take-photo"
+
+# HP-028: Chat input bar icons all present
+- assertVisible:
+    id: "chat-mic-button"
+- assertVisible:
+    id: "chat-input"

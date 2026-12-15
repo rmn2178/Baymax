@@ -1,0 +1,96 @@
+# E2E Test: Chat Send → Receive → Evaluate
+#
+# Pre-requisites:
+#   - App already configured with valid provider + API key
+#   - Internet connectivity
+#
+# This test covers:
+#   1. Navigate to chat screen
+#   2. Send a message asking for an exact reply
+#   3. Wait for agent response
+#   4. Evaluate response contains expected text
+#   5. Verify no error states
+#   6. Send a follow-up to confirm no stuck state
+
+appId: com.baymax.app
+---
+
+# ── Step 1: Launch & Navigate to Chat ──
+
+- launchApp:
+    clearState: false
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── Step 2: Send message with deterministic expected reply ──
+
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Reply with exactly: BAYMAX_EVAL_OK"
+- tapOn:
+    id: "chat-send-button"
+
+# ── Step 3: Verify user message appeared ──
+
+- assertVisible: "Reply with exactly: BAYMAX_EVAL_OK"
+
+# ── Step 4: Wait for agent response bubble ──
+
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 30000
+
+# ── Step 5: Evaluate — assert exact expected text in response ──
+
+- extendedWaitUntil:
+    visible:
+      text: "BAYMAX_EVAL_OK"
+    timeout: 60000
+
+# ── Step 6: Verify no error states ──
+
+- assertNotVisible:
+    text: "Agent execution failed"
+- assertNotVisible:
+    text: "Network request failed"
+- assertNotVisible:
+    text: "Backend error"
+
+# ── Step 7: Verify input returned to idle (response complete) ──
+
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 10000
+
+# ── Step 8: Follow-up message — confirm no stuck state ──
+
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "What is 7 plus 5? Reply only the number."
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for response to complete
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# Evaluate computed answer
+- extendedWaitUntil:
+    visible:
+      text: "12"
+    timeout: 60000
+
+# No errors after second message
+- assertNotVisible:
+    text: "Agent execution failed"

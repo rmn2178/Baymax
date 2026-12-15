@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Set a geofence for the side entrance of Building C so my phone chirps when I pull into the lot.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I get an arrival alert for my apartment building?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Create a leaving-home geofence with a 200 meter radius.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put a location reminder around FreshMart so I remember the milk as I get close.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "task_oriented"
+  },
+  {
+    "prompt": "Create a geofence at 37.7749,-122.4194 and use the default radius.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Add a geofence around Maya's school so I know when she gets there.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "Drop an invisible perimeter around the gym and buzz me when I cross it.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "Remove the geofence called home_fence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List all my active geofences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to know whenever I step out of my neighborhood.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Ping me when I enter the airport zone.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Tell me when I roll into the office parking lot.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Whenever I get to grandma's house, remind me to take the groceries in.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "Create a fence for 37.7749,-122.4194 with a 500 meter radius.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Let me know when I leave the library.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Delete the fence I had set for the café.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me every location alert I have configured.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Watch this spot and buzz me on both enter and exit.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want a circle drawn around my home so the phone notices when I come and go.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Geofence Central Park with a 1 kilometer radius and alert on entry.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you create a geofence named dog_park around 40.7346,-73.9906 and tell me when I arrive?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_tool"
+  },
+  {
+    "prompt": "Please remove the fence_id office_north.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What geofences do I have saved right now?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Set a 75m geofence around the pharmacy and fire only when I exit.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make me a geofence called home for 51.5074,-0.1278 with the label Home.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Create a location alert for my storage unit so I remember the lock code when I get there.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "task_oriented"
+  },
+  {
+    "prompt": "I need an arrival alert when I hit Terminal 4 at JFK.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Remove my geofence for the old apartment, I don't need it anymore.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show active fences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you watch my office and alert me when I leave the building?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set up a fence around the trailhead so I know when I've reached it.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "outdoors"
+  },
+  {
+    "prompt": "Make a geofence for the daycare entrance and ping me on both entry and exit.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Delete any fence with id daycare_gate.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give me the list of all geofence alerts on this phone.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fence this coordinate: -33.8688,151.2093. Radius 300m. Message says grab umbrella from trunk.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want a little geo ring around the office coffee shop so I remember to use my coupon.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "When I leave the marina, send me a note to check the trailer lights.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "task_oriented"
+  },
+  {
+    "prompt": "Create geofence id marina_exit at 36.8508,-76.2859 radius 120m trigger exit.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Remove marina_exit.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "How many geofences are active?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Track when I enter the warehouse yard.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "industrial"
+  },
+  {
+    "prompt": "Set a geofence at the vet so I remember Luna's paperwork when I arrive.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "pet"
+  },
+  {
+    "prompt": "Please create a geofence named cabin_driveway and notify me when I get there.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete cabin_driveway geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List my saved location triggers.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I keep forgetting to clock in; alert me when I reach the back entrance at work.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Can you make a 50 meter fence around 48.8584,2.2945 and trigger on enter?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Buzz me if I leave the hospital parking garage.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need a geofence for the rehearsal studio, both directions, label it Studio.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Remove the geofence with fence_id rehearsal_studio.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me whether I still have that home/office geofence stuff turned on.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create a fence named soccer_field at 34.0522,-118.2437 radius 180 and message bring cleats.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Alert me on arrival at the polling place.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "event"
+  },
+  {
+    "prompt": "Stop watching the polling place location.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's in my geofence list?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Mark the bakery as a place trigger so I remember the cake pickup when I get close.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "task_oriented"
+  },
+  {
+    "prompt": "I need an exit alert for my apartment complex gate.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you put a geofence around the EV charger and say unplug after charging when I arrive?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "task_oriented"
+  },
+  {
+    "prompt": "Remove the fence for the EV charger.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me all the geofences I have set up.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Geofence the conference venue and notify me when I'm inside 250 meters.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "event"
+  },
+  {
+    "prompt": "Set a perimeter around 35.6762,139.6503 and call it Tokyo hotel.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Delete Tokyo hotel fence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show location-based arrival/departure alerts.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Notify me if I cross into the school pickup loop.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Create a geofence around the landfill so I remember to roll the windows up.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "task_oriented"
+  },
+  {
+    "prompt": "Take away the geofence named landfill.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What geofence reminders are saved right now?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you make one of those enter/exit location alerts for my church parking lot?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Ping me when I get near the passport office.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Set an arrival fence for Union Station with a message to buy a return ticket.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Delete the Union Station geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List all my saved geofences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want my phone to notice when I leave the climbing gym.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create geo alert for 47.6062,-122.3321 radius 400 label Seattle Hotel trigger both.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Remove geo alert Seattle Hotel.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show all the fences with their labels.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fence the dog sitter's house and remind me to grab Baxter's meds when I arrive.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "pet"
+  },
+  {
+    "prompt": "Alert me when I exit the university campus parking deck.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "student"
+  },
+  {
+    "prompt": "Put a 50000m geofence around the national park entrance, yes really.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Make a tiny 50m circle around my mailbox kiosk and ping me when I get there.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Delete mailbox_kiosk if it's still in there.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you show me every fence id you've got saved?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Set up geofnce for moms house, tell me when i arive",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "rm the geofence home_fence pls",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "wut geofences are active rn",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Make a geo fence at 52.52,13.405 radius 220m msg 'pick up passport photos'",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "notify me when i leave dads place",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "add fence around clinic. enter only. msg check insurance card",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "telegraphic"
+  },
+  {
+    "prompt": "delete the clinic fence",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "telegraphic"
+  },
+  {
+    "prompt": "show my clinic/home/work geo alerts",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "telegraphic"
+  },
+  {
+    "prompt": "Can you set one up for the ferry terminal so I know when to open the ticket app?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "I need to stop the ferry terminal alert.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List all of my arrival and departure fences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a geofence named rehearsal_room for 41.8781,-87.6298 radius 90m message tune guitar.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Create a geofence with fence_id rehearsal_room that triggers on enter.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "label_based"
+  },
+  {
+    "prompt": "Remove rehearsal_room.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "What's the count on my geofences?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Geo fence my kid's bus stop and remind me to be outside when I get there.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Set a fence around the courthouse and only trigger when I arrive.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Delete the courthouse geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "Let me see the courthouse and bus stop fences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want a location trigger named beach_house for 26.1224,-80.1373.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Create beach_house as an exit-only geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "label_based"
+  },
+  {
+    "prompt": "Remove beach_house geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show all configured perimeter alerts.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please make an enter-and-exit geofence around the makerspace with a 140 meter radius.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Stop monitoring the makerspace perimeter.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What location perimeters am I monitoring?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set up a geofence around my aunt's condo so I can text her when I pull in.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "Buzz me when I leave my aunt's condo parking lot.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "Delete the aunt condo fence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the aunt condo fence if it's still active.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Create a fence called plant_nursery around 29.7604,-95.3698 radius 160 message buy potting soil.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "When I get to the plant nursery, remind me about potting soil.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "task_oriented"
+  },
+  {
+    "prompt": "Remove plant_nursery.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "List all saved geofence IDs and labels.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you geo-tag the office annex for arrival alerts?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Turn off the office annex geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have any geofence set for the office annex?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Put a fence around the blood donation center and remind me to bring ID when I arrive.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Notify me when I leave the blood donation center so I remember juice.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Remove the blood donation center fence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What geofence alerts are currently saved on my phone?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fence 64.1466,-21.9426 at 600m and alert on both sides of the boundary.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Delete whatever geofence I made for Reykjavik hotel.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me every boundary alert saved in the app.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set a geofence for the comic shop so I remember my pull list.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "hobby"
+  },
+  {
+    "prompt": "Ping me once I enter the comic shop block.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "hobby"
+  },
+  {
+    "prompt": "Remove comic shop geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What geofence entries exist for shopping errands?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you create a geofence named storage_locker with label Storage and radius 80m?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Notify me when I arrive at the geofence with fence_id storage_locker.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "label_based"
+  },
+  {
+    "prompt": "Delete storage_locker.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "List the geofences and how many there are.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need one around the courthouse annex, 200m, enter only, message bring case file.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take away the courthouse annex fence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the courthouse annex setup.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Please watch 55.7558,37.6173 and tell me when I enter the area.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Remove the geofence I saved for 55.7558,37.6173.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "coordinate_based"
+  },
+  {
+    "prompt": "What areas are being watched with geofences?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Add a geofence around the skateboard park so my nephew knows when I'm there.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "family"
+  },
+  {
+    "prompt": "Remove the skateboard park alert.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show all active skatepark/home/daycare fences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create geofence id 'lake_cabin' latitude 44.9778 longitude -93.2650 radius 250 trigger both message start the heater.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Message me when I reach the lake cabin.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "Delete lake_cabin.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "How many perimeter alerts are on this device?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Set a geofence near the consulate so I don't forget my documents.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Tell me when I leave the consulate area.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Remove consulate geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show every geofence you've got saved for me.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a geofence around the repair shop with fence_id subaru_service, label it Subaru Service, trigger on arrival.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "car"
+  },
+  {
+    "prompt": "Delete the geofence with fence_id subaru_service.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the geofence labeled Subaru Service in my list.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Create one for the flea market and remind me to bring cash when I get close.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "Turn off the flea market location alert.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What place alerts are currently active?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please make a geofence called lab_west around the research building and notify me on exit.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Remove lab_west from monitored geofences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show monitored geofences including lab_west.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Set a boundary around my therapist's office and remind me to fill out intake forms when I arrive.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "medical"
+  },
+  {
+    "prompt": "Delete the therapist office geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "situational"
+  },
+  {
+    "prompt": "List any therapy-related geofences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Create geofence for farmer's market, 130m, both enter and exit, msg bring tote bags.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "Stop the farmer's market fence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I still have that farmer's market geofence?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want an alert when I reach gate B12 at the airport.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Remove the airport gate geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show my airport-related fences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you make a geofence for the pier so I remember seasickness meds?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Tell me when I leave the pier.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel"
+  },
+  {
+    "prompt": "Delete the pier fence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List all of the pier, airport, and station geofences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "geofence pls for 19.4326,-99.1332 210m msg 'pick up adapter'",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "del geofence daycare_gate",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "show geo fence list",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "make fence around mums flat + ping on exit",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "enter alert for ikea parking lot, remind me about shelf screws",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "remove ikea parking lot geofence",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what geofences do i got",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Create a geofence around the courthouse steps, but only if radius can be 50m.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Set the max-size geofence around the county fairgrounds and alert when I enter.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Delete county_fairgrounds geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show every saved fence and the total count.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a geofence called night_shift_parking and tell me when I leave so I don't forget my badge.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Remove night_shift_parking.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Is night_shift_parking still active?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Create one around the music venue merch table area with a message to buy the vinyl.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "event"
+  },
+  {
+    "prompt": "Stop the merch table geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List my event geofences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Please geofence the embassy block and notify me on entry and exit.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Remove embassy block geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show all embassy/consulate fences.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I need a geofence for the recycling center so I remember cardboard and batteries.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "task_oriented"
+  },
+  {
+    "prompt": "Delete the recycling center alert.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What geofence reminders do I have for errands?",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Fence my favorite ramen spot and ping me when I get near it because I left my gift card in the glove box.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "food"
+  },
+  {
+    "prompt": "Remove the ramen spot geofence.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me all food-related geofence entries.",
+    "labels": [
+      "geofence"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "When my phone rings, send me a Telegram message with the caller's number.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set up a trigger for low battery so I get a heads-up before it dies.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create an automation that replies to texts when I'm driving.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List all the proactive triggers on my phone.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the missed-call trigger.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Whenever I miss a call from Mom, text her back saying I'll call later.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Make a rule that speaks out loud when the battery gets low.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Show me every event-based automation I've configured.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Remove trigger abc123.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "If I get an SMS from work, forward it to my Telegram chat.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Set up something that reacts automatically to incoming texts.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want the phone to do something automatically whenever it starts ringing.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Build a trigger for calendar reminders so I don't miss meetings.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Watch for incoming calls from unknown numbers and log them.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn off all my event-based automations by deleting them one by one? First show me what's there.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create a trigger named low-batt-alert for battery_low.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What reactive rules do I currently have set up?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "When the battery is about to die, notify me right before that happens.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Alert me every time +1 415 555 0199 calls.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Remove the rule that pings me on sms received.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you create a trigger called late-night-calls that fires on incoming_call after 11pm and sends a Telegram alert?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need an automation: if Sarah calls, text me on Telegram with her number and the time.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you pull up my trigger list?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "conversational"
+  },
+  {
+    "prompt": "nuke trigger 7fa91c2d",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "slang"
+  },
+  {
+    "prompt": "I keep missing delivery drivers. Make a missed_call trigger that reminds me to call back.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "If battery drops below 15%, announce 'charge your phone now'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set up battery_low -> notify me + vibrate + whatever is possible.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "List my automations for calls, texts, and calendar reminders.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete trigger id 12beef88aa01",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please create a rule named work-sms-forward that fires on sms_received and forwards messages from my boss to Telegram.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "polite"
+  },
+  {
+    "prompt": "Whenever a calendar reminder fires, send me a message saying what I'm supposed to be doing.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Do I have any phone-event triggers at all?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set a sms_received automation for OTP texts from my bank so I notice them immediately.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the trigger for battery alerts, I don't want that anymore.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Make a trigger called mom-calls using incoming_call that only fires for +44 7700 900123.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you show me the IDs of every trigger too?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Create a proactive rule: on missed_call from Dad, send him 'In a meeting, call you soon'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Remove whatever rule texts people back after missed calls.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need an automation for calendar_reminder that opens with 'leave now for the dentist'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What have I configured to react when the phone rings?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "sms trigger pls: if message from school arrives, forward to telegram",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "battery low trigger pls",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "List the proactive rules I've got running in the background.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "del trigger deadbeef12",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "When my wife calls, send me an alert right away so I don't miss it.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Create a trigger named package-calls so incoming calls from unknown numbers send me a Telegram note 'maybe courier'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show all enabled triggers.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get rid of trigger 0f0f0f0f0f0f immediately.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you set up a rule for sms_received where texts containing 'verification code' get forwarded to me on Telegram?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Every time I miss a call, create a reminder for me to return it.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Need a low battery automation called red-zone with a spoken warning.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "What rules are active right now for calls or SMS?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Delete the rule named red-zone if it exists; otherwise at least show me the trigger list.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Set a calendar_reminder trigger so I get a nudge before appointments.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make an event-based automation that sends my partner a text when I miss their call.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Any automations hooked into battery_low?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Create one called unknown-ring that reacts to incoming_call only when the number isn't in my contacts.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Kill the trigger that watches unknown callers.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to inspect my trigger inventory.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "For sms_received from +81 90 1234 5678, forward the message body to Telegram.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Drop the automation with ID cafe1234babe.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you create a proactive trigger named school-reminder that fires on calendar_reminder and says 'pick up Noah'",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What event rules are enabled on this device?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Whenever battery_low happens, ping me and also say the battery is low out loud.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Add a trigger for missed_call from private numbers so I remember to check voicemail.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "remove automation 998877aabbcc",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I need to see all trigger ids before I clean them up.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Set up a trigger named payroll-texts on sms_received, filtered to sender HR, that forwards to Telegram.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "If my phone starts ringing from +49 151 23456789, send 'boss is calling' to Telegram.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Delete my call-related triggers.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you list every proactive trigger including whether it's on or off?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Create battery_low automation 'fifteen-left' with description 'warn me at 15 percent' and action 'send a notification saying charge now'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What do I have set up for calendar events?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set a rule so when I get a calendar reminder for gym, announce 'leave the house'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Delete the trigger that sends Telegram messages for work SMS.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you make an incoming_call trigger named parents-line for calls from Mom or Dad?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show trigger list rn",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "rm trig 123abc999xyz",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "autoreply when sms from landlord comes in that I'm at work right now",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Build me a missed_call trigger called callback-later.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which proactive automations exist, exactly?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "If I receive a text saying 'door code', forward it to Telegram and keep the wording intact.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "battery_low automation name it oh-no and just notify me loudly",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Please delete trigger 42dead42beef.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want a trigger that fires on sms_received, not just calls, for messages from my kid's school.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "natural"
+  },
+  {
+    "prompt": "List any triggers using the calendar_reminder event type.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Create an event rule so a missed call from my spouse sends them 'can't talk, call in 5'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Do I still have that low battery warning automation?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Add a trigger for incoming_call with filter {phone_number: '+1-202-555-0173'} and action 'send telegram message office called'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Delete trigger because it's noisy: b16b00b5cafe",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "natural"
+  },
+  {
+    "prompt": "Show me active automations for sms_received events.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "when cal reminder happens say 'leave now'",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "make trigger called dentist-day on calendar_reminder",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Whoops, remove that trigger I made for missed calls from recruiters.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you create a rule named bank-otp for sms_received that only fires when the text contains OTP?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What call triggers are currently turned on?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set up incoming_call so unknown callers get logged as 'screen this'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List all configured reactive workflows.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Delete the old trigger I made for recruiter missed calls.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a proactive trigger for battery_low that messages me on Telegram: 'plug in now'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Create a missed_call trigger called grandma-checkin and text 'calling you back soon'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Show me everything that's set to react automatically to phone events.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "If I get an SMS from the pharmacy, forward it to my Telegram with the sender included.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Drop all the reminder-related triggers after you list them.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Setup a rule named commute-call on incoming_call from my partner that says 'answer this one'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the current trigger roster.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you delete trigger ff00ee11dd22?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "polite"
+  },
+  {
+    "prompt": "Please make an automation for calendar_reminder before meetings that says 'wrap up and join now'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "polite"
+  },
+  {
+    "prompt": "Do I have any trigger tied to missed_call?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "incoming sms from doctor office -> telegram me",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "make low batt thing warn me in spanish",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "remove the battery trigger",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create trigger 'vip-call' for incoming_call if caller is +33 6 12 34 56 78.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "List triggers and include their descriptions.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you set up a battery_low automation with description 'travel day safeguard' and action 'tell me to charge the power bank too'?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete trigger 5e4f3a2b1c0d please.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want a calendar reminder trigger that messages me 'leave for airport' when my trip event is coming up.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "What automations are sitting on this device waiting for events?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Set up sms_received for my bank number +18005550199 so fraud alerts get forwarded to Telegram.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you remove the automation that forwards verification texts?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me trigger ids, names, and whether each one is enabled.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a missed_call rule from unknown callers that just writes 'missed unknown caller' somewhere.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Pls create trigger incoming_call from daycare so I don't miss it.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "delete id 9c9c9c9c9c9c",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "calendar reminder automation for meds at 8pm, notify me with 'take meds now'",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "What proactive triggers have I created recently? Just list what exists.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "If battery_low fires during travel, message my tablet chat to remind me where the charger is.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "natural"
+  },
+  {
+    "prompt": "Set up a trigger called recruiter-ring for incoming_call from numbers not in my contacts.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Remove the recruiter-ring trigger.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have anything wired to incoming_call from specific numbers?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Create a rule so when I receive an SMS from '2FA', it gets forwarded to Telegram unchanged.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "List all active automations now, I'm cleaning house.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Delete the trigger that forwards package-arrival texts.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Need a low battery rule named powerpanic with action 'send Telegram message battery under threshold'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you make a trigger for calendar_reminder that tells me to join Zoom 5 minutes early?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "how many triggers do i have",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "sms_received trigger for texts from +61 400 123 456 saying package arrived -> telegram",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "Remove whatever proactive rule is attached to calendar reminders.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set a missed_call trigger named client-callback for calls from Acme clients.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show me my trigger summary.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please create a trigger that reacts on battery_low and says 'find charger before meeting'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Delete 6d6d6d6d6d6d",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "If my sister texts me, send the contents to my Telegram so I see it on desktop.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "What's configured for SMS events?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Create sms_received automation called kid-school for sender SCHOOL and action 'forward the message to Telegram'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Turn my event automations into a list for me.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Make an incoming_call trigger named afterhours-vip for +1 646 555 0188.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Delete trigger deadc0debead.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "calendar_reminder -> announce 'leave in 10' for dentist appointments",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "I want to audit my proactive trigger setup.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Build a trigger called voicemail-check for missed_call from unknown numbers.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you remove the trigger that says 'plug in now' on low battery?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show all trigger IDs so I can tell you which one to delete next.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set up battery_low so the action is 'send a telegram saying battery below safe level'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "do i still have the mom call automation",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "Need a rule for incoming calls from the intercom number +39 02 1234567.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Delete the proactive trigger with ID 314159265358.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a trigger named airport-pickup for calendar_reminder with action 'message me to leave for the airport'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What triggers are enabled versus disabled?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "sms rule: when landlord texts, auto forward to telegram bot",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "Remove the SMS forwarding rule for the landlord.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please list all of my battery, SMS, call, and calendar triggers together.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need a missed_call trigger called conference-missed that sends 'I'm speaking right now'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you create one for incoming_call from private numbers only?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show automations tied to phone events",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Delete trigger FACEfeed1234.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set up a trigger named low-battery-hotel that warns me to charge before checkout.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "What proactive rules are on this phone right now?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Make sms_received trigger package-code for texts containing locker code.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Kill the package-code trigger.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a list of every reactive handler you've got configured.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Create calendar_reminder automation family-call that says 'call grandma in 15 minutes'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Delete id cafebabefeed",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "fragment"
+  },
+  {
+    "prompt": "If a call comes in from my doctor's office, send me a Telegram alert instantly.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Do I have any automation for unknown callers?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make a trigger called exam-week on calendar_reminder to say start studying",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "battery low: tell me 'grab power bank from backpack'",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "List all triggers with their names and actions.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the trigger that texts back after a missed call from Mom.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please set up a trigger named courier-sms on sms_received for messages from DHL.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What do my current automations actually do?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "incoming_call from +1 917 555 0102 -> telegram 'agent called'",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "Remove trigger 010203040506",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a low battery trigger with description 'camping backup' and action 'warn me before phone dies because there's no outlet'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show me the whole trigger catalog.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Set up a trigger called board-meeting-reminder on calendar_reminder.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Delete the board-meeting reminder trigger, I don't need that automation anymore.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want an automation for missed_call from my kid's school number.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you list just the currently configured trigger names?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Add a sms_received rule for messages from security system alerts.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "remove trig id b00bb00bb00b",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "Could you create a trigger named battery-red-alert that fires on battery_low and says 'charge before navigation stops'?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "polite"
+  },
+  {
+    "prompt": "What triggers are configured under event_type sms_received?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a call trigger for my building concierge number so I don't ignore it.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Delete whatever trigger is attached to concierge calls.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "List my proactive automations, including descriptions please.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Set a missed_call automation called investor-callback with action 'send a note to call back the investor'.",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "long",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you make a rule for calendar reminders before meds refills?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Do I have any battery_low triggers configured or not?",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "sms from hospital -> forward to telegram asap",
+    "labels": [
+      "manage_trigger"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  }
+]

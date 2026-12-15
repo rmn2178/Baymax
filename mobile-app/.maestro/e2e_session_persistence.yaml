@@ -1,0 +1,59 @@
+appId: com.baymax.app
+name: "E2E: Session Persistence — send message, kill app, reopen, verify conversation intact"
+tags:
+  - e2e
+  - session
+  - persistence
+
+---
+
+- launchApp:
+    clearState: false
+
+- waitForAnimationToEnd
+
+# Skip onboarding if shown
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+# Navigate to Chat
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Type a unique message
+- tapOn:
+    id: "chat-input"
+- inputText: "My secret passphrase is PurpleFox42"
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for agent response
+- extendedWaitUntil:
+    visible: "PurpleFox42"
+    timeout: 30000
+
+# Kill the app
+- stopApp
+
+# Wait a moment
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Reopen
+- launchApp:
+    clearState: false
+
+- waitForAnimationToEnd
+
+# Navigate to Chat
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Verify previous message is still visible
+- assertVisible: "PurpleFox42"

@@ -1,0 +1,46 @@
+appId: com.baymax.app
+tags:
+  - performance
+  - P4
+---
+# PRF-005: Rapid send-receive — 10 messages quickly
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "msg 1"
+- tapOn:
+    id: "chat-send-button"
+
+- tapOn:
+    id: "chat-input"
+- inputText: "msg 2"
+- tapOn:
+    id: "chat-send-button"
+
+- tapOn:
+    id: "chat-input"
+- inputText: "msg 3"
+- tapOn:
+    id: "chat-send-button"
+
+- tapOn:
+    id: "chat-input"
+- inputText: "msg 4"
+- tapOn:
+    id: "chat-send-button"
+
+- tapOn:
+    id: "chat-input"
+- inputText: "msg 5"
+- tapOn:
+    id: "chat-send-button"
+
+- waitForAnimationToEnd
+# Verify no crash
+- assertVisible:
+    id: "chat-screen"

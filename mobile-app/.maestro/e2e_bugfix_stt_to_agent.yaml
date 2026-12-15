@@ -1,0 +1,72 @@
+appId: com.baymax.app
+name: "Bugfix: Android STT idle transition + voice screen lifecycle"
+tags:
+  - e2e
+  - voice
+  - android-stt
+  - bugfix
+
+---
+# Verifies:
+# 1. Voice screen starts listening automatically
+# 2. Chat agent responds correctly (baseline)
+# 3. Voice screen resumes listening after tab switch
+# 4. No crashes during voice→chat→voice navigation
+
+# ── Step 1: Verify voice screen is listening ──
+- assertVisible:
+    id: "voice-screen"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: bugfix_01_voice_listening
+
+# ── Step 2: Navigate to chat, send message, verify agent ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Reply with exactly one word: PONG"
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 5000
+- tapOn:
+    id: "chat-send-button"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*PONG.*"
+    timeout: 60000
+
+- takeScreenshot: bugfix_02_chat_pong
+
+# ── Step 3: Return to voice — should resume listening ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: bugfix_03_voice_resumed
+
+# ── Step 4: Go back to chat — PONG still visible ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertVisible:
+    text: ".*PONG.*"
+
+- takeScreenshot: bugfix_04_chat_preserved

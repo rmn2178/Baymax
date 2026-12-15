@@ -1,0 +1,31 @@
+appId: com.baymax.app
+name: "E2E: File Operations — write, read, list, delete"
+tags:
+  - e2e
+  - tools
+  - file
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Write 'Hello World' to a file called test_baymax.txt, then read it back"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Hello World|written|read|test_baymax"
+    timeout: 30000

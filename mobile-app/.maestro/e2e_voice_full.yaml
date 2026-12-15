@@ -1,0 +1,41 @@
+appId: com.baymax.app
+---
+# Voice Mode Full E2E Test (emulator-safe)
+
+# Navigate to Voice tab
+- tapOn:
+    point: "12%,94%"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 5000
+
+# Verify mic button exists
+- extendedWaitUntil:
+    visible:
+      id: "mic-button"
+    timeout: 3000
+
+# Verify transcript area exists  
+- extendedWaitUntil:
+    visible:
+      id: "voice-transcript-area"
+    timeout: 3000
+- takeScreenshot: /tmp/voice_full_01_ready
+
+# Tap mic button
+- tapOn:
+    id: "mic-button"
+- takeScreenshot: /tmp/voice_full_02_tapped
+
+# Navigate to Command Center and back
+- tapOn:
+    point: "48%,94%"
+- takeScreenshot: /tmp/voice_full_03_command
+- tapOn:
+    point: "12%,94%"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 5000
+- takeScreenshot: /tmp/voice_full_04_returned

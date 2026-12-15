@@ -1,0 +1,14 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - onboarding
+---
+# HP-006: Onboarding persists across restart — no re-onboarding
+- launchApp
+- waitForAnimationToEnd
+# Should go directly to main screen (onboarding already completed)
+- assertVisible:
+    id: "floating-dock"
+- assertNotVisible: "Get Started"
+  optional: true

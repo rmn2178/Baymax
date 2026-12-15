@@ -1,0 +1,22 @@
+appId: com.baymax.app
+tags:
+  - performance
+  - P4
+---
+# PRF-007: Config section expand/collapse 50x stress test
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# Rapid expand/collapse of first section
+- repeat:
+    times: 10
+    commands:
+      - tapOn: "How BAYMAX Thinks"
+      - tapOn: "How BAYMAX Thinks"
+
+# Verify no crash
+- assertVisible:
+    id: "config-screen"

@@ -1,0 +1,26 @@
+appId: com.baymax.app
+tags:
+  - negative
+  - P3
+  - network
+---
+# NEG-007 to NEG-013: Network error handling
+# Note: These tests verify UI doesn't crash on errors
+- launchApp
+- waitForAnimationToEnd
+
+# NEG-009: Swarm connect with no network/invalid URL
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+- assertVisible:
+    id: "swarm-connect-btn"
+
+# Verify app stays stable after swarm screen
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"

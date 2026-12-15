@@ -1,0 +1,67 @@
+appId: com.baymax.app
+---
+# TEST: Onboarding shows on fresh install, persists after restart
+
+# Fresh install (clearState simulates reinstall)
+- clearState
+- launchApp
+- waitForAnimationToEnd:
+    timeout: 15000
+
+# Should show onboarding
+- extendedWaitUntil:
+    visible: "Get Started"
+    timeout: 20000
+- assertVisible:
+    text: "Get Started"
+
+# Complete onboarding
+- tapOn: "Get Started"
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    text: ".*[Ss]kip.*"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    text: ".*[Ss]kip.*"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 5000
+- swipe:
+    direction: UP
+    duration: 800
+- swipe:
+    direction: UP
+    duration: 800
+- swipe:
+    direction: UP
+    duration: 800
+- swipe:
+    direction: UP
+    duration: 800
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 10000
+
+# Should see main app
+- extendedWaitUntil:
+    visible: ".*Listening.*"
+    timeout: 20000
+- assertVisible:
+    id: "voice-screen"
+
+# Restart (NOT reinstall) — should NOT show onboarding
+- stopApp
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 15000
+- extendedWaitUntil:
+    visible: ".*Listening.*"
+    timeout: 25000
+- assertVisible:
+    id: "voice-screen"
+- assertNotVisible:
+    text: "Get Started"

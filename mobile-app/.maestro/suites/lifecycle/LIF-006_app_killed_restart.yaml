@@ -1,0 +1,22 @@
+appId: com.baymax.app
+tags:
+  - lifecycle
+  - P4
+---
+# LIF-006: App killed by OS → restart recovers state
+- launchApp
+- waitForAnimationToEnd
+- assertVisible:
+    id: "floating-dock"
+
+# Navigate to chat
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Stop and relaunch
+- stopApp
+- launchApp
+- waitForAnimationToEnd
+- assertVisible:
+    id: "floating-dock"

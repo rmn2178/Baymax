@@ -1,0 +1,1802 @@
+[
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the phone vibrate",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "buzz my phone real quick",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give me a tiny haptic tap",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibrate for 2 seconds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "shake the phone briefly",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "quick rumble so I can find it in the couch",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "send an SOS-style vibration pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "trigger haptic feedback",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I need to test whether the vibrator motor still works, pulse it once",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a long buzz then a short one",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibrate pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "simulate an incoming call vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "quick little haptic nudge please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "my timer is silent, do a quick buzz right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make it rumble three times in a row",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "pulse the phone so I notice this reminder",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibrate 500 milliseconds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "run a custom vibration waveform",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give a subtle buzz as confirmation",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you vibrate for 750 ms",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "haptic ping, not sound",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the device buzz twice with a tiny pause",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I misplaced my phone under a blanket, make it vibrate longer",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "one short pulse please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a 0,200,100,200 pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you do a long patterned rumble",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "need a silent alert, just use vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibe the handset for a sec",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "test haptics",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "please vibrate for 10000 ms exactly",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "phone nudge me once",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do that buzz-buzz thing like a message notification",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you make the phone rumble in bursts",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I want tactile feedback here",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibrate in the pattern 0 300 100 300 100 700",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "short buzz, pause, short buzz, pause, long buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give me a haptic confirmation buzz right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "bzzzt my phone",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibreate for like half a second",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make it do a little brrrrt",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "creative",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "silent poke via vibration please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "could you pulse the vibrator once for 300 ms",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "run a patterned vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "wake the nightstand with a long buzz only",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do three quick haptic taps",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "phone, buzz if you're alive",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give me a tactile cue right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "referential",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "simulate the old Nokia incoming-call vibe",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the handset vibrate with [0,500,200,500]",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can I get a buzz for 1.5 seconds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "playful",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "nudge nudge via haptics",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "quiet alert please, no ringtone",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibrate my device like SOS in Morse",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I just changed the motor, want to test a long vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give me one 50ms tap",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "try a waveform that repeats",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "send me a little buzz so I know this button worked",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the phone shake for 4 seconds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "haptic only, please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a vibration sequence for wait 100 buzz 400 wait 100 buzz 400",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "my earbuds are dead, use vibration to notify me",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "ping me with a vibration burst",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "buzz the phone in spaced-out pulses",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you do a single 900ms rumble",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I need to feel the alert in my pocket, vibrate it",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "small haptic tick",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "thump the vibrator motor once",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "referential",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibrate like a calendar reminder",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "set off a tactile alarm pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "playful",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make it buzz-buzz-buuuzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "test silent mode feedback with vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you fire the vibrator for 2500 milliseconds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I don't want audio, just a rumble notification",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "send one discreet buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "play this vibration waveform once",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a couch-finder buzz again but longer",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the phone tremble briefly",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "bzzz bzzz pls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give me a checkout-style confirmation buzz right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "trigger a two-pulse haptic signal",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I need a tactile prompt before I walk on stage",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibrate 680 ms",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "could you use the phone's vibration motor right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "creative",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make it do a heartbeat-style double tap",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "run [200,400,200,400] as a vibration pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give me one buzz to celebrate the upload finishing",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give a long pocket buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "soft haptic cue",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "need a vibration alert instead of flashing the screen",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "pulse for around 3 seconds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "tap the haptics twice quickly",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "run the vibrator in a pattern: 0,100,50,100,50,500",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make my phone buzz in silent prayer-room mode",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "phone go brrrr for one sec",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you trigger just the haptic part",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I need an acknowledgment buzz right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "referential",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a vibration that feels like a text arriving",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "quick vibration check before I hand this back",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibrate the device with a custom pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "little rumble, then stop",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "creative",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "send a tactile nudge every beat for a few pulses",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you do 1200 ms of vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I can't hear alarms in the train, make the phone buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "buzz as a silent confirmation",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "slang",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "gimme a bzzt",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibarate pls for 2 sec",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do the phone vibration pattern for SOS: short short short long long long short short short",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "one buzz now and keep the rest silent",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the handset vibrate in short bursts",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "try a 5-second rumble so I can hear-feel it through the mattress",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I'd like haptic feedback instead of a popup sound",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "fire a single one-shot vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "pattern please: wait 0 vibrate 150 wait 75 vibrate 150",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "referential",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "buzz the phone like an alarm snooze warning",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "my screen is cracked and I only trust haptics now, give me a buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you make it vibrate once for 60 ms",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I need a long patterned rumble right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "run one subtle haptic tick right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "buzz in pocket-detection mode basically just make it noticeable",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a vibration burst sequence",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "clipped",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "phone vibrate. no sound.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I lost it in the laundry basket again, can you start a long vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "creative",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the phone hum with haptics",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "two quick pulses and then a longer one",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "use vibration as the alert channel",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "trigger a 400ms buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a tiny tactile ack",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make it vibrate in pulses",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "please run pattern [0,250,100,250,100,250]",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "my kid is asleep, notify me with vibration only",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "testing",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "send a buzz to verify the permission works",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you give me a medium-length rumble",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "playful",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibe check the actual phone",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "let the device buzz for about 8 seconds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I want a gentle haptic pulse right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "quick buzz quick buzz pause long buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "use the vibrator, not audio",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "buzzzzzzz just once",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a long vibrate followed by the rest of the pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I'm in a library, please make the alert tactile",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "one-shot vibrate for 333 ms",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make a haptic blip",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "creative",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give the phone a little shake-notification",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you buzz it for 6 seconds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "start a delivery-style vibration pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "create a custom vibration pattern with alternating waits and buzzes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "subtle confirmation via vibration please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "my watch disconnected, use the phone motor to alert me",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a tactile ping every half second for a few beats",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vibrate device",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I need the phone to rumble long enough to locate it in my backpack",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "haptic bump once",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "referential",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make it buzz like a message from mom",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "simulate a notification vibration with two short hits",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "please pulse the vibration motor 4 times",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do 950 milliseconds of vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you run waveform 0,80,40,80,40,80,200,300",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "need a silent nudge while I'm on a call",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the handset buzz repeatedly",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vribrate the phone rq",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "tactile alert me instead",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "referential",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give me the classic buzz-buzz calendar reminder vibe",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "phone, do a few short haptic pulses a second apart",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I only need a buzz, no visual changes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "run the pattern [0,1000,250,1000]",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "testing",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "please make it vibrate for 90 ms just to test responsiveness",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "trigger a long silent alarm through vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a little rumble now for the QR scan success vibe",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "help me find the phone under yesterday's mail with a vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I want haptic feedback that's obvious enough through jeans",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "referential",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the phone buzz in an incoming-call style pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "one brief brrp",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "payment sent vibe please, just buzz once",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you use a waveform instead of a single duration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "pattern: 0 wait, 500 buzz, 200 wait, 500 buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "buzz the device for 4200 ms",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I need a discreet alert during the meeting, just vibrate",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "creative",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give me a haptic heartbeat: tap tap ... tap tap",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make the phone vibrate in Morse-ish SOS",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a quick buzz for Bluetooth-paired confirmation",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "just make it physically buzz, thanks",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "vib pls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "can you run a custom pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "I set everything to silent, so notify me by vibration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "trigger the vibration hardware for 700ms",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "tiny tactile ping now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "playful",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make it go brr brr brr three times",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "use the phone's haptics as a reminder cue",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do an 1800 ms buzz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "pattern",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "do a short-short-long vibration pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "my volume is off, give me a noticeable buzz now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "referential",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "run a missed-call-style vibration pattern",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "bzzrt my phone for half a sec",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "make one clean vibration, around 500ms",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "tap out a tactile SOS on the phone",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "please vibrate in several bursts right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "haptic confirmation after submit, buzz now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "give me a strong pocket buzz right away",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "vibrate"
+    ],
+    "prompt": "pager-style vibration please",
+    "split": "single_tool"
+  }
+]

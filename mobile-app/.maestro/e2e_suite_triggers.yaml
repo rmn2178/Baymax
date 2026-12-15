@@ -1,0 +1,70 @@
+# E2E Suite: Test trigger/hook simulation
+# Uses adb commands to simulate incoming events, verifies agent reacts
+# NOTE: runScript is not available in Maestro 2.1 — use shell before test
+
+appId: com.baymax.app
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── TR1: Ask agent to enable call hook ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Enable the incoming call hook so you can detect incoming calls. Confirm it is enabled."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# ── TR2: Ask agent to enable SMS hook ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Enable the incoming SMS hook so you can detect incoming text messages. Confirm."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# ── TR3: Battery status via tool ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use battery_info tool. Is the device charging? What temperature?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "battery"
+    timeout: 60000
+
+# ── TR4: Location tool ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use get_location tool. What are the current GPS coordinates? If no permission, say LOCATION_DENIED."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "location"
+    timeout: 60000
+
+# No errors
+- assertNotVisible:
+    text: "Agent execution failed"

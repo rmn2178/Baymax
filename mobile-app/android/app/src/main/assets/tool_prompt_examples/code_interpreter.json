@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Run this JavaScript snippet and show me both console output and the final value: const nums=[5,2,8,1,3]; console.log(nums.join(',')); return nums.sort((a,b)=>a-b);",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you execute some JS for me? I want a quick reverse of 'hello world' and print the result too.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Evaluate this in JavaScript: const user={name:'Mina',age:29}; console.log(user.name); return user.age + 1;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use JS to parse this JSON and return the emails only: {\"users\":[{\"email\":\"a@example.com\"},{\"email\":\"b@example.com\"}]}",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need a tiny JS sandbox run: generate the first 15 fibonacci numbers and log each step if you can.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "test this code pls: let s=0; for(let i=1;i<=1000;i++) s+=i; console.log('sum',s); return s;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Run this regex in JavaScript against 'foo123bar456' and return the full list of matches: /\\d+/g",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Execute: console.log('hi from sandbox'); return 2+2;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "snippet"
+  },
+  {
+    "prompt": "Quickly use JavaScript to figure out how many days are between 2024-01-01 and 2024-12-31.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to verify my algorithm works — run this JS and tell me the result, don't use network or files.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Simulate rolling a six-sided die 10 times in JavaScript and return the array.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Using JS, split this string on commas and count the tokens: 'red,blue,green,yellow'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you run a small JS checksum over the text 'remind me tomorrow' and show what it prints?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Try this code: const arr=[1,2,3]; console.log(arr.map(x=>x*x)); return arr.map(x=>x*x)",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "snippet"
+  },
+  {
+    "prompt": "Turn this logic into JavaScript and evaluate it with x=7: if x > 10 return 'big' else return 'small'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run a script that capitalizes each word in 'the quick brown fox' and give me the returned string.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you execute a JS snippet that removes duplicates from [4,4,2,9,2,1] and logs the unique count?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please run JavaScript to flatten [[1,2],[3,[4,5]],[6]] into a single array.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you actually run this JavaScript expression and tell me the numeric result: ((19 % 5) * 3) ** 2",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "In a JS interpreter, parse '2025-02-14T09:30:00Z' and tell me the weekday.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "run js: const txt='Mississippi'; const counts={}; for (const ch of txt) counts[ch]=(counts[ch]||0)+1; console.log(counts); return counts;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you execute code that groups these orders by status? [{id:1,status:'new'},{id:2,status:'paid'},{id:3,status:'new'}]",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "data_task"
+  },
+  {
+    "prompt": "I have a weird little JS one: sort ['10','2','1'] numerically, not lexicographically.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Run this in JavaScript and capture console.log lines: for (let i=3;i>0;i--) console.log('count', i); return 'done';",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can the JS sandbox evaluate whether every item in [12,18,24] is divisible by 6?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Use JavaScript to convert 98.6 Fahrenheit to Celsius and return the rounded result.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I pasted a tiny function below, please run it and tell me what comes back: function f(n){return n<2?1:n*f(n-1)} return f(5)",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "JS check please — does 'racecar' read the same backward? log intermediate steps if you want.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Execute some JavaScript to find the median of [9,1,7,3,5].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you run code to count how many vowels are in 'Aurelia'?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need JS to transform [{name:'ana'},{name:'bob'}] into ['ANA','BOB'].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "data_task"
+  },
+  {
+    "prompt": "Please execute this and show result + console output: console.log('starting'); const a=[1,2,3].reduce((x,y)=>x+y,0); console.log('sum',a); return a;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_output"
+  },
+  {
+    "prompt": "Run JSON.stringify({a:1,b:[2,3]}) in JavaScript and show me the exact returned string.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Use JS to decode this mini CSV line into fields: 'apple,banana,pear,kiwi'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run a sandboxed JavaScript expression for compound interest on 1200 at 4.5% for 3 years.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "financial"
+  },
+  {
+    "prompt": "Could you execute a quick JS map/filter chain on [4,9,16,25] to keep roots over 3?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to know whether this regular expression is greedy in JS: /<.*>/ on '<a><b>' — just run it.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "regex"
+  },
+  {
+    "prompt": "JavaScript sandbox please: create a function that title-cases 'gone with the wind' except keep 'the' lowercase in the middle.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "editorial"
+  },
+  {
+    "prompt": "Run code to compare two arrays deeply: [1,[2,3]] and [1,[2,3]].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Execute this JavaScript with timeout_ms around 3000 and tell me whether it finishes or times out: while(true){}",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pls run js n tell me if 104729 is prime.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "ugh brain dead rn, can you just use JS to shuffle ['a','b','c','d']",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "execute this in the no-network JS sandbox: return ['zoe','liam','ava'].join(' | ')",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "sandboxed"
+  },
+  {
+    "prompt": "Can you run a little program that counts word frequency in 'to be or not to be that is the question'?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want JS to test whether 'https://example.org/path?q=1' starts with https and extract the hostname.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "url_task"
+  },
+  {
+    "prompt": "Please execute code that builds a histogram of dice totals from 100 rolls.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "simulation"
+  },
+  {
+    "prompt": "Run JavaScript to convert this object into query params: {page:2, sort:'name', active:true}",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "webby"
+  },
+  {
+    "prompt": "Can the interpreter test optional chaining here? return ({a:{b:5}}).a?.b ?? 0",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "language_feature"
+  },
+  {
+    "prompt": "Need a JS-only calculation: what's the population standard deviation of [2,4,4,4,5,5,7,9]?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "mathy"
+  },
+  {
+    "prompt": "Run this snippet and tell me why the output is what it is: console.log(typeof null); return typeof null;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Use JavaScript to chunk [1,2,3,4,5,6,7] into groups of 3.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "execute js for me: const m=new Map([['apples',3],['oranges',2]]); return Array.from(m.entries())",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "snippet"
+  },
+  {
+    "prompt": "Can you test this date edge case in JS: add 1 day to 2024-02-28 and return the ISO date?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "I need a quick local script to see if two time ranges overlap: 09:30-11:00 and 10:45-12:15.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run some JavaScript to strip emoji from 'Launch 🚀 tomorrow ✅ maybe'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "text_processing"
+  },
+  {
+    "prompt": "JS sandbox: take 'El niño came at 3pm' and normalize it for search (lowercase, remove accents maybe).",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "searchish"
+  },
+  {
+    "prompt": "Could you execute a small script that checks if [1,2,2,3,4] is strictly increasing?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please run JS to compare semantic versions '1.2.10' and '1.2.9'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "developer"
+  },
+  {
+    "prompt": "Need to evaluate this code path quickly: let qty=7, price=19.99, member=true; return member ? qty*price*0.9 : qty*price;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "business"
+  },
+  {
+    "prompt": "Run a JavaScript function that rotates [1,2,3,4,5] left by 2.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you use JS to test whether 'A man, a plan, a canal: Panama' is a palindrome if punctuation is ignored?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "pls eval this js snippet: const x=[...'banana'].reduce((m,c)=>(m[c]=(m[c]||0)+1,m),{}); return x",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "I don't need internet access, just run JS locally to calculate the Levenshtein distance between 'kitten' and 'sitting'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "sandboxed"
+  },
+  {
+    "prompt": "Execute code to find the intersection of ['oslo','helsinki','kyoto'] and ['kyoto','lima'].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Sandbox this please: console.error('bad token at pos 7'); return false;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_output"
+  },
+  {
+    "prompt": "Can you run a JS reducer that totals this shopping cart? [{p:'tea',q:2,price:3.5},{p:'jam',q:1,price:4.2}]",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping"
+  },
+  {
+    "prompt": "Use JavaScript to format 9876543 as a US currency string.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "locale"
+  },
+  {
+    "prompt": "I have a snippet using destructuring — can you execute it and tell me the return value? const user={id:9,profile:{city:'Lyon'}}; const {profile:{city}}=user; return city;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Run JS to pad the number 42 to a 6-character string with leading zeros.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "Need a quick script: from [3,7,11,18], find the first value over 10 and square it.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "execute this maybe? const lines='a\\nb\\nc'; console.log(lines.split(/\\n/).length); return lines.split(/\\n/)",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can the JS interpreter calculate the angle of a clock at 3:27?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "puzzle"
+  },
+  {
+    "prompt": "Run a tiny local JS program to anonymize emails in 'sam@test.com and jo@site.io'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "privacy"
+  },
+  {
+    "prompt": "Need to test BigInt in JS: return 9007199254740993n + 7n",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "language_feature"
+  },
+  {
+    "prompt": "Hey, can you execute code that turns ['Mon','Tue','Wed'] into an object with indexes?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "JS sandbox please: check whether 'naïve café' contains only latin letters after normalization and spaces removed.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "run this code + capture logs: let total=1; for (let i=1;i<=4;i++){ total*=i; console.log(i,total)} return total;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_output"
+  },
+  {
+    "prompt": "Can you evaluate a JavaScript expression to convert 3600 seconds into hh:mm:ss?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "Please use JS to sample 5 random promo codes like AB12CD style.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "generator"
+  },
+  {
+    "prompt": "I want to know if this array has a majority element: [2,2,1,2,3,2,2]. Run code for it.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "algorithmic"
+  },
+  {
+    "prompt": "Execute JavaScript to merge overlapping intervals [[1,3],[2,6],[8,10],[9,12]].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "algorithmic"
+  },
+  {
+    "prompt": "Would you run a JS snippet that computes a moving average over [10,20,30,40,50] with window 3?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "analytical"
+  },
+  {
+    "prompt": "run js pls. string is 'alpha-beta-gamma'. split, reverse, join with '/'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "I need a quick evaluation of this ternary chain in JavaScript: let score=82; return score>=90?'A':score>=80?'B':'C';",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Can you execute a no-filesystem JS snippet that base64-encodes 'open sesame'?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "sandboxed"
+  },
+  {
+    "prompt": "Use JS to detect whether this sentence is an isogram: 'lumberjacks'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "wordplay"
+  },
+  {
+    "prompt": "Please run code that sorts these city objects by population descending: [{c:'Riga',p:605000},{c:'Tartu',p:97000},{c:'Vilnius',p:592000}]",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "data_task"
+  },
+  {
+    "prompt": "Can the JavaScript interpreter evaluate this chained promise-ish looking thing if I just use plain values? basically map [1,2,3] to x+10.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "rambling"
+  },
+  {
+    "prompt": "Execute this and tell me the returned object: const s='aabccc'; return [...s].reduce((m,ch)=>((m[ch]=(m[ch]||0)+1),m),{});",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "snippet"
+  },
+  {
+    "prompt": "JS sandbox: from 'report.final.v2.pdf', extract the extension and basename.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "filename"
+  },
+  {
+    "prompt": "Could you run a script that converts camelCase to snake_case for 'userDisplayName'?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Need to see console output from this: console.log({screen:'checkout', step:2}); return 'ok';",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_output"
+  },
+  {
+    "prompt": "Run JavaScript to compute the gcd of 252 and 105.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mathy"
+  },
+  {
+    "prompt": "Evaluate this JS code and catch the thrown error if there is one: throw new Error('kaput')",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Can you use JS to test if '2026-04-14' is a Tuesday?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "date_task"
+  },
+  {
+    "prompt": "run a local JavaScript snippet that turns '#ff8800' into RGB numbers.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "Pls execute JS to sort the keys of {z:1,a:2,m:3} and return a new object in that order.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "I need to verify this loop isn't off by one. JS code: let out=[]; for(let i=0;i<5;i++) out.push(i); return out;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Use JavaScript to compute the average session length from [31,28,44,57,20].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analytics"
+  },
+  {
+    "prompt": "Execute a snippet that returns the cartesian product of ['S','M'] and ['red','blue'].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "algorithmic"
+  },
+  {
+    "prompt": "Can you run code to find the longest common prefix of ['interview','internet','internal']?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "algorithmic"
+  },
+  {
+    "prompt": "JS pls: normalize whitespace in ' too   many    spaces \n here ' and trim it.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "In JavaScript, evaluate whether 0.1 + 0.2 === 0.3 and show the actual sum.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Could you execute a script that transposes [[1,2,3],[4,5,6]]?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "matrix"
+  },
+  {
+    "prompt": "Try this in the JS sandbox with timeout_ms=1500 and include the console output: let i=0; const start=Date.now(); while(Date.now()-start<400){ console.log(i++); } return i;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I scribbled this on the train, can you see what it returns in JS? const xs=[5,6,7]; return xs.at(-1)",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "run js to get initials from 'ada lovelace' and 'grace hopper'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can the JS sandbox calculate day-of-year for 2024-11-05?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "date_task"
+  },
+  {
+    "prompt": "Please execute a simple parser in JavaScript for '3h 25m' into total minutes.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "Need a quick JS result: zip ['a','b','c'] with [10,20,30].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "data_task"
+  },
+  {
+    "prompt": "Can you run code that finds all duplicate numbers in [8,1,8,4,3,4,4]?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "execute JavaScript to convert '17:45' from 24-hour time to 12-hour format",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "I want a JS snippet to validate that every object here has an id: [{id:1},{name:'oops'},{id:3}]",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "validation"
+  },
+  {
+    "prompt": "Sandbox-run this please: const input='1|4|9|16'; return input.split('|').map(Number).map(Math.sqrt)",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "snippet"
+  },
+  {
+    "prompt": "Can you use JavaScript to compute the harmonic mean of [2,3,6]?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "mathy"
+  },
+  {
+    "prompt": "Need the JS interpreter to test whether two anagrams match: 'listen' and 'silent'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "run a js function that extracts hashtags from 'Loving the #sunset in #Lisbon tonight'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social"
+  },
+  {
+    "prompt": "Could you execute code that returns the 12th triangular number?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mathy"
+  },
+  {
+    "prompt": "Please test this object spread in JS: const a={x:1,y:2}; const b={...a,y:9,z:10}; return b;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Use JS to convert these bytes to KB and MB: 10485760.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "can u run js on this? arr=[7,3,9,3,1]; how many unique vals",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "I need a quick local script to see if the bracket string '([{}])' is balanced.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "algorithmic"
+  },
+  {
+    "prompt": "Run JavaScript that trims leading articles from titles like 'The Arrival', 'An Ember', 'A River'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "text_processing"
+  },
+  {
+    "prompt": "Would you execute a tiny JS function to count business days between 2026-04-01 and 2026-04-14?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "date_task"
+  },
+  {
+    "prompt": "Need to inspect console output from this code: console.log('phase 1'); console.log({ok:true}); return 99;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_output"
+  },
+  {
+    "prompt": "In the JS sandbox, sort ['Åland','Zurich','Aachen'] with localeCompare and return the result.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "locale"
+  },
+  {
+    "prompt": "Can you run code that converts [{k:'a',v:1},{k:'b',v:2}] into an object map?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "data_task"
+  },
+  {
+    "prompt": "execute js: let txt='abc123xyz'; return txt.match(/\\d+/)?.[0]",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "snippet"
+  },
+  {
+    "prompt": "Please use JavaScript to compute the n-th root, specifically the cube root of 2197.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mathy"
+  },
+  {
+    "prompt": "Run a JavaScript snippet that buckets temperatures [12,17,21,29,30] into cold/mild/hot.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analytics"
+  },
+  {
+    "prompt": "Could you execute a parser for this scoreline string in JS: 'Lions 3 - 2 Tigers'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parser"
+  },
+  {
+    "prompt": "JS sandbox pls; count grapheme-ish characters in '👍🏽👍🏽a' as best as JavaScript can.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "I need to run this function and see the return value: const greet=name=>`hi ${name}`; return greet('Noor');",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "snippet"
+  },
+  {
+    "prompt": "Use JavaScript to determine if 2024 is a leap year and 2100 is not.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "date_task"
+  },
+  {
+    "prompt": "Can you execute code that removes nullish values from [0,null,1,undefined,false,2,''] without dropping 0 or false?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Run this locally in JS: const obj={a:1}; obj.self=obj; try { return JSON.stringify(obj) } catch(e) { console.error(e.message); return 'failed' }",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Can the interpreter make a 5x5 multiplication table as nested arrays?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "generator"
+  },
+  {
+    "prompt": "pls use js to test if these seat labels are consecutive: ['A10','A11','A12']",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "Execute JavaScript to parse this mini log and count ERROR lines: 'INFO start\nERROR bad token\nINFO retry\nERROR nope'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Need a quick JS sort with custom order: ['low','urgent','medium','urgent','low'] where urgent > medium > low.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "business"
+  },
+  {
+    "prompt": "Can you run a script that computes the slope between points (2,3) and (10,11)?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mathy"
+  },
+  {
+    "prompt": "JavaScript sandbox: return the initials from 'marie skłodowska curie' preserving the accent if possible.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "run js and tell me if Array.isArray(new Set([1,2])) is true or false",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please evaluate this closure example in JavaScript: function outer(x){ return y=>x+y } const add5=outer(5); return add5(8);",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Could you use JS to compute the shortest word in 'bring your own battery pack'?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a local JS run to turn latitude/longitude 48.8566,2.3522 into a simple 'N/E' tagged string.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "geoish"
+  },
+  {
+    "prompt": "I suspect this loop is too slow; run it in JavaScript with a 5000ms timeout and report whether it completes: let x=0; for(let i=0;i<2e8;i++) x+=i; return x;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you run JavaScript to compute a percentile rank for 72 in [55,60,67,72,80,90]?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "analytics"
+  },
+  {
+    "prompt": "Need to test a dedupe-by-key pattern in JS: [{id:1,n:'a'},{id:1,n:'b'},{id:2,n:'c'}]",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "developer"
+  },
+  {
+    "prompt": "run a script that turns '20260414' into '2026-04-14' if valid, otherwise returns null",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "I need JavaScript to test whether the sequence [1,1,2,3,5,8,13] is Fibonacci-consistent.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "validation"
+  },
+  {
+    "prompt": "Please execute a JS expression to get the last domain segment from 'api.eu.example.co.uk'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "url_task"
+  },
+  {
+    "prompt": "Can you run code that counts how many weekends occur in May 2026?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "date_task"
+  },
+  {
+    "prompt": "sandbox-run this JavaScript and include console logs: const prices=[3,5,8]; prices.forEach(p=>console.log(p*1.2)); return prices.length;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_output"
+  },
+  {
+    "prompt": "Could you execute JS to encode spaces in 'meet me at 5' as URL-safe text?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "Use JavaScript to find the mode in [1,2,2,3,3,3,4].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mathy"
+  },
+  {
+    "prompt": "pls run js and test this rest/spread thing: const f=(...xs)=>xs.reduce((a,b)=>a+b,0); return f(4,5,6)",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "I want a small JS program that formats a list as 'apples, bananas, and cherries'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "editorial"
+  },
+  {
+    "prompt": "Execute a script that finds the nearest multiple of 7 to 50.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mathy"
+  },
+  {
+    "prompt": "Odd one: run a JS check for whether 'subdermatoglyphic' is a pangram or just an isogram, and tell me which it is.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "wordplay"
+  },
+  {
+    "prompt": "Please run code to convert these Roman numerals to integers: XIV, XLII, MCMXCIX.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parser"
+  },
+  {
+    "prompt": "I need to verify a binary search implementation in JS on [1,4,9,16,25] for target 16.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "debugging"
+  },
+  {
+    "prompt": "run JavaScript locally to count syllable-ish chunks in 'california' — rough heuristic is fine",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "linguistic"
+  },
+  {
+    "prompt": "Could you execute a little JS function that clamps 142 into the range 0..100?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "JS please: from 'v1.2.3-beta+42', pull major/minor/patch and prerelease.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "developer"
+  },
+  {
+    "prompt": "Run a script to estimate pi with 1000 random points in JavaScript.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "simulation"
+  },
+  {
+    "prompt": "Can you evaluate this JS function composition thing: const double=x=>x*2; const inc=x=>x+1; return [1,2,3].map(x=>inc(double(x)));",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "execute js to test whether 'mañana' lowercases and uppercases the way I expect",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "unicode"
+  },
+  {
+    "prompt": "Need a quick JS transform of '2026-W15-2' into something readable if possible.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "date_task"
+  },
+  {
+    "prompt": "Can you run JavaScript to build a frequency-sorted list of letters from 'abracadabra'?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "text_processing"
+  },
+  {
+    "prompt": "please execute this code in a sandboxed webview-like JS env: return Math.max(...[-12,4,8,0])",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "sandboxed"
+  },
+  {
+    "prompt": "I need to know what this logs and returns: console.log([1,2] + [3,4]); return [1,2] + [3,4];",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "My contacts are sorting strangely on the phone — can you run a locale-aware JS sort on ['Émile','Emma','Álvaro'] and show the resulting order?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "locale"
+  },
+  {
+    "prompt": "run code to validate this Luhn checksum candidate in JavaScript: 4242424242424242",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "validation"
+  },
+  {
+    "prompt": "JS sandbox pls: make a checkerboard 4x4 using 0 and 1 as nested arrays.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "generator"
+  },
+  {
+    "prompt": "Can you execute JavaScript to parse '2, 4, 6, 8' into numbers and compute the mean?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to test sorting stability with JS objects: [{n:'a',p:1},{n:'b',p:1},{n:'c',p:2}] sort by p.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "developer"
+  },
+  {
+    "prompt": "Please run JS that abbreviates large numbers: 1200 -> 1.2K, 5300000 -> 5.3M.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "utility"
+  },
+  {
+    "prompt": "execute: const words=['draw','drawer','drawing']; return words.filter(w=>w.startsWith('draw'))",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "snippet"
+  },
+  {
+    "prompt": "Can you use JS to locate the first repeated character in 'swiss'?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need a little interpreter run for this modulo schedule: if today index is 3 and repeat every 5 days, what are the next 4 trigger indexes?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "planning"
+  },
+  {
+    "prompt": "run js and tell me the final value: let x=1; x+=2; x*=5; x-=4; return x;",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Could you execute code that finds the minimum edit script length between 'flaw' and 'lawn'?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "algorithmic"
+  },
+  {
+    "prompt": "JavaScript only, no filesystem stuff: compute the signed area of polygon points [[0,0],[4,0],[4,3],[0,3]].",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "geometry"
+  },
+  {
+    "prompt": "Please run a quick JS snippet to determine whether '07' and 7 compare equal with == and with ===.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "debugging"
+  },
+  {
+    "prompt": "Can the interpreter turn [1,2,3,4,5] into a linked-list-like object structure?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "data_structure"
+  },
+  {
+    "prompt": "use js to generate all 2-letter combinations from ['A','B','C'] without repeats",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "generator"
+  },
+  {
+    "prompt": "pls execute some javascript to test whether this path looks absolute on unix: '/var/tmp/demo.txt'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Need code run for a weird office thing: allocate 23 tickets evenly across 5 agents and show remainder.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "business"
+  },
+  {
+    "prompt": "Run JavaScript to reverse the words but not the letters in 'pack my box with five dozen liquor jugs'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "wordplay"
+  },
+  {
+    "prompt": "Can you execute this mini test of Array.from? return Array.from({length:5}, (_,i)=>i*i)",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "sandboxed JS please: if code does console.error('oops') and then returns 7, I want both pieces back.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit_output"
+  },
+  {
+    "prompt": "Please use JavaScript to calculate the checksum digit for the partial ISBN-10 '030640615'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "validation"
+  },
+  {
+    "prompt": "Run a JS snippet that extracts sentence-ending punctuation from 'Wait... what?! Really.'",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "text_processing"
+  },
+  {
+    "prompt": "Can you execute code to convert this adjacency list into edge pairs? {A:['B','C'],B:['C'],C:[]}",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "graphy"
+  },
+  {
+    "prompt": "I need the JS sandbox to test whether Object.is(NaN, NaN) differs from NaN === NaN.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "language_feature"
+  },
+  {
+    "prompt": "run js for me to compute the digital root of 987654321",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Could you use JavaScript to parse 'room-12b-floor-7' and return room=12b, floor=7?",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parser"
+  },
+  {
+    "prompt": "Please execute a script that creates all prefixes of 'starlight'.",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "text_processing"
+  },
+  {
+    "prompt": "Need to check JS behavior with sparse arrays: const a=[]; a[3]='x'; console.log(a.length); return Object.keys(a);",
+    "labels": [
+      "code_interpreter"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "developer"
+  }
+]

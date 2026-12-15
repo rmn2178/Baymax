@@ -1,0 +1,122 @@
+appId: com.baymax.app
+name: "Local model — download Qwen3.5-0.8B, enable tools, test tool calls"
+---
+
+- launchApp:
+    clearState: false
+
+# ── Navigate to Chat first (voice screen intercepts taps) ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+# ── Now navigate to Config ──
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# ── Expand "How BAYMAX Thinks" section ──
+- tapOn:
+    id: "config-section-thinks"
+- waitForAnimationToEnd
+
+# ── Select "Local (on-device)" provider ──
+- tapOn:
+    id: "config-provider-select"
+- waitForAnimationToEnd
+- tapOn:
+    text: ".*Local.*on-device.*"
+- waitForAnimationToEnd
+
+# ── Model should default to Qwen/Qwen3.5-0.8B ──
+# ── Download the model (scroll to find button) ──
+- scrollUntilVisible:
+    element:
+      text: "Download selected model"
+    direction: DOWN
+    timeout: 5000
+    optional: true
+- tapOn:
+    text: "Download selected model"
+    optional: true
+
+# Wait for download to complete — up to 10 minutes for 500MB
+- extendedWaitUntil:
+    visible:
+      id: "local-model-ready"
+    timeout: 600000
+
+# ── Enable tool calling ──
+- scrollUntilVisible:
+    element:
+      text: "Enable tool calling"
+    direction: DOWN
+    timeout: 5000
+- tapOn:
+    text: "Enable tool calling"
+- waitForAnimationToEnd
+
+# Config auto-saves. Wait a moment for it to apply.
+- waitForAnimationToEnd
+
+# ── Switch to Chat ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+
+# ══════════════════════════════════════════
+# TEST 1: Calculator with local model
+# ══════════════════════════════════════════
+- tapOn:
+    id: "chat-input"
+- inputText: "Calculate 15 times 8"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ══════════════════════════════════════════
+# TEST 2: Date/time with local model
+# ══════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What day is it today?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ══════════════════════════════════════════
+# TEST 3: Battery with local model
+# ══════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "Check my battery level"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 120000
+
+# ══════════════════════════════════════════
+# GLOBAL — no garbage
+# ══════════════════════════════════════════
+- assertNotVisible:
+    text: "<|tool_call_end|>"
+- assertNotVisible:
+    text: "[{'type'"
+- assertNotVisible:
+    text: "BadRequestError"

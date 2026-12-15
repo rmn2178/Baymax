@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Summarize this text for me in one short paragraph.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I pasted a draft announcement below; give me a brief summary under 90 words.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Condense this essay into about 80 words.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please extract the key facts from this incident timeline.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I don't have time to read all this, just summarize it.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you summarize the pasted notes as bullet points and keep it under 100 words?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Short summary please, under 50 words.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the brief version of this memo, max 40 words.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What is this text basically saying?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull out the key facts from the pasted procurement update.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize this call transcript in a short paragraph.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me a detailed summary of this report.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Key facts only from the text below, please.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Précis this paragraph into two sentences.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize this in Spanish for me.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This chapter is too long for right now—can you do a quick overview in English?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I dropped a bunch of meeting notes below; just give me the highlights.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Paraphrase this into something shorter and easier to skim.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you condense this text into the parts that actually matter?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me the 30-second summary of the text I pasted.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you summarize these release notes in bullet points?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a concise summary of this contract draft before I send it.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take these lecture notes and make a brief summary.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize the pasted Slack conversation so I can catch up fast.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I only need the gist of this chapter, not every detail.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Reduce this memo to the key facts.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please summarize this customer complaint briefly.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can I get a detailed summary of the incident report?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Summarize this chat log in a detailed paragraph.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn this transcript into a few bullets I can forward.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "under 25 words: summarize this",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need the short version of this policy update.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "highlights only from the text below",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What's the TLDR here?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you condense the following into one paragraph and keep it under 120 words?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Summarize this email chain in one short paragraph.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the bullet-point version of this article.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read this pasted proposal and extract the key facts.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a brief summary of this research abstract in French.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make this massive status update readable in 3 bullets.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you summarize this in German and keep it very brief?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take the text below and provide a detailed summary in English.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize these support tickets so I can see the pattern.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me key facts only from this witness statement.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "This is too long. Please shorten it into a quick summary.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Turn the pasted meeting notes into a concise recap.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you summarize this bug report in a short paragraph?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make a detailed summary of the transcript, around 150 words max.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize the following text in Italian.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a Korean summary of this announcement.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Convert this essay into key facts I can scan in 10 seconds.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you boil this forum thread down to the essentials?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please make a bullet-point summary of the pasted PDF text.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Summarize this legal text briefly and keep the important details.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Summarize this product spec with the important details only.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the brief version of these onboarding instructions.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull the main takeaways out of this investor update.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you summarize the content below as bullet points and keep it under 80 words?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me a detailed recap of this interview transcript.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize the pasted article in under 60 words.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make this giant paragraph less painful: summarize it.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the shortest accurate summary of this note?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need bullet points from this postmortem, not a full rewrite.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Extract the essentials from these class notes.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize this text in Portuguese.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize this report as key facts.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you condense the following biography into a short overview?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Quick brief on the pasted article pls",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "summary under 100 words, keep the main point",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need this transcript summarized in bullet points for the team.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Turn this messy brainstorm into a concise summary.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please produce a detailed summary of the attached text excerpt.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you summarize this announcement in Japanese?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me the key facts from the following case notes.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the highlights of this chapter, not scene-by-scene detail.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Make a short summary of this school newsletter.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize this ops update with the main details only.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take this patch discussion and give me the gist.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you summarize the pasted Reddit thread without the fluff?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Do a brief summary of this text and write it in Dutch.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize the text below in bullet points, under 90 words total.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please condense this weekly report into a short summary.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Short recap of this transcript please.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the key facts from this article in Arabic.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Summarize this internal doc into one paragraph.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the main idea of everything below?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Could you turn this meeting transcript into bullet points with the main takeaways?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make this support escalation history into a concise summary.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I pasted my professor's feedback; can you summarize the important parts?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me a detailed summary of this medical article.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you summarize these app reviews into one concise recap?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please write a brief summary of this press release in Spanish.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Summarize the text below as key facts, under 70 words.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need an overview of this compliance update.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Turn this user interview transcript into a tight recap.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Brief summary of the pasted story please, maybe 2 sentences.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "what's this giant paragraph trying to say",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give the highlights from this changelog, bullet-point style.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you summarize this in Hindi? Keep it concise.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make a detailed but still under-200-word summary of the article below.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize this complaint thread and keep it concise.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull out only the key facts from this shipment update.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the brief version in Turkish.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you trim this wall of text into a compact overview?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Summarize this handbook section into bullet points.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Translate nothing, just summarize the pasted French text in French.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a concise recap of this Zoom transcript before the next call.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take these sermon notes and boil them down to the main themes.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you give me a summary in bullet points and cap it at 90 words?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make a key facts summary of this CV.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Summarize this long WhatsApp dump into a few takeaways.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please condense the pasted wiki page excerpt into a short summary.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "TLDR this meeting transcript in English.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need a detailed summary from the text below, not bullets.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you extract the major points from this field report?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make this easier to skim: key facts only.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Summarize the article below with the main context only.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the bullet-point highlights of this update in Polish.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please shorten this class reading into a few useful takeaways.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Could you summarize this to around 40 words?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Turn this feature request thread into one concise paragraph.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the main points from this safety memo.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Summarize this in bullet points.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write a detailed summary of the text below in Romanian.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you boil this customer interview down to key facts?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "brief summary, keep it in the original language",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Give me a detailed summary of this strategy note.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I pasted a bunch of voice-note transcription, can you summarize it?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Summarize this thread so I know what happened without reading 80 messages.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take the passage below and turn it into a short recap in English.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need bullet points from these release notes, under 100 words.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you summarize this academic paper intro briefly?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me the key facts from this logbook entry.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a concise summary of the pasted FAQ update.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize this text in Thai.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the gist of the content below in 2-3 sentences?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "sum up this text in espanol",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "bullettize this transcript",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "need 60-word recap of pasted thing",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "what's the gist of this whole rant lol",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "can u do a detailed summary of the stuff after this",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "brief me on the text blob I pasted",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "extract main takeaways, same lang, under 90 words",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "pls make key facts from this witness note",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "condnse below into bullets",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "gimme the quick overview in portuguese",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "the below is way too long, can you do the 15-second version",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "summarize this in bullets, under 80 words",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "boil this legal junk down to the main points",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "take this transcript n tell me what mattered",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "deets aren't needed, just main point from the pasted text",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "short summary in german pls",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "need bullet summary, maybe 90 words max",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I need the short version of this outage timeline.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take this chapter draft and summarize it in bullet points.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize the below in under 30 words, no fluff.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you make a brief summary of this inspection report?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a concise recap of this investor call transcript.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the big picture here? summarize the pasted text",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Summarize this note dump into key facts in English.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please make a bullet-point summary in Spanish of the following text.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Extract the main takeaways from this README section.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the 1-minute version of this article.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you turn this long explanation into a concise summary and keep it under 75 words?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take this parent-teacher conference transcript and summarize it.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the highlights from this community forum post.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize the following text as bullet points in German.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please condense this case study into a quick brief.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the key facts from this neighborhood meeting transcript.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I pasted a sermon transcript, can you summarize the main message?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Make this easier to forward: short summary only.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Summarize this long product review into the main takeaways.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you provide a detailed summary of this startup pitch?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me a concise summary of the text and keep the original language.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need bullet points from this planning doc, key facts style.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Summarize the pasted speech in Arabic.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please boil down these field notes for me.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "TLDR this please and keep it under 45 words.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you summarize this giant answer thread briefly?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Take this notebook entry and turn it into a brief summary.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only need the important details from this security advisory.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Summarize this text into key facts in Japanese.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a concise summary from the pasted launch announcement.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you make a bullet-point summary of this onboarding doc?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Produce a detailed summary of this complaint letter, max 180 words.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the nutshell version of the text below?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Summarize this class discussion transcript so I can review later.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please extract the main takeaways from these handwritten-note transcriptions.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Make a short English summary of this Spanish article.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need just the highlights from this roadmap update.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you condense this mission report into a compact overview?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Summarize this feedback dump into a few clear points.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me a bullet-point recap of the text below, under 110 words total.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the key facts from this vendor proposal in French.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Please summarize the passage below into a short study recap.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Boil this whole thing down. I'm in line at the DMV.",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you summarize this article as key facts and keep it under 70 words?",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "summrize this pls",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "tl dr this giant msg",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "typo"
+  },
+  {
+    "prompt": "key pts only from below",
+    "labels": [
+      "summarize"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  }
+]

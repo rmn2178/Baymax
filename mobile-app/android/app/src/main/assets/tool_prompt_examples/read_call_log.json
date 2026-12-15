@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Show my recent call log.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who called me today?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "List my missed calls.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the last 10 incoming calls.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who did I call yesterday?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Did I miss any calls this morning?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "recent calls",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "missed calls",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "call history",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "show me outgoing calls from last week",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Did that number from Sarah ring me back at all?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I hear my phone ringing all day, show me who's been calling.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Pull up every call I had with +1 555 0100.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Was there a call from an unknown number recently?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check my phone call history for the last hour.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "My boss says I didn't return his call — prove whether he actually rang me.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show today's calls on this phone.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did the dentist's office leave me a missed call?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the longest call I had this week by duration.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I reject any calls recently?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Quickly — who shows up in my most recent calls?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you show the latest 5 calls on this phone?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I only want incoming calls, not the ones I made.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many times did Mom call me today?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring up calls from the number ending in 4421.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I call Jake back after lunch?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show the most recent 25 entries in my call history.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Any missed calls overnight?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open my call log and filter to outgoing.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Which numbers have been calling me repeatedly this afternoon?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Find recent calls with Priya.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Have I heard from an unknown caller since 9am?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me every missed call from yesterday evening.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I place any calls to the pharmacy today?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's in my recent call history?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "last few calls pls",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need the call log for today, all types.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I see my recent call history?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Did that recruiter ever call back?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Look up recent calls with 020 7946 0958.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who was the last person I talked to on the phone?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show calls longer than a few minutes from the past week.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I miss a call from the school office?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Only show incoming calls from today.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Only show outgoing calls from today.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Only show missed calls from today.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the last 50 call records.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Search call history for +44 7700 900123.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Has Emily called me at all this week?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Was there a rejected call from a private number?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Scroll back through my calls from Sunday.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the first number that rang me this morning.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the latest call with Daniel.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I call customer support more than once today?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check if any unknown number called during lunch.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please show my recent incoming and missed calls.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want my call log, newest first.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Any calls from the hospital recently?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull call history for the past 24 hours?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "which number did i dial last",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Did Nana call me recently?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show every call to or from Alex this month.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Have I missed anything important today, call-wise?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get me the call list for the last 100 entries.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Filter the call log by the number +91 98765 43210.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need missed calls only, keep it short.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just declined someone by accident — who was it?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Was there a spam-looking call in my recent history?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How many outgoing calls have I made today?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show the latest call records.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did the landlord ring me this morning?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open call history and show names when available.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find calls from an unsaved number with 646 in it.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the ten most recent missed calls.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show all recent phone calls involving Chris.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Any incoming calls from Dad after 6?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I call the pizza place last night?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "call log for maria",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "need to see who called me earlier today",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Was there any phone activity from that 555 number?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me recent calls, but cap it at 15.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you check if I got a missed call from work?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need to know whether I returned Sofia's call.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Who kept ringing me during the movie?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull up my recent calls with Ben.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Any calls from numbers I don't have saved?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Display call log entries for the last couple hours.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I make an outgoing call to Kevin today?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show the latest call duration for each recent entry.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need evidence that I actually phoned the clinic yesterday.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Was there a call from +81 90 1234 5678?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check my recent call history for missed calls from Anna.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "yo show recent calls",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "missd calls frm today",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "did sam call me bk?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show outgoin calls yday",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "who tf kept callin at 2am",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "can u pull my call histroy",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need last 3 calls asap",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "any1 from bank ring me",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "look for calls w/ +15550199",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "recent rejected calls?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Did I get a call from an unknown number after midnight?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the latest number in my call log?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please list recent missed calls from Mom.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you find the last outgoing call I made to an unsaved number?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Did the auto shop ring me back after I called them?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show incoming calls from the last 7 days.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show outgoing calls from the last 7 days.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show missed calls from the last 7 days.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How busy was my phone today? Pull the call history.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to see whether any unknown numbers called recently.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open my call log and look for Rahul.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Were there repeated missed calls from the same number?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find every call tied to the number 303-555-0144.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Has my sister called since Monday?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which incoming calls are in my recent history?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Which calls did I make after 10 last night?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Did anyone from the office try me while I was in airplane mode earlier?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I think I ignored a call from the vet. Confirm it.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up the call record with the longest duration today.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let's see my last 12 phone calls.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the recent call history, maybe the last 15 entries.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show only calls from this contact: Omar.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Was there a missed call from an 0800 number?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the most recent incoming call from Grandma.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find the most recent outgoing call to Grandma.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show whether any calls were rejected this evening.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who did I speak to for the longest today?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you pull recent calls for Olivia?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Did +33 6 12 34 56 78 appear in my call history?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show the newest 100 call entries, I need the full picture.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to check whether the courier called before delivering.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Did I miss the doctor's callback?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find all recent calls with numbers containing 212.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull call history and tell me if Noah rang after my last outgoing call.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Any sign of a spam caller in the recent log?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show my phone's call log from today sorted newest to oldest?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to know if I called back that missed number.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which contact name shows up most in recent calls?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me calls from the gym over the last few days.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Was there any call activity with Laura on Friday?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the recent call list.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch 8 recent incoming calls.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch 8 recent outgoing calls.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Fetch 8 recent missed calls.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have a missed call from a blocked number?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Search the call log for the number my kid's school uses.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Has anyone called twice in a row today?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What calls happened right before my call with Ethan?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find out whether I spoke with Mia or just missed her.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check if there are any call records for the support hotline.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me every outgoing call to numbers containing 800.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Did I get called by London this morning? The number starts with +44.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Was the last call incoming or outgoing?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I need call history because my phone kept buzzing in class.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you list calls for the number saved as Uncle Rob?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the recent call records and find any missed from Tanya.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to verify whether a private caller rang today.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the missed calls first, especially from unknown numbers.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I have any short calls that were basically hangups?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Who called me most recently from a number not in contacts?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Did I call anyone during my commute this morning?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "find call log entries matching 917",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show all calls for jenna",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pls check if mom called after 5",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need call recs, maybe last 20",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "did i miss dr patel again",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "search number contains 404",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "any outgoing to the bank today",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "recent missed calls only",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "who was my first caller today",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "call history since 6 pm",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please check whether the same number missed-called me three times recently.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need proof that I never got a call from him yesterday.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Were there any incoming calls around 11 today?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check whether the last thing in my call history is a missed call.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find recent calls associated with Bianca.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the call log entry for the number I just copied: 555-0187.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did I ever pick up that number that kept calling from New Jersey?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Look at today's call history and compare missed calls with outgoing ones.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Any recent calls from Reception?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull the recent calls and spot anything from a toll-free number?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the latest 30 calls because I'm disputing a bill.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you bring up my phone call history for me?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Was there a recent incoming call from my landlord?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find the last call where the duration wasn't zero.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the call log for a number that contains 73 somewhere in it.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show all phone calls from and to Harper this week.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did the salon call, or was it me calling them?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What was the exact time of my last missed call?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read back recent call records for the contact saved as IT Desk.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Any spammy-looking calls in the recent log?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to see if I got called right after I called Rachel.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check my call log for calls with no contact name attached.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who rang me just before noon?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What number did I reject earlier?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "See whether there were any calls from a hidden or unknown caller today.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the call records for this afternoon, max 6 results.",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull the newest call log entries for numbers containing 999?",
+    "labels": [
+      "read_call_log"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  }
+]

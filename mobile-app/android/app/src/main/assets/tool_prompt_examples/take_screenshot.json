@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Take a screenshot of this screen.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture the current app screen and save it.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Screenshot this for me.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab what's on screen right now.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save the current view as a PNG.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you screengrab this page?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Snap the screen before it changes.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a screenshot of the app as it looks right now.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "screen shot pls",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "screenshot",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Capture how this screen looks right now into an image file.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Freeze the current screen into a picture I can send to QA.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Save what's visible as an image on the device.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Make a screenshot of the current screen.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a screencap now.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you save a copy of this screen on the device for me?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need visual proof of this dialog—grab the screen.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Capture the chat before it refreshes.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please screenshot the error popup that's showing.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save the current app window as a screenshot.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Export this visible screen to PNG.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take a JPEG screenshot of what I'm looking at.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab this exact screen and keep it on the phone.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you preserve this screen as an image real quick?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want a screenshot for my bug report.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Snap the current display and store it.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get me a screen capture of this page.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save this app screen as screenshot_debug.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a screenshot named login_error_01.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Capture the current screen as jpeg quality 80.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need this screen saved as png, filename onboarding_step3.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Screenshot the checkout page before the spinner disappears.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you save the current screen as a jpeg?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Grab a PNG of this settings page.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a screenshot with filename profile_bug_march.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please capture the visible UI as jpeg quality 65.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Store this screen as an image called receipt_preview.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need a screengrab of the payment failed message.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture the app exactly as shown, then save it.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save the current display to a file named debug_001.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Shot the screen.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "screen cap this",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "grab scrn now",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "save this as pic pls",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "take screenie",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "Can you snap this screen before I tap next?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need an image of whatever is on screen at this moment.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Capture this app page so I can compare it later.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Screengrab the current state for documentation.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Save this screen for the release notes.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please screenshot the permissions prompt.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get a picture of the current app UI.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you make a screenshot named crash_dialog and use png?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a jpeg screencap called feed_glitch with quality 72.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Save this exact screen as a jpeg named share_sheet_bug at quality 55.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab the visible page and call the file account_summary.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need this current screen saved to the app's pictures folder.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Capture only what's currently visible in the app.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Before this toast vanishes, screenshot it.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a screen capture of the confirmation page.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Preserve what I'm seeing right now as an image I can attach later.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Save the screen that's open in the app as a screenshot.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want the current display saved into an image file.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Turn this screen into an image file for me.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you capture this state and save it locally?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please make a screenshot I can attach in Slack.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a quick snap of the app screen, thanks.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a screenshot of the invoice preview screen.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture this moment in the UI.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save the current app frame as an image.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you save a screenshot before the countdown ends?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Grab the screen now now now before it auto-closes",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Make me a screenshot of this bug please.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the current screen saved under the name retry_banner.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "png screenshot, filename settings_darkmode",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "jpeg screen capture quality 90",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Take screenshot filename=cart_empty_state",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "save current screen as file welcome_modal",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you screencap the app so I can reference this layout later?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Grab this screen for evidence.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a screenshot of the loading glitch.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Capture the visible bug on screen.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a screenshot of the sign-in screen using jpeg.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Save the screen as png named login_timeout.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you take a jpeg screenshot with quality 40 called blurry_test?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get this current screen into an image named faq_scroll_position.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need a screen grab from inside the app, not the camera.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Capture the app screen itself and save it as a file.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Please preserve this exact visual state before I reproduce the next step.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Screencap the page I'm on so I can send it to Marina.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot for the ticket I'm filing.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Save what's shown as a screenshot called ticket_4821.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you do a screen capture of the coupon error?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need this visible state saved as jpeg quality 88.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Capture this screen and save it as png.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you snapshot the current app view?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take a screenshot while the badge still says 3.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "save screnshot",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "screanshot this page",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "grab screenshot of current app pls",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "png screengrab of this",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need pic of the screen rn",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "Could you capture the current screen into a png named promo_banner_bug?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a jpeg copy of this screen with quality 77.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Save the screen to an image called otp_failure_may14.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Before I navigate away, screenshot this.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a screen shot of the receipt screen.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the app display as it is right now.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the current page turned into an image file.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Snap the visible interface for later comparison.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you keep a visual copy of this screen?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Capture this screen and save it under failed_sync_dialog.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take screenshot format jpeg filename lowres_bug quality 33",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Save current UI as png filename upgrade_paywall.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want a screenshot named map_pin_overlap.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please screen capture the profile editor.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you save this settings screen for me?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to capture the app window before the modal closes.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Make a screenshot of this weird spacing issue.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Snapshot the current layout into a device image file.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take a shot of the screen and stash it locally.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Turn the screen I'm on right now into an image file.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Save the screen that's showing right now as an image on the device.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you capture exactly what's showing in the app right now?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Save this app screen as a PNG image.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need an on-device screenshot of the screen I'm currently on.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take a screenshot of the app's active screen.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you grab the current app screen and save the image?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Capture what the app is showing and save it on the device.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Make a screenshot from the screen that's open right now.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need this screen saved before I dismiss the alert.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please save a screenshot of the shipping address page.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the current screen with filename shipping_form_bug.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "jpeg screenshot named camera_permission_prompt quality 84",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Save a png screencap called search_empty_results.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take the current display and save it as image file debug_nav_loop.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Capture this app screen for the changelog screenshots.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you screenshot the success state before it times out?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need a visual of this current page, saved on the phone.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Turn this screen into a JPEG I can inspect later.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab a png of the current checkout error and name it checkout_tax_bug.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please save the UI as a jpeg named account_locked_notice with quality 70.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a screen capture called ui_regression_7.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Screengrab the app before the live data refresh kicks in.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take screenshot of this exact state, no need for the camera, just the app screen.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Save the visible app content as an image named thread_jump_bug.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you record the current screen as a still image?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a snapshot of the UI, file name should be weekly_report_tab.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Create a screenshot from the current app page and save it on the device.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please grab the screen in png format right now.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Capture this with jpeg compression quality 92.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need a screenshot named nested_scroll_bug before I scroll again.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a screenie of the current modal.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "screen grab this exact app state",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "save whats on screen as png",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "grab the visble ui",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Need the current display copied into an image file for audit notes.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Preserve the active screen as a screenshot for later diffing.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Make an image of the app's current screen and keep it locally.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you save a screenshot of the form validation errors?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot called validation_zipcode_bug.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Save this checkout screen as jpeg quality 58 named checkout_addr_overflow.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the current UI captured as png named theme_flash.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you screencap the app before the sheet slides down?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a screenshot for design review.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get me a visual capture of the current interface.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please save this exact page so I can compare with Android 14 later.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Save the current in-app screen to a file, whatever default name is fine.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to capture this page as an image before the state resets.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you make a png screenshot named mention_chip_overlap?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab a jpeg of this with quality 61 and filename audio_picker_bug.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take screenshot and call it deeplink_confirmation.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Save the screen as image file push_prompt_ab_test.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "screenshot current screen",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "capture this screen to png",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "save current app screen as jpeg",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need an image of the active app screen while the snackbar is visible.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please grab this UI because the notification banner is about to disappear.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you save a screenshot of the current state for regression tracking?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take a quick screenshot of this app page and store it locally.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a screenshot named invoice_rounding_bug in png.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Capture the screen as jpeg named badge_alignment quality 86.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Save whatever the app is showing as screenshot file rating_prompt_loop.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want the current screen captured to an image saved on the device.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Preserve this app view as a still screenshot before I hit submit.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you save the present screen for support evidence?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need this exact UI as an image attachment, please.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take a screenshot of the member perks page.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Screen cap the app now; filename should be perks_banner_crop.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Save the screen that's open right now as png; quality doesn't matter.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "jpeg pls of this error screen",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "name the screenshot forgot_password_bug and take it now",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab me a screenshot of this exact in-app screen, not a full device recording.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "clarifying"
+  },
+  {
+    "prompt": "Could you capture the visible screen and save it as an image called locale_switch_issue?",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take a PNG screenshot of this current page for me to review later.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need a saved screen capture of the app while this popover is open.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please turn the current display into a jpeg file named bio_truncation_bug with quality 67.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Screengrab this state before the app auto-navigates.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Take the screenshot now and use default settings.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Capture the current screen; I don't care about the filename.",
+    "labels": [
+      "take_screenshot"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  }
+]

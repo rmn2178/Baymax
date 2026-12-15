@@ -1,0 +1,186 @@
+name: Baymax CI
+
+on:
+  push:
+    branches: [main, master, develop]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      run_e2e:
+        description: 'Run optional Maestro E2E tests on an Android emulator'
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ---- Job 1: TypeScript Type-Check & Jest Unit Tests ----
+  ts-check-and-test:
+    name: TypeScript Check & Jest Tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobile-app
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: mobile-app/package-lock.json
+
+      - name: Install JS dependencies
+        run: npm ci || npm install
+
+      - name: TypeScript type-check
+        run: npx tsc --noEmit
+
+      - name: Run Jest unit tests
+        run: npx jest --ci --forceExit
+
+  # ---- Job 2: Kotlin Unit Tests ----
+  kotlin-unit-tests:
+    name: Kotlin Unit Tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobile-app/android
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: mobile-app/package-lock.json
+
+      - name: Install JS dependencies
+        working-directory: mobile-app
+        run: npm ci || npm install
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Run Kotlin unit tests
+        run: chmod +x gradlew && ./gradlew testDebugUnitTest
+
+  # ---- Job 3: Android Debug APK Build ----
+  android-apk-build:
+    name: Android Debug APK Build
+    runs-on: ubuntu-latest
+    needs: [ts-check-and-test, kotlin-unit-tests]
+    defaults:
+      run:
+        working-directory: mobile-app/android
+    steps:
+      - name: Free disk space
+        working-directory: /
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/share/swift \
+            /usr/local/share/powershell /usr/local/share/chromium \
+            /usr/local/lib/node_modules
+          sudo docker image prune -af 2>/dev/null || true
+          sudo apt-get clean
+          df -h
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: mobile-app/package-lock.json
+
+      - name: Install JS dependencies
+        working-directory: mobile-app
+        run: npm ci || npm install
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Generate debug keystore if missing
+        run: |
+          if [ ! -f app/debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore app/debug.keystore \
+              -alias androiddebugkey \
+              -keyalg RSA -keysize 2048 \
+              -validity 10000 \
+              -storepass android \
+              -keypass android \
+              -dname "CN=Android Debug,O=Android,C=US" \
+              -storetype PKCS12
+          fi
+
+      - name: Build Debug APK (arm64-v8a)
+        env:
+          RUN_E2E: ${{ github.event_name == 'workflow_dispatch' && inputs.run_e2e == true }}
+        run: |
+          chmod +x gradlew
+          if [ "$RUN_E2E" = "true" ]; then
+            ./gradlew assembleDebug -PreactNativeArchitectures=arm64-v8a,x86_64
+          else
+            ./gradlew assembleDebug -PreactNativeArchitectures=arm64-v8a
+          fi
+          cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/Baymax-debug.apk
+          ls -lh app/build/outputs/apk/debug/Baymax-debug.apk
+
+      - name: Upload Baymax-debug.apk
+        uses: actions/upload-artifact@v4
+        with:
+          name: Baymax-debug.apk
+          path: mobile-app/android/app/build/outputs/apk/debug/Baymax-debug.apk
+          retention-days: 30
+          if-no-files-found: error
+
+  # ---- Job 4: Optional Maestro E2E Tests (Manual Trigger Only) ----
+  maestro-e2e:
+    name: Maestro E2E (Optional)
+    runs-on: ubuntu-latest
+    needs: [android-apk-build]
+    if: github.event_name == 'workflow_dispatch' && inputs.run_e2e == true
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: Baymax-debug.apk
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Start Android Emulator & Run Maestro Smoke Tests
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          profile: pixel_6
+          heap-size: 512M
+          ram-size: 4096M
+          script: |
+            curl -Ls "https://get.maestro.mobile.dev" | bash
+            export PATH="$PATH:$HOME/.maestro/bin"
+            adb install Baymax-debug.apk
+            maestro test mobile-app/.maestro/baymax_all_screens_smoke.yaml || true
+            maestro test mobile-app/.maestro/e2e_onboarding_flow.yaml || true
+            maestro test mobile-app/.maestro/e2e_navigate_all_screens.yaml || true

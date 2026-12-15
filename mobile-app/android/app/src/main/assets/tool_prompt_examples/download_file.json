@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Download this PDF from https://example.com/reports/q2-earnings.pdf and save it on my phone.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you save the image at https://images.example.org/cats/milo.webp to device storage?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Fetch https://data.city.gov/budgets/2025.csv and put it in Downloads.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the zip from https://downloads.example.net/tools/sdk.zip.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I need this file offline: https://archive.org/files/manual_v4.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "download https://example.com/file.bin",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "command"
+  },
+  {
+    "prompt": "Save this URL's contents as a file: https://api.example.com/export.json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please download https://tickets.example.com/receipt/9831.pdf and name it ticket-9831.pdf.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Get the installer from https://dl.example.org/update.apk and keep it locally.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Mirror https://site.example/audio/intro.mp3 onto my device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Snag that document from https://files.example.com/forms/w9.pdf and stash it on the phone.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Pull down https://cdn.example.com/videos/trailer.mp4 to disk.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Save https://example.com/photos/sunrise.jpg as sunrise.jpg",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Archive this remote doc locally for me: https://press.example.com/kit/brand-guidelines.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Pull down the NDJSON export at https://example.com/data/dump.ndjson and save it as a local file.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Put https://downloads.vendor.com/app/latest-release.aab in my downloads folder.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch the file behind https://cdn.example.org/assets/logo.svg.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save the json from https://api.weather.test/v1/berlin/hourly as berlin-hourly.json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you download https://example.edu/syllabus/fall-2026.docx?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Grab https://example.com/releases/app.dmg and call it mac-installer.dmg",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need this on-device before I lose signal: https://maps.example.com/offline/rome-pack.mbtiles",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Save https://foo.bar/static/price-list.xlsx to /storage/emulated/0/Download/price-list.xlsx",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you grab the OpenAPI spec from https://docs.example.io/specs/openapi.yaml and keep a copy on this phone?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take https://assets.example.com/fonts/Inter.zip and drop it into Downloads/Fonts.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Download the PDF generated at https://example.org/api/v2/report?format=pdf and name it march-report.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Fetch this invoice and keep the filename as invoice-april.pdf: https://billing.example.com/invoices/apr.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "save this link as a file https://example.com/share/board-notes.txt",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Please pull https://example.net/music/ambient-rain.flac to my phone.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you store https://example.com/security/cert.pem locally?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Download https://example.com/assets/archive.tar.gz into /sdcard/Download/backups/",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get me the PDF at https://conference.org/schedule/day1.pdf.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull the CSV from https://data.example.net/exports/users.csv and save it as users-raw.csv",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Fetch https://m.example.com/podcast/episode-44.m4a and save it to the device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull the APK from https://repo.example.dev/artifacts/com.acme.app-1.9.2.apk and save it locally.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need that brochure offline, the one at https://travel.example/kyoto-guide.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please save https://example.org/files/photo.heic with filename mom-birthday.heic",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the file from https://example.com/tmp/scan_2026_04_14.pdf and put it in downloads.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you save https://legal.example.org/templates/nda.docx into /storage/emulated/0/Documents/contracts/?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "messy"
+  },
+  {
+    "prompt": "Bring down https://updates.example.com/changelog.txt and save it locally.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "command"
+  },
+  {
+    "prompt": "Need the raw image asset from https://cdn.shop.example/products/8841/front.png on my phone.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "download the thing at https://example.com/snapshots/db-backup-2026-04-01.sql.gz",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Save https://media.example.tv/clips/final-cut.mov as demo-reel.mov",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Fetch the attachment from https://mail-assets.example.com/files/resume.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please grab https://example.ai/models/tokenizer.json and keep it as tokenizer.json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you download https://static.example.com/icons/app-icon-512.png into Downloads/branding/?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Download the full export file from https://api.example.org/v1/export?kind=full and keep it on this device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pull https://example.com/books/dune-sample.epub to disk for me.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Store the APK from https://cdn.playmirror.net/apps/com.foo.bar.apk on the device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Download this and rename it weekly-menu.pdf: https://school.example.edu/lunch/menu.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Download the generated export from https://example.net/export?id=77 and save the file locally.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "ambiguous"
+  },
+  {
+    "prompt": "Keep a local copy of https://research.example.org/papers/2024/graph-systems.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Save the web file from https://example.com/assets/sfx/click.wav",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you fetch https://myserver.local:8443/files/config.json and write it to downloads?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "pls download https://example.com/notes/meeting.txt",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "downloadd this pdf https://example.com/receipts/march.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "save teh mp3 from https://example.org/audio/birds.mp3 to my phone",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "grb https://example.com/archive/logs.zip and keep it local",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "need u to pull https://foo.example/bar/baz.ics into downloads",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "yo can you snag https://cdn.example.com/memes/otter.gif",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "save https://example.com/x/y/z/report%20final.pdf as report-final.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  },
+  {
+    "prompt": "can u fetch this link n save it? https://example.net/files/boarding-pass.pkpass",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "texting"
+  },
+  {
+    "prompt": "dl https://example.com/audits/2025-q4.xlsx",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "download that jpg from https://example.org/gallery/IMG_2048.JPG",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "I’m about to board and need https://airline.example/pass/AB12CD.pdf saved offline right now.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Before I head underground, cache this file locally: https://city.example/subway/map.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "My manager sent a direct link to the deck, please download https://slides.example.co/qbr/april.pptx",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "Can you pull the firmware blob from https://iot.example.com/fw/sensor-v2.14.bin?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Grab the boarding pass from https://travel.example/checkin/passbook/98HJKL and save it as boarding-pass.pkpass",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Fetch https://download.example.org/linux/arm64/rootfs.img.xz and store it locally.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please save the attachment at https://crm.example.com/export/customer_2087.vcf to my phone.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Take this URL and make it a file in Downloads: https://example.com/public/key.asc",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a local copy of https://museum.example/audio/exhibit-12.ogg",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get https://example.com/repo/releases/latest/download/app-universal.apk and keep the name as app-universal.apk",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Could you save https://example.org/outbound/invite.ics into /storage/emulated/0/Download/calendar/?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Download the photo original from https://cdn.photos.example/raw/DSC_1182.NEF",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Download the NDJSON file from https://api.example.com/export/ndjson into Downloads/exports/report.ndjson",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Mirror the file hosted at https://oldsite.example.net/manuals/router_v7.pdf to local storage.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "I want that JSON feed saved as feed-backup.json from https://feeds.example.org/home.json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pull the font package from https://type.example.com/releases/noto-sans-cjk.zip",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "save file from https://example.com/export?doc=8891",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Get the image behind https://example.com/avatar?id=44291 and store it on the device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need https://example.net/promo/spring-catalog.pdf downloaded before the cafe wifi dies.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please download https://data.example.org/geo/tiles.mbtiles to /sdcard/Maps/offline/",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you fetch https://example.com/api/export/users?format=jsonl and call it users.jsonl?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Grab that tarball from https://builds.example.io/nightly/server.tar and save it.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get https://docs.example.com/whitepaper.pdf onto my phone so I can read it later.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Download https://example.org/files/ringtones/chime.aac into downloads/ringtones/",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Save the remote file at https://packages.example.dev/npm/-/pkg-1.0.4.tgz",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "pull this down for offline use https://example.edu/course/week6/lecture-notes.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "Grab https://cdn.example.com/assets/presskit/logo-dark.ai and keep it as logo-dark.ai",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Would you download https://example.com/share/7f9c0a/raw and save it as draft.md?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the spreadsheet from https://example.org/opendata/bus-delays.xls saved locally.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Download the invoice PDF at https://invoices.example.com/june/5592.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you save https://example.net/voice/voicemail-2026-04-14.amr to my device?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "keep a copy of https://example.com/firmware/camera-patch.bin in Downloads",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Please pull https://example.com/assets/magazine/april-issue.epub and name it april-issue.epub",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Fetch https://example.org/exports/contacts.csv into /storage/emulated/0/Documents/imports/contacts.csv",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "that link i pasted, can you just download it please: https://example.com/tracks/setlist.m3u8",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Save https://example.co/legal/privacy.pdf for offline reading",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "natural"
+  },
+  {
+    "prompt": "Download the release notes from https://releases.example.com/app/v3.8/notes.txt",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the remote CSV at https://example.com/export/orders?date=2026-04-01",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you fetch the package index from https://mirror.example.net/alpine/x86_64/APKINDEX.tar.gz?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "plz save https://example.com/forms/kid-permission.pdf as permission-slip.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "texting"
+  },
+  {
+    "prompt": "savee https://example.org/photos/receipt.jpeg",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "need local copy of https://example.com/data/backup.sqlite3",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "yo grab https://cdn.example.net/stickers/pack-7.zip and toss it in downloads",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "download https://example.com/api/logs/today and save as today.log",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "can you put https://storage.example.org/classes/spanish-lesson-3.mp3 on my phone",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Fetch the EPUB sample from https://books.example.com/samples/the-long-way.epub",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need this cert chain saved locally: https://security.example.org/roots/root-ca.crt",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please download https://example.ai/assets/model-card.pdf into Downloads/models/",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Get me the file behind https://example.org/dl?file=brochure_fr and save it as brochure-fr.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Pull https://example.com/content/lesson1.srt to disk.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Store https://example.net/public/ssh-config.txt on the device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "can u download this weird one https://exa-mple.com/u/4k2Jp?dl=1",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "texting"
+  },
+  {
+    "prompt": "I need that APK mirror file from https://mirror.example.com/apks/com.example.camera_401.apk saved offline.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Take https://example.com/media/sample-lossless.wav and save it in Downloads/audio/",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please fetch the pass at https://events.example.org/badges/attendee-7789.pkpass",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Get https://example.org/press/photos/headshot.tif and keep the original filename.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Download the export from https://erp.example.com/api/export/inventory?warehouse=west",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "work"
+  },
+  {
+    "prompt": "Save the icon pack zip from https://cdn.example.com/theme/oceanic-icons.zip",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you stash https://example.com/letters/recommendation.pdf in local storage?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Fetch this and rename it to omaha-trip.gpx: https://maps.example.net/routes/2026/omaha.gpx",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Grab the tar.gz from https://downloads.example.com/postgres-tools.tar.gz",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I’m in a rural spot later, so save https://example.org/guides/trail-map.pdf now.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Download https://example.com/avatars/me.png to /storage/emulated/0/Pictures/profile/me.png",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you make a local file out of https://api.example.org/snapshots/today?format=json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the ics from https://calendar.example.com/invite/7c2f.ics saved.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "save this stream manifest pls https://video.example.com/live/event.m3u8",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "texting"
+  },
+  {
+    "prompt": "Download https://example.net/research/supplementary-data.tsv and keep it on-device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Could you fetch https://example.com/public/.well-known/apple-app-site-association and write it to a file?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pull the wallpaper from https://wallpapers.example.org/space/nebula-1440.png",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get this month's statement from https://bankdocs.example.com/statements/2026-03.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Keep a copy of https://example.com/exports/transactions.ofx locally.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "download from https://example.org/files?name=passport_scan and save as passport-scan.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "messy"
+  },
+  {
+    "prompt": "Please save https://radio.example.com/shows/ep12.opus into Downloads/podcasts/",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the CAD file from https://example.com/designs/bracket-v3.step on this device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "can you grab https://example.net/.well-known/assetlinks.json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Get the web file at https://assets.example.org/emoji/party-parrot.gif and store it locally.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Fetch https://downloads.example.edu/labs/week8_vm.ova to local storage.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "academic"
+  },
+  {
+    "prompt": "put https://example.com/docs/faq.pdf in downloads",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "command"
+  },
+  {
+    "prompt": "save the resume from https://people.example.org/alina/resume.pdf as alina-resume.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "dl this pls https://example.com/files/backup-photos-1.zip",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "My kid's school posted a permission form at https://school.example.net/forms/camp.pdf — download it.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Please pull the firmware manifest from https://update.example.com/device/manifest.json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Save https://example.org/ebooks/mystery-night.azw3 on my phone.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you download https://example.com/exports/photos.csv and place it in /sdcard/Download/imports/?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "fetch the file from https://example.com/renders/frame_0001.exr",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need a local copy of https://example.org/releases/cli-linux-amd64 for later.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Get https://cdn.example.net/docs/api-reference.pdf and save it as api-reference.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you download the route file at https://trails.example.com/share/river-loop.gpx?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "save https://example.com/music/sets/dj-night.cue locally",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Please store https://example.org/patches/hotfix-17.jar on the device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Grab https://example.com/recipes/family-lasagna.pdf so I can open it offline later.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the package from https://repo.example.org/releases/appimage/mytool.AppImage downloaded.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you fetch https://example.com/archive/2026/04/system.log.gz and keep it as system-2026-04.log.gz?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "save file at https://example.com/handouts/week2.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "pls fetch https://example.net/certs/client.p12 to downloads",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "texting"
+  },
+  {
+    "prompt": "download the png from https://example.org/posts/cover-art.png",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "Get the transcript file from https://media.example.com/subtitles/interview.vtt",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need https://example.com/genomics/run42.fastq.gz copied down to this phone.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "scientific"
+  },
+  {
+    "prompt": "Could you save https://example.org/finance/tax-estimate-worksheet.xlsx as tax-estimate.xlsx?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Download the blob from https://objects.example.com/bucket/9f/ab/clip.bin",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please grab https://example.edu/history/maps/ottoman-empire-1914.jpg",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Download the audit export from https://api.example.com/audit/export and write it to a file on storage.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Save https://example.org/vr/demo-room.glb on this device.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "download n save https://example.com/offers/weekend-coupon.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "texting"
+  },
+  {
+    "prompt": "Could you drop https://example.net/handbook/employee-handbook.pdf into Downloads/docs/?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull https://example.com/feeds/photos.atom and store it locally.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Grab the sample project zip at https://code.example.org/templates/android-starter.zip",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "Save that remote image, https://cdn.example.com/banners/sale-mobile.webp, as banner.webp",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the conference badge from https://events.example.com/badge/qr/5532.png downloaded.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "can u dload https://example.org/press/audio/theme-song.mp3",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "get https://example.com/trips/japan-day-plan.pdf onto local storage",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Please download the notes backup from https://api.example.org/v3/backup?scope=notes as notes-backup.json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "Download https://example.net/files/contract-final-signed.pdf and keep it in downloads/contracts/",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work"
+  },
+  {
+    "prompt": "I need that wasm file from https://cdn.example.dev/pkg/app_bg.wasm saved.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "developer"
+  },
+  {
+    "prompt": "Store the markdown export from https://blog.example.com/post/44.md on my phone.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "save local copy of https://example.org/course/slides/week09.key",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Would you pull down https://example.com/ml/checkpoints/tiny-model.onnx?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the receipt image at https://receipts.example.com/r/2026/0414/9912.png kept offline.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Get https://example.net/audio/meeting-clip.3gp and save it as meeting-clip.3gp",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "please download https://example.org/archives/casefiles.7z",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "snag https://example.com/misc/qr-export.svg and keep it on-device",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "Can you fetch https://downloads.example.io/releases/desktop-client.exe to Downloads/installers/?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Save the file from https://example.com/storage/reporting/february.parquet",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "download this for me before it rotates out: https://cdn.example.org/temp/share/7d2a91/report.csv",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Put https://example.edu/labs/images/ubuntu-server.iso onto my device storage.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "academic"
+  },
+  {
+    "prompt": "pls dwnld https://example.com/help/quickstart.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Fetch https://example.org/files/summer_playlist.m3u and save it in Downloads/music/",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the notarized letter from https://example.com/docs/letter_signed.pdf saved as notarized-letter.pdf",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Download the route package at https://cdn.nav.example/maps/europe-2026.zip",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Keep a local copy of https://example.net/open-data/air-quality-2025.json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get the remote file from https://example.org/assets/brand/video-intro.webm",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "please save https://api.example.com/exports/ledger?month=2026-02 as ledger-feb.json",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "work"
+  },
+  {
+    "prompt": "download file from https://example.com/medical/forms/intake.pdf to downloads/forms/",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull https://example.net/geodata/tracts.geojson to local storage.",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you store https://example.com/samples/drum-loop.aiff on my phone?",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need this package cache file locally: https://repo.example.com/pool/main/a/app/app_2.0.1_amd64.deb",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "download this weird filename one https://example.org/files/Final%20Budget%20v7.xlsx",
+    "labels": [
+      "download_file"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "messy"
+  }
+]

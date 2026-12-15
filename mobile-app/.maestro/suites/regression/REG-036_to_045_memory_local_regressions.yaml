@@ -1,0 +1,32 @@
+appId: com.baymax.app
+tags:
+  - regression
+  - P2
+  - memory
+---
+# REG-036 to REG-045: Memory & local inference regressions
+- launchApp
+- waitForAnimationToEnd
+
+# REG-036/037: Memory recall accuracy — navigate to Command → Memory Stats
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "memory-stats-panel"
+    optional: true
+
+# REG-041: Local model section present in Config
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Local Intelligence"
+    direction: DOWN
+- tapOn: "Local Intelligence"
+- waitForAnimationToEnd

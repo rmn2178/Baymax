@@ -1,0 +1,11 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-002: App loads past splash to main screen with dock
+- launchApp
+- waitForAnimationToEnd
+# App may land on any tab - just verify dock is present
+- assertVisible:
+    id: "floating-dock"

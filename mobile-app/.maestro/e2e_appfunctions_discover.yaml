@@ -1,0 +1,32 @@
+appId: com.baymax.app
+name: "E2E: AppFunctions — discover installed apps"
+tags:
+  - e2e
+  - tools
+  - app_functions
+  - discover
+
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd
+
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Use app_functions to discover apps with 'chrome' in the name"
+- pressKey: "Enter"
+- extendedWaitUntil:
+    visible: "Chrome|chrome|browser|found"
+    timeout: 30000

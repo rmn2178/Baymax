@@ -1,0 +1,33 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: dock-tab-config
+- waitForAnimationToEnd:
+    timeout: 3000
+- scrollUntilVisible:
+    element:
+      text: "How BAYMAX Connects"
+    direction: DOWN
+    timeout: 10000
+- tapOn:
+    text: "How BAYMAX Connects"
+- waitForAnimationToEnd:
+    timeout: 3000
+- scrollUntilVisible:
+    element:
+      text: "Telegram"
+    direction: DOWN
+    timeout: 8000
+- tapOn:
+    text: "Telegram"
+- waitForAnimationToEnd:
+    timeout: 3000
+- scrollUntilVisible:
+    element:
+      text: "Device Pairing"
+    direction: DOWN
+    timeout: 10000

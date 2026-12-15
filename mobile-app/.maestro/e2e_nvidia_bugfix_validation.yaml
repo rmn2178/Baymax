@@ -1,0 +1,71 @@
+appId: com.baymax.app
+name: "E2E: NVIDIA bugfix validation — no duplicates, no ghost triggers"
+---
+- clearState
+- launchApp
+- waitForAnimationToEnd:
+    timeout: 10000
+
+# ── Onboarding ──
+- tapOn: "Get Started"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 3000
+- scroll
+- scroll
+- scroll
+- scroll
+- scroll
+- tapOn:
+    id: "onboarding-continue"
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# ── Navigate to Chat ──
+- tapOn: "Chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: /tmp/bv_chat_empty
+
+# ── Test 1: Send message ──
+- tapOn:
+    id: "chat-input"
+- inputText: "Say exactly: hello world"
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for response (model needs time)
+- waitForAnimationToEnd:
+    timeout: 45000
+- takeScreenshot: /tmp/bv_chat_response1
+
+# Wait extra to verify no ghost triggers appear
+- waitForAnimationToEnd:
+    timeout: 5000
+- takeScreenshot: /tmp/bv_no_trigger
+
+# ── Test 2: Second message ──
+- tapOn:
+    id: "chat-input"
+- inputText: "What is 3+3? Reply with just the number."
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd:
+    timeout: 45000
+- takeScreenshot: /tmp/bv_chat_response2
+
+# ── Test 3: Navigate away and back — messages persist ──
+- tapOn:
+    point: "130, 2370"
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn: "Chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: /tmp/bv_chat_persisted
+- assertVisible: "hello"

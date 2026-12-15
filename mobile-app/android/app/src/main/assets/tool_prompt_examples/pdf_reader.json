@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Read the PDF at /sdcard/Download/contract.pdf and extract all the text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull the words out of /storage/emulated/0/Documents/lease_agreement.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "pdf to text for /sdcard/Books/dune_sample.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I only need page 3 from /sdcard/Download/user_manual.pdf, extract that text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get me pages 1-5 of /storage/emulated/0/Docs/report.pdf as text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open /sdcard/Invoices/march_invoice.pdf and tell me what it says.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "This PDF is scanned. OCR /sdcard/Scan/passport_copy.pdf for me.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull pages 1,3,5 from /sdcard/Work/q2-review.pdf and extract the wording.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's actually written in /storage/emulated/0/Download/offer_letter.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract the body text from /sdcard/Download/research_paper.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "read pdf /sdcard/Download/menu.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you parse /storage/emulated/0/Docs/policy_update.pdf and give me the text, not a summary?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the words from chapter one in /sdcard/Books/biology_textbook.pdf, probably pages 1-18.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Page 7 only from /sdcard/Manuals/airfryer_manual.pdf please.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Extract every readable bit from /storage/emulated/0/Receipts/hotel_receipt.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn /sdcard/Scans/boarded_pass.pdf into text so I can search it.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Grab the text in /storage/emulated/0/Download/nda-final.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need pages 12-16 from /sdcard/Class/lecture_notes.pdf in plain text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please OCR this weird scanned handout: /sdcard/School/chem_lab_scan.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does the PDF /storage/emulated/0/Documents/renewal_notice.pdf actually say?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract text from /sdcard/Books/novella.pdf, all pages if possible.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Only read pages 2, 4, and 9 from /storage/emulated/0/Docs/audit.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you open the PDF I downloaded called /sdcard/Download/tax_form_1099.pdf and pull out the text?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need OCR on /storage/emulated/0/Scanned/forms/application_scan.pdf because it's just images.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Convert /sdcard/Download/meeting_minutes.pdf into readable text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull the contents from /storage/emulated/0/WhatsApp/Media/WhatsApp Documents/resume_anna.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract page 1-2 of /sdcard/Travel/itinerary.pdf so I can copy the flight times.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you read /storage/emulated/0/Docs/insurance_claim.pdf and keep the paragraphs in order?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want the text from /sdcard/Download/whitepaper.pdf, especially pages 30-33.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "pdf text pls from /sdcard/Download/syllabus.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/Books/poetry_collection.pdf and extract the words page by page.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's on page 11 of /sdcard/Manuals/router_setup.pdf? Extract the text exactly.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need the text from /storage/emulated/0/Docs/parking_notice.pdf for an appeal.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read this PDF file: /sdcard/Download/conference_schedule.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you dump the text from /storage/emulated/0/Documents/employee_handbook.pdf into plain text?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "ocr this pdf /sdcard/Scans/old_letter.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Get pages 8-10 from /storage/emulated/0/Docs/project_spec.pdf; I only care about those pages.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Extract text from /sdcard/Books/manga_translation_notes.pdf even if it's a scanned PDF.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please read /storage/emulated/0/Download/lab_results.pdf and show me the wording.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to search inside /sdcard/Download/city_budget.pdf, first turn it into text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What are the words on pages 5-7 of /storage/emulated/0/Docs/foundation_grant.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Extract page 3 from /sdcard/Download/furniture_assembly.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you process /storage/emulated/0/Docs/rental_rules.pdf and give me its text content?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "pls read /sdcard/Download/fax_scan.pdf it's a scanned pdf not selectable",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I have a PDF at /storage/emulated/0/Books/ebook_sample.pdf; pull all readable text from it.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pages 1,2,6 from /sdcard/Work/incident_report.pdf only.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Turn /storage/emulated/0/Documents/court_notice.pdf into text so I can paste it to my lawyer.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract the text out of /sdcard/Download/recipe_book.pdf, maybe just pages 44-48.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's inside /storage/emulated/0/Docs/medical_bill.pdf? Read the PDF.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read /sdcard/Download/press_release.pdf and preserve the reading order.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you OCR /storage/emulated/0/Scans/receipts_bundle.pdf? It's basically camera scans in a PDF.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need page 27 from /sdcard/Manuals/sewing_machine.pdf as text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "parse pdf /storage/emulated/0/Docs/board_packet.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Extract everything written in /sdcard/Download/consent_form.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only need the appendix pages 88-93 from /storage/emulated/0/Docs/security_audit.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read the PDF I got from Gmail: /sdcard/Download/shipping_label.pdf and tell me the text on it.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you get text from /storage/emulated/0/Documents/floor_plan_notes.pdf even if the PDF isn't searchable?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "/sdcard/Download/report.pdf -> text",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please extract pages 14,15,16,22 from /storage/emulated/0/Docs/training_pack.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need the wording from /sdcard/Download/bank_statement.pdf for March.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read /storage/emulated/0/Books/history_reader.pdf, all pages up to the first 50 if that's the limit.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you pull the text from /sdcard/Docs/visa_requirements.pdf and keep line breaks where possible?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Extract text on pages 3-3 of /storage/emulated/0/Download/checklist.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need OCR from /sdcard/Scans/menu_scan.pdf because copy/paste doesn't work.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read the PDF /storage/emulated/0/Documents/startup_pitch.pdf and output the raw text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what does /sdcard/Download/utility_bill.pdf say",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Get the text from /storage/emulated/0/Docs/housing_policy.pdf pages 6-9.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Take /sdcard/Download/poa_form.pdf and extract the contents exactly as text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read /storage/emulated/0/Docs/charter.pdf? I don't want a summary yet, just the extracted text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open /sdcard/Books/sf_novel_excerpt.pdf and give me pages 21-29 as text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the words from /storage/emulated/0/Docs/meeting_agenda.pdf, page 1 only.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "pdf OCR on /sdcard/Camera/scanned_contract.pdf pls",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Extract from /storage/emulated/0/Documents/benefits_guide.pdf so I can search dental coverage later.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull all text from /sdcard/Download/festival_program.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you isolate pages 2-4, 9, and 11 from /storage/emulated/0/Docs/inspection_report.pdf and read them?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's written in /sdcard/WhatsApp/Media/WhatsApp Documents/scan001.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need text extraction for /storage/emulated/0/Books/gre_vocab.pdf, pages 101-110.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read /sdcard/Download/intern_offer.pdf aloud later, but first extract the text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you OCR the PDF at /storage/emulated/0/Documents/old_newspaper_scan.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "page 5 from /sdcard/Manuals/microwave.pdf text only",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Pull the content from /storage/emulated/0/Docs/noncompete.pdf so I can quote it.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want a text dump of /sdcard/Download/thesis_draft.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract the exact wording on pages 48-52 of /storage/emulated/0/Books/course_reader.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you read /sdcard/Download/art_catalog.pdf even if it's image-based?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Turn /storage/emulated/0/Docs/beneficiary_form.pdf into plain text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need /sdcard/Download/rules.pdf pages 1,4,7,8 as text",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's in this PDF: /storage/emulated/0/Documents/termination_notice.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract text from /sdcard/Download/sales_deck.pdf and keep the page order intact.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you parse /storage/emulated/0/Docs/public_comment.pdf? It might just be scanned pages.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "read /sdcard/Download/coupon_terms.pdf pages 2-6",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I need the contents of /storage/emulated/0/Docs/treatment_plan.pdf copied out into text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please OCR /sdcard/Scans/id_documents_bundle.pdf and extract whatever text you can.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look at /storage/emulated/0/Books/japanese_reader.pdf and give me page 12 only.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get me the text from /sdcard/Download/club_bylaws.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "My PDF won't let me select text. It's /storage/emulated/0/Download/payslip.pdf. Can you extract it?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need pages 31-40 from /sdcard/Books/grad_seminar_reader.pdf in text form.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What does /storage/emulated/0/Documents/permit_application.pdf say on page 2?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "pdf reader on /sdcard/Download/agenda.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Extract all words from /storage/emulated/0/Docs/freelance_contract_signed.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull pages 4-8 out of /sdcard/Download/field_manual.pdf and read just those?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need OCR for /storage/emulated/0/Scans/signed_affidavit.pdf because it's just pictures of paper.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read /sdcard/Download/assignment_brief.pdf and return the text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the text in /storage/emulated/0/Docs/fundraiser_letter.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get page 99 from /sdcard/Books/encyclopedia_excerpt.pdf if that page exists.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you extract the wording from /storage/emulated/0/Documents/building_rules.pdf, pages 1-3, 7?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "pls pull text from /sdcard/Download/doctors_note.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Take /storage/emulated/0/Docs/case_study.pdf and convert it to searchable text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Only page 14 from /sdcard/Manuals/camera_manual.pdf please, not the whole thing.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/Documents/final_exam_review.pdf and extract all the text from it.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read /sdcard/Download/brochure_scan.pdf? It's a scan inside a PDF.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Extract pages 2-5 from /storage/emulated/0/Docs/safety_briefing.pdf and preserve paragraph flow.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the text from /sdcard/Download/benefits_summary.pdf for open enrollment.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Turn /storage/emulated/0/Books/medieval_article.pdf into plain text, page range 1-12.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's on /sdcard/Download/event_ticket.pdf? Extract the text only.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read /storage/emulated/0/Documents/emergency_plan.pdf all the way through.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "OCR /sdcard/Scans/landlord_letter.pdf and pull out the wording.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you get text from /storage/emulated/0/Docs/phd_proposal.pdf pages 23-24?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "pdf -> txt /sdcard/Download/faq.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "I downloaded /storage/emulated/0/Download/campaign_finance.pdf; please extract its text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need pages 10,11,14,18 from /sdcard/Work/retro_notes.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What does the PDF at /storage/emulated/0/Documents/bus_schedule.pdf say?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you parse /sdcard/Download/instructions_for_use.pdf and give me the raw text?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please read /storage/emulated/0/Books/novel_preview.pdf but just pages 1-6.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Extract text from /sdcard/Download/annotated_scan.pdf even if it has handwriting mixed in.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the words from /storage/emulated/0/Docs/privacy_policy.pdf copied out.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "grab text /sdcard/Download/map_notes.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you OCR /storage/emulated/0/Scans/classified_ad_scan.pdf? The source PDF is basically images.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read pages 41-45 of /sdcard/Books/lit_reader.pdf and extract the text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's in /storage/emulated/0/Documents/equipment_loan_form.pdf on page 1?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Take /sdcard/Download/teacher_contract.pdf and turn it into text I can quote from.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the PDF text from /storage/emulated/0/Docs/maintenance_notice.pdf, pages 2-3 only.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "read the pdf i just saved as /sdcard/Download/fellowship_call.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Extract all readable text from /storage/emulated/0/Documents/church_bulletin.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull pages 6-8 of /sdcard/Manuals/treadmill_manual.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "The PDF /storage/emulated/0/Docs/permit_denial.pdf won't let me select anything. OCR it.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get the text from /sdcard/Download/open_source_license.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only care about pages 13-17 from /storage/emulated/0/Books/econ_reader.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What does /sdcard/Download/home_inspection.pdf actually say in the findings section pages 9-12?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Parse /storage/emulated/0/Documents/warranty_terms.pdf into text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you extract words from /sdcard/Scans/club_membership_scan.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need raw text from /storage/emulated/0/Docs/staff_directory.pdf, not interpretation.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Page 2 of /sdcard/Download/memo.pdf, please extract it.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "read pdf from /storage/emulated/0/Download/charity_report.pdf pages 50-55",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I need text extraction on /sdcard/Books/operating_systems_notes.pdf for pages 1,5,9.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's written in /storage/emulated/0/Documents/visa_notice.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "OCR the file /sdcard/Scans/newborn_records.pdf and keep the text in reading order.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read /storage/emulated/0/Docs/utility_regulation.pdf page 44 only?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull everything from /sdcard/Download/fanfiction_zine.pdf into text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the PDF at /storage/emulated/0/Documents/notice_to_vacate.pdf converted to text for me.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract pages 7-15 from /sdcard/Manuals/espresso_machine.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "pls ocr /storage/emulated/0/Scans/meeting_whiteboard_export.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Read /sdcard/Download/municipal_code_excerpt.pdf and output the actual text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you take /storage/emulated/0/Docs/peer_review_comments.pdf and pull out the words?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need page 1, 2, 10, and 20 from /sdcard/Download/rfp.pdf in text form.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What does the PDF /storage/emulated/0/Documents/donation_receipt.pdf say exactly?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Turn /sdcard/Download/screenplay_excerpt.pdf into plain text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the text from /storage/emulated/0/Books/calculus_handout.pdf pages 3-6.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please OCR /sdcard/Scans/receipts_april.pdf because it's all scanned store slips.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open /storage/emulated/0/Docs/studio_lease.pdf and extract every page as text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the wording on page 8 of /sdcard/Download/camp_rules.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "read this pdf /storage/emulated/0/Documents/product_specs.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull text from /sdcard/Books/anthology.pdf and stop after the first fifty pages if needed?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Extract the contents of /storage/emulated/0/Docs/student_petition.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need /sdcard/Download/medication_guide.pdf as text so I can send it to my dad.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Only pages 24-26 from /storage/emulated/0/Books/film_theory.pdf, please.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What words are in /sdcard/Download/boarding_instructions.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "OCR /storage/emulated/0/Scans/vintage_menu.pdf and extract the text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /sdcard/Download/cv_alex.pdf and give me the text version.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need pages 3,8,13 from /storage/emulated/0/Docs/compliance_checklist.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you extract text from /sdcard/Download/deposition_excerpt.pdf and preserve paragraph breaks?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Parse /storage/emulated/0/Documents/promo_flyer_scan.pdf even though it's image-only.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the wording from /sdcard/Download/investment_letter.pdf, all pages.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get page 6 from /storage/emulated/0/Docs/benefits_faq.pdf as plain text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "pdf read pls /sdcard/Download/folderlist.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you open /storage/emulated/0/Documents/harassment_policy.pdf and extract the text for me?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need OCR on /sdcard/Scans/faded_archive_scan.pdf; normal copy text isn't there.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract the text on pages 60-64 of /storage/emulated/0/Books/market_design_reader.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's in /sdcard/Download/parking_permit.pdf on page 1?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Turn /storage/emulated/0/Docs/travel_advisory.pdf into searchable text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read /sdcard/Download/supplier_contract.pdf and dump the full text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you give me pages 15-19 from /storage/emulated/0/Documents/language_course_packet.pdf as text?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please OCR /sdcard/Scans/insurance_card_bundle.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the words from /storage/emulated/0/Docs/event_permit.pdf copied exactly.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "extract /sdcard/Download/poem_zine.pdf text",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you read /storage/emulated/0/Documents/casefile_attachment.pdf and pull pages 4-5 only?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What does /sdcard/Download/return_label.pdf say?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need text from /storage/emulated/0/Docs/property_tax_notice.pdf before I call the county.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open /sdcard/Books/ecology_reader.pdf and extract pages 72-79.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "This PDF is probably text-based already: /storage/emulated/0/Documents/api_reference.pdf. Pull the raw text.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "OCR /sdcard/Scans/faxed_medical_referral.pdf and keep the paragraphs in order.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /storage/emulated/0/Docs/grievance_form.pdf and extract whatever text it has.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need page 33 from /sdcard/Manuals/drone_manual.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "get txt from /storage/emulated/0/Download/club_rules.pdf",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you pull the words from /sdcard/Download/rent_receipt.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Extract pages 2-9 from /storage/emulated/0/Books/linguistics_intro.pdf.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "What's actually written in /sdcard/Download/certificate_scan.pdf? It's a PDF from the scanner app.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Turn /storage/emulated/0/Documents/hardware_guide.pdf into plain text and keep page order.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read /sdcard/Download/benefit_eob.pdf and show me the text only.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you extract page 18 from /storage/emulated/0/Docs/choir_packet.pdf?",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need OCR for /sdcard/Scans/old_receipt_roll.pdf because it's just embedded images.",
+    "labels": [
+      "pdf_reader"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  }
+]

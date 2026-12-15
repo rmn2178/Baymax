@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "List all installed apps on my phone.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me every app I have installed.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which apps are on this device right now?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me the full app list.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "What applications are installed on this Android?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Pull up an inventory of my installed apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you list the apps on my phone?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show all user-installed apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to see everything I’ve installed.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "How many apps do I have installed, and what are they?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Search my installed apps for chess.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Do I have any app with \"bank\" in the name?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Find apps matching telegram.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Look through my apps for anything with photo in it.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Search installed applications for package names containing google.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Can you check whether I have a weather app installed?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me my apps related to music.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Find any installed app with chess in the app name or package.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Do I have anything from Adobe on this phone?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Search my app list for com.whatsapp.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_query"
+  },
+  {
+    "prompt": "Show the installed apps but include system ones too.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "I need every app on the device, including system apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "List system apps along with the regular ones.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "Can you include the built-in Android apps in the results?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "Show the whole package roster, even the preloaded stuff.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "What are all the system packages and user apps on here?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "Include system apps when you list everything installed.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "List all apps and don’t hide the default phone apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "Show me every package on this device, not just user apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "Need the installed app list with system entries included.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system"
+  },
+  {
+    "prompt": "Give me the first 10 installed apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "List up to 25 apps from my phone.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Show only 5 matching apps for note.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Can you cap the results at 50 apps?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "I just need the first 3 apps that match camera.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Return at most 100 installed applications.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Show me no more than 20 apps with game in the name.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Give me a short list, maybe 8 apps max.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "List 15 apps including system ones.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "Can you show the first 200 packages on the device?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "limit"
+  },
+  {
+    "prompt": "What messaging apps are installed on my phone?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "Which browser apps do I have?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "Show me any banking apps installed here.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "Do I have any workout apps on this device?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "Find my note-taking apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "What music players are installed?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "Show apps that look like games.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "Which photo editing apps are on my phone?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "Do I have any food delivery apps installed?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "List all shopping apps on this device.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "category"
+  },
+  {
+    "prompt": "I forgot the exact app name, but it had scan in it. Can you search my apps?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I’m trying to remember whether I installed Signal or not—check my apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Before I reset this phone, show me everything installed.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I think I downloaded a barcode app last month; can you list apps with code or scan in the name?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Need a package inventory for debugging. What apps are installed?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me all installed package names.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Which package IDs exist on this phone?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you enumerate the installed application packages?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Search package names for samsung.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "List installed apps and include their package names.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "app list",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "installed apps?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "what apps do i have",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "show my packages",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "any chess apps",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "find banking apps",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "system apps too",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "all apps incl system",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "search apps for maps",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "how many apps on here",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you check if I still have Duolingo installed?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "See whether Spotify is on this phone.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Find any installed app from Microsoft.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Do I have Google Home installed on this phone?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Search for apps with com.facebook in the package name.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Show everything installed from Google.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "What apps from Samsung are on this device?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you look for anything with vpn in the app list?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Find installed apps with photo somewhere in the name.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Do I have an app package containing io.homeassistant?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Search installed apps for the string auth.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "I need to know whether any package on here includes launcher.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Which installed apps mention wallet?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Filter my apps by the word drive.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Look for anything named recorder among installed apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Find packages matching com.google.android.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show apps with calendar somewhere in the name or package.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "Can you search my installed applications for vpn?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "search"
+  },
+  {
+    "prompt": "I’m cleaning up storage. Show me all the apps I’ve got installed first.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need the full app roster before I clone this phone.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I’m comparing two devices—what’s installed on this one?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "For troubleshooting, list every installed application on the device.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you show an app inventory so I know what to reinstall later?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What did I even install on this spare phone?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I swear there was a PDF app here. Search my installed apps for pdf.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Before deleting stuff, tell me what apps are present.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Show me what’s on this handset, app-wise.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "What all is installed on here?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "Can you dump the app list for me?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "Give me the app lineup on this phone.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "Need a readout of installed applications.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "Which apps live on this device?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "I want the app roster, not guesses.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "Show me the installed app catalog.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "colloquial"
+  },
+  {
+    "prompt": "Display all applications currently installed.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please enumerate installed packages on the device.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Provide a list of applications present on this phone.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Retrieve the installed app inventory.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Return all installed applications, including system packages.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "List applications filtered by query: bank.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Search installed applications for package fragment \"camera\".",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Provide up to 30 installed apps matching \"doc\".",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Return a list of user apps only.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Surface any installed packages related to messaging.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "yo list my apps",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "got any drawing apps on here?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "lemme see all the apps installed",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "show every app incl the stock ones",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "find me apps with game in em",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "what packages are chillin on this phone",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "need the whole app dump asap",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "do i still got capcut installed",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "search for insta in my apps",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "how many dang apps do i have lol",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "lsit all apps on my phone",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "shwo me installed aplications",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "do i ahve any banknig apps",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "find apps mathcing chess",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "include sysem apps too pls",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "waht packages are instaled here",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "need app invetory with googel in the name",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "how many apss do i got installed",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "search installd apps for camra",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "any mesaging apps on this divice",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can you tell me whether com.spotify.music exists among installed packages?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_query"
+  },
+  {
+    "prompt": "Search for org.mozilla in my installed apps.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_query"
+  },
+  {
+    "prompt": "Which installed package names contain .bank. ?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_query"
+  },
+  {
+    "prompt": "List apps where the package includes google, not just the display name.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_query"
+  },
+  {
+    "prompt": "Do I have anything under com.microsoft installed?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_query"
+  },
+  {
+    "prompt": "Find app entries matching net.openvpn.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_query"
+  },
+  {
+    "prompt": "Show me packages containing launcher3.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_query"
+  },
+  {
+    "prompt": "What installed apps have package names with android.auto?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_query"
+  },
+  {
+    "prompt": "Search both app label and package for notes.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "package_query"
+  },
+  {
+    "prompt": "Check if any installed package contains authenticator.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_query"
+  },
+  {
+    "prompt": "I only need non-system apps. What’s installed?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "Skip the built-in apps and show just the stuff I added.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "List user apps, not Android system packages.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "Can you avoid system apps and just show my installed ones?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "What third-party apps do I have on this phone?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "Exclude the stock apps; list everything else.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "Show only apps I installed myself.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "Ignore system packages and search my apps for mail.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "Find user-installed apps matching game.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "Do a non-system app listing for this device.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "system_filter"
+  },
+  {
+    "prompt": "List the installed apps on my work phone.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Show me the apps on this tablet, not my other device.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Quick voice note style: list all apps installed here.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "What apps are installed on this handset after the restore?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Include system apps and search for anything with print in the name.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Just show user-installed apps that mention cloud.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "¿Qué apps tengo instaladas en este móvil?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Search the installed app list for ride-share stuff like uber or lyft.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Show me every installed application with package details.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "List the apps on this phone and don’t stop at just a couple.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "What’s the complete set of installed applications here?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "Search my app inventory for browser.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "Find any installed apps related to transit.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "Which finance apps are present on this device?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "Do I have an authenticator app installed?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "Show all reader apps on the phone.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "Can you find apps with editor in the name?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "List packages for every installed application.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "detail"
+  },
+  {
+    "prompt": "I can’t remember if the app was called Merlin or Marlin or something like that—search my installed apps for marl.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "There’s some preloaded carrier junk on here too; include system apps when you list everything.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Need a quick count of apps installed, maybe just list them too.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "What app packages are available on this phone for debugging deep links?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I’m hunting for anything with otp in the app name or package.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "natural"
+  },
+  {
+    "prompt": "Search the installed app list for files.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Find apps matching translate.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Any app on here with cast in the title?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you list what’s installed and include the built-in dialer/browser/etc?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Give me every installed app, capped at 40 results.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Show up to 12 apps containing chat.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Limit it to 6 results and search for map.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I want the first 18 installed apps including system packages.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Only return 2 apps if they match wallet.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "What apps with drive are installed? Keep it under 10 results.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Can you search for office and show at most 7 apps?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "List 30 installed apps, user ones only.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Find up to 9 apps whose package or name includes fit.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "Show 4 system-or-user apps that match google.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "I’m pretty sure I installed a tuner app once. Search my apps for tune.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What camera-related apps are on this phone, including stock ones?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Check if there’s anything with ledger in the installed app list.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "I need to know if Zoom is installed before a meeting—can you look?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Find installed apps for scanning documents.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Do I have any launcher apps installed?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "Search my packages for kindle.",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "What’s installed from Meta on this device?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you list all apps because I’m trying to spot bloatware?",
+    "labels": [
+      "list_apps"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  }
+]

@@ -1,0 +1,32 @@
+appId: com.baymax.app
+---
+# Onboarding flow test — verifies first-run wizard
+- launchApp:
+    clearState: true
+# Step 1: Welcome
+- assertVisible: "BAYMAX"
+- assertVisible: "Your AI companion"
+- assertVisible: "Get Started"
+- tapOn: "Get Started"
+
+# Step 2: Provider Setup
+- assertVisible: "Choose how BAYMAX thinks"
+- assertVisible: "Cloud AI"
+- assertVisible: "On-Device AI"
+- tapOn: "Skip"
+
+# Step 3: Model Download
+- assertVisible: "Download a model"
+- tapOn: "Skip for now"
+
+# Step 4: Permissions
+- assertVisible: "Permissions BAYMAX needs"
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+    timeout: 5000
+- tapOn: "Continue"
+
+# Should reach main app
+- assertVisible:
+    id: "voice-screen"

@@ -1,0 +1,26 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - voice
+---
+# HP-022 to HP-028: Voice screen happy path
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Voice
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+# HP-022: Voice screen shows idle state
+- assertVisible:
+    id: "voice-status-text"
+    optional: true
+
+# HP-023: Mic button or listening indicator present
+- assertVisible:
+    id: "mic-button"
+    optional: true

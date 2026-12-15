@@ -1,0 +1,45 @@
+appId: com.baymax.app
+tags:
+  - negative
+  - P3
+  - onboarding
+---
+# NEG-041 to NEG-043: Onboarding edge cases
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+
+# NEG-043: Skip all optional steps
+- assertVisible: "BAYMAX"
+- tapOn: "Get Started"
+- waitForAnimationToEnd
+
+# Skip provider
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+
+# Skip voice
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+
+# Complete permissions
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+- tapOn: "Continue"
+- waitForAnimationToEnd
+
+# Verify app works without provider
+- assertVisible:
+    id: "floating-dock"
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"

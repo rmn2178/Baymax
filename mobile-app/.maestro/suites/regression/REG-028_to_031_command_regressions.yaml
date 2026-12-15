@@ -1,0 +1,54 @@
+appId: com.baymax.app
+tags:
+  - regression
+  - P2
+  - command
+---
+# REG-028 to REG-031: Command Center regressions
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+# REG-028: All empty sections render without crash
+- tapOn: "Active Tasks"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "tasks-empty-state"
+    optional: true
+
+- scrollUntilVisible:
+    element: "Scheduled Jobs"
+    direction: DOWN
+- tapOn: "Scheduled Jobs"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "schedules-empty-state"
+    optional: true
+
+- scrollUntilVisible:
+    element: "Triggers"
+    direction: DOWN
+- tapOn: "Triggers"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "triggers-empty-state"
+    optional: true
+
+# REG-030: Memory stats update after chat
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "memory-stats-panel"
+    optional: true
+
+# REG-029: Pull-to-refresh completes
+- scrollUntilVisible:
+    element: "Command Center"
+    direction: UP

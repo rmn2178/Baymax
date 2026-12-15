@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Generate a QR code for https://example.com.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a QR for my cafe menu PDF at https://oakandfig.com/menu.pdf",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn this link into a scannable square: https://maria.dev/portfolio",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a QR code with the text \"Meet me in the lobby at 7\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a QR image for our event registration page https://tickets.rivernight.io/register",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a QR code people can scan to join our Wi-Fi: WrenGuest / Sunflower88",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please generate a 512 pixel QR from this URL: https://docs.acme.org/start-here",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "qr for my contact card",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "make a qr that opens https://maps.app.goo.gl/8QwR7y2",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Build a QR code image for the flyer that sends people to https://springmarket.example.com/sale.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Encode this string into a QR: otpauth://totp/Acme:hana@acme.io?secret=ABCD1234EFGH5678&issuer=Acme",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you make a QR for my LinkedIn page so I can print it on business cards? https://www.linkedin.com/in/kevin-rui",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want that little black-and-white square that sends people to https://quietharbor.co/newsletter",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Generate a QR code from \"Table 4 feedback form\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a qr png for \"PAY RENT TO APT 3B\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Turn my vCard into a QR so someone can scan and save me: BEGIN:VCARD\\nFN:Leah Morgan\\nTEL:+14155550189\\nEMAIL:leah@pine.studio\\nEND:VCARD",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Create a code for https://forms.gle/AbCdEf123 that I can tape to the front desk.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need a square scan thing for our tip jar payment link https://pay.example.com/tip/beanstalk",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "generate a QR code for https://harborrun.example/signup",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Make a QR from this note so I can send it in chat: locker combo 18-32-11",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please create a 1024 px QR for https://summit-2026.app/checkin",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you generate one of those scannable squares for the app download page? https://play.google.com/store/apps/details?id=com.willow.notes",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make me a QR with \"open mic signup backstage\" in it.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "qr for guest wifi: SSID=LoftGuest;PASS=bricklane2026",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Create a printable QR code linking to https://riverbend.school/lunch-menu/may",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I printed postcards and forgot the scan code part — can you make one that opens https://northstudio.art/book",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a QR image file for \"Seat assignment: balcony row C 14\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn https://cityhalfmarathon.org/results into a QR I can post on the wall.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you make a tiny scannable code for our wedding photo album link? https://photos.app.goo.gl/4MnoPQ",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Encode \"Gate changes will be texted\" as a QR code.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a QR that points to https://status.nimbuscloud.net/",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need something customers can scan at the register to open our review page: https://g.page/r/CafeElm/review",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Create a 300-ish pixel QR for \"room 210 breakfast vouchers\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "make qr from https://tiny.one/kids-camp",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I want to put a scannable code on the memorial program that opens https://remembering-ida.org/story",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Generate a QR image for this package tracking note: ZX-44-991-ALPHA",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you turn this into a QR I can AirDrop around: https://notion.site/team-onboarding-6f9a",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Make a QR code from my RSVP form link, https://forms.office.com/r/weddingApril",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need one of those scan blocks for \"Use side entrance after 6pm\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "qr this: bitcoin:bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh?amount=0.002",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Please make a QR code at 768 px for https://expo.arborlabs.ai/invite/teal-fox",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I’m making a classroom poster and want a scan code that opens the homework folder: https://drive.google.com/drive/folders/1ABCxyz",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you encode this SMS link into a QR? sms:+14155550101?body=I%20am%20here",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a black-and-white code for https://bookings.pureflow.yoga/new-client",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need a scannable square that goes to our GitHub repo https://github.com/cedar-labs/fieldkit",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Generate a QR for \"Emergency contact desk extension 441\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make one for this url pls https://violetroom.fm/live",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Turn the string \"Aisle 7 inventory recount 04-18\" into a QR image.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you create a QR for our donation page? I’m sending the PNG to the printer: https://give.riveraid.org/campaign/spring",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need a QR that opens this deep link: myapp://invite/team/4829",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Please make a shareable QR image from \"Dinner starts at 6:30 behind the barn\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "People keep asking for a scan code to our donation page; can you make one for https://harborhelp.org/give?campaign=may-drive so I can text the image to volunteers?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I’m hanging a sign by the espresso machine and want the code that opens our feedback form, not the full URL pasted out. Link is https://forms.gle/CafeElmFeedback2026",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you make one of those phone-scan squares for a calendar invite? https://calendar.google.com/event?action=TEMPLATE&tmeid=abc123",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a QR to print on table tents that sends people to https://order.toasttab.com/elmstreet/table-service",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Turn this long blob into a QR image so I don’t have to retype it: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIB2kq9S3mLx2wD1cN9examplekey user@laptop",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I need a scan-to-open code for my apartment guest instructions page, https://homes.example.net/unit-4/checkin, sized around 640 px.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you wrap this email address in a QR so people can scan and contact me: press@sunmeadow.org",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make a qr for \"bring the blue crate to dock 2\" and save it as an image",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you generate the square code version of https://aka.ms/remotehelp for a support poster?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I’m putting together welcome bags and want a QR that opens the local guide PDF at https://travels.meadowbay.com/welcome.pdf",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "qr this wifi setup: WIFI:T:WPA;S:StudioGuest;P:CanvasMoon55;;",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Please create a scannable code for https://airtable.com/appAbc123/feedback?view=grid",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a QR image for a memorial slideshow link: https://vimeo.com/showcase/ida-tribute",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Take this string and make it into a QR: INV-2026-04-14-8841-FrontDesk",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just want the kind of code you point your camera at to open https://support.signal.org/hc/en-us/articles/360007059752",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you generate a QR around 1500 pixels for https://cityartsfest.org/program so it still looks clean on a banner?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "make scan code for my playlist https://open.spotify.com/playlist/37i9dQZF1DX0XUsuxWHRQd",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Need a QR someone can scan from a slide deck to get to https://poll.ev/chem101lab",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you create a QR with the text \"If found, call Nina at 415-555-0182\"?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "That little square for https://branch.app.link/invite?code=HELLO42 please",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Turn my class signup URL into something students can scan from the door: https://signupgenius.com/go/10C0D4FA4AB2AA5FCC34-pottery",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "generate qr 2048 px for https://museum.example.org/audio-guide/start",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I have a plain text emergency code \"shelter room B after siren\" and need it embedded in a QR image.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please make the scannable version of https://help.fairwind.app/reset-device so I can add it to the manual.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you turn this Teams meeting link into a QR? https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZXhhbXBsZQ",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make me a qr code img for \"leave package with concierge\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "I’m shipping welcome packets and want a QR that opens our onboarding checklist at https://coda.io/d/new-hire_dExample",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the square code version of this Mastodon profile: https://mastodon.social/@terri",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Encode the phrase \"bring signed waiver to gate B\" as a QR code image file.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I’d like a scan code for https://substack.com/@fieldnotes/post/142 so readers can jump there from print.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "qr for directions link https://maps.apple.com/?q=Golden+Field+Farm",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you make the QR image for this tel link? tel:+14155550909",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need a shareable code for https://rebrand.ly/clinic-checkin, nothing fancy, just the scan image.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put https://wiki.archlinux.org/title/Android_Debug_Bridge into a QR so I can pull it up on another device.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "make qr code from plain text: pantry shelf 3 expires 2026-11-09",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you create a QR that links to our volunteer waiver? https://pdfhost.io/v/waiver-spring-cleanup",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a code people can scan from the back of the booth to see our catalog: https://catalog.luma.tools/summer",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "gen qr pls for https://example.org/r/7h3Kz",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Make a QR with this multiline text: \"Line A pickup\\nWednesday after 4\\nAsk for Jo\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Create a phone-scannable code for our petition page https://actionnetwork.org/forms/save-the-park",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need qr image from mailto:support@hushbox.app?subject=help",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you make a QR code at about 256 px for the URL https://birdcount.app/join/pond-watch?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I’m trying to avoid typing a ridiculously long URL on stage; make a QR for https://conference.example.com/2026/session/quantum-ethics/resources",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Turn \"Storage room keypad reset is Friday\" into a QR image please.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Make a scannable square for https://buy.stripe.com/test_14k8wJ8Example so I can put it on a sign-up sheet.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "create qr for package id PKG-009214-AZ-RETURN",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I want a QR for our public Notion page, https://www.notion.so/acme/Volunteer-FAQ-Example, to print on a clipboard.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "qr this string plz: BEGIN:VEVENT\\nSUMMARY:Choir Rehearsal\\nDTSTART:20260420T190000\\nEND:VEVENT",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can you generate a code for https://boarding.exampleair.com/mobile-pass/XY23Q that passengers can scan from a kiosk sign?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a QR, size 96, for https://tinyurl.com/y4scanme",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Make a QR from the text \"Call building manager before unloading truck\"",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Decode the QR code in /sdcard/Pictures/code.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the QR from this screenshot: /storage/emulated/0/Download/invite_qr.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does the black and white square in /sdcard/DCIM/Camera/IMG_2048.jpg say?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "decode the QR in /sdcard/Download/qr_snap.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you scan the code in /storage/emulated/0/WhatsApp/Media/receipt_qr.png and tell me the text?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read whatever URL is encoded in /sdcard/Download/parking-pass.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Extract the contents of the QR in /sdcard/Pictures/menu_code.webp",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the data from this QR image: /storage/emulated/0/Documents/badge.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What link is hidden in /sdcard/Screenshots/qr_login.png?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please decode the code in /sdcard/Movies/frame_117.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the QR from /storage/emulated/0/Telegram/qr-export-2.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what does this square code say /sdcard/Download/flyer_scan.jpeg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "I saved a photo of a QR in /sdcard/DCIM/Camera/IMG_8801.heic-ish.jpg — can you decode it?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me the text encoded in /storage/emulated/0/Pictures/guest_wifi_qr.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "decode qr from /sdcard/Download/code_512.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you read the QR visible in this image file: /sdcard/Pictures/IMG_receipt_01.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Open the image /storage/emulated/0/Download/tabletop-sign.png and tell me what the QR points to.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "The attached image is saved at /sdcard/Pictures/scan_me.png, please pull the QR contents out of it.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read and decode any QR in /storage/emulated/0/DCIM/Camera/boardingpass.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only need the raw text from /sdcard/Screenshots/2fa_qr.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What’s encoded in /storage/emulated/0/Download/meetup-code.png?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "qr read /sdcard/Pictures/invoice-qr.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "This screenshot has one of those scan squares. Decode it from /sdcard/Pictures/Screenshot_20260414-090112.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please tell me if /storage/emulated/0/Download/sticker.png contains a QR code and what it says.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Extract the website from /sdcard/Android/media/com.slack/files/qr_posted.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "read this qr image pls /sdcard/Download/checkin.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can you decode the square code in /storage/emulated/0/Pictures/IMG_2025_12_18_221100.jpg?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Figure out what /sdcard/Documents/parking_qr.png resolves to.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the contents of the QR from /sdcard/Download/lobby-sign.webp",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Tell me what’s in this code image: /storage/emulated/0/Signal/qr_tmp_9.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "decode the qr in /sdcard/DCIM/Camera/IMG_5120.JPG and just give me the payload",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the scannable square from /storage/emulated/0/Download/restaurant_tablecard.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you pull the encoded text out of /sdcard/Pictures/bus-pass-code.jpg?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What does /storage/emulated/0/Download/qr_for_wifi.png contain?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the QR from /sdcard/Screenshots/login_token.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I snapped a blurry poster yesterday and saved it as /sdcard/DCIM/Camera/IMG_7714.jpg — can you see if there’s a QR and decode it?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Decode /storage/emulated/0/Pictures/qr_event_badge.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Need to know where this code goes: /sdcard/Download/pay-link-qr.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can u read the qr in /sdcard/Pictures/IMG_3030.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "The image at /storage/emulated/0/Documents/vcard-share.png has a QR, please decode it.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Scan /sdcard/Pictures/qr-on-screen.jpg and tell me the exact text it stores.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read whatever scannable code is present in /sdcard/Download/IMG_menu_table_44.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "qr decode pls /storage/emulated/0/Download/tmp-share-44.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "If /sdcard/Movies/pauseframe_qr.jpg contains a QR, what is the embedded data?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please read the code from /storage/emulated/0/Pictures/church-bulletin-qr.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does that matrix-looking square in /sdcard/Screenshots/shop_login.png resolve to?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Decode the QR from /storage/emulated/0/Download/IMG_receipt_crop.png and tell me only the result.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "read file /sdcard/Pictures/festival-pass.png for qr text",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you inspect /storage/emulated/0/Download/code-from-email.jpg for a QR and extract it?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the hidden link from /sdcard/Download/scan-to-order.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Decode this image's QR: /storage/emulated/0/Pictures/IMG-2026-04-14-WA0007.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what url is in /sdcard/Download/rsvp_qr.jpeg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Read the QR off /storage/emulated/0/DCIM/Screenshots/duo-enroll.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Decode the weird square glyph in /sdcard/Pictures/IMG_1188.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Tell me the contents of /storage/emulated/0/Download/conference-checkin-qr.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I saved a QR screenshot as /sdcard/Pictures/tmp_auth_code.png — can you read it before it expires?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "decode qr image /storage/emulated/0/Download/qr_1729.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I’m staring at a screenshot named /sdcard/Screenshots/scan_to_pay_2026-04-14.png and need the payment string out of the QR in it.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you decode the QR from /storage/emulated/0/Download/teacher-handout.jpg? It should be a worksheet link.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the code in /sdcard/Pictures/waiver-sign.png and tell me the URL only.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's inside /storage/emulated/0/Pictures/IMG_qr_4401.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I have a saved image at /sdcard/Download/qr_table_18.jpg — please extract the QR content before I resend it.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Decode the square code from /storage/emulated/0/Signal/Images/no-title-1.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me whether /sdcard/Documents/clinic_checkin.png has a QR code and what it says?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read /storage/emulated/0/DCIM/Camera/IMG_9220.jpg for any QR data.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I screenshotted a login setup code to /sdcard/Pictures/duo_qr_setup.png. Can you decode it?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "pull qr text from /storage/emulated/0/Download/badge-pass-07.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What URL does the code in /sdcard/Pictures/farmstand-sign.jpg open?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Decode /storage/emulated/0/Download/trading-card-back.png if there’s a QR in the corner.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "read qr plz from /sdcard/Screenshots/setupauth.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "I need the text from the QR in /storage/emulated/0/Pictures/wifi-share-guest.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inspect /sdcard/Download/qr-lanyard.jpeg and decode whatever scannable thing is there?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "That checkerboard-ish square in /storage/emulated/0/Pictures/shop-window-code.png — what does it contain?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need the payload from /sdcard/DCIM/Camera/IMG_0042.jpg if it has a QR code.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Decode the image /storage/emulated/0/Download/linktree-qr.webp and tell me where it goes.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what does this qr screenshot point to: /sdcard/Pictures/Screenshot_2026-04-10-18-12-55.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Read the QR from /storage/emulated/0/Download/boarding_group_b.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you get the encoded text out of /sdcard/Pictures/camp-checkin-sign.jpeg?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to decode /storage/emulated/0/Download/qr_from_poster_park_cleanup.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Is there a QR in /sdcard/Download/meeting-room-screen.png, and if so what’s the exact content?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read the code from /storage/emulated/0/Pictures/openhouse_invite.png for me.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "decode hidden link from /sdcard/Download/artwalk-map-qr.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you scan /storage/emulated/0/Documents/folder-share-code.png and return the raw value?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I have /sdcard/Pictures/vcard_qr_screenshot.png from a conference badge; can you read the contact data out of it?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me what the QR in /storage/emulated/0/Download/drive-link-share.jpg contains.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "read img /sdcard/Pictures/qr_foo_99.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What’s the encoded data in /storage/emulated/0/DCIM/Camera/IMG_7007.jpg? It’s probably a QR from a slide.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please decode /sdcard/Download/restaurant_wifi_card.png and tell me the wifi text if that’s what it is.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull the QR result out of /storage/emulated/0/Pictures/donation_box_code.jpg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can u tell me where /sdcard/Pictures/launch-flyer-qr.png goes",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Read the QR in /storage/emulated/0/Download/vendor-badge-oblique.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "very_obscure"
+  },
+  {
+    "prompt": "That weird square at /sdcard/Screenshots/seed_swap_signup.png — decode it.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Need the scan code content from /storage/emulated/0/Download/co-op-join-link.jpeg",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Open /sdcard/Pictures/IMG_2229.jpg and read any QR code visible in the frame.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please decode the QR in /storage/emulated/0/Download/photo-booth-share.png before I print the cards.",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "what does /sdcard/Documents/qr_maybe.png say if anything",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can you inspect /storage/emulated/0/Pictures/library-program-code.jpg and extract the QR payload?",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the little matrix code from /sdcard/Download/onepager_link.png",
+    "labels": [
+      "qr_code"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "obscure"
+  }
+]

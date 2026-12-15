@@ -1,0 +1,37 @@
+appId: com.baymax.app
+tags:
+  - lifecycle
+  - P4
+---
+# LIF-013: Force stop → clean restart
+- launchApp
+- waitForAnimationToEnd
+- assertVisible:
+    id: "floating-dock"
+
+# Force stop
+- stopApp
+# Clean restart
+- launchApp
+- waitForAnimationToEnd
+
+# Verify all screens accessible
+- assertVisible:
+    id: "floating-dock"
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"

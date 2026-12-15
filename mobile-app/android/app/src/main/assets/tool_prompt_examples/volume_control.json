@@ -1,0 +1,1802 @@
+[
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what's my current media volume?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "show me all the phone's volume levels",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "turn the media volume up to 8",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ringtone volume to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "drop notifications down to 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "make the alarm volume 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "mute the music volume",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "how loud is my alarm right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the ringer to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 8",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "i'm walking into a meeting, make the ringtone as low as possible",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "baby's asleep, take notification volume to zero",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the alarm volume to 8 right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "check whether my phone is on silent, vibrate, or normal",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "show ring, media, notification, and alarm levels all at once",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media to 0",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring to 0",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification to 0",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm to 0",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 7 please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "how loud are notifications",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "ringer level?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "media volume?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "alarm volume status",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "notification level rn",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "app_context",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 7 for spotify",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "my text alerts are too loud at night, set notification volume to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ringtone volume to 6 so i stop missing calls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the alarm volume to 8 so i don't sleep through it again",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what are the max and current values for each audio stream",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "give me the current media/ring/notification/alarm volumes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the media stream to 9",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the ring stream to 7",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the notification stream to 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the alarm stream to 8",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 2 and leave alarms alone",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set only the ringtone volume to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set just the notification volume to 4",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "approximate",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume to 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 8 for the podcast in the car",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the ringtone volume to 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what's the current sound setup on this phone",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "show audio levels and current ringer mode",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "is my ringer in vibrate mode right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "check if the phone audio is set to normal or silent",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume level to 5",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume level to 5",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume level to 5",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume level to 5",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "drop media to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "drop ring to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "drop notifications to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "drop alarm to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "app_context",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 7 for the game audio",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "app_context",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume to 5 for calendar reminders",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 2 before bed",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "how high is the ringtone compared with its max",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "i need every stream level listed numerically",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "return current and max volume for all streams",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "colloquial",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 9",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "colloquial",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "silence notification sounds",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "colloquial",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 8",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "colloquial",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume to 0",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "can you tell me how loud everything is before i start the movie",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "before this meeting starts, check all my audio levels",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 0",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ringtone volume to 7",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "notifications are annoying, put them at zero",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "make sure the morning alarm is not muted",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume to 6 so i can hear incoming calls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "read out the current phone sound levels",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what's my phone volume situation",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "need a quick snapshot of audio levels",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 2 for headphones",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume to 5 for work",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 7",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "slang",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume to 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume to 0",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "lemme see all the volume settings",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "how loud's the media stream rn",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notif volume 4",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media vol 9",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume 7 plz",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "alarm vol??",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set musc vol to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set rnger to 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "whats my notifcation volume at",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alram to 8",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "put media on 2 im in the library",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring to 1 because i'm at the dentist",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume to 1 while i'm in class",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 8 before my 5am flight",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "detailed",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "can you get the current media, ringtone, notification, and alarm levels plus the ringer mode",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the ringtone stream to 1 so calls don't embarrass me in the waiting room",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "app_context",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 7 for this podcast app",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "app_context",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 2 because netflix is too loud",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume to 5 so reminder sounds are louder",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what's the alarm currently set to out of its max",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "is the ring volume muted or just low",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "show me whether the phone ringer is silent, vibrate, or normal",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media to 1 for bedtime listening",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "make the ringer 7 so i stop missing delivery calls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "take notifications up to 6 for on-call tonight",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "alarm to 9 tomorrow's important",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "all volume levels please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "full audio status",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "ringer mode and stream levels",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set only the media channel to 7",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set only the alarm volume to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what level is the media stream at right this second",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the ringtone to 1 but keep it on",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "approximate",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume to 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "approximate",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the alarm volume to 7",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to zero for now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "could you set the media output to 2 for me",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "would you mind checking all the audio streams",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "please set ring volume to 4",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "please set notification volume to 4",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "please set alarm volume to 4",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "please set media volume to 4",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "my mom keeps calling and i can't hear it, set ring volume to 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "app_context",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "discord pings are too loud, set notification volume to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "spotify is too quiet, set media volume to 7",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ringtone volume to 2 for the office",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what are my current sound levels across the board",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "show exact current and max audio values",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 6 for the bluetooth speaker",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume to 1 because the baby monitor already has me on edge",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume to 0 please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 2, it's been scaring me awake",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 7, this song slaps",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what's the ring volume now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what's the notification volume now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what's the media volume now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what's the alarm volume now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the ring level to 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "app_context",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "drop media volume because instagram reels are yelling at me",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 7 right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "check all sound streams before i hand this phone to my kid",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "take a peek at the current audio configuration",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "music is too loud in my earbuds, set media volume to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "turn notifcations down to 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "typo",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "cn u chk my volume lvls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring louder pls asap to 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "noisy",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm quieter pls to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media sound to 6 out of whatever max is",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the ring volume to 6 asap",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the alarm volume to 2 please",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm sound to 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "i'm about to watch a video, set media volume to 6 first",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "are my alerts muted",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "check the phone's ringer mode and volumes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ringtone volume to 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what does the device have each stream set to",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "can i get a volume readout",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "colloquial",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "colloquial",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the alarm to 8, i need it extra loud",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "colloquial",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notifications to level 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume to 1 please, i'm in church",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "app_context",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 6 for maps voice directions",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 2 right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what's the current ringer mode",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "tell me if i'm on vibrate",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media to 9",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring to 7",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification to 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm to 8",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "drop media to level 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring to 6",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification to 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "easy",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm to 7",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 1, i'm next to someone sleeping",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume to 5 because i'm waiting on a two-factor code",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "give me the current volume breakdown",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the audio level for alarms to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the audio level for media to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the audio level for ring to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the audio level for notification to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "my phone keeps startling me with pings, set notification volume to 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "i need a louder wake-up sound, set alarm volume to 7",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "how loud is everything including ringer mode",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set volume for media stream to zero",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set volume for notification stream to zero",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "query current stream volumes",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "very_obscure",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "report audio manager stream levels",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "what are the current and max values on each available audio stream",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set media volume to 2 before this call",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring volume to 6 before i miss another package delivery",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "volume check before bed",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set alarm volume to 2 because my partner's off tomorrow",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "conversational",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set the ringtone to volume 2",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set notification volume to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "question",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "is media volume maxed out right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "hard",
+    "style": "noisy",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "ring vol state and mode",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "lower the media stream to 2 and leave everything else alone",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "volume_control"
+    ],
+    "prompt": "set ring to 2 for the library",
+    "split": "single_tool"
+  }
+]

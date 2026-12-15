@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Set an alarm for 7am.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Wake me up at 6:30 tomorrow morning.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Alarm at 05:45.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I have a flight at 8, get me up by 5.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "My 9 AM standup is tomorrow, set an alarm for 7:45.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Ring me at quarter past six tomorrow.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set alarm 14:00.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I can't miss this interview — wake me at 7:15 sharp.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set my phone alarm for 4:30.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm heading to bed — set a 6 AM alarm.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Alarm me for sunrise prayer at 5:20.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Schedule the phone to scream at me at 6 tomorrow.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need to catch the first train, get me up at 5:50.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set a morning bell for 7 with the label \"gym\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "New alarm, half past seven.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tomorrow is a heavy day — wake me at 6 not a minute later.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please program the alarm clock for 8 AM.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Create a wakeup for 10:30, I'm sleeping in.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I keep oversleeping, set a backup alarm at 6:45.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set a 7 AM alarm so I don't snooze through it.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need an alarm for 04:10.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you set my phone alarm to 23:15 for my medication?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wake me at 00:30, I just need a short nap.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set an alarm for noon.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Please do 12:01 AM, label it \"submit taxes\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Alarm for 18:40 called \"pick up Maya\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Buzz me at 5 in the morning with the label airport.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set one for 21:45 so I don't miss the match kickoff.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you make an alarm for 07:00 named meds?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need my usual 6:05 wake-up.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Tomorrow, set an alarm for 5:55 and call it \"train\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Put in an alarm for 8:35 labeled dentist.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set alarm 03:33.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Wake me at 11:59 pm.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Give me a 9:10 alarm, message \"call mom\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please add an alarm for 13:00.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Could you set one for 2:17 tonight?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Get me up at 7 tomorrow for leg day.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I want the phone ringing at 6:12.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set an alarm for 16:25 with the note school run.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to be out the door by 8, alarm for 6:50.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wake me before Fajr, set 05:12.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set my morning alarm to 7:30 and call it \"gym\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please schedule an 8:45 alarm for the visa appointment.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I have to join a deployment call at 02:00, wake me at 1:35.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Alarm 19:05 labeled water plants.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you put a wake-up alarm at 5:07?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Set one for 06:00 called run club.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need an alarm at 22:20 for my injection.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set alarm for 4:44, just because I keep waking up paranoid.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "wake me 630 tmw",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "set alram 7:05 for gym",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "i gotta be up by 5 pls set an alarm for 4:50",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "alarm 0540 airport",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "tmrw 8am dentist don't let me miss it",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "put an alrm for 14 30",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "need wakeup @ 6ish... no 6:10 actually",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set my ohone alarm for 7",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "can u do 05:00 label prayer",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pls set 23:00 alarm called feed starter",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "I need something to wake me at six-thirty.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Half past five tomorrow, please.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Quarter to seven alarm.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Set a bell for ten after four.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wake me at five to eight.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you do an alarm for twenty-two hundred?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Set one for oh six hundred, label PT.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need a 17 hundred alarm for the school pickup.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please set my 00:05 alarm for the New Year stream.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wake me at 12:30 in the afternoon.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I promised Noor I'd call before her exam — alarm me for 7:40.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tomorrow's garbage pickup is early; set an alarm for 6:15.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I have sourdough to check at 1:20 AM, make me an alarm.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set an alarm for 5:45 and name it \"take antibiotics\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you create a 6:55 wake-up called \"school lunch\"?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need an alarm at 20:10 for insulin.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please set the phone clock to ring at 09:25.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Tomorrow morning is chaos, give me an alarm at 5:35.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Wake me up at 7:00 for the parcel delivery.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Alarm for 15:30 with the label \"parent-teacher call\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set a 4 AM alarm for suhoor.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to log into the ticket sale right at 8, wake me at 7:25.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you set an alarm for 6:48 called \"backup wakeup\"?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Make it 5:58. I know it's weird.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Set an alarm for 10:10 because symmetry calms me down.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tomorrow's hike starts stupid early — ring me at 4:50.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Put me on a 6:22 alarm, label: dog meds.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need an alarm at 18:05 so I stop working and leave.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set one for 07:14, that's when the coffee should be done.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you wake me at 8:03? I know that's oddly specific.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please create an alarm for 21:00 named \"take bins out\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Alarm for 11:11, no label.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a phone alarm at 3:50 for the red-eye check-in.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set an alarm for 6:40 with message \"presentation day\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I have court tomorrow morning, wake me at 5:30.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Buzz at 7:32, label it \"Lina airport\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "My kid's fever medicine is due at 2:00 AM, set an alarm.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Schedule 05:25 and call it \"bake croissants\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please set alarm for 13:45; I'm not napping past lunch again.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need a 6:16 alarm for birdwatching.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wake me up at 04:45 for the eclipse.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set alarm 20:30 label 'call Abuelo'.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you put a wake-up at 7:27 tomorrow?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Alarm at 9 with label payroll.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set one for 18:18 and call it stretch.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I start fasting tomorrow, set a 4:12 AM alarm.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Put an alarm on for 5:03 so I can beat traffic.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to catch the ferry; wake me at 5:15.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set my alarm for 6:00, message \"don't snooze\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "please set an alarm for 00:01 called birthday text",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Alarm for 23:59, I need to submit before midnight.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you set 12:45 PM as an alarm named lunch break?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need a 7:50 alarm for the plumber visit.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set a wake-up for 8:20 labeled \"vet\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tomorrow, make the alarm 05:47 for dawn photos.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Let's do 6:36 with the label \"pack lunch\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wake me at 1:15, I have to move the laundry.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set alarm 17:40 for school pickup.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need 06:09 called \"take thyroid pill\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Phone alarm for 4:58 tomorrow, please.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Could you schedule an alarm at 7:41 for orientation day?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want an 8:08 alarm because the train is at 8:42.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set an alarm for 22:45 labeled \"lock the shop\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wake me up tomorrow at 5:28 for the temple visit.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you add a 16:10 alarm, message \"pick up prescription\"?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need the alarm clock set for 6:01 AM.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Make me an alarm for 14:55 named \"school form\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set 19:30, label date night.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Alarm for 5:31 with note \"run before heat\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set a 07:45 alarm called \"budget review\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a 3 AM alarm for stargazing.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Wake me at 6:18; that's the last safe snooze.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you set 08:12 for the vaccine appointment?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "set alarm for 7 tmrw morning",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "alrm 6 45 label jog",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "need wakeup 4:9?? no 4:09",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pls do 7.30 for standup",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "make phone yell at me 0555 airport lol",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "put wake thing 10:05 'call nani'",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "tmr 6:52 school bus",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "set a one-off bell 18 07 meds",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I overslept twice this week; please set an alarm for 6:14 and call it \"seriously get up\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'm baking macarons and need to check the oven at 15:08, set an alarm.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you ring me at 5:42 tomorrow so I can beat the line at the passport office?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to wake up before my roommate steals the bathroom — 6:26 alarm please.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Set an alarm for 7:17 with the label \"first interview\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tomorrow's road trip starts at dawn, so wake me at 4:36.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Put a 21:12 alarm called \"send invoice\" on my phone.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I have to water the rooftop plants at sunset-ish, set 18:52.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Make an alarm for 00:40 so I can join the game launch.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you set 11:20 as an alarm with message \"join webinar\"?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wake me at 6:24 for the community run.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need an alarm for 5:08 tomorrow, label it \"cat meds\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please set my clock for 07:33, I'm trying a new commute.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I have to call the embassy the second they open, alarm for 8:50.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set an alarm at 13:12 called \"flip the roast\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need to wake up at 4:27 for a moonlit hike.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Schedule 22:02 with label \"take bread out\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you make the phone ring at 6:43? That's my realistic wake-up time.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Tomorrow morning, set 5:38 for the fish market.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Alarm for 9:05 labelled office hours.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Create a 17:17 alarm named \"leave for recital\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wake me up at 12:10 PM; jet lag is wrecking me.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Put an alarm at 7:58 so I don't miss homeroom duty.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set 20:44 and call it \"medicine round 2\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the phone to buzz at 6:11 for sunrise photos.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you schedule an 03:45 alarm for the meteor shower?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Please add an alarm for 18:28 named \"pick up cake\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need a 5:24 wake-up because my bus is absurdly early.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set the alarm for 14:14. No reason, I just like it.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Ring me at 7:04 tomorrow for civics class.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Alarm 16:45 called \"switch the laundry\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you wake me at 8:27 for the notary appointment?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Do a 6:57 alarm labeled \"drop Sam at station\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Set one for 19:48 so I remember choir practice.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a midnight-plus-ten alarm, 00:10, for the ticket drop.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please set alarm at 5:18 for beach cleanup.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Tomorrow, set an alarm for 6:29 labeled \"exam day\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "My presentation starts at 9 but I need a calm morning; wake me at 5:52.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set an alarm for 22:58 with message \"backup your laptop\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you put a 7:39 alarm called \"blood test\"?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need to be online for the Tokyo meeting, so set 04:55.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Alarm me at 6:07 for the bakery queue.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please create a 15:41 alarm named \"pick up Asha\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Wake me at 5:46 tomorrow; market opens at six.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Set alarm 18:33 label \"feed sourdough\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need an 08:40 alarm with the note \"DMV\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you schedule an alarm at 7:21 for the movers?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Put a wake-up on for 6:34, label it \"donation run\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tomorrow morning I need out of bed by 5:06, please set an alarm.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Set the phone alarm for 21:35 called \"call Dad in Manila\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do 04:32 and label it \"suhoor backup\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need alarm at 10:55 for the landlord inspection.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Wake me at 6:13 with message \"passport appointment\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please set 17:26 as an alarm named \"leave office now\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I need an alarm for 7:46 because the pediatrician squeezed us in.",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you ring at 23:20 so I take the last antibiotics dose?",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Set 05:41 and call it \"mountain day\".",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "put alrm 6:02 gym backup",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  },
+  {
+    "prompt": "tmrw wake me 4:51 ferry",
+    "labels": [
+      "set_alarm"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "typo"
+  }
+]

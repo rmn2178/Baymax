@@ -1,0 +1,6 @@
+appId: com.baymax.app
+---
+# Placeholder — call simulation done via shell before this step
+# Wait for the call trigger to be processed
+- waitForAnimationToEnd:
+    timeout: 3000

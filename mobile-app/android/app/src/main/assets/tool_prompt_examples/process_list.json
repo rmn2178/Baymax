@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "List running processes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me what's running right now on this phone.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "running apps",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "task list",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "ps aux for my phone",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "command"
+  },
+  {
+    "prompt": "Give me a task manager view of the device.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which apps are currently alive?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show active processes and memory use.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's running in the background?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "Top 20 processes by importance.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "List all app processes with PID and RAM.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you dump the running process table?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a quick snapshot of live Android processes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show current processes on the handset.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the process list for this device.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me which apps are open behind the scenes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What processes does Android think are running?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the active app/process inventory.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the list of running apps with memory.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Enumerate live processes on the phone.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "My phone feels sluggish, so show me the running processes with memory usage.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "The handset is getting hot in my pocket; I want a process snapshot before I reboot.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Battery drain has been awful today. List the apps that are still running in the background.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Something is chewing RAM on this tablet. Show the active process list.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "After I hit clear all, what app processes are still alive?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "What stayed resident in memory after I closed everything?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I think a background service is stuck. Can you show the current running apps and their RAM?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "The phone feels choppy after the update; what's actually running now?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me the live app processes so I can check for memory pressure.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Before I restart this device, give me a snapshot of everything currently live.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "The launcher keeps redrawing. I need to see what processes are active.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Which apps are hanging around in cache right now?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can I see foreground apps versus cached ones at the moment?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "It was warm when I picked it up off the desk. What had been running?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need a RAM-focused task list because the phone is lagging.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Show me what survived after I swiped recent apps away.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "The device is low on free RAM; list the processes currently sitting there.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Give me a process inventory with memory PSS so I can debug a slowdown.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want to see whether too many cached apps are piling up.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Give me an htop-like snapshot of app activity on Android.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Is Spotify still running even though I closed it? Show the process list.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Check whether Google Maps left a process behind after navigation ended.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "I think Instagram is still alive in the background. Can you show active processes?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Did WhatsApp keep anything running after I cleared recents?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Show the current process list so I can see whether YouTube is still resident.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Need to know if Slack is still hanging around in memory.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Can you tell me whether Chrome has a live process right now and what else is running too?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "See if Telegram is still active after I thought I closed it.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "I just stopped a workout app; show me which app processes are still alive.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Did the Camera app leave a process behind after recording video?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "I want to check whether Gmail is still running in the background.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Show active processes because I suspect TikTok is still hanging around.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "After using Android Auto, list the live app processes on the device.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Is Netflix still resident even though playback ended a while ago?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Please show the process list so I can check whether Discord is still alive.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "I ended an Uber trip a while back; what app processes are still running?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Need to verify whether Fitbit left any background process active.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Did the music app stay alive after I paused it and locked the screen?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "I closed Chrome tabs, but is the Chrome app process still there?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Can you show whether Maps and Spotify are both still running right now?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_specific"
+  },
+  {
+    "prompt": "Show app processes with PID, UID, importance, and memory usage.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the running processes sorted by importance level.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "List active apps and include their process IDs and RAM in MB.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Which processes are marked foreground, visible, service, or cached right now?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Dump the current running-app table with importance values.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Give me the process names and PIDs for everything Android says is alive.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show the active processes with memory PSS in KB if available.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "List the current app processes and label each as foreground, service, cached, or background.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want a live snapshot of processName, pid, uid, and memory footprint.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you return the running app list with importance labels attached?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me the current foreground-service apps on the device.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What processes are in the cached bucket right now?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the apps Android reports as running, even if they're only cached.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Surface the active processes with both raw importance value and readable importance label.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please list app processes and how much PSS memory each one is using.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get me the currently running processes with enough detail for a bug ticket.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show the process roster and include PID plus approximate RAM for each entry.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "I want the live process set the OS is tracking at this instant.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Return a process inventory for the device, sorted in importance order.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me which app processes are foreground versus cached without hiding the rest.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show the top 5 running processes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Only give me the top 10 active apps by importance.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "List 15 running processes with memory usage.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I just need the first 3 active processes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Return 25 currently running app processes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show me the top 50 if there are that many.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give me 8 processes, highest importance first.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the first 12 live processes and their PIDs.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show only 6 entries from the running app list.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Grab the top 30 processes with RAM in MB.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "List 20 active apps, task-manager style.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you return a small process snapshot, maybe 4 rows?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Limit the process list to 9 items.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need ten live processes, nothing more.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show a short list: top 2 running apps.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give me 18 active processes with importance labels.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull the first 40 running processes if available.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Show 7 process entries so I can screenshot them for support.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Cap the process output at 14 rows and include memory.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you make it a 1-process snapshot, just the top entry?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open the Android equivalent of Task Manager and show me the Processes view.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I want the phone version of a quick tasklist command.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Grab a support-friendly snapshot of what apps are live right now.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "I'm about to file a bug report; show current processes with memory first.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "Please provide a point-in-time inventory of running app processes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Capture the current process landscape on the device for incident notes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Could you summarize the active app processes on this handset?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Give me the Android version of checking Task Manager > Processes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "analogy"
+  },
+  {
+    "prompt": "I need a screenshotable process list for tech support.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "Show the current process table before I collect a bugreport.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Before I hand the phone to IT, list the running apps and memory usage.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "Return a support-ready process inventory with PIDs and RAM values.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Think tiny process explorer for Android; that's what I need right now.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "QA asked for a snapshot of live processes while the issue is happening.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "Please enumerate the running applications on this device.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "I need a current process roster suitable for attaching to a ticket.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Show me the active apps so I can send the screenshot to support chat.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "Get me the process list before I trigger another reproduction step.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Provide the current running-process view for this handset.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "I need something like top or htop, but just for Android app processes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "analogy"
+  },
+  {
+    "prompt": "What processes are still alive after the screen has been off all night?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "I left the phone idle on the desk for hours; show what apps are still running.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "After a long Bluetooth session, list the processes currently active.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "Show me what app processes are alive after I stopped casting to the TV.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "What survived after I ended navigation and music playback?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "List current processes after the app switched from foreground to background.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "I just finished a video call; what app processes are still there?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "After disconnecting my earbuds, can you show the live process list?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "What is still running after I stopped recording video?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "I toggled airplane mode a few times; show the active app processes now.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "After a crash loop report, I want to see the current process set.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "Show current running apps after I left the phone charging overnight.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "I switched users and came back; what processes are active now?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "After turning off battery saver, list the apps still running.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "Show me the process list after I used hotspot for a while.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "I just came back from Android Auto; what app processes are alive now?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "What apps are still live after I ended a screen recording session?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "I left navigation, music, and messaging open together; show the active processes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "The phone has been in my pocket for an hour; give me the current process snapshot.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "scenario"
+  },
+  {
+    "prompt": "Show what the system still considers running after I hit clear all twice.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "wats runnin on my phone rn",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show bg procs plz",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "task mgr view??",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "which app is eatin my ram",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "ps for android phone",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need pid + mem for live apps asap",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "what still runing after clear all",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "top 10 procs by imporance",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "ram hogs rn",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "running apps w/ mb pls",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "phone slow af whats running",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show cached/fg/service apps",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "need a lil htop-ish snapshot",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "background stuff still alive?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "which proc is killin battery lately",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "list active apps n pids",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "android proc dump pls",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show me everythin thats live b4 reboot",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "what app processses are up rn",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "mem usage by running app??",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "can u do tasklist on this handset",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "who's sitting in cache rn",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "need process snapsh0t for support",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "whats foreground vs cached atm",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "gimme top 5 live procs",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "slang"
+  },
+  {
+    "prompt": "still got zombie proc or nah",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "list whats active behind the scenes pls",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "phone hot in pocket; what kept running",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "task list but for my galaxy",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "brand_specific"
+  },
+  {
+    "prompt": "show current app pids + ram use",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "need proccess list",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "what processs is most important rn",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "bg servcies active?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "top ram eaters on device plz",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "running stuff after i swiped em all away",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "show all dem active apps",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "what's chewin mem on here",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "slang"
+  },
+  {
+    "prompt": "proc list w importance labels",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shorthand"
+  },
+  {
+    "prompt": "is maps hanging around still? check live apps",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is spotify still runnin? list procs",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Can you tell me whether com.google.android.gms is one of the live processes right now?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Show the process list so I can check for com.android.systemui.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "Is com.android.chrome currently in the running-app list?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "List live processes and include package-style names like com.whatsapp if present.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "package_name"
+  },
+  {
+    "prompt": "I need the current process roster before filing an ANR ticket.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What user-space app processes are visible to Android right now?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please surface the running process names, pid values, and approximate RAM footprint.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Could you summarize the current process landscape on the device?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "I just want a clean list of what's live, like a tiny on-device process explorer.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "analogy"
+  },
+  {
+    "prompt": "Show me whether there are many cached apps piling up in memory.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "question"
+  },
+  {
+    "prompt": "Need to see the live process stack after a crash-loop report came in.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "What does the phone's process table look like at the moment?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get the current running-app snapshot so I can compare it with one from yesterday.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "scenario"
+  },
+  {
+    "prompt": "I'm debugging a memory complaint from a tester; list active app processes with RAM use.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show the processes that Android reports as running, even if they're cached.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you enumerate live apps on the device in importance order?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "I need a point-in-time inventory of running app processes for incident notes.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Which process names are live right this second on the handset?",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Give me a process listing with enough detail to spot foreground-service apps.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me the active apps right now, especially anything not truly closed.",
+    "labels": [
+      "process_list"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  }
+]

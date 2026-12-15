@@ -1,0 +1,10 @@
+appId: com.baymax.app
+---
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 3000
+- tapOn:
+    id: chat-send-button
+- waitForAnimationToEnd:
+    timeout: 3000

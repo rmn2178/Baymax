@@ -1,0 +1,36 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - integrations
+---
+# HP-127 to HP-175: Integrations & Channels happy path
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Config → How BAYMAX Connects
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+
+# HP-157: Channel tiles grid
+- scrollUntilVisible:
+    element: "How BAYMAX Connects"
+    direction: DOWN
+- tapOn: "How BAYMAX Connects"
+- waitForAnimationToEnd
+
+# Verify channel tiles are present
+- assertVisible: "Telegram"
+  optional: true
+- assertVisible: "Discord"
+  optional: true
+- assertVisible: "Slack"
+  optional: true
+
+# HP-158: Channel tile expand (tap Telegram)
+- tapOn: "Telegram"
+  optional: true
+- waitForAnimationToEnd

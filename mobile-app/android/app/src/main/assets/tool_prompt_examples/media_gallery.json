@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "show photos",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Show me my most recent photos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "What are the biggest video files on my phone?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need to free up space, what are the largest photos?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "What are my oldest-looking filenames? actually just sort by name.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you enumerate media items with name, path, size, and date?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please show nine recent media items.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "What did I shoot recently?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Which clips are the fattest files on this device?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "What's sitting in MediaStore right now?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "shw my recnt photos",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "list videos",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "List the videos in my gallery.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you browse the phone gallery for me?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "question"
+  },
+  {
+    "prompt": "I just recorded something, show my newest videos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Keep it to 25 photos, newest first.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Return seven clips A through Z.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "Sixteen pictures, alphabetical please.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I'm looking for the latest camera roll entries.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the freshest images saved locally.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "Find the biggest images on the handset.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "lsit vids in gallery",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Load my gallery contents.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Browse my camera roll.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which photos were added most recently?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Display media ordered by size so I can clean up storage.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Just show a handful of recent videos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Surface pictures by size descending.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please surface my local gallery contents as a list.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you list local media assets by size?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "camra roll newest pls",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Pull my mixed gallery feed.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Give me the 10 newest photos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which video files are taking up the most storage?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Let me browse my saved photos from this device.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Put the gallery in A-to-Z order for me.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Surface videos by date descending.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "I need the gallery ordered by name, please.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Show me recent files from the gallery index.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "bigest photo files on phone",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Just the latest photo, please.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Sort my gallery by file size.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I see filenames, paths, and sizes for my photos?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the biggest photos first, I'm deleting stuff.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me mixed media by filename ascending.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please bring up my videos alphabetically.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Return image entries from the gallery provider.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "need last 10 vidoes",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Only the two freshest videos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Show me the newest photos and videos on this device.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which gallery items have the biggest file sizes?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the biggest videos first, my storage is dying.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need an alphabetical snapshot of gallery filenames.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please sort my camera roll by file name, not by date.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Return video entries from the gallery provider with durations.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "gallery by sze pls",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Only four recent photos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Pull up a list of the latest 20 videos by date.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What was added to the gallery last?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me recent stuff from my camera roll, not just photos maybe videos too.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Provide a size-sorted snapshot of local video files.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Please inspect my gallery and list the latest captures.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Can you inspect the media index and list recent assets?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "sort imagse by name",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Need 14 big images first.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Grab the last 5 clips I recorded.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What clips do I have saved on this device?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want to know which recordings are the largest.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "List the newest gallery items with their file details.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Enumerate the latest handset photos with paths.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "show medai on device",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Browse the mixed gallery on my phone.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What pictures do I have saved on this device?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I took a few pics earlier; show me the newest three.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me a filename-sorted image list from the phone.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "List the newest image records visible to the phone gallery.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "newst gallery items plz",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open my gallery and show only images.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you pull fifteen recent gallery items, largest first?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Bring up a dozen clips alphabetically.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me a date-sorted video list from the phone.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Pull recent files from the phone's local media store.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "what vids are hogging space",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Open my gallery and show only videos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you browse some local pictures for me, newest first?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need 60 recent gallery entries.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me a size-sorted mixed-media list from the phone.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "formal"
+  },
+  {
+    "prompt": "Can you fetch media metadata from my phone gallery?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "pull 5 latest clips asap",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show both photos and videos together.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you give me a text view of my camera roll?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need the last few photos, maybe five or so.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Interrogate the handset's media index and return the latest image entries.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "gallery files w/ paths pls",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Alphabetize my gallery items.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the newest thing in the gallery?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a quick list of recent clips with their runtimes.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Query local gallery assets and rank them by byte size.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "show both fotos + vids",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Sort the camera roll by date.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I get the phone's photos listed newest first?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Let me see recent media with exact paths.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Surface video artifacts from device storage, newest first.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "need media invntory",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Sort my images by size, biggest first.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you check the gallery and pull recent images?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want the newest mixed media, not thumbnails.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "which photos are newesttt",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Sort my videos by name.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you browse recent device media for me while I look for a file?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me gallery items with file sizes so I can prune them.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "alpha sort my gallery stuff",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show the path and timestamp for the newest images.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which media entries were added most recently?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need a storage-first view of my camera roll.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "phone gallery recent stuff?",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "List recent gallery files with names and sizes.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just want the local gallery as plain text.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "largest vids first im out of space",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show me recent items from my gallery.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the fattest gallery files so I can delete a few.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "show local photo files only",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Bring up my recent camera roll items.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need recent gallery entries because I just transferred some files.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "want clip durations too",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please list my recent images with their file paths.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to confirm my clips saved; show the latest videos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "camera roll a-z",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show me video entries with duration and size.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need recent pictures with their file details.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "sort by date newest at top ok",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Display photos ordered A to Z.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Order my gallery by file size so the worst offenders are first.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "whats in mediastore",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Display videos ordered newest to oldest.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the latest image file paths for a backup check.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "recent imgs w timestamps",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show the newest 20 things in my media gallery.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the newest mixed gallery entries with file sizes.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "show 20 newest media thingies",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Browse the gallery and pull recent items.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need recent local photos before I upload anything.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show me what images are stored locally.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the biggest recordings before I clear storage.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show me what videos are stored locally.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show recent media with dates and file sizes.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the gallery contents sorted alphabetically.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the most recent media entries and include their paths.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the latest media and tell me how big each file is.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a plain list of gallery items with timestamps.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the most recent files from the gallery, whether photo or video.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the media gallery and sort by date.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the media gallery and sort by name.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the media gallery and sort by size.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need eight pictures in A-to-Z order.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show thirty of the newest media entries.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want 40 recent gallery items arranged by size.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show six images sorted by filename.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull 18 recent videos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me 50 mixed gallery entries in name order.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Put the 10 largest clips at the top.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch five of the largest gallery files.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show as many as 100 recent photos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the single newest video.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Surface 22 recent media entries.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull 11 videos and order them by size.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List 13 images sorted by name.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show 21 gallery items in alphabetical order.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get 17 recent photos.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Load 28 gallery files with the biggest ones first.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring me 32 videos sorted by filename.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show up to 75 images with the largest first.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull 90 media items and sort them by name.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the photo files that are eating storage.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need filenames for the newest pictures.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the latest videos and include duration.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List my recorded clips with runtimes and sizes.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Sort local photos by filename.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Sort local videos by file size.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me media names, paths, and timestamps.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull up the newest shots from this phone.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring me my recent recordings.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show recent images with the storage path next to each one.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List recent videos with how long they are.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the newest photos from device storage.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show gallery items in the order they were added.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List photo paths from the newest captures.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open the media list and sort it A through Z.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Browse local media and sort by size for cleanup.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show only image files from the gallery.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show only video files from the gallery.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Mix photos and videos together and sort by date.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Mix photos and videos together and sort by name.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Mix photos and videos together and sort by size.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me image names and paths from the gallery.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me video names, paths, sizes, and durations.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the latest video file paths and durations.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring up local gallery media in a compact list.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a list of photos from the gallery, alphabetically.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a list of videos from the gallery, sorted by size.",
+    "labels": [
+      "media_gallery"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

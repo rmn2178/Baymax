@@ -1,0 +1,28 @@
+appId: com.baymax.app
+tags:
+  - config-e2e
+  - P2
+  - voice
+---
+# CFG-014 to CFG-017: Voice config (STT/TTS) E2E
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# Navigate to Speaks & Listens
+- scrollUntilVisible:
+    element: "Speaks"
+    direction: DOWN
+- tapOn: "Speaks"
+  optional: true
+- waitForAnimationToEnd
+
+# CFG-014: STT engine option visible
+- assertVisible: "SPEECH-TO-TEXT"
+  optional: true
+
+# CFG-016: TTS engine option visible
+- assertVisible: "TEXT-TO-SPEECH"
+  optional: true

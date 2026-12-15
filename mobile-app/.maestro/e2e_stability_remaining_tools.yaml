@@ -1,0 +1,83 @@
+appId: com.baymax.app
+name: "Remaining tools — files, volume, brightness, storage"
+---
+
+- launchApp:
+    clearState: false
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# ════════════════════════════════════════
+# 1. Files
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "List files in my Downloads folder"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# 2. Volume
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What is my current volume level?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# 3. Brightness
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "How bright is my screen right now?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# 4. Storage
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "How much free disk space do I have?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# GLOBAL — no garbage
+# ════════════════════════════════════════
+- assertNotVisible:
+    text: "<|tool_call_end|>"
+- assertNotVisible:
+    text: "[{'type'"
+- assertNotVisible:
+    text: "BadRequestError"

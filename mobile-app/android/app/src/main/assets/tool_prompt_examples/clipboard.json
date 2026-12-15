@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "what's on my clipboard right now",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "read the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "clipboard?",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "what did I copy a second ago",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "show me the last thing I copied",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "paste buffer contents please",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "can you check whether my clipboard has anything in it",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "tell me what's sitting in the copy buffer",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I copied something but got distracted, what is it",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "grab whatever text is currently copied and read it back",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "did I already copy the tracking number or not",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "please show the current clipboard text",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "formal"
+  },
+  {
+    "prompt": "what's in my pasteboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "synonym"
+  },
+  {
+    "prompt": "read back the thing I copied before switching apps",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I lost the copied code, can you pull it from the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "helpful"
+  },
+  {
+    "prompt": "check the clipboard and tell me if it's empty",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what text do I have copied right now",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "read my clipboard out loud to me mentally lol",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "playful"
+  },
+  {
+    "prompt": "can you see what I copied from Slack",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "show clipboard contents if there are any",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what was the last copied item",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "lemme know what's on the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "clipboard contents rn",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "did the email address make it onto the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the copied text I had a minute ago",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "please inspect the clipboard for me",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "tell me whether the clipboard is empty or has text",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "what exactly is in the clipboard at the moment",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "I copied a confirmation code from Messages, what's there now",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile_context"
+  },
+  {
+    "prompt": "read the copied content from the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you fetch the current clipboard content",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "what's the clipboard holding",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "show me whatever is ready to paste",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I wanna know what I just copied",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "did I copy the Zoom link already? read clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mixed"
+  },
+  {
+    "prompt": "if the clipboard has text, tell me what it says",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "peek at my clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "open the clipboard mentally and show me the text",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "quirky"
+  },
+  {
+    "prompt": "what's copied on this phone right now",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "device_context"
+  },
+  {
+    "prompt": "I hit copy but forgot what it was, can you check",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show the current clipboard text exactly",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "clipboard status please, empty or not and what's inside",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "specific"
+  },
+  {
+    "prompt": "what was in the copy buffer after I copied from Chrome",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "tell me the contents of the paste buffer before I overwrite it",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "can u read my clibpoard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "wats on the clipboard rn",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "whatd i just copy",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "plz show copied txt",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "read clipbord content",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "is there anything in clipboard or nah",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "casual"
+  },
+  {
+    "prompt": "before I paste into the bank app, what is currently copied",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "I think the clipboard content is odd, can you tell me what's copied",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "what does the clipboard contain after that copy action",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "please tell me the copied value that's on my clipboard right now",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "approximate"
+  },
+  {
+    "prompt": "the thing I copied from the OTP screen, read it back",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile_context"
+  },
+  {
+    "prompt": "did the coupon code get copied, what's on clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping_context"
+  },
+  {
+    "prompt": "can you pull the clipboard text so I can verify it",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "practical"
+  },
+  {
+    "prompt": "show me the clipboard text too if there is any",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "tell me what the clipboard says, unless it's empty",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "I copied a URL, what is it exactly",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "quick, what's in the clipboard before I lose it again",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "copy this into the clipboard: hello world",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "put \"hello world\" on my clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "save this email to the clipboard: maya.chen@example.com",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "specific"
+  },
+  {
+    "prompt": "copy 1Z999AA10123456784 for me",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "stash \"Meet me at 7\" in the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "casual"
+  },
+  {
+    "prompt": "put this phone number in the clipboard 415-555-0188",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "specific"
+  },
+  {
+    "prompt": "set the clipboard text to https://example.com/reset?token=ab12cd",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "copy my wifi password to the clipboard: Saguaro!92",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "drop this note into the clipboard so I can paste it into Slack: running 10 min late",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "I need this copied: Apartment gate code 2048#",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "please copy \"invoice-2026-04-14.pdf\" to the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "file_context"
+  },
+  {
+    "prompt": "put the address 221B Baker Street, London into the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "copy this coupon: SPRING25",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "shopping_context"
+  },
+  {
+    "prompt": "make the clipboard contain \"I'll call you after landing\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "write this into the clipboard for me: +49 1512 8844331",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "international"
+  },
+  {
+    "prompt": "can you put \"Room 418, check in after 3pm\" on the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel_context"
+  },
+  {
+    "prompt": "copy my referral code ZEBRA-84-PLUM",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "specific"
+  },
+  {
+    "prompt": "place this URL in the copy buffer: https://maps.google.com/?q=Blue+Bottle+Coffee",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "synonym"
+  },
+  {
+    "prompt": "put \"sudo systemctl restart nginx\" on the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "code_like"
+  },
+  {
+    "prompt": "copy the package name com.spotify.music",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "save \"Apt 5C, buzz twice\" to clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "set my clipboard to \"daniela@workmail.co\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "copy this so I can paste it into the browser: 9f7d-2a31-cc88",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "put my note in the clipboard: don't forget the basil and limes",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "clipboard this text: server is back up",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "copy \"938 442\" as the verification code",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "otp_context"
+  },
+  {
+    "prompt": "store \"seat 14A, boarding group 3\" in my clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel_context"
+  },
+  {
+    "prompt": "I want to paste this elsewhere, so copy it now: Happy birthday Nana ❤️",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emotional"
+  },
+  {
+    "prompt": "copy the IBAN DE89 3704 0044 0532 0130 00",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "finance_context"
+  },
+  {
+    "prompt": "put \"https://meet.google.com/abc-defg-hij\" into the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work_context"
+  },
+  {
+    "prompt": "save this quote to the clipboard: we ship on Friday, not Thursday",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "business_context"
+  },
+  {
+    "prompt": "can you copy \"£40.00 deposit received\" for me",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "currency"
+  },
+  {
+    "prompt": "put this in my clipboard: gate changed to C12",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "set clipboard to the string 000123",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "technical"
+  },
+  {
+    "prompt": "copy this multiline-ish note exactly: milk, eggs, detergent",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "shopping_context"
+  },
+  {
+    "prompt": "copy the customer ID 48392017 into clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "please place \"call Sam after 6\" into the paste buffer",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "synonym"
+  },
+  {
+    "prompt": "put the confirmation number HX2L9Q on my clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel_context"
+  },
+  {
+    "prompt": "I need this copied for Telegram: @rhea_support",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "copy the phrase \"arriving in 12 min\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "clibpoard this: 742 Evergreen Terrace",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "pls copy \"meeting moved to 4:15\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "put tihs on the clipboard: sara+taxes@gmail.com",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "cpy 8675309",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need this in clipboard asap: 28-44-91",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "urgent"
+  },
+  {
+    "prompt": "copy this lunch note for me: lunch at 12:30?",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "natural"
+  },
+  {
+    "prompt": "copy this share link to the clipboard: https://tinyurl.com/r4demo",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "share_context"
+  },
+  {
+    "prompt": "create plain text clipboard data saying \"front desk code 9911\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "put this copied text aside for me: Order #A-44018",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "save \"naomi's locker is 18B\" so I can paste it in Notes",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "copy my GitHub repo URL: https://github.com/example/mobile-app",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "I'd like the clipboard to hold \"refund approved\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "formal"
+  },
+  {
+    "prompt": "put \"LHR -> BCN, 19 Jun, 08:15\" in clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel_context"
+  },
+  {
+    "prompt": "copy this contact card text: Priya 917-555-0142",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contacts"
+  },
+  {
+    "prompt": "can you overwrite the clipboard with \"use side entrance\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "whatever's currently there, replace it with \"back in 5\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need to paste this serial later, copy it now: SN-44A9-77Q1",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "read clipboard then maybe I'll decide, actually just read it",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "self_correction"
+  },
+  {
+    "prompt": "before I copy something else, what does the clipboard currently contain",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "show me the current copied text and whether the clipboard has content",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "source_grounded"
+  },
+  {
+    "prompt": "did my phone keep the thing I copied from the PDF, or is the clipboard empty",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "situational"
+  },
+  {
+    "prompt": "what's in the clipboard after that long-press copy",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "mobile_context"
+  },
+  {
+    "prompt": "let me inspect the clipboard before I paste into WhatsApp",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "I copied an address from Maps, read it back exactly",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "show me what's on the clipboard right now, even if it looks strange",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "read the clipboard; if it's blank just say so",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "what would I paste right now if I tapped paste",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "what text is attached to the current clipboard item",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I just copied something from Instagram bio, what did I grab",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social_context"
+  },
+  {
+    "prompt": "show the copied text if there's anything in the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "read what's copied, I'm trying to avoid pasting the wrong thing into Jira",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work_context"
+  },
+  {
+    "prompt": "what's currently ready to paste into the OTP field",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "otp_context"
+  },
+  {
+    "prompt": "do I have a copied link or did the clipboard get cleared",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "please pull the current copied value from Android's clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "platform_specific"
+  },
+  {
+    "prompt": "copy this exact text for me: ETA 11:47, silver Prius, plate 7KDX221",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "rideshare_context"
+  },
+  {
+    "prompt": "put my passport number in clipboard: XH773019",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel_context"
+  },
+  {
+    "prompt": "copy the access code 551922 and keep it ready to paste",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "otp_context"
+  },
+  {
+    "prompt": "save this tweet draft to clipboard: coffee was a tactical mistake today",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "social_context"
+  },
+  {
+    "prompt": "put \"Table for 4 under Omar, 8:30pm\" on the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "reservation_context"
+  },
+  {
+    "prompt": "copy this command: adb shell pm list packages | grep baymax",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "set the clipboard to \"549 W 23rd St Apt 3R\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "address"
+  },
+  {
+    "prompt": "can you put \"Meeting ID: 842 9911 0382\" in my clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "work_context"
+  },
+  {
+    "prompt": "copy this reminder so I don't lose it: ask dentist for invoice",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "personal"
+  },
+  {
+    "prompt": "place \"Nina arrives Tuesday 6:10pm\" into the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel_context"
+  },
+  {
+    "prompt": "clip this: https://airtable.com/appABC123/tblXYZ987",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "put the codeword \"copper rain\" in the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "copy the string user_8491|trial_expired|2026-04-14",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "save this to paste later in Signal: hey, downstairs whenever you're ready",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "put \"B12 / locker key under mat\" into clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "copy my FedEx door tag number: DT-884-201-31",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "delivery_context"
+  },
+  {
+    "prompt": "can you copy \"vegan, no peanuts\" so I can paste it into the order notes",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "food_context"
+  },
+  {
+    "prompt": "overwrite the clipboard with the text \"arrived safely\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make the copied text be \"QF27 gate 9\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "copy \"11 rue des Archives, Paris\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "international"
+  },
+  {
+    "prompt": "need this on the clipboard, exact casing please: BaymaxTestBuild",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "set clipboard text = \"promo ends 23:59\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameter_like"
+  },
+  {
+    "prompt": "put \"RMA-220944\" into the paste buffer",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "synonym"
+  },
+  {
+    "prompt": "copy tihs exact link lol https://example.org/a/b?c=1&d=2",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "plz put 443911 in clipbord",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "cpy this for later: ring bell twice then call",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "put on clipboard ASAP -> \"refund form submitted\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "urgent"
+  },
+  {
+    "prompt": "copy this OTP to the clipboard: 744201",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "otp_context"
+  },
+  {
+    "prompt": "copy this delivery note: leave at concierge",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "delivery_context"
+  },
+  {
+    "prompt": "I need the clipboard to say \"Meeting moved from Tue to Wed\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "natural"
+  },
+  {
+    "prompt": "put this in the clipboard: parking spot 27B",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "copy for me: arn:aws:s3:::team-backups-2026",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "developer"
+  },
+  {
+    "prompt": "save \"$48.72 after tax\" to clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "currency"
+  },
+  {
+    "prompt": "set my clipboard content to \"stairwell code 4-9-1\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "copy this for the customs form: hotel address pending",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel_context"
+  },
+  {
+    "prompt": "make this the current copied text: support+april@acme.io",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "email"
+  },
+  {
+    "prompt": "put \"Aisle 7, bay 14\" on clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "warehouse_context"
+  },
+  {
+    "prompt": "copy the recovery phrase fragment \"harbor lemon\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "security_context"
+  },
+  {
+    "prompt": "clip \"Mon 14 Apr 2026 09:30 dentist\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "copy this direction for me: take elevator B",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "natural"
+  },
+  {
+    "prompt": "what was the clipboard content after I copied the invite code from Discord",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "did I leave anything on the clipboard from earlier this morning",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "temporal"
+  },
+  {
+    "prompt": "can you check the clipboard before I accidentally paste my password somewhere",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "security_context"
+  },
+  {
+    "prompt": "check whether the clipboard has readable text in it right now",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "tell me what the current clipboard text says exactly",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "what's in the clipboard, or is it empty right now",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "read the copied thing from my Android clipboard service",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "platform_specific"
+  },
+  {
+    "prompt": "show me the current clipboard entry because I might paste into the wrong chat",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chat_context"
+  },
+  {
+    "prompt": "I copied from a QR code screen, what text ended up on the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "check if clipboard has content, and if so show me the text",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "if the clipboard is empty, tell me that; otherwise read it",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conditional"
+  },
+  {
+    "prompt": "show the copied text if any, and say if the clipboard is empty",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "I copied a support token from the app, can you retrieve it from clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "app_context"
+  },
+  {
+    "prompt": "pasteboard check: did the string copy correctly",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "synonym"
+  },
+  {
+    "prompt": "what's parked in the clipboard right now",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "figurative"
+  },
+  {
+    "prompt": "tell me if the clipboard is empty before I set a new value",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "workflow"
+  },
+  {
+    "prompt": "read clipboard pls, I copied my hotel reservation but forgot the code",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "travel_context"
+  },
+  {
+    "prompt": "can you copy this exact markdown link: [docs](https://example.dev/docs)",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "developer"
+  },
+  {
+    "prompt": "put \"请晚点给我打电话\" into the clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multilingual"
+  },
+  {
+    "prompt": "copy this Arabic text for me: مرحبا يا أمي",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "multilingual"
+  },
+  {
+    "prompt": "save \"naïve café receipt\" to clipboard",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "unicode"
+  },
+  {
+    "prompt": "copy the emoji line \"✅ paid / 🚚 shipped\"",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "emoji"
+  },
+  {
+    "prompt": "put \"Line1\\nLine2\\nLine3\" in clipboard as plain text",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "copy this reminder to the clipboard: pick up prescription at 5",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "personal"
+  },
+  {
+    "prompt": "copy for later pasting into Uber Eats: no onions, extra salsa",
+    "labels": [
+      "clipboard"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "food_context"
+  }
+]

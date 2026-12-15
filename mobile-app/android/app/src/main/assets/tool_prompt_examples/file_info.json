@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "How big is /sdcard/Download/report.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the exact byte size of /sdcard/Movies/family_trip.mov.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many KB is /sdcard/Resume/resume-final.docx?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I want to verify /sdcard/Download/update.apk isn't zero bytes before I share it.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Quick check: how heavy is /sdcard/Pictures/banner.png?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the size in bytes and human terms for /sdcard/Download/meeting-recording.wav.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is /sdcard/Movies/empty_clip.mp4 basically empty?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "How large in MB is /sdcard/Download/linux.iso?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Give me a stat readout for /sdcard/Download/IMG_20260401_184422.jpeg before I upload it.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to confirm /sdcard/Download/0byte.txt isn't empty.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How heavy is /sdcard/Music/lofi_mix.mp3?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Before sending it to Maya, tell me how large /storage/emulated/0/Download/brochure.pdf is.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How many bytes is /storage/emulated/0/Movies/render.tmp?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "For /sdcard/Movies/drone-shot.mp4, give me bytes and the human-readable size.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How big is /sdcard/Download/firmware_v1.0.7.bin in bytes exactly?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "How large is /sdcard/Download/.DS_Store, and is it hidden?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you look at /sdcard/Pictures/Edited/.exports/thumb_01.webp and give me size + perms?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I've got /sdcard/Movies/lecture capture.mp4 from Blackboard; is it huge or tiny?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Trying to clean storage, just give me the size of /sdcard/Download/prores_clip.mov.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please inspect /sdcard/Download/ledger.sqlite for size and permissions.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How many bytes is /sdcard/Download/invoice_€_april.pdf and is it readable?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "How big is /sdcard/Download/router-config.cfg in plain bytes?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "size + mime /sdcard/Download/uber_receipt_apr14.pdf",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "For /sdcard/Music/.thumbnails/cover.jpg, show hidden status, size, and modified time.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show size_human for /sdcard/Download/README",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How big is /sdcard/Download/🔥_meme.png?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What's the size in bytes and KB of /sdcard/Download/meeting-recording.wav?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you tell me how large /sdcard/Alarms/morning_alarm.ogg is?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a storage check on /sdcard/Comics/Batman 001.cbz before moving it.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only need the byte count for /sdcard/Download/customer-list-final-final.csv.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much space does /storage/emulated/0/Pictures/Screenshots/Screenshot_20260414-101211.png take?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you tell me whether /sdcard/Download/photo_from_zoe.webp is tiny or not?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How heavy is /sdcard/Documents/Scanned Forms/lease signed.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need the file size for /sdcard/Download/app.bundle.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How big is /sdcard/Android/obb/com.game.studio/main.42.com.game.studio.obb?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What's the footprint of /sdcard/Signal/Backups/signal-2026-04-01-013000.backup?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please show the size of /sdcard/Download/space in name.csv.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How large is /sdcard/Download/lena résumé.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need to know if /sdcard/Download/unfinished.tmp is 0 bytes or not.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me the exact size of /sdcard/Download/data.backup.old.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me the size and MIME type of /sdcard/Movies/trailer.mp4.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Give me the extension and content type for /sdcard/WhatsApp/Media/voice-note.ogg.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What file type is /sdcard/Telegram/Telegram Documents/budget_approved.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What's the content type of /sdcard/Download/photo.heic?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Do a file info check on /sdcard/Download/randomfile.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is /sdcard/Download/presentation.pptx a document and what mime type does Android think it is?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I just downloaded /sdcard/Download/map-offline.mbtiles; what kind of file is it?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "MIME type for /sdcard/Documents/agenda.rtf please.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need file info on /sdcard/Download/com.example.app-2.apk.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you inspect /sdcard/Download/日本語メモ.txt and tell me the mime type and size?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the metadata for /sdcard/Download/مرحبا.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Check /storage/emulated/0/Music/demo.aac for extension and content type.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Size + mime for /storage/emulated/0/Bluetooth/song-share.mid",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What extension does /storage/emulated/0/Movies/2026.04.14-trip-video have?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "need mime on /sdcard/Download/photo_from_zoe.webp asap",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I saved a PDF from Gmail to /sdcard/Download/boarding-pass.pdf; can you tell me the mime type and size?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you inspect /sdcard/Dev/kotlin/app-debug.apk and tell me if it's a file plus its extension?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Would Android classify /sdcard/Books/cryptonomicon.epub as some ebook mime or generic binary?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "question"
+  },
+  {
+    "prompt": "Tell me whether /sdcard/Download/firmware_v1.0.7.bin has any extension at all.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Inspect /sdcard/Movies/sample.srt and tell me the MIME type Android derives from the extension.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the mime type and extension on /sdcard/Download/meeting.m4a?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What's the content type of /sdcard/Download/podcast.rss?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "For /sdcard/Download/alpha.beta.gamma, what's the extension and mime type?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you inspect /sdcard/Download/README and see what extension/mime it ends up with?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What mime type would /sdcard/Download/ledger.sqlite map to?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you tell me the extension for /sdcard/Movies/clip.final.final.FINAL.mp4 after lowercasing?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What type is /sdcard/Android/data/com.snapchat.android/cache/received_image_snaps/ghost.png?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me the mime and extension for /sdcard/Download/router-config.cfg.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Does /sdcard/Download/IMG_no_ext have an extension or mime type guess?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What's the extension and mime of /sdcard/Download/app.bundle?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Tell me whether /sdcard/Download/notes.TXT gets lowercase txt as extension and what mime follows.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "file info /sdcard/Music/track.mp3",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Need the mime type for /sdcard/Podcasts/episode42.m4a.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the extension on /sdcard/Movies/export.final.v2.mp4?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Get me the extension on /sdcard/Movies/noextensionfile.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what mime type would /sdcard/Download/thing.3gp get",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "check file type of /sdcard/Download/unfinished.tmp",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show extension, mime, and size for /sdcard/Download/unfinished.tmp",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What are the metadata details for /sdcard/Download/router-config.cfg?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need a file manager style summary for /sdcard/Download/IMG_no_ext.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "When was /sdcard/Documents/notes.txt last modified?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "When did someone last touch /sdcard/Documents/contract-final.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Before deleting, confirm the modified timestamp of /sdcard/old.log.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Quick check: how old is /sdcard/Pictures/banner.png?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "I need the last modified date on /sdcard/Documents/taxes-2024.xlsx.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "When exactly was /sdcard/Signal/Attachments/IMG-2026-03-11-WA0001.webp modified?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "How old is /sdcard/notes/todo.md right now?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "For /sdcard/Documents/essay.doc, show the last updated time.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Was /sdcard/Download/receipt_anna.png modified today? I need the timestamp.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What was the last modified time of /sdcard/Documents/meeting notes.txt?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Tell me whether /storage/emulated/0/Download/receipt.pdf is a file and when it changed last.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the mod date for /storage/emulated/0/Movies/Screenrecord-2026-04-14-08-10-22.mp4.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "when was /sdcard/Download/photo_from_zoe.webp touched last",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "For /sdcard/Movies/drone-shot.mp4, give me the modified time too.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show if /sdcard/Work/clients/acme/logo.ai was modified recently? I need the timestamp.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What was /sdcard/Download/meeting.m4a last modified on, down to the second?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "How old is /sdcard/Download/lena résumé.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you fetch the last modified epoch-ish time for /sdcard/Download/ledger.sqlite?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What was the last modified date of /sdcard/Movies/clip.final.final.FINAL.mp4?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Check file metadata on /sdcard/Recordings/Zoom/2026-04-14 09.30.01 John standup.m4a.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "When was /sdcard/Download/customer-list-final-final.csv modified?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "when modified /sdcard/Download/uber_receipt_apr14.pdf",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How old is /sdcard/Documents/Scanned Forms/lease signed.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "For /sdcard/Music/.thumbnails/cover.jpg, include the modified time.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Stat the file at /sdcard/DCIM/Camera/VID_1123.mp4.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me the modified timestamp and bytes for /sdcard/Movies/clip_001.mkv.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get metadata for /sdcard/Bluetooth/received_contact.vcf.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you stat /sdcard/Download/IMG_20260401_184422.jpeg before I upload it?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want the metadata for /sdcard/Recordings/call_2026-04-10_09-14-55.amr.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the metadata on /sdcard/Signal/Backups/signal-2026-04-01-013000.backup?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Metadata on /sdcard/Movies/clip.final.final.FINAL.mp4 please.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please get file info for /sdcard/Documents/class_schedule.ics.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me everything you can about /sdcard/Download/receipt.pdf.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get stats for /storage/emulated/0/DCIM/Camera/IMG_7777.JPG.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do a metadata lookup for /storage/emulated/0/Pictures/Screenshots/Screenshot_20260414-101211.png.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the info for /storage/emulated/0/Download/final_resume(2).pdf.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a quick stat on /sdcard/Books/Dune.azw3.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a stat-style readout for /sdcard/Movies/VID-20260414-WA0012.mp4.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check metadata for /sdcard/Download/lena résumé.pdf.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Metadata for /sdcard/Download/notes.TXT please.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What are the permissions on /sdcard/Logs/app.log?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can I write to /sdcard/Download/invoice.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Is /sdcard/Android/data/com.chat.app/cache/session.bin readable by the app?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me whether /sdcard/Pictures/logo.png is executable or just readable.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can this path be executed: /sdcard/scripts/runme.sh?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Check if /sdcard/.nomedia is hidden and writable.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the access bits for /sdcard/Termux/home/.bashrc.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I read and write /sdcard/Download/expenses.json?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What permissions does /sdcard/Download/keys.pub have?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Check whether /sdcard/Camera/RAW/IMG_9001.dng is readable and its size.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "kinda need the file details for /sdcard/Download/mystery.bin",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is /sdcard/Download/mystery.bin writeable?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Figure out if /sdcard/Private/.vault is hidden, readable, or writable.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please tell me if /sdcard/Download/config.yaml has execute permission.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Do I have permission to open /sdcard/Download/medical_results.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show whether /sdcard/Android/data/com.spotify.music/files/track.cache is hidden.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can /sdcard/Download/sync.sh be executed?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Is /sdcard/Alarms/morning_alarm.ogg readable and how large is it?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Need to know if /sdcard/Download/space in name.csv is writable.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please check /sdcard/Download/.env for read/write/execute flags.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you show mime, size, and permissions for /storage/emulated/0/Movies/clip.webm?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Is /storage/emulated/0/Android/data/com.dropbox.android/files/offline/report.docx writable?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What permissions are set on /storage/emulated/0/Download/install.bin?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Is /storage/emulated/0/Download/app-release.aab executable?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can I read /storage/emulated/0/Documents/offer-letter.pdf?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "yo is /sdcard/Download/notes_backup.txt hidden or nah",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "noisy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is /sdcard/Download/photo_from_zoe.webp readable",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what perms on /sdcard/Download/photo_from_zoe.webp",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can this app write /sdcard/Download/unfinished.tmp",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only care whether /sdcard/.gitconfig is hidden and readable.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please check if /sdcard/Movies/exports/final cut/scene 03.mov is writable.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need read/write/execute flags for /sdcard/ssh/id_rsa.pub.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check if /sdcard/Download/Invoices-April is hidden too.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the file type and permission string for /sdcard/Download/run.log?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "question"
+  },
+  {
+    "prompt": "Can I execute /sdcard/Books/.temp-cover.jpg?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Show me whether /sdcard/Download/voice memo 14.m4a is readable, writable, and executable.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me whether /sdcard/Comics/Batman 001.cbz is writable by this app.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check whether /sdcard/Download/invoice_€_april.pdf has execute permission for some reason.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to know if /sdcard/Download/router-config.cfg can be written to.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can /sdcard/Download/customer-list-final-final.csv be read and written?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Check whether /sdcard/Work/archive is a folder or a file.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Does /sdcard/Download/manual.epub exist as a regular file or a directory?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Is /sdcard/Projects/demo/build/output a directory, and if so how many children does it have?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please inspect /sdcard/Pictures/.thumbnails for hidden status and folder details.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check /sdcard/Movies/ for folder info and number of child items.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me if /sdcard/DCIM/.pending-1611 is a hidden directory.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check if /sdcard/Podcasts/.cache is a folder and how many child items are inside.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need folder metadata for /storage/emulated/0/Download/Invoices.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many items are inside /storage/emulated/0/Download/Invoices if it's a directory?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What kind of thing is /storage/emulated/0/Documents/.secret_notes, and is it hidden?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please inspect /storage/emulated/0/Notes/.trash and tell me whether it's a directory.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check whether /storage/emulated/0/Documents/recipes is a folder and if so its child count.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "tell me if /sdcard/Work/tmp is dir or file",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to know whether /sdcard/Work/tmp has kids inside it.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "The folder /sdcard/Download/Trip Receipts looks weird; is it actually a directory and how many children are in it?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Check whether /sdcard/Documents/folder.with.dots is a directory.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many child items are in /sdcard/Documents/folder.with.dots?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you tell if /sdcard/ssh is a directory and how many entries it has?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "If /sdcard/Download/Invoices-April is a folder, count its children for me.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is /sdcard/Pictures/Edited/.exports a hidden directory with children?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "question"
+  },
+  {
+    "prompt": "Please tell me if /sdcard/Movies/lecture capture.mp4 is a regular file and not a directory.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What are the file details on /sdcard/Comics/.staging?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Is /sdcard/Comics/.staging hidden and is it a directory?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "How many children are inside /sdcard/Comics/.staging?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you inspect the folder /sdcard/Android/data/com.snapchat.android/cache/received_image_snaps and count children?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Is /sdcard/Android/data/com.snapchat.android/cache/received_image_snaps hidden?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Is /sdcard/Recordings/Zoom a directory and how many child items does it have directly?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What's the metadata for /sdcard/Download/IMG_no_ext?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "is /sdcard/Download/uber_receipt_apr14.pdf hidden",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need properties for /sdcard/Movies/.pending/transcode.tmp.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is /sdcard/Movies/.pending a hidden directory?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "question"
+  },
+  {
+    "prompt": "How many child items does /sdcard/Movies/.pending have?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "What kind of file is /sdcard/Movies/.pending/transcode.tmp?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Can you tell whether /sdcard/Documents/Scanned Forms is a folder and its child count?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Inspect /sdcard/Music/.thumbnails and count its immediate children.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the file properties for /sdcard/Download/statement.csv.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me whether /sdcard/Music/live/setlist.flac is a real file.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What kind of file is /sdcard/Pictures/Edited/.exports/thumb_01.webp?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "Please inspect /sdcard/Books/.temp-cover.jpg.",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you tell me whether /sdcard/Download/nightly-build.log is hidden?",
+    "labels": [
+      "file_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  }
+]

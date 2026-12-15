@@ -1,0 +1,20 @@
+appId: com.baymax.app
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "Baymax agent chat with voice mode."
+    timeout: 30000
+- tapOn:
+    id: "chat-input"
+- inputText: "Say hello from Maestro"
+- tapOn:
+    id: "chat-send-or-voice"
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-activity"
+- extendedWaitUntil:
+    visible: "Activity"
+    timeout: 10000
+- extendedWaitUntil:
+    visible: "User message"
+    timeout: 10000

@@ -1,0 +1,16 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-012: Voice screen has key elements
+- launchApp
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+# Check for the mic button or listening status instead of plasma-orb
+- assertVisible:
+    id: "mic-button"
+    optional: true

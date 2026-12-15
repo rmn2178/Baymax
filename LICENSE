@@ -1,0 +1,64 @@
+NOSIH LICENSE
+Version 1.0, 2026
+
+Copyright (c) 2026 NOSIH / Baymax
+All rights reserved under the terms of the NOSIH License.
+
+1. DEFINITIONS
+   - "Software" means the Baymax source code, documentation, UI assets,
+     architecture specifications, and associated files distributed with
+     this License.
+   - "Licensor" means NOSIH, the creator and copyright holder of Baymax.
+   - "You" means any individual or legal entity exercising permissions
+     granted by this License.
+
+2. GRANT OF PERMISSIONS
+   Subject to the conditions of this License, NOSIH hereby grants You a
+   worldwide, royalty-free, non-exclusive, revocable (upon violation)
+   license to:
+   a) Use, inspect, study, compile, and run the Software for personal,
+      educational, research, and non-commercial evaluation purposes.
+   b) Modify, fork, and create derivative works of the Software for
+      personal, research, or community contribution purposes.
+   c) Redistribute the Software or derivative works in source or binary
+      form, provided that all conditions in Section 3 are strictly met.
+
+3. CONDITIONS & ATTRIBUTION
+   Any redistribution, fork, or derivative work of the Software MUST:
+   a) Retain this NOSIH License file (`LICENSE`) and the original
+      copyright notice (`Copyright (c) 2026 NOSIH / Baymax`) in all
+      copies and substantial portions of the Software.
+   b) Provide clear, prominent attribution to **NOSIH** and the **Baymax**
+      project in documentation, about screens, and release notes.
+   c) Clearly mark any modified files with prominent notices stating that
+      You changed the files.
+   d) Preserve all built-in safety, privacy, and offline-sovereignty
+      notices when redistributing binaries under the Baymax name.
+
+4. TRADEMARKS & COMMERCIAL USE
+   a) This License does not grant permission to use the trade names,
+      trademarks, service marks, logos, or brand identity of **NOSIH**
+      or **Baymax** to endorse, promote, or distribute unauthorized
+      commercial products without prior written consent from NOSIH.
+   b) Commercial redistribution, SaaS hosting, OEM pre-installation, or
+      proprietary rebranding of the Software requires a separate written
+      commercial license from NOSIH.
+
+5. CONTRIBUTIONS
+   Unless explicitly stated otherwise, any contribution intentionally
+   submitted for inclusion in Baymax by You to NOSIH shall be licensed
+   under the terms of this NOSIH License without additional terms or
+   conditions.
+
+6. DISCLAIMER OF WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL NOSIH, THE BAYMAX AUTHORS, OR COPYRIGHT HOLDERS BE
+   LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.

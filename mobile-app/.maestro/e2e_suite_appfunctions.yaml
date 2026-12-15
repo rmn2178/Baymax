@@ -1,0 +1,91 @@
+# E2E Suite: Test Android AppFunctions API tools via chat
+# Covers: discover, launch, get_activities, share_to
+
+appId: com.baymax.app
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── AF1: Discover apps ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use app_functions tool with action discover to find apps matching settings. How many did you find?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "Settings"
+    timeout: 60000
+
+# ── AF2: Get Activities ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use app_functions tool with action get_activities for package com.android.settings. How many activities does it have?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "activit"
+    timeout: 60000
+
+# ── AF3: Launch app ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use app_functions tool with action launch_deep to open com.android.settings. Confirm."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "launch"
+    timeout: 60000
+
+# Settings app opened — go back to our app
+- pressKey: "back"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# May need to re-navigate
+- runFlow:
+    when:
+      notVisible:
+        id: "chat-input"
+    commands:
+      - pressKey: "back"
+      - waitForAnimationToEnd:
+          timeout: 2000
+
+# ── AF4: Discover with query ──
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use app_functions discover action to search for chrome browser app. Is it installed?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      text: "Chrome"
+    timeout: 60000
+
+# No errors
+- assertNotVisible:
+    text: "Agent execution failed"

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Send an SMS to Bob saying I will be 15 minutes late.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text mom that I landed safely.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a text to 555-0199 saying happy birthday from me.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "SMS dad the new gate code: 4821.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Shoot Sarah a quick text that the movie starts at 8.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire off a text to my wife saying traffic is awful.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "text mom",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "sms bob",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "send text",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "ping her by sms and say I'm outside",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Let the plumber know over text that I'll be home after 6.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message the babysitter through SMS that we'll be back by 9:30.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you dispatch a quick SMS to 415-555-0131 with the door code?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I can't call right now, send a text instead saying I'll ring back soon.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a message over the cellular network, not WhatsApp, saying I'm on my way.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Compose and send a text to my landlord about the leaking tap in the kitchen.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a multipart SMS to +1 917-555-0146 with a long update about the delayed flight and hotel check-in.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Send this as a regular text message, not WhatsApp or email.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Broadcast this via SMS to the number saved as mom: dinner's at 7.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fire a text message saying 'thanks for the help' to Dave.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please text Jenna that the meeting got moved to Thursday morning.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you text 202-555-0147: 'Running a few minutes behind, sorry'",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send my dentist a text confirming the 2 pm appointment.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write an SMS to the courier telling him to leave the package with the neighbor.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "Message Alex by text: bring the HDMI cable if you can.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to send a plain old SMS to +44 7700 900123 saying I reached the hotel.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Text my brother that grandma's prescription is ready for pickup.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Drop Lily an SMS saying the rehearsal ended early.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send a text to 646-555-0182 saying call me when free.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you send a normal text message to Omar and ask if he fed the cat?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell the dog walker via SMS that the key is under the plant pot.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text Coach Rivera that Sam won't make practice tonight.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send my mechanic a text asking whether the car is ready.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "SMS the host that we're downstairs in the lobby.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write to 5558675309 over SMS: 'yes, that quote works for me.'",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text Anita the Wi‑Fi password: summerhouse27.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a quick message to Nina saying the train is delayed again.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send a text to my aunt with the clinic address?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Message Raj that I'll join the call after I get off the bus.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a text saying 'use the side entrance' to the electrician.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "text him im here",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "sms her saying stuck in traffic lol",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "send txt to mom: forgot my keys",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "pls text dr chen that i need to reschedule",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "msg josh by sms n say meeting ran over",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "send a text to +1-415-555-0118 saying I found your charger",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you text the Airbnb host the code isn't working?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send Simone an SMS that the kids are asleep now.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a text sent to the school office saying Maya has a fever.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text the pharmacy and ask if my refill is ready.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send a message to Carla: don't wait for me, start dinner.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "SMS Ben the tracking number 1Z84A93.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message my neighbor that the alarm was just a false alert.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text the group leader that I got on the wrong train but I'm fixing it.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send an old-school text to dad with the campsite coordinates.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use SMS to tell Priya the file named budget_final_v3.pdf is in her email.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you compose a text for the vet saying the rash looks worse today?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text room service that we need two extra towels in 804.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send a short SMS to 555-8431 asking if the sofa is still available.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell Marcus by text that I left the tickets at will call.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send my son a message that the dentist said no candy for 24 hours.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "text my boss I'll be online in 20",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "sms gran we're stopping by after church",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a text to +81 90-1234-5678 saying I arrived in Tokyo.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text Emma that the babysitter canceled.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to write a phone text to the locksmith: apartment 4B buzzer is broken.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send Leah an SMS with the new table reservation time, 7:45.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please text my trainer that my knee is acting up so I need to skip today.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Message Aunt Rosa saying the photos came out great.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you send a long SMS to 312-555-0166 explaining the package mix-up and that I'll resend tomorrow morning?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text Nico: the spare charger is in the top drawer.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a text over mobile network, not iMessage, saying meet me by gate C12.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Write an SMS to the piano teacher that Ella practiced but forgot her book.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a text to my landlord saying the heater is making a loud clicking noise again.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you message Zoe by SMS and ask whether she still wants the concert tickets?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text the handyman that the paint color we picked is Alpine Mist.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "sms mom cant talk rn call u later",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "txt mike i parked behind the bakery",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "send sms to 555 0142 saying package came",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "need a text sent to chris: don't buzz, baby sleeping",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "could u text meera saying dinner was amazing thanks again",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "Send an SMS to my wedding photographer that sunset is at 6:58.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text the front desk that the AC in room 512 isn't cooling.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message Tyler saying the pickup truck won't fit in the garage.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send Hannah a text asking for the pediatrician's number.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please SMS the contractor that the tiles arrived cracked.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text the choir director that I lost my voice and can't sing Sunday.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a simple text to 303-555-0188: is this still your number?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Use a regular SMS to tell mom don't open the surprise package yet.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Message the seller that I can meet at the station around noon.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send an SMS with this exact wording to +49 1512 3456789: Ich bin vor dem Eingang.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text Dr. Patel that the lab portal still shows no results.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a quick phone message to Aaron saying the Uber dropped me at the wrong entrance.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write my cousin a text that the grill's already on.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text the property manager and say the elevator is stuck on 11.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a long text to my project lead explaining that build 2.7.1 passed QA but notifications still fail on Android 14.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "sms my sis: can you grab oat milk?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "text danny saying im at the red door not the main one",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "plz send a text to 6465550100 saying interview ran long",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "msg the sitter we're 10 mins away",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "send normal sms to lina that im outside w the blue honda",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "Could you send an SMS to the customer saying their order will ship tomorrow?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text my roommate that I moved his package inside because it started raining.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send Pastor Lee a text that we'll join by livestream tonight.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message the school bus driver that Ethan left his trumpet at home.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please text the tailor that I need the hem a little shorter.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text Valeria: use the back alley gate, front one is jammed.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send an SMS to Marisol telling her the Zoom link changed.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to text the seller before someone else buys it: I can pick up today.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a cellular text to Jo saying I've got your umbrella.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Write to the marina by SMS that we'll arrive after dark.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text cousin Mel that grandpa's hearing aid batteries are in the medicine cabinet.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please message Theo saying the rehearsal space moved to Studio B.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send my barber a text asking if he can squeeze me in at 5:15.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "SMS 555-2088 and ask who this is.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you text the pet sitter that Luna already ate breakfast?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send a text to the campsite host that site 14 has no water pressure.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text my professor that the PDF upload kept failing and I just emailed the assignment instead.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to send a message to 07700 900456 saying I'll be there in five.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "txt her the otp is 481903",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "sms dad lockbox code 9136",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pls text the nurse i'm in parking lot b",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "send txt saying happy anniversary!!! to my parents",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "message rina via sms that brunch was fun",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send an SMS to the movers: use freight elevator 2, loading dock on Ash Street.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Text the cabin owner that we found the extra blankets.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a text to the volunteer coordinator saying I can cover the 3 to 5 shift.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message the bike shop that the chain is slipping again after yesterday's tune-up.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please text Yara that the recital video finally uploaded.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you send a text to my uncle with the cemetery address for tomorrow?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text the plumber: hot water is back, no need to come tonight.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send an SMS asking Mia if she wants me to save her a seat.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write the babysitter a text that Oliver already had his allergy medicine.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text 555-6622 and say this is the last box, elevator's coming down now.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a phone text to my tennis partner that court 3 is open.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you message Iris that the flowers were delivered to reception?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text my partner that boarding just started at gate A7.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send a text to the janitor saying room 204 was left unlocked.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "SMS the daycare that Noah's grandma is doing pickup today.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text the caterer that we need one meal without peanuts.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a long SMS to support explaining that I reset the router twice, changed the SIM, and the terminal still won't register.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need a text sent to Bea: your scarf is in my car.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "send sms 2 mom saying bus broke down",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "txt the guy from fb marketplace i'll take the desk",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "plz msg auntie by text, train got cancelled",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "sms jen we parked near fountain",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "text nora dont forget passport",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "Send an SMS to the apartment intercom number saying please buzz 18C.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Text the recruiter that I uploaded the revised resume this morning.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a text to my cousin in Spanish: ya llegué, te aviso cuando salga.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please message the venue manager that the keynote slides changed after version final_final2.pptx.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text the nurse line that my fever is back at 101.8.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you SMS the dog groomer that pickup will be after lunch?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send Elise a text that the blue folder is under the passenger seat.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write a text to the coach saying cleats are in the trunk.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the landlord an SMS: smoke detector in hallway keeps chirping.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text the campground office that we'll check in around 10 pm.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Please send a regular text to Haru saying the package locker code is 7784.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Message the babysitter that pizza money is on the counter.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text Ravi that the concert merch line is insanely long.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a quick SMS to 2125550181 asking if this is still Maria's number.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use SMS to tell the delivery driver the house is the one with the green mailbox.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text my editor that chapter 12 is the clean one, not chapter12_REALfinal.docx.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a text to the field tech: access badge is waiting at security desk.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you message Pam that the twins are asleep so come in quietly?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "SMS my dad and say the fish are biting over by the north pier.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "text mom don't reply, just wanted to say good luck today",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "send txt to kyle: tire pressure light came back on",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "pls send sms to 5550191 saying im downstairs",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "txt abi the wifi is guava_guest and pass is mango88",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "message steve by text that i mailed the keys",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send an SMS to the carpool coordinator that pickup is at the library today.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text the guitar teacher that the capo turned up in the sofa cushions.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a message to the hardware store asking if they cut acrylic sheets on site.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to text the pier operator that berth 22's power pedestal is blinking red.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "obscure"
+  },
+  {
+    "prompt": "Can you text my niece saying proud of your recital tonight?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text my brother that mom's casserole is in the freezer labeled Tuesday.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send an SMS to +33 6 12 34 56 78 saying I'm outside the museum entrance.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message Dana that the meeting room changed from Cedar to Juniper.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please text the rescue coordinator that the foster dog needs more food by Friday.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send a plain text message to 555-4100: gate keypad isn't responding.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text the seller that the stroller fits and I'll send payment now.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Write an SMS to my supervisor that the site visit wrapped early.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send the parent volunteer a text that orange slices are already covered.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text my cousin that the cabin key is taped under the lantern.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please message Omar that his glasses are on the bookshelf by the TV.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Send an SMS to the church office saying lilies can be delivered after 1.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text the notary that I found parking and should be in by 10:55.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to send a very long text to Uncle Ray explaining the ferry was canceled, we're rebooking the 7:40 crossing, and to hold dinner without us if needed.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you text the sleepaway camp nurse that Ava's inhaler is in the side pocket of the duffel?",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "SMS the handyman that the cabinet paint dried darker than the sample.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "send sms saying reached safely to nana",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "txt mila coffee machine is on the fritz again",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "pls text arturo i left the forms at reception",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "sms dr kim my rash photo is in the portal",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo_noisy"
+  },
+  {
+    "prompt": "text evan boarding now talk later",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Send a text to mom saying the doctor said all good.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Message the after-school program that Zoe needs pickup at 4 instead of 5.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Text the apartment office that the fob stopped opening the garage.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please send a text to my seamstress that the wedding dress pickup can be Friday.",
+    "labels": [
+      "send_sms"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  }
+]

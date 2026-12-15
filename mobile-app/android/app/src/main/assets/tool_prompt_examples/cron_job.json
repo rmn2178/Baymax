@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "set a recurring reminder every 30 minutes to drink water",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "schedule a notification every 45 min that says stand up and stretch",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make a repeating task every hour to ping me to check Slack",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "create a cron job for posture checks every 25 minutes",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "remind me every 90 minutes to walk around the office",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "run a repeating reminder every 2 hours for vitamins",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set up an interval task every 15 minutes called hydrate",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "every 60 minutes send me a notification that says eyes off screen",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "schedule something recurring for every 3 hours to back up my notes",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make a background repeating alert every 4 hours for meds",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a recurring job every 20 minutes to remind me to breathe",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "create a scheduled reminder every 75 minutes with the message refill water bottle",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "set an hourly buzz for posture",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "repeat this task every 120 minutes: review tickets",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make a recurring notification every 180 minutes titled Focus reset",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "ping me every 35 min to get back to the report",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "can you set a repeating reminder every 50 minutes saying unclench jaw",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "schedule a cron-style task every 240 minutes for drink water",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "start an automated reminder every 15 min for my study sessions",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "create a repeating notification called lunch-check every 300 minutes",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "set up a repeating reminder with id hydrate every 30 minutes and message Drink water",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "create a cron job id=posture-check interval 45 minutes task reminder message Straighten your back",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "make a recurring notification job called deep-work-break every 25 minutes with title Break time and message stand up",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "schedule a reminder id meds-afternoon every 240 min saying take your meds",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "create an automated job id email-nudge every 120 minutes task notification title Inbox sweep message Check urgent mail only",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "set a repeating alert named focus_pulse every 60 min",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "start a cron entry id lunch_alarm every 180 minutes with a reminder to eat",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "need a recurring task id standup-loop every 20 minutes with message stand and move",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "schedule notification id breathe-cycle every 15 min title Breathe message slow inhale exhale",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "create a periodic reminder called planner-check every 90 minutes",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "every 30 min remind me to log blood sugar",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "every 45 minutes throw a notification for sunscreen reapply",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set a recurring message every 2 hours that says answer mom",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "schedule a repeating alert so I remember to submit timesheets every 4 hours",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make my phone remind me hourly to check the soup on the stove",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "can you put a 15-minute repeating reminder for pomodoro breaks",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want a periodic nudge every 70 minutes to review flashcards",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "give me a recurring buzz every 55 minutes for posture and wrists",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set up an interval reminder every 95 minutes to text Jamie",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "make a repeating task every 6 hours that says feed the sourdough starter",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I want a notification every 60 minutes saying water + stretch",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I'm in deep work mode, ping me every 25 minutes with break reminder",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "if possible, repeat a reminder every 200 minutes to check the laundry",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I keep forgetting to refill the humidifier, can you make my phone pop up a reminder every 8 hours saying refill humidifier",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "I want a repeating notification every 45 minutes that says scan temperature log",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "set something up so that every 3 hours my phone reminds me to rotate the standing desk position",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make a scheduled reminder that keeps firing every 2 hours with the title Hydration Patrol and message take 8 gulps",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "long"
+  },
+  {
+    "prompt": "please create a cron job named invoice-chase that nudges me every 6 hours to follow up with clients",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want an hourly heartbeat notification so I don't lose track of time",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "put a repeating task in the background every 150 minutes to review open pull requests",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "create a recurring reminder every 300 minutes for checking parking meter extensions",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "make me a periodic prompt every 480 minutes to water the balcony herbs",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set a fixed-interval reminder every 210 minutes that says check baby's bottle sterilizer",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "my ADHD brain needs a nudge every 40 minutes to return to the spreadsheet",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "schedule a recurring task every 16 minutes to practice breathing for a minute",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "repeat a notification every 999 minutes titled Stretch and reset",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "create an interval reminder every 1440 minutes to take out the trash",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "daily_like"
+  },
+  {
+    "prompt": "set a cron-style recurring job every 720 minutes for midday journal checkin",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "remind me every 360 min to check whether the server migration finished",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "start a periodic reminder every 17 minutes saying sip water slowly",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "create a repeating schedule every 61 minutes to review forex alerts",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "set an every-15-minute reminder titled Wrist break with message shake out hands",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "can you make a job that repeats every 500 minutes and tells me to call the clinic",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "put a recurring reminder every 80 minutes to check my blood pressure",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "every 100 minutes remind me to update the issue tracker",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "schedule a repeating alert for every 420 minutes to walk the dog",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set hourly notification: blink and refocus",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "make a periodic reminder every 130 minutes for changing the 3d printer filament spool if needed",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "start a recurring job every 270 minutes to check the smoker temperature",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need a reminder every 33 minutes that says don't hunch over",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "repeat every 150 min: message dad back",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "create a fixed cadence task every 540 minutes to review next day's calendar",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "make a recurring notification every 390 minutes for inventory recount",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "schedule a reminder every 24 hours to export my journal entries",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "daily_like"
+  },
+  {
+    "prompt": "set a cron job for every 36 minutes to sip water",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "have the app notify me every 15 minutes with 'posture reset'",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "create a repeating reminder every 19 minutes that says breathe through your nose",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "set a recurring schedule every 600 minutes to charge the e-bike battery",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "give me a reminder loop every 222 minutes for accounting receipts",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "every 84 minutes ping me to check the oven proofing dough",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "set a background recurring task every 110 minutes for language flashcards",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make a scheduled notification every 75 minutes titled Stand message move for two minutes",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "repeat a reminder every 660 minutes to call grandma",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "create an automated periodic task every 30 minutes for hydration",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "schedule one of those repeating jobs every 16 hours to review budget categories",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need an interval job with id startup-stretch, 45 min spacing, task type reminder, and message stretch calves",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "set up recurring task id=warehouse-lap interval_minutes=60 task_type=notification title=Move message=walk one lap",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "please make cron job id tea-timer every 180 minutes reminder message make fresh tea",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "create a job called coding-blink every 27 minutes",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "set recurring notification every 73 min to check battery temps",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "add a periodic reminder every 47 minutes for shoulder rolls",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set up a repeat reminder every 58 minutes to check if the sump pump is still running",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "make an every-141-minute notification for checking api error dashboards",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "worklike"
+  },
+  {
+    "prompt": "please create a repeating reminder every 88 minutes saying drink water and relax jaw",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "schedule cron job id book-break every 120 minutes task reminder message read 5 pages",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "show all active recurring schedules in one place",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "create recurring task every 64 min for checking fermentation jar pressure",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "set a periodic reminder every 28 minutes that says stop tensing shoulders",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "every 405 minutes remind me to rotate laundry loads",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "schedule a recurring reminder every 26 minutes to unclench my shoulders",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "create notification id desk-reset every 52 min title Desk reset message clear one item",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "make a recurring task every 171 minutes for checking neighborhood flood alerts",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "set up a periodic reminder every 29 minutes for eye drops",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "schedule a repeating reminder every 315 minutes to refill the cat fountain",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "list my scheduled cron jobs",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show all recurring tasks I have running",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what repeat jobs are active right now",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "give me the list of interval reminders",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "show my cron schedule",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "which repeating reminders are currently saved",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "list all active recurring schedules so I can clean them up",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "do I have any periodic jobs configured",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "pull up my repeating tasks",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "show every scheduled job in the app",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show me whether any cron jobs are stored for this app",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I forgot what repeating reminders I set yesterday, can you list them",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "display all saved background schedules",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what scheduled interval tasks exist",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "open the list of recurring jobs",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "I need to review my active automated reminders",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "are there any cron entries configured under this app",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "question"
+  },
+  {
+    "prompt": "show the count and details of my repeating jobs",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "let me see every saved periodic task",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "bring up my current reminder loops",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "what are all the jobs saved in baymax_cron_jobs",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "source_grounded"
+  },
+  {
+    "prompt": "list the job ids for my recurring reminders",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "show me my stored cron count",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "source_grounded"
+  },
+  {
+    "prompt": "can you list all saved repeating jobs before I delete one",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show active jobs, then I’ll decide what to cancel",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "list recurring jobs count",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "show all my reminder loops and cron jobs",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show my repeaty jobs",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "what cron stuff do i got rn",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "slang"
+  },
+  {
+    "prompt": "lst my scheduled repeats",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "show active recurrng schedules",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "show me my cronz",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "slang"
+  },
+  {
+    "prompt": "cancel the cron job hydrate",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "remove my posture-check repeating reminder",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "delete the hourly water job",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "kill the recurring task called focus-reset",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "stop the every-30-minute reminder I made earlier",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "turn off cron job meds_ping",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "cancel job id stretch-loop",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "please remove the repeating alert named check-email",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "get rid of my interval reminder for Duolingo",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "stop the background schedule called hydrate_now",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "cancel the reminder with id breathe-cycle",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "remove cron job invoice-chase",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "delete the saved repeating task lunch_alarm",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "shut off the reminder loop called standup-loop",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "turn off my recurring water bottle alert",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "drop the cron entry open-maps",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "please cancel the job named planner-check",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "remove the periodic prompt for flashcards",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "stop whatever recurring task is called breaky",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "disable meds-afternoon",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "cancel the job saved as hydrate in prefs",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "source_grounded"
+  },
+  {
+    "prompt": "remove the cron named startup-stretch",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "stop the recurring task for shoulder rolls",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "cancel book-break",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "rm the cron called hydrat",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "cncl focus-loop reminder",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "turn offf the cron job named meds_ping",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "delete the scheduld job focuspulse",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "delete startup-stretch cron pls",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "turn off shoulder-rolls thingy",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "slang"
+  },
+  {
+    "prompt": "kill every15min water thing",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "short_noisy"
+  },
+  {
+    "prompt": "cancel desk-reset",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "set a recurring notification every 180 minutes for Spotify practice time",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "schedule a daily reminder every 1440 minutes to do Duolingo",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "daily_like"
+  },
+  {
+    "prompt": "make a repeating reminder every 90 minutes telling me to switch playlists",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "every 240 min remind me to do my budgeting check-in",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "create a periodic task id map-break every 720 minutes to remind me to review tomorrow's route",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "set up a recurring reminder every 120 minutes to take a music break",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want an interval reminder every 1440 min to practice my language streak",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "schedule a repeating reminder every 480 minutes to do a quick meditation session",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "make an automated reminder every 180 minutes to capture notes in Keep",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "put my budgeting review on a 12-hour reminder loop",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "setup repeat reminder evry 3 hrs to check spotify stats",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "create a recurring reminder task id duo-streak every 1440 minutes message keep your streak alive",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "remind me every 720 minutes to do a headspace check-in",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set a repeating 360-minute reminder to review my docs notes",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "set a repeating reminder every 480 minutes to sort my Todoist inbox",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "cron job every 15 mins notif me to stretch",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "plz setup repeat reminder 30 min drink watr",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "hourly ping for meds kthx",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "short_noisy"
+  },
+  {
+    "prompt": "need recurring notif 2hr check oven pls",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "every 90m remind me call nana",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "short_noisy"
+  },
+  {
+    "prompt": "set interval 25 min id=breaky task reminder msg stop doomscrolling",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy_parameterized"
+  },
+  {
+    "prompt": "make a reoccuring job for 60 min posture check",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "typo"
+  },
+  {
+    "prompt": "repeat notif 'blink' q 20 mins",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "abbrev"
+  },
+  {
+    "prompt": "can u add cron id lunchhh every 180 mins",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "chatty_typo"
+  },
+  {
+    "prompt": "need a repeat notif 44 mins 'drink water nerd'",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "slang"
+  },
+  {
+    "prompt": "make loop reminder 31 min call front desk",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "create a recurring reminder that uses the default Baymax Reminder title every 45 minutes",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "source_grounded"
+  },
+  {
+    "prompt": "set a notification every 50 minutes with title Baymax Reminder and message check posture",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "source_grounded"
+  },
+  {
+    "prompt": "make a repeating reminder so the notification says Scheduled task: hydrate if no custom text is set",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "source_grounded"
+  },
+  {
+    "prompt": "schedule a reminder every 30 minutes that just says Reminder: breathe-cycle",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "source_grounded"
+  },
+  {
+    "prompt": "create a cron entry called booth-check that should show a notification channel for scheduled tasks",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "source_grounded"
+  },
+  {
+    "prompt": "create job id=mail-scan action reminder every 180 minutes message Check the support inbox",
+    "labels": [
+      "cron_job"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  }
+]

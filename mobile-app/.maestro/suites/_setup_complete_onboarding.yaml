@@ -1,0 +1,36 @@
+appId: com.baymax.app
+tags:
+  - setup
+---
+# Setup: Complete onboarding to reach main app screen
+- launchApp
+- waitForAnimationToEnd
+
+# Step 1: Welcome - tap Get Started
+- tapOn: "Get Started"
+- waitForAnimationToEnd
+
+# Step 2: Provider Setup - skip (button text is "Skip for now")
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+
+# Step 3: Voice Setup - skip
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+
+# Step 4: Permissions - tap Continue
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+- tapOn: "Continue"
+- waitForAnimationToEnd
+
+# Verify main screen reached
+- assertVisible:
+    id: "floating-dock"

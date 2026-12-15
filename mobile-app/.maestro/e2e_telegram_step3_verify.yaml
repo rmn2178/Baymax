@@ -1,0 +1,44 @@
+appId: com.baymax.app
+---
+# Step 3: Verify trigger on Chat screen and Command screen
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# Check chat has trigger confirmation
+- tapOn:
+    id: dock-tab-chat
+- waitForAnimationToEnd:
+    timeout: 5000
+- assertVisible:
+    text: "trigger"
+
+# Navigate to Command Center
+- tapOn:
+    id: dock-tab-command
+- waitForAnimationToEnd:
+    timeout: 5000
+- assertVisible:
+    id: command-screen
+
+# Expand Triggers section
+- scrollUntilVisible:
+    element:
+      text: "Triggers"
+    direction: DOWN
+    timeout: 15000
+
+- tapOn:
+    text: "Triggers"
+    index: 0
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Verify trigger is visible
+- scrollUntilVisible:
+    element:
+      text: "Incoming Call Hook"
+    direction: DOWN
+    timeout: 10000

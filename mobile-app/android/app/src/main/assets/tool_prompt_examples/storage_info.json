@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "How much free storage do I have left on this phone?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me my disk usage.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Am I running out of space?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How many gigabytes are free right now?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Give me a storage breakdown by folder.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is my internal memory almost full?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check the SD card capacity and what's used.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's eating up my space?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Storage overview please.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "How big is my Downloads folder?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me the item count and total size of DCIM.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I keep getting storage low warnings, give me the actual numbers.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Summarize how my phone storage is divided.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What percentage of internal storage is used?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do I have enough room to install a 2 GB game?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Inventory Pictures, Music, and Movies with sizes.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show free space on both internal and external storage.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Device storage stats.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "How full is the sdcard partition?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "My phone says it's out of memory, tell me what's using it.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need storage numbers before I download an offline map.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you check whether my Documents folder is huge?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What do internal storage and app cache look like right now?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please break down phone storage including app data and cache.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "How much space is left on internal storage in MB or GB?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want a quick storage health check.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How much of my phone storage is already used up?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can I fit another 4K video on this device? check free space first",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Show storage usage for Downloads, Pictures, DCIM, Music, Movies, and Documents.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "What folder is biggest among my common media directories?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me internal vs external storage totals and free space.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check if an SD card is mounted and how full it is.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How large is the app's own data folder?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How much cache has this app built up?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "I need the app data size and cache size separately.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Phone storage breakdown, but keep it practical.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's my free disk space looking like today?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "storage?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "free space left?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "memory full or nah",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Do a storage overview for me.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me if Downloads is taking over my phone?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How much room do my photos take? specifically DCIM and Pictures",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show me used, free, and total for internal storage.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a space audit on this device.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get disk space info from the phone.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want to know whether storage is the reason installs keep failing.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check available space before I record a long video.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What's the current storage usage percentage?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much space do I still have for downloads?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you compare internal storage with the external card?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me a storage summary and include folder counts if possible.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Show size and item count for my Downloads folder.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How much storage is my Movies folder using?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How big is Music on this phone?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Documents storage size please.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need to see whether cache cleanup would even help.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What are the app data and app cache numbers right now?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Space left on phone + SD card, both of them.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the storage situation in plain numbers.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I don't need settings, just tell me the storage totals here.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you inspect common directories and tell me their sizes?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much stuff is sitting in Downloads versus Documents?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Before I copy over a 6 GB movie, do I have room anywhere?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What's the used/free split on internal memory?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "storage overview with percentages",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "How loaded is my phone's flash storage?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need a space breakdown because Android keeps nagging me.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check if the external storage is basically empty or almost full.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me total bytes and human readable sizes for storage.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Where's my space going: app data, cache, downloads, pictures, all that.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you estimate whether I can save another 1.8 GB podcast archive?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "How much room is left before internal storage hits 90%?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want the storage report, including app data and cache.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me what common media folders exist and how big they are.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much space is left on /sdcard if there is one?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need the storage report for troubleshooting slow performance.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Could low storage be why the camera won't save photos? check space",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What does my phone have free: internal only, or external too?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How much storage can I still use without deleting anything?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is there enough space for a 900 MB update package?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Tell me if Downloads is larger than Pictures and DCIM combined.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "comparison"
+  },
+  {
+    "prompt": "I need storage numbers for a bug report.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "phone storage report now",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Show storage by common folder, not just one total.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can I see app cache size before I clear it?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How fat is the cache folder right now?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Tell me whether my app data is tiny or getting bloated.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the exact storage usage snapshot at the moment?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much of the internal disk is occupied?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need internal total, used, available, and percent used.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "If I download 3 episodes offline, will storage survive?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Quick check: am I close to full storage?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Show me the size of DCIM because my gallery is out of control.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you inspect phone storage without opening settings?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How much room is left for taking more pictures?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need a simple storage dashboard: phone, sd card, app data, cache.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Storage details for troubleshooting install errors.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "How big are my public folders on shared storage?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check Downloads/Pictures/DCIM/Music/Movies/Documents sizes please.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Which common folders are using the most storage besides app data and cache?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me all the common directory sizes with item counts.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you see whether Movies is empty or secretly huge?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "storage low?? how much left exactly",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "hw much free spce on my phone rn",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "sd card full or no",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "chk storage breakdown plz",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "what's takin up all my stoarge",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "need internal/external/free/used numbers asap",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "is my downlods folder massive",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "dcim size? pics folder too",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "how many gb left b4 phone is full",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "space check before i film a concert tonight",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "storage status after all those netflix downloads",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Did those offline Spotify playlists eat my storage? show Music size",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you tell me whether my phone or SD card has more free space?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "What's the available storage in bytes, not just rounded GB?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to know if there is enough room to unzip a 1.2 GB archive.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Show storage usage like a concise report.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much local storage remains on this device?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please inspect the phone's storage and summarize the big buckets.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "How full is internal storage compared with the SD card slot?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you measure the usual media folders on this device?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the size of the Pictures directory and how many files are in it?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me my Documents folder size and item count.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need to know whether Downloads has too much junk built up.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Space left for one more Genshin update?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "My update failed with not enough storage. quantify the situation.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you show how storage is split between app stuff and media folders?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want numbers for internal usage, external usage, app data, cache, and common folders.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Which is larger right now, app cache or app data?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "comparison"
+  },
+  {
+    "prompt": "How much free storage does the phone have before I sync a big album?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Show me storage in a way I'd understand quickly.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need a breakdown because my mom says her phone is full again.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Is Documents tiny and Downloads the real problem?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Can this phone still hold a 5 GB flight download pack?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Run a storage check on common public directories.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Are there any obvious giant folders among Downloads, DCIM, Music, Movies, or Documents?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much used storage is on internal flash, in percent and GB?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Tell me if the SD card is present and what its free space is.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "storage numbers for support ticket",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you see whether the app's cache is worth clearing? give size",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I want to know the app's private storage footprint.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show total and free space on the device, plus folder sizes if available.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much storage is free for downloading movies offline?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "If I shoot a bunch of 4K clips this afternoon, am I safe on space?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What's the current storage breakdown on this Android?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How many items are in DCIM and how much space do they use?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Need the size of Music and Movies folders to see what's worth deleting.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "Can you summarize internal storage usage with a percent?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just cleaned cache, did it actually free anything? show current cache size",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "My storage widget is vague, I want actual figures.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How large are the shared storage directories right now?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show all the storage details available for this phone.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "meta"
+  },
+  {
+    "prompt": "Need to know whether app storage or media storage is the bigger issue.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "comparison"
+  },
+  {
+    "prompt": "Can I fit a 3.5 GB rom zip on here?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What's my phone sitting at, storage-wise?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "phone almost full? prove it with numbers",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "where did all my gigs go lol",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "How much space is left on the phone's main internal storage?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please compare the phone's internal storage with the SD card if one is present.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need a fast summary before boarding: do I have room for downloaded maps and playlists?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "See if Downloads, Pictures, or DCIM is the biggest hog.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "comparison"
+  },
+  {
+    "prompt": "How big is the camera roll folder on this phone?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you tell me the storage totals without making me dig through settings menus?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Storage audit: internal used/free, external used/free, app data, cache, common dirs.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "What's my storage pressure situation?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check if free space is dangerously low.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much of the handset storage has been consumed?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need actual numbers behind the low storage warning banner.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How much room is left for Telegram downloads?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Is the Documents folder empty-ish or not?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Size report for public folders please",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Tell me current free/used storage on phone and sd",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "yo check storage",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "pls tell me if im cooked on space",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "slang"
+  },
+  {
+    "prompt": "free disk on android?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "disk usage by folder maybe?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "how big app cache rn",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need to know whether clearing cache buys me MBs or pennies.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you give me a storage overview before I start filming in 1080p60?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What's the folder count and total size for Downloads?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "How much space do my photo folders use together?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me a clean storage snapshot I can paste into chat support.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "internal storage free? external free? app data? cache? all of it please",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you measure shared folders like Downloads and Documents?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Do I have enough spare storage for a 2.7 GB system image?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "What's the storage breakdown after my last backup dump?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I suspect Movies is empty but Downloads is chaos. confirm with sizes",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Is there any usable free space left, or am I basically topped out?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need storage totals in human-readable units.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show the app's data directory size, not total phone storage only?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "specific"
+  },
+  {
+    "prompt": "how much space for pics vids music docs etc",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tell me storage breakup",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "rom left?? storage left?? whatever the actual phone space is",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is ext storage there and how full is it",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "check common dirs sizes and counts",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need to know whether my camera failures are because DCIM storage is maxed.",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "How much free space remains for app installs?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the total storage capacity and current usage?",
+    "labels": [
+      "storage_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

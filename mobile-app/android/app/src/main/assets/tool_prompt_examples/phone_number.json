@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "What's my phone number?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me my own number.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What number is this SIM on?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read my phone number from the SIM.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Who is my carrier?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What network am I on?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me my mobile operator.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show me my SIM details.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which country does my SIM report for itself?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "If two SIM slots are active, show details for both.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I forgot my phone number, can you look it up?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Someone asked for my number and I blanked on it.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me the MSISDN of this device.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is this a GSM or CDMA phone?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "my number?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "carrier info",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "what sim operator am i using",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I'm filling out a form and need to enter my own mobile number.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Share what network operator this SIM belongs to and the country code.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "New user onboarding asked for my phone number, fetch it from the device.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the line 1 number and tell me the sim operator.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you pull the line1Number for this phone?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check my handset's line 1 number.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "What does the phone think my own number is?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Look up the number assigned to this handset.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need my mobile number as stored by the device.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read the phone field from telephony info?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show the current carrier name and my number together.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me my number plus carrier and country.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What SIM operator name is reported right now?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Which network country is the phone connected to?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the SIM country ISO on this device?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is my phone type GSM, CDMA, SIP, or something else?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read my telecom info: own number, operator, and SIM country.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Before I call support, remind me what number this device has.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I swapped SIMs earlier — what number is active now?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Which carrier is this line using at the moment?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show both the network operator and SIM operator?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the carrier label from my phone settings without opening settings.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "If multiple SIMs are active, list each slot's carrier.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List all active SIM slots with their numbers if available.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show any active SIM slot details you can read.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For each SIM slot, show slot index, carrier, number, and country.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show me the phone number the OS exposes, even if it's unavailable.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's my own number according to Android?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you read the device's self number?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Find my line number and tell me the operator name.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need my SIM's country code and my phone number.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the carrier name from the network operator field?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the SIM operator name, not just the network name.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the network country ISO and the SIM country ISO.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pull my phone number and tell me whether the radio is GSM or CDMA.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which operator name is the phone reporting right now?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the line attached to this SIM card?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you check whether slot 0 and slot 1 both have numbers?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "List both SIMs if there are two; I want carrier and number for each.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need my own cell number, please.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "phone # for this device",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "what's my mobile no",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Which telco am I on?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Who's the mobile provider for this handset?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the operator and country for my inserted SIM.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read my SIM details like carrier, country, and line number.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you inspect telephony and tell me my number?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "The app wants my number for verification — can you fetch it locally?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I need the number this phone advertises as its own.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What does the SIM say my number is?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show my current mobile network operator name.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which country code does my current network map to?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Display the SIM country and network country side by side.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the reported carrier even if the number isn't available.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to know if this handset is CDMA or GSM for a setup wizard.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What phone type is reported by telephony?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check whether this device is SIP-based or regular cellular.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Pull the active subscription info for my SIMs.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you enumerate active subscriptions and show slot/carrier/number?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the subscription info list if there are multiple SIMs.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I just need my own number and carrier, nothing else.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you tell me what number this phone line has assigned?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the mobile line on this device because I forgot it again.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Find out which carrier and SIM country this phone is using.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show whether my number is unavailable and still include the carrier?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "What country is my SIM from and what number is on it?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Look up my phone's own number, not one from contacts.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which SIM slot has a number stored on it?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show all phone numbers tied to active SIM subscriptions.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you report the network operator name exactly as the system sees it?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the simOperatorName and networkOperatorName.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the networkCountryIso for this connection?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "And the simCountryIso too, please.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Read my number pls",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "carrier??",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what num is my sim on rn",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "im on a form asking for mobile number, can u read it",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "which network am i on rn lol",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "sim deets",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "dual sim? show both",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "line1 number maybe?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "gimme my operator + phone #",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "msisdn? idk just my number",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show carrier n country",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is this gsm or cdma rn",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what's in slot 1 + slot 2",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need own num from device not contacts kthx",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "which sim country iso do i have",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo what number does this phone think it is",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you tell me the number for this line before I text Emma?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'm trying to port my line and need the current carrier and number.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "For an eSIM transfer, what number and carrier are attached here?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "My bank app is asking for the registered phone number on this device.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please read the mobile operator and SIM country from the device telephony info.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show the number stored for this subscription, if any.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "What is the subscription's reported phone number?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show active subscription details if the phone exposes more than one SIM.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "If dual SIM is present, list the slots and carriers.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which slot is using Vodafone / Airtel / whatever the phone reports?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me my carrier so I know which top-up app to open.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What mobile operator is this handset currently associated with?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the network operator label and phone type for troubleshooting.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read out my telephony identity basics: number, carrier, countries.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you summarize my line as phone, carrier, and country?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which network country ISO is my phone reporting?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What country ISO does the SIM claim?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Give me the carrier name from the active subscription info.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show number and carrier for each active subscription info entry.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you inspect the inserted SIM(s) and report their countries?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show whether any per-slot SIM details are available.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which phone number would Android auto-fill for me?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the number linked to this phone's cellular line?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the handset's own cellular number, not VoIP account stuff.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is the reported phone type SIP by any chance?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you identify if telephony says unknown/GSM/CDMA/SIP?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What does the system report for phone type?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read phone metadata for my cellular service.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Carrier and line number, please, I'm at the store buying a prepaid add-on.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need to tell Diego which number is on this spare Android.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I moved the SIM from my old Pixel; what number is showing here now?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check this device's number after the SIM swap.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What number does slot 0 expose?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "If there are two subscriptions, show both numbers separately.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you display carrier, number, and country for every active SIM?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only remember the carrier color, not the name — what's the operator?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Who's the SIM operator on this phone?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you fetch my line details from telephony manager?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the phone number and the network country iso for a travel form.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's my sim country before I buy this regional plan?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show my phone number, carrier, sim operator, and countries.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me all SIM-related info you can read about my own line.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the own-number field even if it comes back unavailable.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's my number according to line 1 service?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "line one num pls",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "sim op name??",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "network op + sim op both",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "country iso for sim and network pls",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "do i got two sims or nah",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what carrier is in this phone rn after restart",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "my device's phone number if available",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "SIM slot breakdown",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "cell number + carrier + country",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "which mobile network operator name is reported",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show me the sim country for each active slot",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you read the numbers for both SIM slots if this is dual-SIM",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I want the subscription number, carrier name, and country ISO values.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please tell me what this phone reports as my own mobile number.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need my number because the courier is outside and asked for it.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the device's caller line identity, if readable?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read the service line number and operator metadata.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you query telephony for MSISDN, operator names, and country ISOs?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I'm checking whether this loaner phone still has my line on it.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What cellular identity basics are exposed on this handset?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to know which carrier the inserted SIM belongs to.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me the current SIM operator and the network operator; they might differ.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show the active carrier and SIM country for each subscription?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which country is the active subscription tied to?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Does Android report a number for this line or just unavailable?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you look for my own number in telephony, not contacts or account settings?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Before I register WhatsApp on this spare phone, what's the line number?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What number would a setup wizard prefill from the SIM?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull carrier + slot info for all inserted SIMs.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the phone's SIM and network fields for me.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which telco and which country does the SIM report?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the carrier name exactly, plus the own number if present.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show own phone num from telephonymanager",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need activeSubscriptionInfoList details",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "networkCountryIso? simCountryIso? line1?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "is there a second sim w a diff carrier",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "tell me the slot indexes + carriers pls",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "noisy"
+  },
+  {
+    "prompt": "which country is this sim from according to the phone",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "If the phone exposes two SIM entries, show both numbers.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the carrier on each slot because I'm trying to identify my work SIM.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's my mobile line and what country does the network say I'm in?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you grab the device number, sim operator, and phone type in one go?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need a quick telephony summary for this handset's line.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Which subscription slot has a usable number stored?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do any active SIMs expose a number right now?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check the number/carrier/country tuple for this phone.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "technical"
+  },
+  {
+    "prompt": "What mobile service details are available locally on the device?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need current SIM details before I hand this phone back to IT.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you show if the phone reports 'unknown' for the type or operator?",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "challenging",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read whatever own-number and SIM metadata the device can provide.",
+    "labels": [
+      "phone_number"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

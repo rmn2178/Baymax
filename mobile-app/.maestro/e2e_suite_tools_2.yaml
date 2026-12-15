@@ -1,0 +1,195 @@
+# E2E Suite: Tools batch 2 — File/App/Device tools
+# Uses openrouter/healer-alpha
+
+appId: com.baymax.app
+---
+
+- launchApp:
+    clearState: false
+- waitForAnimationToEnd:
+    timeout: 5000
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-input"
+    timeout: 10000
+
+# ── T14: Read File (reads the file written in suite_tools) ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use read_file tool to read /data/data/com.baymax.app/cache/e2e.txt"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "READ_FILE"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T15: List Files ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use list_files tool for /data/data/com.baymax.app/cache/. Just say how many files."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 120000
+
+# ── T16: File Info ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use file_info tool for /data/data/com.baymax.app/cache/e2e.txt"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "FILE_INFO"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T17: App Info ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use app_info tool for com.android.settings"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "APP_INFO"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T18: Battery Info (detailed) ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use battery_info tool to get detailed battery information"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "BATTERY_INFO"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T19: Brightness ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use screen_brightness tool to get current brightness level"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SCREEN_BRIGHTNESS"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T20: Process List ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use process_list tool to show running processes"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "PROCESS_LIST"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T21: Sensor ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use sensor tool to list available sensors. Just say how many."
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 120000
+
+# ── T22: Set Alarm ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use set_alarm tool to set alarm for 07:30"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SET_ALARM"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T23: Set Timer ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use set_timer tool to set a 5 minute timer"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "SET_TIMER"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T24: Translate ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use translate tool to translate hello to Spanish"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "TRANSLATE"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T25: App Functions discover ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use app_functions tool with action discover to find apps matching calculator"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "APP_FUNCTIONS"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+# ── T26: App Functions get_activities ──
+- tapOn:
+    id: "chat-input"
+- eraseText: 100
+- inputText: "Use app_functions tool with action get_activities for com.android.settings"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible: "APP_FUNCTIONS"
+    timeout: 60000
+- extendedWaitUntil:
+    visible: "Message BAYMAX..."
+    timeout: 60000
+
+- assertNotVisible:
+    text: "Agent execution failed"

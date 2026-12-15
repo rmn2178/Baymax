@@ -1,0 +1,65 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+---
+# E2E-104 to E2E-115: Multi-screen flows & security
+- launchApp
+- waitForAnimationToEnd
+
+# E2E-114: Full navigation cycle — visit all 5 tabs
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+
+# Return to Voice
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+# E2E-111: Config → Chat round-trip
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+# E2E-115: Config change reflects in Chat
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"

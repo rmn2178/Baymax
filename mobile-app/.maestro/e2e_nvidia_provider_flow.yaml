@@ -1,0 +1,123 @@
+appId: com.baymax.app
+name: "E2E: NVIDIA NIM Provider — Onboarding, Settings, Chat, Tools, Thinking"
+---
+# Full flow test for NVIDIA NIM as default promo provider
+
+# ── 1. Fresh install — onboarding defaults to NVIDIA ──
+- clearState
+- launchApp
+- waitForAnimationToEnd:
+    timeout: 10000
+
+# Welcome step — tap "Get Started"
+- tapOn:
+    text: "Get Started"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Step 2: Provider Setup — should default to NVIDIA NIM
+- takeScreenshot: screenshots/nvidia_onboarding_provider
+- assertVisible:
+    id: "wizard-provider-dropdown"
+- assertVisible: "moonshotai/kimi-k2-instruct-0905"
+
+# Continue (API key is pre-filled)
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Step 3: Voice Setup — tap Continue or Skip
+- takeScreenshot: screenshots/nvidia_voice_step
+- tapOn: "Continue"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+# Step 4: Permissions — scroll to bottom and tap Continue
+- takeScreenshot: screenshots/nvidia_permissions_step
+- scroll
+- scroll
+- scroll
+- scroll
+- scroll
+- tapOn:
+    id: "onboarding-continue"
+    optional: true
+- tapOn:
+    text: "Continue"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 5000
+
+# We should now be on the main app screen
+- takeScreenshot: screenshots/nvidia_main_screen
+
+# ── 2. Navigate to Chat and send a message ──
+- tapOn:
+    id: "dock-chat"
+    optional: true
+- tapOn:
+    text: "Chat"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- takeScreenshot: screenshots/nvidia_chat_before
+
+# Type and send a message
+- tapOn:
+    id: "chat-input"
+    optional: true
+- inputText: "Hello! What is 2+2? Reply with just the number."
+- tapOn:
+    id: "chat-send-button"
+    optional: true
+
+# Wait for AI response
+- extendedWaitUntil:
+    visible: "4"
+    timeout: 45000
+
+- takeScreenshot: screenshots/nvidia_chat_response
+
+# ── 3. Tool calling — ask agent to use a tool ──
+- tapOn:
+    id: "chat-input"
+    optional: true
+- inputText: "What time is it right now?"
+- tapOn:
+    id: "chat-send-button"
+    optional: true
+
+- waitForAnimationToEnd:
+    timeout: 45000
+
+- takeScreenshot: screenshots/nvidia_tool_call
+
+# ── 4. Thinking/reasoning ──
+- tapOn:
+    id: "chat-input"
+    optional: true
+- inputText: "Think step by step: if I have 3 apples and give away 1, then buy 5 more, how many do I have?"
+- tapOn:
+    id: "chat-send-button"
+    optional: true
+
+- waitForAnimationToEnd:
+    timeout: 45000
+
+- takeScreenshot: screenshots/nvidia_thinking
+
+# ── 5. Settings — verify NVIDIA is still configured ──
+- tapOn:
+    id: "dock-config"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- tapOn:
+    text: "How BAYMAX Thinks"
+    optional: true
+- waitForAnimationToEnd:
+    timeout: 2000
+
+- takeScreenshot: screenshots/nvidia_settings_final

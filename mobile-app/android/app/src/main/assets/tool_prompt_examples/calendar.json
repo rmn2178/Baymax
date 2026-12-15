@@ -1,0 +1,1802 @@
+[
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you put lunch with Maya on my calendar tomorrow at 12:30?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "what's on my calendar today",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add dentist appointment for March 15 at 9am.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move my 3pm check-in to 4 instead.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete the lunch event I just created by accident.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Am I busy Thursday afternoon?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Block off next Tuesday morning for deep work, two hours.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Show me everything on my schedule for the next 3 days.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Schedule coffee with Alex on Saturday at 4.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Change my 2 PM meeting location to Conference Room B.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "fragment",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "book that lunch on my calendar",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put jury duty on my calendar for the 22nd.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Read my agenda for the rest of the week.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Cancel the team standup on Friday.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put recital for the kids on April 20 at 6 PM at Lincoln Hall.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Do I have anything after 5 tonight?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add 'pay rent' on April 1.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "what meetings do i have today?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "compound",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Show my appointments for the next two weeks and tell me if anything overlaps.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Schedule lunch with mom Friday at noon at Olive Garden.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put a hold on my calendar for writing time tomorrow morning.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you create an event called Product Sync next Monday from 10 to 11?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I said yes to dinner with Priya next Wednesday at 7 at Saffron Table, add that.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "remove my noon haircut on Thursday",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "reschedule brunch with Emma from Sunday 11 to Sunday 1",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "What's on deck for me this weekend?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Please put 'submit taxes' on the calendar for April 14 at 8 PM.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete event 4821.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update event 4821 so the title is 'Quarterly Planning'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Change event 4821 location to Zoom.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Show me the next 7 days of events.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Anything scheduled in the next 90 days?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "add PTO all day next Friday",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I accidentally made two copies of the same meeting, delete one.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you rename my 9am appointment to 'Vet visit' ?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put 'call landlord' tomorrow 6:15pm, notes: ask about leak.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "What does my agenda look like between now and Monday?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add an event: airport pickup, Feb 8, 11:40 PM, Terminal 2.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move my airport pickup later by 30 minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "erase the birthday dinner event i added",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Schedule 'renew passport' for 3/2 at 1pm.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Do I have a free slot around lunch tomorrow or is it packed?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Create calendar event 'Board call' starting 2026-03-10T14:00:00 ending 2026-03-10T15:00:00.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update event 991 start time to 2026-03-10T16:00:00 and end time to 2026-03-10T17:00:00.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Need to put Sam's graduation on my calendar for May 22 at 5pm at Civic Center.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Show me all calendar events sorted soonest first for the next week.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "What's my first appointment tomorrow?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you add a note to my 4pm meeting that says bring contracts?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move the offsite from HQ to 55 Water Street.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Cancel my Tuesday spin class.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "descriptive",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I want to see my events, titles and locations, for the next five days.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put 'school pickup' every detail doesn't matter, just today at 2:45.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "next 3 days agenda pls",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "add meeting w/ legal tmw 10-11 conf rm c",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "mvoe my 3pm to 4pm",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "cncel friday standup",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "do i hav anything thurs aftn",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "put dentist appt mar 15 9a in cal",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "delete evt 4821",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "change locatoin of my 2pm mtg to room b",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "schdule lunch w mom fri noon olive garden",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "what's on scheduel this week",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "casual",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "add calendar thing: oil change saturday 8am",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Could you check whether my evening is clear before I agree to this dinner?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put 'No meetings' on my calendar tomorrow from 1 to 5.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I need to carve out an hour for a therapy session on Monday at 6.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete the duplicate '1:1 with Jordan' entry.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update my lunch event so the location is 'Kazu Nori'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "What am I doing on the 18th?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Please add 'call insurance' for tomorrow at 9:30 AM with note 'claim number in email'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you make an appointment block for visa interview, June 3 at 8:15 AM downtown consulate?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Take the placeholder calendar event off Saturday.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Show me if I have conflicts next week.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "How full is my calendar over the next 14 days?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Reserve tomorrow 7-9pm for studying.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I promised I'd remember Ava's parent-teacher conference Tuesday 3:20pm in Room 14, add it.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Push the supplier call back by an hour.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Wipe my old haircut appointment from the calendar.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "show events next 1 day",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "show events next 90 days",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you create 'Night shift' starting at 11 PM and ending at 7 AM?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add 'Breakfast with Dad' Sunday 8:00 at Maple Diner, note: bring medication list.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Change event 73 description to 'bring passport and printed forms'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete event ID 73 from my calendar.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "clarifying",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I want the next week of my agenda, not emails, not tasks, just calendar events.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you find out whether I already have something booked at 4 on Wednesday?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add an all-day event for 'Mom visiting' this Saturday.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move 'Mom visiting' to Sunday instead.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Take 'Mom visiting' off completely.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put rehearsal on the calendar for 18:30 tonight at Studio 5.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Please show me my schedule from now until the end of the week.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you add a calendar entry for medication refill on the 28th at 1 PM?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "rename my 11am 'catch-up' to 'performance review prep'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "What appointments have I got coming up?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I need to know if Saturday morning is free before I book a mechanic.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "conditional",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add mechanic Saturday 9:30 AM at Rivera Auto if I'm free.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Create a calendar event for code freeze, tomorrow 5 PM to 6 PM, description 'stop merges'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "edit the notes on my dentist event to say 'arrive 15 min early'",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete the event with ID 2048, I don't need it anymore.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "What's the count of events I have in the next week?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you put a block on my calendar labeled 'travel to airport' from 4:30 to 5:15 tomorrow morning?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move travel to airport earlier by 15 minutes.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Cancel travel to airport block.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Need an event for landlord inspection, Monday at 8 AM, apartment 3B.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "What am I doing for the next five days?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "put 'RSVP deadline' feb 2 11:59pm",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Could you add a calendar item named 'Submit expense report' for Friday at 4 PM?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Shift my expense report reminder to 5:30 instead.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete the expense report event.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Agenda check: today through Sunday.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I vaguely remember setting something for Thursday evening; what is it?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "put call with recruiter on my schedule, 2026-07-08T13:00:00 to 2026-07-08T13:30:00",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update event 3301 title to 'Call with recruiter - final round'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Change event 3301 to start at 2026-07-08T14:00:00.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "nuke that recruiter call from my calendar",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you tell me whether there are any all-day events coming up this week?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add 'quiet time' 6am-7am tomorrow, no location.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move quiet time to tonight at 10.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update quiet time notes: no phone.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "clear quiet time off the calendar",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "clarifying",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I need my calendar, not my reminders, for the next 48 hours.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "How many meetings do I have before Friday?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Schedule onboarding session with Lina next Tuesday from 2 to 3:30 on Zoom.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Change the onboarding session description to 'cover payroll and VPN setup'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete onboarding session with Lina.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "show me tomorrow's first and last events",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you make space for a nap on Sunday afternoon?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put 'Nap' Sunday 2 PM to 3 PM.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Actually move the nap to 3:30.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "scratch the nap",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I need to add a calendar event for parent orientation at Northview High on Aug 19 at 6:30 PM.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Show me the rest of my day in order.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Do I already have anything booked at Northview High that week?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Please schedule 'pickup cake' tomorrow at 5:45 PM at Sweet Crumb Bakery.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move pickup cake to 6:15 because traffic will be awful.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conditional",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete the extra pickup cake event if there are duplicates.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "agenda for next 2 weeks",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "what's the soonest thing on my calendar after right now",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you add a block called 'budget review' tomorrow from 8 to 9 with note 'bring Q2 sheet'?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update budget review location to Office 14C.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "remove budget review from calendar",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I told my doctor I'd come in Monday at 11:10, please record it.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Shift the doctor visit twenty minutes later.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Cancel the doctor visit altogether.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Need to know if I'm double-booked tomorrow morning.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add volunteer shift Saturday 1-4 PM at River Cleanup HQ.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Change volunteer shift end time to 5 PM.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete volunteer shift.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "what are my appointments from now through the next 7 days",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you create 'Interview prep' for tonight at 8, one hour long?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move interview prep to tomorrow 7 PM.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update interview prep notes with 'review system design questions'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Drop the interview prep event.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I need a place in my schedule for grocery shopping this evening.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put grocery shopping at 6:30 PM at Trader Joe's.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Actually make grocery shopping 7:15 instead.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "delete groceries from calendar",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Anything on my agenda involving Zoom this week?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Set up 'Lease signing' on September 2 at 10 AM, location 400 Pine St, notes bring ID.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Change lease signing title to 'Apartment lease signing'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Remove the lease signing event.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "descriptive",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "What calendar events do I have with locations attached over the next three days?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "casual",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "make a calendar entry for 'drop dog at vet' tomorrow 7:45am",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "push drop dog at vet to 8:10",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "delete drop dog at vet",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Do I have anything called standup coming up?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "chatty",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add a calendar event named 'Standup' weekday morning doesn't matter, just tomorrow at 9:15.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move Standup to 9:30.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Cancel Standup tomorrow.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "pls add haircut sat 2pm downtown",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "mv haircut to 3",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "rm haircut",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "what am i booked for tmrw",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "add event 'server maintenance' 2026-11-01T01:00:00 to 2026-11-01T03:00:00",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update event 876 description to 'restart app nodes after patching'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete event 876.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you show my next few calendar events?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put open house at Cedar Grove School on my calendar for Thursday at 6 PM.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move the open house event to 6:30 PM instead.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "conditional",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Take the open house event off my calendar if it's still there.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "agenda pls for rest of week",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you add 'water plants' tomorrow 7 AM?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "change water plants to tonight 9:30",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "remove water plants event",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "How busy am I on the 22nd?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Put memorial service on the calendar for May 4 at 11 AM at St. Anne's Chapel.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update memorial service note to 'wear black'.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Delete memorial service entry.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "check my calendar for anything between 1 and 4 tomorrow",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "I need to save 'drop off tax forms' for Friday 2pm, location: Patel Accounting.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move drop off tax forms to 2:30.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Cancel drop off tax forms.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "obscure",
+    "style": "descriptive",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "show me every event title coming up in the next 14 days",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Add 'ring fitting' on Sunday at 1 PM downtown jeweler.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Update ring fitting location to Aria Jewelers.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "terse",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "delete ring fitting",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Can you see whether my calendar is clear enough to squeeze in a 30 minute call this afternoon?",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Block 30 minutes this afternoon for a quick call with Nate.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Move the quick call with Nate to later this afternoon.",
+    "split": "single_tool"
+  },
+  {
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "calendar"
+    ],
+    "prompt": "Forget the Nate call entry.",
+    "split": "single_tool"
+  }
+]

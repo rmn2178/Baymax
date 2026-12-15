@@ -1,0 +1,29 @@
+appId: com.baymax.app
+tags:
+  - feature-deep-dive
+  - P2
+  - web
+---
+# FT-070 to FT-078: Web search, fetch & scrape
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# FT-070: Web search via chat
+- tapOn:
+    id: "chat-input"
+- inputText: "Search the web for latest AI news"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+- extendedWaitUntil:
+    visible:
+      id: "message-assistant-0"
+    timeout: 30000
+    optional: true
+
+# Verify no crash
+- assertVisible:
+    id: "chat-screen"

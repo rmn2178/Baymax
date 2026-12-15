@@ -1,0 +1,94 @@
+# E2E: Voice TTS via Android Built-in
+#
+# Validates that TTS works for agent responses via Android built-in TTS:
+#   1. Navigate to voice screen
+#   2. Trigger agent processing via chat (set up response)
+#   3. Voice screen detects transcript and processes
+#   4. TTS speaks response (state transitions to "speaking")
+#
+# This test uses chat to verify TTS integration indirectly:
+# we send a message via chat, then switch to voice and verify
+# the voice engine initializes correctly.
+#
+# Prerequisites:
+#   - App configured with valid AI provider + API key
+#   - Microphone permission granted
+
+appId: com.baymax.app
+name: "E2E: Voice TTS Android Built-in"
+tags:
+  - e2e
+  - voice
+  - tts
+  - android
+
+---
+
+- launchApp:
+    clearState: false
+
+# Skip onboarding
+- runFlow:
+    when:
+      visible: "Get Started"
+    commands:
+      - tapOn: "Get Started"
+      - waitForAnimationToEnd
+
+# ── Navigate to Voice Screen ──
+- tapOn:
+    id: "dock-tab-voice"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 10000
+
+# ── Verify voice engine initializes ──
+- extendedWaitUntil:
+    visible:
+      text: ".*Voice engine ready.*"
+    timeout: 15000
+
+# ── Verify auto-listening starts ──
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*|.*Mic ON.*"
+    timeout: 10000
+
+# ── Verify transcript area exists ──
+- assertVisible:
+    id: "voice-transcript-area"
+
+# ── Switch to Chat, send message, switch back to verify state ──
+- tapOn:
+    id: "dock-tab-chat"
+- extendedWaitUntil:
+    visible:
+      id: "chat-screen"
+    timeout: 5000
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Say hello"
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for response
+- extendedWaitUntil:
+    visible:
+      text: "Message BAYMAX..."
+    timeout: 60000
+
+# Switch back to voice
+- tapOn:
+    id: "dock-tab-voice"
+- extendedWaitUntil:
+    visible:
+      id: "voice-screen"
+    timeout: 5000
+
+# Voice should reinitialize
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*|.*Initializing.*|.*Mic ON.*"
+    timeout: 15000

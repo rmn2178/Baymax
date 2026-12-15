@@ -1,0 +1,36 @@
+appId: com.baymax.app
+tags:
+  - boundary
+  - P3
+---
+# BND-001 to BND-007: Text input boundaries
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# BND-002: Special characters — emoji, unicode
+- tapOn:
+    id: "chat-input"
+- inputText: "Hello 🎉🚀 こんにちは مرحبا"
+- assertVisible: "Hello"
+- hideKeyboard
+
+# BND-005: Single character message
+- clearText:
+    id: "chat-input"
+- tapOn:
+    id: "chat-input"
+- inputText: "a"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+
+# BND-006: Very long API key — config field
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- assertVisible: "API KEY"

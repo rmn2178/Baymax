@@ -1,0 +1,97 @@
+appId: com.baymax.app
+name: "Bugfix: Voice screen MD stripping, TTS dedup, chat agent roundtrip"
+tags:
+  - e2e
+  - voice
+  - tts
+  - bugfix
+
+---
+# Verifies fixes for:
+# 1. FloatingTokens now strips markdown (sanitizeForTTS applied to display)
+# 2. TTS deduplication guard (lastProcessedTranscriptRef)
+# 3. tts.stop() before new speech prevents queue contamination
+# 4. Voice screen ↔ Chat tab switch stability
+
+# ── Step 1: Verify voice screen listening ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- assertVisible:
+    id: "voice-screen"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: bugfix3_01_voice_listening
+
+# ── Step 2: Chat roundtrip — agent response with markdown ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- tapOn:
+    id: "chat-input"
+- inputText: "Reply with exactly one word: PONG"
+- extendedWaitUntil:
+    visible:
+      id: "chat-send-button"
+    timeout: 5000
+- tapOn:
+    id: "chat-send-button"
+
+- extendedWaitUntil:
+    visible:
+      text: ".*PONG.*"
+    timeout: 60000
+
+- takeScreenshot: bugfix3_02_chat_response
+
+# ── Step 3: Switch to voice — should resume listening ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: bugfix3_03_voice_after_chat
+
+# ── Step 4: Switch back to chat rapidly — no crash ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 2000
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 2000
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd:
+    timeout: 2000
+
+# Chat still shows response
+- assertVisible:
+    text: ".*PONG.*"
+
+# ── Step 5: Back to voice — still stable ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd:
+    timeout: 3000
+
+- extendedWaitUntil:
+    visible:
+      text: ".*Listening.*"
+    timeout: 15000
+
+- takeScreenshot: bugfix3_04_voice_stable

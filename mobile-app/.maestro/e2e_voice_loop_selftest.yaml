@@ -1,0 +1,15 @@
+appId: com.baymax.app
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "VOICE DEBUG"
+    timeout: 20000
+- tapOn:
+    id: "voice-selftest-run"
+- extendedWaitUntil:
+    visible: "running"
+    timeout: 10000
+- extendedWaitUntil:
+    visible: "pass"
+    timeout: 240000
+- takeScreenshot: /tmp/voice_loop_selftest_pass

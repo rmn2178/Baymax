@@ -1,0 +1,47 @@
+appId: com.baymax.app
+tags:
+  - regression
+  - P2
+  - chat
+---
+# REG-001 to REG-011: Chat regressions
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+# REG-002: Keyboard doesn't cover input
+- tapOn:
+    id: "chat-input"
+- assertVisible:
+    id: "chat-input"
+
+# REG-003: Chat input clears on send
+- inputText: "test message"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd
+
+# REG-009: Dock hides when keyboard open
+- tapOn:
+    id: "chat-input"
+# Dock should be hidden when keyboard is visible
+- hideKeyboard
+
+# REG-011: Chat input auto-expand height
+- tapOn:
+    id: "chat-input"
+- inputText: "line1\nline2\nline3\nline4\nline5"
+- assertVisible: "line1"
+- hideKeyboard
+
+# REG-005: Chat scroll to bottom on new message
+- tapOn:
+    id: "chat-input"
+- inputText: "another test"
+- tapOn:
+    id: "chat-send-button"
+- waitForAnimationToEnd

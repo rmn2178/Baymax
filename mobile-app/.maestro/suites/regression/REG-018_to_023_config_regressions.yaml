@@ -1,0 +1,39 @@
+appId: com.baymax.app
+tags:
+  - regression
+  - P2
+  - config
+---
+# REG-018 to REG-023: Config regressions
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+
+# REG-018/019: API key and provider URL persist
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- assertVisible: "PROVIDER"
+- assertVisible: "API KEY"
+
+# REG-021: Config sections remember state
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+
+# Switch tab and return
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "config-screen"
+
+# REG-022: Model list fetches from API — section visible
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- assertVisible: "PROVIDER"

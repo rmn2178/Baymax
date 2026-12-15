@@ -1,0 +1,21 @@
+appId: com.baymax.app
+---
+# Config: Expand and collapse sections
+- launchApp
+- tapOn:
+    id: "dock-tab-config"
+- assertVisible:
+    id: "config-screen"
+# Expand "How BAYMAX Thinks"
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+- assertVisible: "Temperature"
+# Collapse it
+- tapOn: "How BAYMAX Thinks"
+- waitForAnimationToEnd
+# Expand "How BAYMAX Speaks"
+- tapOn: "How BAYMAX Speaks"
+- waitForAnimationToEnd
+# Collapse it
+- tapOn: "How BAYMAX Speaks"
+- waitForAnimationToEnd

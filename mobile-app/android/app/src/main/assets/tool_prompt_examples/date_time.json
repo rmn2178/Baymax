@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "what time is it right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "date please",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "what day is it today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "current time?",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "tell me today's date",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "is it still Tuesday where I am",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "give me the exact timestamp right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the current week number",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what day of the year is it today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you show the time and date for my timezone",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I just need the current local time",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "what month/day/year is it today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the weekday today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "need the current date and clock time",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "what's the UTC offset for where I am right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "is this year a leap year",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show me the current date in ISO-ish form",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "what's the hour minute and second right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "today's date + current time pls",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "yo what time is it rn",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "chatty"
+  },
+  {
+    "prompt": "time rn",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "what week of the year are we in",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I forgot, what's today's full date",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "can you tell me the current day number in the year",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "what's the local timezone name on this device",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show current date, time, weekday, and week number",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "need a quick now check",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "whats the time right now i cant see my status bar",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "todays date pls im filling out a form",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "contextual"
+  },
+  {
+    "prompt": "what time is it in Asia/Tokyo right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "current date in Europe/London",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "what day is it in America/New_York at the moment",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "show me the current time for UTC",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the date right now in Pacific/Auckland",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "need the current clock time in Europe/Paris",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "is it already tomorrow in Asia/Seoul",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "what weekday is it in Australia/Sydney right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "give me the live time in America/Los_Angeles",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the UTC offset in Asia/Kolkata right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what week number is it in UTC today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "what date is it in Asia/Dubai at this moment",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "need the day of week in America/Chicago",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "time in Europe/Madrid pls",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "what's the current time over in America/Sao_Paulo",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "tell me today's date in Africa/Johannesburg",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the exact time now in Asia/Singapore",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "is this year a leap year in UTC too",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "what timezone offset does Europe/London have right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "add 10 days to today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "what date is 6 weeks from now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "subtract 3 hours from the current time",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "2 months from today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "what's 90 minutes from now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "go back 45 seconds from now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "add 1 year to the current date",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "subtract 11 days from today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what date will it be in 3 months",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "7 weeks ago from now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "add 36 hours to now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "minus 15 minutes from the current time",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "what day lands 400 days from today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "push the current timestamp ahead by 30 seconds",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "rewind the date by 2 years",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "add 5 months to today's date",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "take 9 weeks off the current date",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "what's the result if I add 120 minutes to right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "subtract 23 hours from now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "30 days from now what date is that",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "if I add 14 days to today where do I land",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "need the date 18 months from now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "contextual"
+  },
+  {
+    "prompt": "current time minus 75 seconds",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "add 52 weeks to today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's 1 day before now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "jump ahead 8 hours",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "go 6 years into the future from today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "back up 4 months from now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "plus 13 days",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "minus 2 weeks",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "add 1 second to now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "subtract 1 minute from now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "take today's date and move it forward 9 years",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "what date/time do I get after adding 17 hours",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "can you subtract 8 months from the current date",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "figure out 200 days from today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "3 years ago from right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "starting from 2026-04-14T09:30:00 add 10 days",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "take 2026-12-31T23:00:00 and add 2 hours",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "subtract 15 minutes from 2026-04-14T00:05:00",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "what is 2024-02-28T10:00:00 plus 1 day",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "add 6 weeks to 2025-01-01T08:00:00",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "minus 3 months from 2026-07-15T12:30:00",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "add 1 year to 2023-02-28T07:45:00",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "subtract 40 seconds from 2026-04-14T09:30:15",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "please add 90 minutes to 2026-04-14T21:10:00",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "2026-04-14T09:30:00 plus 18 hours",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "take 2026-04-14T09:30:00 back by 11 days",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "what date is 2026-04-14T09:30:00 plus 5 months",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "roll 2021-12-31T23:59:59 forward 1 second",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "move 2024-03-01T00:00:00 back 1 day",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "add 52 weeks to 2026-04-14T09:30:00",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "subtract 2 years from 2028-02-29T06:00:00",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "from 2026-04-14T09:30:00, add 7 seconds",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "what's 2026-04-14T09:30:00 minus 120 minutes",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "can you do 2026-04-14T09:30:00 + 9 months",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "need 2026-04-14T09:30:00 minus 4 weeks",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "if the starting date is 2026-10-31T23:15:00 add 1 month",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "take 2026-01-01T00:00:00 and subtract 365 days",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "convert my local time to Europe/London",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "convert right now from here into America/New_York",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the current time translated to Europe/Berlin",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "turn my local now into Asia/Singapore time",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's this exact moment in Pacific/Auckland",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "convert the present time to Africa/Cairo",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what does right now look like in America/Denver",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "switch the current timestamp into Europe/Rome",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "if it's now here, what's the corresponding time in Asia/Bangkok",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "show me my local time as seen in America/Toronto",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "please convert the current date/time to Europe/Amsterdam",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "current moment -> UTC",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I want the time conversion from my timezone to Asia/Jakarta",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the same instant in Europe/Helsinki",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "translate now into America/Phoenix",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "convert the current local clock reading for Asia/Manila",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "give me the source and target time if target zone is Europe/Prague",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "how many hours ahead or behind is Asia/Tokyo from me right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "convert 2026-04-14T09:30:00 from my local timezone to Europe/London",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "show 2026-11-05T18:45:00 in Asia/Tokyo using my local timezone as the source",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "turn 2026-04-14T00:00:00 into UTC from local time",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "what is 2026-04-14T23:15:00 in America/Los_Angeles relative to my local zone",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "convert local 2025-12-31T23:59:59 to Europe/Paris",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "need 2026-07-04T12:00:00 shown in Asia/Dubai",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "can you map 2026-03-01T08:20:00 from here to Africa/Johannesburg",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "what would 2026-04-14T09:30:00 be in America/Chicago",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "convert 2024-02-29T06:30:00 to Europe/Berlin from my timezone",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "show the equivalent time in Asia/Seoul for 2026-04-14T09:30:00 local",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "right now in Europe/Lisbon, please",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "date and time for America/Mexico_City right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "weekday in UTC at the moment",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "what day of year is it in Europe/Warsaw today",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "what timezone is my device using right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the full timezone line for my local time right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "conversational"
+  },
+  {
+    "prompt": "what's the current second count on the clock",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "obscure"
+  },
+  {
+    "prompt": "I need the full display time string for now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "give me now with timezone and UTC offset",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "technical"
+  },
+  {
+    "prompt": "what year/month/day/hour/minute/second is it currently",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "show the current local date with weekday and day-of-year",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the current week-of-year in America/New_York",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "give me the exact current timestamp",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "timestamp right now pls",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "local time with seconds and timezone, not just the hour",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's today's date in yyyy-mm-dd style",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "could you tell me the current date in UTC and the weekday too",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "what is my timezone's long display name right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "show current date/time in Asia/Kathmandu",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what offset from UTC does Pacific/Chatham have right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "need the current time in America/St_Johns",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "what date is it in Indian/Maldives",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "is it Monday yet in Pacific/Honolulu",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "indirect"
+  },
+  {
+    "prompt": "tell me the current day and week number in Europe/Vilnius",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "add 7 days in UTC",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "subtract 2 hours using Europe/London as the timezone",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's 3 weeks from now in Asia/Tokyo",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "minus 90 seconds in UTC",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "add 4 months to 2026-04-14T09:30:00 in Europe/Berlin",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "take 2026-04-14T09:30:00 and subtract 6 hours in America/New_York",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "2026-04-14T09:30:00 plus 10 days in UTC",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "what date do I get if I add 2 weeks in Asia/Kolkata",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "subtract 1 year from now in Europe/Paris",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "add 45 minutes in America/Chicago",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what's the current time in Asia/Tokyo rn",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "wht day is it today lol",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "noisy"
+  },
+  {
+    "prompt": "pls convert local 2026-04-14T09:30:00 to UTC",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need date math: +12 weeks from now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "do a timezone thing for Europe/London from my current time",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "utc offest for me rn",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "2026-04-14T09:30:00 - 3 days",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "2026-04-14T09:30:00 to Asia/Tokyo pls",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "date in Europe/Berlin now??",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "what's now in Europe/London and is dst on",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "compound"
+  },
+  {
+    "prompt": "show the present instant in GMT",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "convert my current local date/time to GMT",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what day of week is it in GMT right now",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "add 1 month from now in GMT",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "subtract 30 minutes from now in GMT",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "what is 2026-08-31T23:30:00 plus 1 month",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "move 2026-01-31T10:00:00 forward 1 month",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "take 2026-12-31T23:59:00 ahead by 2 minutes",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "please show the current date and current year",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "what's today's date, weekday, and timezone offset",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only need the current time in hh:mm:ss form",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "give me right now in Europe/London with its UTC offset",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  },
+  {
+    "prompt": "convert local 2026-04-14T09:30:00 to Europe/London and tell me the hour difference",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "what's the present date/time in Antarctica/Troll",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "need now in Australia/Eucla",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "what offset does Asia/Kathmandu have this second",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "obscure"
+  },
+  {
+    "prompt": "add 1 second to 2026-12-31T23:59:59",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "subtract 1 second from 2027-01-01T00:00:00",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "what time/date is it in Europe/London right this second",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "local now converted to Europe/Bucharest",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "what week number is it today in Asia/Tokyo",
+    "labels": [
+      "date_time"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "direct"
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "What's my network status right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Am I connected to anything at the moment?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show my current connection type.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Am I on WiFi or mobile data?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me whether this phone is on Wi‑Fi, cellular, or ethernet.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Quick network check.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "network info",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "ip?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "wifi info plz",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you pull the connectivity details for this device?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just need to know if I'm online or offline.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which kind of network am I using right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Is this thing disconnected?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check whether cellular data is active.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Am I on ethernet somehow?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Do I currently have a VPN active?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Show me my local IP address.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "What's my IPv4 on this network?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Give me the LAN IP for this phone.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need the device's current IP for router setup.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What WiFi am I connected to?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the SSID of the network I'm on?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me the name of this hotspot.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Which wireless network is this phone attached to?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How strong is the WiFi signal right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the RSSI on my current WiFi?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Signal strength in dBm please.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "How fast is the current WiFi link?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Current link speed in Mbps?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "What frequency is my WiFi using?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is this WiFi 2.4 GHz or 5 GHz?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show downstream and upstream bandwidth.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How much bandwidth does Android think I have right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's my reported downlink and uplink speed?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the connection stats before I blame the router.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you show full network details for troubleshooting?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "I need the current connection type and IP address.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Check network type plus whether VPN is on.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Tell me SSID, signal, link speed, and frequency.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Show all available network info for this device.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "am i on wifi rn",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "am i on data rn",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "vpn on?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "ssid?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "rssi?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "link speed?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "2.4 or 5?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "ethernet or not",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "offline?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the current internet connection status on my phone?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Before I join this call, make sure I'm not stuck on mobile data.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "I'm trying to AirPrint and need my local IP first.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Can you check if the phone switched from WiFi to cellular?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "What network am I using after leaving the house?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did my VPN reconnect after the reboot?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I want the exact SSID, not just whether WiFi is on.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "How weak is my WiFi signal in dBm right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Tell me the negotiated WiFi link speed, not an internet speed test.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "What band am I on, 2.4 or 5 gigahertz?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm on a weird adapter setup; does Android think this is ethernet?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need a quick readout: connected, type, IP, and VPN.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Is there any active network at all on this device?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "What's my current network environment?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Check the phone's connectivity snapshot.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the live network details, whatever is available.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you see if I'm still attached to the office WiFi?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Which WiFi network name am I on?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Show the wifi ssid and rssi.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need wifi frequency in MHz.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me the Wi‑Fi channel band basically.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What download and upload bandwidth does Android report right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "How much download bandwidth is reported right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "How much upload bandwidth is reported right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show current bandwidth in kbps if you have it.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check if the active network has VPN transport.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Is this connection tunneled through VPN at the moment?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Do I have any active network right now? Just show the status details first.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I need to know whether I'm on wireless or wired before I start the upload.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's my connection type and local IPv4?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull my device IP and connection class.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read out the current SSID and IP together?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Tell me whether WiFi is present and whether cellular is present.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Does the active network expose ethernet, wifi, or cellular?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Give me the current transport flags for networking.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm debugging a captive portal issue; start by showing connection details.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need network info for a bug report.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "What should I put in the ticket for current connectivity status?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Before I share my screen, can you check if VPN is active?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please confirm if this phone is disconnected.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "If I'm connected, what's the IP address?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What WiFi frequency am I locked to right now in MHz?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you tell whether this is 5GHz WiFi?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Would this be considered 2.4GHz based on the current frequency?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Show me the WiFi network name and signal strength.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What's the name and speed of the wireless connection?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Need SSID plus link speed for this hotel WiFi.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How strong is the WiFi signal where I'm standing?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What is my current network info after toggling airplane mode off?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "I just reconnected; verify whether it's WiFi or cellular now.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Has the phone fallen back to mobile data again?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Still on the home router or did it jump to LTE?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the local address to whitelist this device.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What address should I type into my router's DHCP reservation page?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me the IPv4 address, not the loopback one.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What's the non-loopback local IP on this phone?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you inspect the active network capabilities for me in plain English?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Summarize the device's current connectivity state.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a human-readable network summary.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "What's the network snapshot looking like?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show WiFi signal and link stats before I start this upload.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you check current wireless signal and link speed before I start the backup?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I'm troubleshooting choppy video; first show bandwidth and connection type.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What's the reported uplink bandwidth, and what network type is it on?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Check whether the VPN is on while I'm on WiFi.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Am I on WiFi with VPN active right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Show my connection type and whether a VPN transport is active.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "wifi name and ip please",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "current ssid + band",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "show wifi stats",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "what netwrk am i on",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "am i conected or nah",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "is vpn activ",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "whats my local ipv4 rn",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "data or wifi??",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "need conection info",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "wifi sig strnth",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "uplink/downlink?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "5ghz or 2.4ghz rn",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "ethernet?? on android?? check",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Show whether I'm connected, and if yes, through what.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Tell me if this phone currently sees WiFi as the active transport.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is cellular the active path at the moment?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you tell if ethernet is the current path?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Need to know whether any VPN is wrapped around this connection.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What's the current wireless network name after I switched floors?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "fragment"
+  },
+  {
+    "prompt": "I moved closer to the router; what's the RSSI now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the current link speed after reconnecting?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What frequency is this café WiFi using?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Check if I'm on the 5 GHz band in the office.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "I'm setting up port forwarding and need the phone's local IP address.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need the IP to hit a dev server from my laptop.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the address of this device on the LAN right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Read me the current network type for a screenshot caption.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "What does the phone think the connection type is?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Could you show the active network details without changing anything?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "I don't need a speed test, just the connection stats Android already knows.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How fast is the link according to the system, both down and up?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "What are the estimated downstream/upstream bandwidth values right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Need the current reported kbps values for this connection.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Do I have a WiFi SSID available or am I not on WiFi?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "If this is WiFi, what's the SSID and frequency?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "If I'm on wireless, show signal dBm and link speed too.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Tell me whether I'm connected and whether VPN is piggybacking on it.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I only care if the phone is offline, on WiFi, or on cellular.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What network am I actually using for data right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Has Android marked any active network as connected?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show network status after that VPN app connected.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Is the secure tunnel up?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you verify I'm still on ethernet in the dock?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need to see if the dock is exposing ethernet or if I'm on WiFi instead.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "What's my connection status in one quick summary line?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Just dump the current network facts.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me everything relevant about my present connection.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Current connectivity pls",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "wifi band pls",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "phone ip pls",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Am I on WiFi right now, and what's the network name?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Check the WiFi network name I'm connected to.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Show the WiFi RSSI because the signal feels weak.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What WiFi link speed am I getting right now?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Need the WiFi frequency to figure out whether this smart plug can join.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Is my current WiFi in the 2.4 band for this IoT setup?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you see whether I'm on mobile data before I stream this?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Tell me if WiFi dropped and cellular took over.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "What's the currently active transport after leaving the elevator?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Did the phone reconnect to any network yet?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to know if I'm still disconnected after turning WiFi back on.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Please check whether the device has any active network capabilities right now.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Is there any active network at all, or nothing?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What network details are available for the current active connection?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Give me my IP, the network type, and VPN status for the bug form.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you show the SSID, RSSI, and link speed for my current WiFi connection?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Which band is this network on and what's the exact frequency in MHz?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "How strong is my wireless signal and what's the WiFi called?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Before I submit support logs, I need a network snapshot with bandwidth values.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "What are my current connectivity stats after the latest reconnect?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the present network summary for this Android device.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Do a quick network readout: online state, transport, address, and wifi details if applicable.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you check whether WiFi, cellular, ethernet, or VPN are active on this connection?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What's the phone connected through right this second?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  },
+  {
+    "prompt": "Show me whether this thing is on WiFi, LTE, ethernet, or nothing.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "wifi ssid signal speed freq",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "need wifi name strength speed band",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "show ip + vpn + type",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "fragment"
+  },
+  {
+    "prompt": "can u tell if im offline rn",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "which network am i on exactly",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "read current connectivity from the device",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "very_obscure",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Need the current local IPv4 and whether the connection is through VPN.",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Is there WiFi with a valid SSID right now, or not?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "What does the active connection report for signal, speed, and frequency?",
+    "labels": [
+      "network_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "troubleshooting"
+  }
+]

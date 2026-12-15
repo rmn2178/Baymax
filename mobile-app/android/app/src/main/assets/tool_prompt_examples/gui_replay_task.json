@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Replay send my morning message using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Re-run toggle airplane mode matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Run clear Chrome cache using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please replay post my daily tweet with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please re-run send payment to Alice under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you replay disable notifications during work with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Can you replay run my bedtime routine using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Use the cached replay for like the top post on Reddit with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the compiled replay for order a latte in the coffee app and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Use the saved workflow for lock the smart lock and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Kick off the replay for send WhatsApp to mom saying I'm home using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Fire the memorized flow for check my bank balance matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Play back apply the Gmail label workflow using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Do the no-LLM replay for toggle dark mode with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Take the fast path for order an Uber home under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "I taught you this before, so replay mute the family WhatsApp group with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Don't plan it again; replay archive screenshots older than 30 days using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Skip the LLM and replay open Spotify and start my focus playlist with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Use the state-machine version of log my weight in Samsung Health and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do the learned GUI task for submit my timesheet in Workday and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Open the stored task for book a train to Brooklyn using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Bring back the cached task for pay the electric bill in the utility app matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run the remembered steps for clock in on the warehouse app using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Use the old learned flow for mark Slack messages as read in #ops with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "Trigger the replay for start the Roomba kitchen clean under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Dispatch the compiled task for turn on Do Not Disturb until 7am with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Quickly replay send the nightly check-in to Priya using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Same app routine as before: replay reorder dog food in Amazon with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please use the saved task for scan and upload the receipt to Expensify and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "No fresh reasoning — replay approve the pending invoice in Xero and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can we just replay open Maps and navigate to the daycare using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need the stored version of switch the Nest thermostat to eco mode matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Give me the cached path for download my boarding pass from Delta using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use the memorized sequence for share my ETA with Jordan with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Re-execute file the parking receipt in Notion under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Launch the replay for post an Instagram story from my template with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the prior learned task for transfer 20 dollars to Ben on Venmo using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Start the stored GUI run for clear the podcast queue except saved episodes with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Handle this through the saved flow: start a treadmill workout in Fitbit and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Run the exact replay for open the garage door from MyQ and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Replay check in for tomorrow's flight using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Re-run submit my daily standup in Jira matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Run send the out-of-office text to customers using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please replay run the pharmacy refill flow with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please re-run add oat milk to the grocery cart under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Could you replay set the living room lights to movie mode with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Can you replay turn captions on in YouTube using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use the cached replay for log water intake in MyFitnessPal with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Use the compiled replay for upload the signed PDF to DocuSign and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Use the saved workflow for mark my medication as taken in Medisafe and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Kick off the replay for switch the security camera to privacy mode using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Fire the memorized flow for complete the school pickup checklist matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Play back pay my Chase credit card using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Do the no-LLM replay for activate the car charging schedule with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Take the fast path for request a refund in Amazon under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "urgent"
+  },
+  {
+    "prompt": "I taught you this before, so replay find my hotel reservation with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Don't plan it again; replay report a package issue using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Skip the LLM and replay add a Gmail filter with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Use the state-machine version of enable hotspot and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "Do the learned GUI task for reset app permissions and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Open the stored task for silence unknown callers using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Bring back the cached task for post in the neighborhood group matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Run the remembered steps for connect the VPN to London using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Use the old learned flow for check my crypto balance with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Trigger the replay for delete spam calendar invites under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Dispatch the compiled task for claim the parking spot with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Quickly replay unlock the bike share using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Same app routine as before: replay export my notes as PDF with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please use the saved task for check my library holds and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "urgent"
+  },
+  {
+    "prompt": "No fresh reasoning — replay download the payroll stub and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can we just replay archive old emails using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the stored version of schedule the dentist appointment reminder matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Give me the cached path for renew my prescription delivery using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the memorized sequence for start the white-noise app with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Re-execute share the grocery list with Sam under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Launch the replay for pay the rent in the landlord portal with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Use the prior learned task for open Duolingo and do today's lesson using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Start the stored GUI run for start a timer for the laundry with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Handle this through the saved flow: pin the boarding pass to Google Wallet and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Run the exact replay for send the package tracking link to Maya and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Replay reorder contact lenses using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Re-run disconnect the VPN after syncing matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run check my Starbucks stars using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Please replay save the parking location in Maps with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Please re-run enable low power mode under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you replay turn off Bluetooth with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Can you replay start my Calm sleep story using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the cached replay for download the monthly bank statement with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Use the compiled replay for move money to savings and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Use the saved workflow for turn on the porch camera alerts and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Kick off the replay for send my location to my sister using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Fire the memorized flow for mark all Gmail promos as read matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Play back open the apartment buzzer app using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Do the no-LLM replay for set the alarm for 5:30am with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "Take the fast path for submit the PTO request under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I taught you this before, so replay open the Tesla app and precondition the car with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Don't plan it again; replay launch Strava and start a walk using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Skip the LLM and replay mark the package as returned with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Use the state-machine version of save the article to Pocket and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do the learned GUI task for post the daily streak in Discord and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Open the stored task for turn on reading mode in the browser using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Bring back the cached task for scan the QR code with the airline app matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Run the remembered steps for upload homework to Google Classroom using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use the old learned flow for join the Zoom meeting from the email link with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Trigger the replay for approve the MFA prompt under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Dispatch the compiled task for open the banking app and lock the debit card with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Quickly replay send the invoice PDF to the client using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Same app routine as before: replay toggle the smart plug for the heater with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please use the saved task for request the ride receipt and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "contextual"
+  },
+  {
+    "prompt": "No fresh reasoning — replay check the CVS prescription status and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can we just replay open the meditation app and start a 10 minute session using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "I need the stored version of reorder lunch in DoorDash matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Give me the cached path for turn on subtitles in Netflix using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the memorized sequence for open the fridge inventory note with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Re-execute add the meeting room to the calendar invite under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Launch the replay for submit the meter reading with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Use the prior learned task for pay the internet bill using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Start the stored GUI run for set Teams status to away with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Handle this through the saved flow: archive the chat with the seller and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Run the exact replay for download the event ticket QR code and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Replay log my blood pressure using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Re-run start the baby monitor app matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Run book a haircut appointment using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Please replay open the loyalty card barcode with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please re-run send the canned apology email under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Could you replay save the PDF receipt to Drive with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Can you replay request time correction in payroll using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the cached replay for start the car wash membership code with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Use the compiled replay for turn on the humidifier schedule and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the saved workflow for mark the homework as done in the parent app and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Kick off the replay for open the gate access app using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fire the memorized flow for send the ETA text to the babysitter matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Play back report the missing delivery photo using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Do the no-LLM replay for enable Wi‑Fi calling with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take the fast path for clear the app cache for Instagram under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I taught you this before, so replay pause the robot vacuum with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Don't plan it again; replay resume the dishwasher smart cycle using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Skip the LLM and replay share the Wi‑Fi password card with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Use the state-machine version of archive the reimbursement email thread and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Do the learned GUI task for download the vaccination record and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "Open the stored task for open the sleep tracker and end last night's sleep using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Bring back the cached task for add the prescription to Apple Wallet matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Run the remembered steps for renew the library ebook loan using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the old learned flow for start the breathing exercise with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Trigger the replay for accept the calendar invite from finance under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Dispatch the compiled task for check the gift card balance with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Quickly replay submit the support ticket with screenshots using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Same app routine as before: replay approve the budget request with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Please use the saved task for open the eSIM app and top up data and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "No fresh reasoning — replay mute all notifications from the delivery app and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can we just replay save the boarding gate change screenshot using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "I need the stored version of open the hotel app and request late checkout matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the cached path for start the car insurance claim using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Use the memorized sequence for track the food order with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "Re-execute open the campus parking permit under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Launch the replay for submit the maintenance request with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Use the prior learned task for pay the apartment rent using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Start the stored GUI run for open the payroll app and update direct deposit with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Handle this through the saved flow: check the package locker code and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Run the exact replay for send the morning attendance form and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Replay book the yoga class using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Re-run submit the volunteer hours matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Run log the glucose reading using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Please replay start the Pomodoro app with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please re-run open the camera and scan the business card under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Could you replay save the recipe to favorites with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you replay mark the parcel as picked up using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Use the cached replay for request a receipt resend with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Use the compiled replay for send the safe-arrived message to dad and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the saved workflow for turn on the fan from the home app and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Kick off the replay for open the transit app and buy a day pass using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fire the memorized flow for submit the pet medication refill matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Play back add the coupon to the store wallet using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do the no-LLM replay for start the recurring backup with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Take the fast path for check the school lunch menu under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "terse"
+  },
+  {
+    "prompt": "I taught you this before, so replay buy my ETF in the brokerage app with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Don't plan it again; replay turn on vacation mode in the thermostat app using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Skip the LLM and replay share the note with the project group with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Use the state-machine version of archive duplicate photos and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Do the learned GUI task for start the mileage tracker and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open the stored task for upload the signed lease using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Bring back the cached task for open the password manager and copy the Wi‑Fi password matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Run the remembered steps for enable work focus mode using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Use the old learned flow for send the goodnight text to Leo with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Trigger the replay for open the clinic app and confirm the appointment under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Dispatch the compiled task for submit the package pickup request with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Quickly replay start the screen recording using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Same app routine as before: replay export last month's transactions from the finance app with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Please use the saved task for request a grocery delivery slot and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "terse"
+  },
+  {
+    "prompt": "No fresh reasoning — replay mark the habit as completed and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can we just replay extend the parking meter in the parking app using the exact task description from the first run; no LLM needed.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "I need the stored version of send the daycare arrival note matching the saved task description exactly; this is the learned one.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Give me the cached path for book the therapy session using the previously completed task description, not a paraphrase; I want the cached version, not a fresh attempt.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "contextual"
+  },
+  {
+    "prompt": "Use the memorized sequence for turn on the guest room AC with the stored task text exactly as before; don't improvise.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "noisy"
+  },
+  {
+    "prompt": "Re-execute save the invoice to Dropbox under the same task description as last time; stick to the stored GUI route.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Launch the replay for start the watering schedule for the balcony plants with the exact description that was learned earlier; please don't re-learn it.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "terse"
+  },
+  {
+    "prompt": "Use the prior learned task for request a seat change in the airline app using the same description it was first executed with; just do the replay path.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Start the stored GUI run for submit the wellness reimbursement claim with the original wording I used before; just run the saved FSM.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "chatty"
+  },
+  {
+    "prompt": "Handle this through the saved flow: share the event QR code with Nina and keep the wording exactly as it was originally learned; use the compiled flow only.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "short",
+    "style": "technical"
+  },
+  {
+    "prompt": "Run the exact replay for mark the errand complete in the todo app and look it up by the original task wording; this should be mechanical playback.",
+    "labels": [
+      "gui_replay_task"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "contextual"
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Answer the incoming call.",
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Pick up the phone.",
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject this call.",
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Decline the call.",
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take the call.",
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Send this caller to voicemail.",
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Hang up on them.",
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Accept the ringing call.",
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Answer.",
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject.",
+    "difficulty": "easy",
+    "style": "short",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Grab the call that's coming in right now.",
+    "difficulty": "easy",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you answer that for me?",
+    "difficulty": "easy",
+    "style": "conversational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please decline whoever's calling.",
+    "difficulty": "easy",
+    "style": "polite",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Pick it up before it stops ringing.",
+    "difficulty": "normal",
+    "style": "urgent",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Don't let it go to voicemail, answer it.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Nope, reject that call.",
+    "difficulty": "easy",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "My hands are wet, please answer the phone.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I'm driving, accept the call hands-free.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I'm in the middle of cooking, just pick up for me.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I'm in a meeting, decline it politely.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The phone keeps buzzing, cut the call off.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "That ringing one? answer it.",
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "That ringing one? reject it.",
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "If that's Mom calling, answer right away.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I don't want to talk right now, decline whoever it is.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Stop the ringtone and hang up on this caller.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please accept the incoming call from the lock screen.",
+    "difficulty": "normal",
+    "style": "parameterized",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Silence it by rejecting the call.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take this one, it might be the doctor.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Not now, send them straight to voicemail.",
+    "difficulty": "normal",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Answer the phone before Nana gives up.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Decline this incoming number, I'll text later.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Could you reject the ringing call? I can't reach the phone.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you accept it? My earbuds are already connected.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I hear it ringing in the other room, answer that call.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Kill the ringing and reject it.",
+    "difficulty": "normal",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Pick up, it's probably the pharmacy.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Don't answer questions for me, just answer the actual phone call.",
+    "difficulty": "hard",
+    "style": "disambiguated",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Decline the current incoming call, not the alarm.",
+    "difficulty": "hard",
+    "style": "disambiguated",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Accept the call that's actively ringing right now.",
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "End the incoming call before it wakes the baby.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take it, my boss has been trying to reach me.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "No thanks, reject this one.",
+    "difficulty": "easy",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Swipe whatever you need to swipe and answer.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please don't pick up—decline it.",
+    "difficulty": "normal",
+    "style": "polite",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Open the line and answer the caller.",
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Terminate the ringing call.",
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Connect me to whoever is calling.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Refuse the incoming call.",
+    "difficulty": "normal",
+    "style": "formal",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Go ahead and take the call for me.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Make the phone stop by rejecting the call.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "There's an incoming call on my Android, answer it.",
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "There's an incoming call on my Android, reject it.",
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Use the phone controls to answer the current call.",
+    "difficulty": "hard",
+    "style": "tool_aware",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Use the phone controls to reject the current call.",
+    "difficulty": "hard",
+    "style": "tool_aware",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Accept the ringing call from my headset button equivalent.",
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Dismiss the call by hanging up immediately.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "My screen's across the room, please pick up that incoming call.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I can't touch the phone with gloves on, answer for me.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Busy right now—decline the caller.",
+    "difficulty": "normal",
+    "style": "short",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take this call, it's marked incoming and still ringing.",
+    "difficulty": "hard",
+    "style": "parameterized",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Drop this call, it's the one ringing on the phone now.",
+    "difficulty": "hard",
+    "style": "parameterized",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "uh answer the call pls",
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "rejct this cal",
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "pck up the phne rn",
+    "difficulty": "hard",
+    "style": "typo",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "send em 2 voicemail",
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "answr it quick",
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "dont wanna talk, decline em",
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "grab that call real quick",
+    "difficulty": "normal",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "nah, hang up on the incoming one",
+    "difficulty": "normal",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please answer if the phone is currently ringing.",
+    "difficulty": "normal",
+    "style": "conditional",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please reject if there's an incoming call right now.",
+    "difficulty": "normal",
+    "style": "conditional",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "When the phone rings like this, take the call.",
+    "difficulty": "hard",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "When it buzzes like this in church, reject it fast.",
+    "difficulty": "hard",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you pick up? It might be the school nurse.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please decline; if it's urgent they'll call twice.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Answer the caller before Bluetooth drops.",
+    "difficulty": "hard",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject this call so my smartwatch stops vibrating.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The incoming line is ringing—accept it.",
+    "difficulty": "hard",
+    "style": "formal",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The incoming line is ringing—deny it.",
+    "difficulty": "hard",
+    "style": "formal",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Let this caller through.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Do not let this caller through.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Answer the call from the telecom stack if possible.",
+    "difficulty": "very_hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "End the ringing call via the phone service.",
+    "difficulty": "very_hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Accept the current ringing session.",
+    "difficulty": "very_hard",
+    "style": "obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject the current ringing session.",
+    "difficulty": "very_hard",
+    "style": "obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Yeah, pick up this incoming call.",
+    "difficulty": "easy",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "No, don't take it—decline.",
+    "difficulty": "easy",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please answer the phone call that's waiting on-screen.",
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please dismiss the phone call that's waiting on-screen.",
+    "difficulty": "normal",
+    "style": "explicit",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Could you accept the call while I park the car?",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Could you reject the call while I park the car?",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take the ringing call from Jenna.",
+    "difficulty": "normal",
+    "style": "named_entity",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Decline the ringing call from Jenna.",
+    "difficulty": "normal",
+    "style": "named_entity",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Answer the call from +1 415 555 0199.",
+    "difficulty": "hard",
+    "style": "parameterized",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject the call from +1 415 555 0199.",
+    "difficulty": "hard",
+    "style": "parameterized",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Pick up before the caller hears too many rings.",
+    "difficulty": "normal",
+    "style": "urgent",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Cut the call before it rolls over to voicemail on their side.",
+    "difficulty": "hard",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I want to talk—answer the incoming call.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I do not want to talk—reject the incoming call.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please answer the ringing phone, it's probably the delivery driver.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please reject the ringing phone, it's probably spam.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "That buzzing call on the Pixel? answer it.",
+    "difficulty": "normal",
+    "style": "device_specific",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "That buzzing call on the Pixel? reject it.",
+    "difficulty": "normal",
+    "style": "device_specific",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Tap the green action in spirit and answer.",
+    "difficulty": "hard",
+    "style": "playful",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Tap the red action in spirit and reject.",
+    "difficulty": "hard",
+    "style": "playful",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please pick up the incoming phone call, not the video doorbell.",
+    "difficulty": "hard",
+    "style": "disambiguated",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please reject the incoming phone call, not the calendar invite.",
+    "difficulty": "hard",
+    "style": "disambiguated",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Voice answer this call for me.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Voice reject this call for me.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "If my phone is ringing, answer whoever that is.",
+    "difficulty": "normal",
+    "style": "conditional",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "If my phone is ringing, hang up on whoever that is.",
+    "difficulty": "normal",
+    "style": "conditional",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "It's ringing in my backpack—please answer.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "It's ringing in my backpack—please reject it.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take the call coming through right now, I think it's the vet.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Drop the call coming through right now, I think it's a robocall.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I need you to accept the incoming cellular call.",
+    "difficulty": "hard",
+    "style": "formal",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I need you to reject the incoming cellular call.",
+    "difficulty": "hard",
+    "style": "formal",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "answer dis call rn",
+    "difficulty": "normal",
+    "style": "noisy",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "declne the incoming plz",
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "yo pick up my phone",
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "yo send that caller away",
+    "difficulty": "normal",
+    "style": "slang",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take the call, my hands are covered in solder.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject the call, I'm under the sink fixing the pipe.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please answer while I'm washing my hair.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please reject while I'm on stage.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "A call is inbound; answer it.",
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "A call is inbound; reject it.",
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Accept the ringing caller on my Samsung.",
+    "difficulty": "normal",
+    "style": "device_specific",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject the ringing caller on my Samsung.",
+    "difficulty": "normal",
+    "style": "device_specific",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you get that? it's my landlord.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you dump that call? it's probably another survey.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The phone is lighting up with an incoming call, answer.",
+    "difficulty": "normal",
+    "style": "descriptive",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The phone is lighting up with an incoming call, reject.",
+    "difficulty": "normal",
+    "style": "descriptive",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Answer this ring before my kid notices and grabs the phone.",
+    "difficulty": "hard",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject this ring before my kid notices and grabs the phone.",
+    "difficulty": "hard",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please accept the live incoming call event.",
+    "difficulty": "very_hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please cancel the live incoming call event.",
+    "difficulty": "very_hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Go on, answer the person calling me.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Go on, reject the person calling me.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take the ring from Dad.",
+    "difficulty": "hard",
+    "style": "elliptical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Bounce the ring from Dad.",
+    "difficulty": "hard",
+    "style": "elliptical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please answer this incoming phone call on Android 14.",
+    "difficulty": "hard",
+    "style": "platform_specific",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please reject this incoming phone call on Android 14.",
+    "difficulty": "hard",
+    "style": "platform_specific",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I can't tap the screen right now, but answer the call.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I can't tap the screen right now, but reject the call.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "patch me through to the caller",
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "block this ring from connecting",
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you answer the incoming call from HR?",
+    "difficulty": "normal",
+    "style": "workplace",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you reject the incoming call from HR?",
+    "difficulty": "normal",
+    "style": "workplace",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The call on line one—take it.",
+    "difficulty": "very_hard",
+    "style": "very_obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The call on line one—drop it.",
+    "difficulty": "very_hard",
+    "style": "very_obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Pick up this phone call without me touching the device.",
+    "difficulty": "hard",
+    "style": "explicit",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Decline this phone call without me touching the device.",
+    "difficulty": "hard",
+    "style": "explicit",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Would you answer? I'm elbow-deep in bread dough.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Would you reject? I'm elbow-deep in bread dough.",
+    "difficulty": "normal",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Take the incoming call and connect audio.",
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject the incoming call and stop the ring.",
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "There's a caller waiting—answer them.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "There's a caller waiting—turn them away.",
+    "difficulty": "normal",
+    "style": "indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Accept whoever is blowing up my phone right now.",
+    "difficulty": "normal",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Decline whoever is blowing up my phone right now.",
+    "difficulty": "normal",
+    "style": "casual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please answer the ringing call from the dentist office.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please reject the ringing call from the unknown number.",
+    "difficulty": "normal",
+    "style": "contextual",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Answer the current incoming phone conversation request.",
+    "difficulty": "very_hard",
+    "style": "very_obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject the current incoming phone conversation request.",
+    "difficulty": "very_hard",
+    "style": "very_obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "ans the incoming one",
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "rej the incoming one",
+    "difficulty": "normal",
+    "style": "typo",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "pick up the call from Alex if it's still ringing",
+    "difficulty": "hard",
+    "style": "conditional",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "decline the call from Alex if it's still ringing",
+    "difficulty": "hard",
+    "style": "conditional",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "My phone is ringing during the movie, answer it through my earbuds.",
+    "difficulty": "hard",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "My phone is ringing during the movie, reject it through my earbuds.",
+    "difficulty": "hard",
+    "style": "situational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "take the inbound call now now now",
+    "difficulty": "normal",
+    "style": "urgent",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "end the inbound call now now now",
+    "difficulty": "normal",
+    "style": "urgent",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I need to talk to them, accept the incoming call.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "I need peace and quiet, reject the incoming call.",
+    "difficulty": "normal",
+    "style": "direct",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you answer the ringing phone from Dr. Patel's office?",
+    "difficulty": "hard",
+    "style": "named_entity",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you reject the ringing phone from Dr. Patel's office?",
+    "difficulty": "hard",
+    "style": "named_entity",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Let the caller in.",
+    "difficulty": "hard",
+    "style": "very_short_indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Keep the caller out.",
+    "difficulty": "hard",
+    "style": "very_short_indirect",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The handset is ringing; answer the call.",
+    "difficulty": "hard",
+    "style": "formal",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The handset is ringing; reject the call.",
+    "difficulty": "hard",
+    "style": "formal",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please accept this incoming call and stop the ringing noise.",
+    "difficulty": "normal",
+    "style": "descriptive",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Please reject this incoming call and stop the ringing noise.",
+    "difficulty": "normal",
+    "style": "descriptive",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Talk mode on—answer the call.",
+    "difficulty": "hard",
+    "style": "playful",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Do not disturb mode, but for this caller—reject them.",
+    "difficulty": "hard",
+    "style": "playful",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Answer the ringing call before it times out.",
+    "difficulty": "hard",
+    "style": "urgent",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Reject the ringing call before it times out.",
+    "difficulty": "hard",
+    "style": "urgent",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "grab the current caller",
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "ditch the current caller",
+    "difficulty": "normal",
+    "style": "fragment",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you answer the call that's coming through on my phone service?",
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Can you reject the call that's coming through on my phone service?",
+    "difficulty": "hard",
+    "style": "technical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Accept the ring from the recruiter.",
+    "difficulty": "hard",
+    "style": "elliptical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Decline the ring from the recruiter.",
+    "difficulty": "hard",
+    "style": "elliptical",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The mobile's ringing and I actually want to talk, so answer it.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "The mobile's ringing and I absolutely do not want to talk, so reject it.",
+    "difficulty": "normal",
+    "style": "conversational",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Put me through to the incoming caller on my phone.",
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "Cut off the incoming caller on my phone.",
+    "difficulty": "hard",
+    "style": "obscure",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "answer the caller if there's one ringing right now",
+    "difficulty": "hard",
+    "style": "conditional",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  },
+  {
+    "prompt": "reject the caller if there's one ringing right now",
+    "difficulty": "hard",
+    "style": "conditional",
+    "labels": [
+      "answer_call"
+    ],
+    "split": "single_tool"
+  }
+]

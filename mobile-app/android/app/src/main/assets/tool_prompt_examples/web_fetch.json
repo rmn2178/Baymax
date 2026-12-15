@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "Fetch the contents of https://news.ycombinator.com and give me the text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open https://example.com and show me the plain text from the page.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Download this webpage for me to read: https://developer.android.com/about/versions/15/release-notes",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the article text at https://en.wikipedia.org/wiki/Android_(operating_system).",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read the page content from wikipedia.org/wiki/Kotlin without opening a browser?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Pull the raw text from this blog post: https://blog.jetbrains.com/kotlin/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does this web page say? https://square.github.io/okhttp/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "indirect"
+  },
+  {
+    "prompt": "grab the page at https://httpbin.org/html",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Open https://kotlinlang.org/docs/coroutines-overview.html and give me the readable text from the page.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I saw this link in Slack, fetch it and tell me the text on the page: https://openjdk.org/projects/jdk/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Load this URL and extract the readable text: https://github.com/square/okhttp/releases",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Visit https://developer.chrome.com/blog/ and report back the main page text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch the release notes page from https://gradle.org/releases/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read me the changelog page from this repo URL: https://github.com/Kotlin/kotlinx.coroutines/releases",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "download url content https://www.rfc-editor.org/rfc/rfc9110",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Get the text of this news article without opening a browser: https://www.theverge.com/tech",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Snag the contents of this RSS feed URL for me: https://hnrss.org/frontpage",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you open https://example.org and strip out just the words?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the body text of this site: https://www.gnu.org/licenses/gpl-3.0.en.html",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch page as plain text from https://www.iana.org/domains/example.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open this and read the page back to me: https://docs.python.org/3/library/json.html",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could you fetch https://developer.mozilla.org/en-US/docs/Web/HTTP and return only readable text?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Please get the contents of https://www.sqlite.org/lang_select.html.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read this web page for me, max 1200 chars is enough: https://www.rust-lang.org/learn",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Fetch https://kotlinlang.org and truncate it if it's huge.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Get whatever text is on https://www.postgresql.org/docs/current/sql-select.html and keep it under 2000 characters.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you download https://httpbin.org/redirect/1 and give me the final page text?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Fetch nationalgeographic.com for me; I forgot the https part.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Read kotlinlang.org/docs/coroutines-basics.html and show the text only.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you pull https://maven.apache.org/guides/ and strip the HTML tags?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just need the readable content from https://firebase.google.com/docs/android/setup.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Open this URL and return the text content, not a summary: https://www.jetbrains.com/help/idea/discover-intellij-idea.html",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Hit https://developer.apple.com/news/ and dump the page text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Take this link and fetch its contents: https://docs.gradle.org/current/userguide/userguide.html",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you read the words off this URL? https://www.kernel.org/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "please fetch https://www.w3.org/TR/html52/ and keep the first 1500 chars",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need the text from this page ASAP: https://status.openai.com/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "urgent"
+  },
+  {
+    "prompt": "Get the web page at https://repo1.maven.org/maven2/ and show me the response text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read the content at https://www.android.com/intl/en_in/ and strip menus if possible.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fetch https://www.bbc.com/news and just return what the page says in text form.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need to inspect a page quickly, can you pull https://www.nasa.gov/ and give me the text body?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Show me the raw page contents from https://www.cloudflare.com/learning/ssl/what-is-https/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm headed into a meeting, can you pull the text from https://docs.github.com/en/get-started so I can skim it fast?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Website text please: https://www.nytimes.com/section/technology",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can u fetch the page from https://developer.android.com/jetpack/compose and gimme the readable content",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "plz open https://kubernetes.io/docs/home/ n dump the text",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "read url https://docs.oracle.com/javase/tutorial/ basically just the words",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "fetch page text frm https://go.dev/doc/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Need the content of developer.android.com/studio/releases/gradle-plugin, no browser UI stuff.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you GET https://api.github.com in plain text? I mainly want the response body.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open https://www.reddit.com/r/android/ and return the text that comes back.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "There's a link in our release doc, https://semver.org/, can you fetch it for me?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Grab the contents of https://xkcd.com/ and strip scripts and styles out.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you pull readable text from https://www.fcc.gov/engineering-technology?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch this long article page but cap it at 900 chars: https://www.cs.cmu.edu/~rgs/alice-I.html",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I want the text on https://www.who.int/health-topics/coronavirus, not screenshots or a browser summary.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Pull the body text off https://archive.org/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me the readable words from https://ietf.org/standards/rfcs/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you fetch the page at https://www.gnu.org/software/bash/manual/bash.html and trim it to 3000 characters?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "open webpage https://www.python.org/downloads/ and print the text pls",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Need to read https://developer.spotify.com/documentation/web-api quickly while I'm on the train, just fetch the text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get me whatever is at https://man7.org/linux/man-pages/man1/grep.1.html as readable text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fetch https://www.gnu.org/philosophy/free-sw.html and keep the output short-ish, maybe 1000 chars.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "I'm on mobile and this site is awful, can you just read https://www.whitehouse.gov/briefing-room/ for me?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Text from https://www.ecma-international.org/publications-and-standards/standards/ecma-262/ please.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you fetch the contents of https://docs.curl.dev/ and return the page body?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Read https://use.typekit.net/ if it loads anything readable.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "go get this page text https://lemire.me/blog/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you fetch https://www.si.edu/ and show me the text on the page?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I pasted a naked domain, please fetch it anyway: arxiv.org/list/cs.AI/recent",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you retrieve https://dl.acm.org/ and show the text that comes back?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Open https://openai.com/policies/usage-policies/ and give me the readable content only.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch the page behind this URL and remove all the markup: https://help.github.com/en",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Need page text from https://about.gitlab.com/releases/categories/releases/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Get the readable text from https://www.aljazeera.com/ and stop after around 1800 chars.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you read https://docs.docker.com/get-started/ and return the words on the page?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Pull the HTML page at https://nginx.org/en/docs/ and turn it into plain text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fetch this site and tell me the text in it: https://www.unicef.org/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Can you get https://www.cdc.gov/ and strip headers/footers if possible?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open docs.rs and read tokio to me: https://docs.rs/tokio/latest/tokio/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fetch the page content from https://pypi.org/project/requests/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Gimme text from https://www.gnu.org/software/make/manual/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Read this URL and keep only the first 750 chars: https://www.ruby-lang.org/en/documentation/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you fetch https://www.perl.org/ and just return the response content?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "please load https://julialang.org/learning/ and dump the readable text",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "I only need the text at https://clojure.org/guides/getting_started.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch https://scala-lang.org/ and strip the HTML tags out for me.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open https://ziglang.org/learn/overview/ and tell me what's on the page in raw text form.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could u fetch hxxps://smithsonianmag.com wait no, use https://www.smithsonianmag.com/ and show me the text",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "noisy"
+  },
+  {
+    "prompt": "I have this link from Maya, https://www.metmuseum.org/, can you read the page body?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Fetch the readable part of https://www.loc.gov/collections/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the text from https://www.noaa.gov/ and truncate around 1100 chars if needed.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Need plain text from https://www.imdb.com/chart/top/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Open https://www.goodreads.com/ and pull whatever readable content is there.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you GET https://example.net and return the body, even if it's tiny?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fetch the page at https://www.irs.gov/ and remove nav junk.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please read https://www.sec.gov/filings and give me the text content only.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "I want the words from https://www.npr.org/sections/technology/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Pull down https://www.esa.int/ and show the readable text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you fetch from https://support.google.com/android and keep the output under 2500 chars?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "read this page: https://react.dev/learn and just give me the text pls",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Need the website text from https://vuejs.org/guide/introduction.html",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch https://svelte.dev/docs/svelte/overview and flatten the HTML into readable text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open https://angular.dev/overview and return the plain text of the page.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull https://nextjs.org/docs and strip tags/scripts/styles out?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fetch this URL from our ticket and let me read it offline: https://vite.dev/guide/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get page text from https://nuxt.com/docs/getting-started/introduction.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I need to see the content of https://astro.build/ without loading the actual site UI.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please fetch https://www.remotion.dev/docs and return readable text only.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Grab this page and show me the body text: https://developer.salesforce.com/docs",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the textual content from https://learn.microsoft.com/en-us/dotnet/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you fetch https://learn.microsoft.com/en-us/windows/ and cap output around 1400 characters?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Open https://ubuntu.com/server/docs and return just the readable page text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch the docs page at https://docs.fedoraproject.org/ and strip markup.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I got sent https://www.debian.org/doc/ and only care about the words on the page.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "website body from https://archlinux.org/ pls",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Can you read https://www.netbsd.org/docs/ and dump the page text?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch https://openbsd.org/faq/index.html for me, plain text is fine.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please grab the readable text from https://www.freebsd.org/docs/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need content of https://www.apache.org/licenses/ as text only.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Open https://www.linuxfoundation.org/ and tell me what the page literally says.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you fetch the page at https://opencv.org/releases/ and keep the first 1300 chars?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Read https://pytorch.org/get-started/locally/ as plain text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Fetch https://www.tensorflow.org/install and return the response body text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Can you load https://huggingface.co/docs and give me the readable copy from the page?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the text from https://onnx.ai/onnx/intro/ right now, my browser is freezing.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Get page text from https://keras.io/getting_started/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "fetch https://www.gnu.org/licenses/agpl-3.0.en.html and make it readable",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you GET https://httpbin.org/xml and return the text even though it's not HTML?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "edge_case"
+  },
+  {
+    "prompt": "Read what's at https://httpbin.org/encoding/utf8 and show me the content.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open https://example.com/robots.txt and give me the fetched text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you fetch https://www.rfc-editor.org/rfc/rfc8259.txt for me?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the contents of https://www.ietf.org/archive/id/draft-ietf-httpbis-semantics-latest.html in text form.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fetch this documentation page and strip the chrome around it: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get me the page body from https://developer.mozilla.org/en-US/docs/Web/HTML.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you open https://developer.mozilla.org/en-US/docs/Web/CSS and return only the readable text?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "pls fetch docs from https://nodejs.org/en/docs and dump the words",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Read https://deno.com/manual and cap it at 2200 chars.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Give me the text from https://bun.sh/docs while I’m away from my laptop.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Need plain text from https://php.net/manual/en/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Can you fetch https://laravel.com/docs and show me the readable page contents?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open https://symfony.com/doc/current/index.html and strip all the markup for me.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Please retrieve https://rubyonrails.org/docs and return text only.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Grab the page content from https://hexdocs.pm/elixir/introduction.html.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "fetch website copy https://phoenixframework.org/ and maybe keep it under 1600 chars",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you read https://ocaml.org/docs and return the words from the page?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the page text from https://haskell.org/documentation/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "I only need the fetched content of https://www.erlang.org/docs, no summary.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Could you pull https://nim-lang.org/documentation.html and show me readable text?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Read the website at https://crystal-lang.org/reference/ and return the content.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "please open https://racket-lang.org/ and gimme the page text",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "typo"
+  },
+  {
+    "prompt": "Could you fetch https://common-lisp.net/ and just print the text body?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the words from https://fortran-lang.org/learn/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Open https://ziglang.org/news/ and keep only the first 1000 characters of readable text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Fetch the page from https://valgrind.org/docs/manual/manual.html and flatten it to text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "I need to inspect the contents of https://cmake.org/cmake/help/latest/ quickly, plain text only.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Can you read https://mesonbuild.com/ and give me the website text?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Grab the content of https://bazel.build/start and strip headers and footers if the page is HTML.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Get the fetched text from https://www.gnu.org/software/autoconf/manual/autoconf.html.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Open this release page and show me the text: https://github.com/nodejs/node/releases",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please fetch https://github.blog/changelog/ and return the readable content.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need page text from https://about.gitlab.com/blog/ while I'm stuck in a flaky app webview.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "Could you get the article text from https://blog.cloudflare.com/?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fetch https://netflixtechblog.com/ and dump the page copy as text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you read https://engineering.fb.com/ in plain text?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open https://aws.amazon.com/blogs/aws/ and give me the fetched content, not a recap.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "I need the page body from https://cloud.google.com/blog/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Fetch https://azure.microsoft.com/en-us/blog/ and keep the output around 1700 chars max.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Pull readable text from https://engineering.atspotify.com/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you fetch https://slack.engineering/ and strip the markup?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "read https://discord.com/blog just the words",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "fragment"
+  },
+  {
+    "prompt": "Get the web page content at https://dropbox.tech/ in readable text form.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Please open https://stripe.com/blog and return the text from the page.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Need the text from https://blog.jetbrains.com/idea/ but make it short, maybe first 900 chars.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Could you fetch https://android-developers.googleblog.com/ and give me the readable page body?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open https://webkit.org/blog/ and show me what the page says.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fetch https://blog.mozilla.org/ and return text only.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you get the content at https://security.googleblog.com/ and strip scripts/styles if it's HTML?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "obscure",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read this page for me while I walk: https://openai.com/news/",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "situational"
+  },
+  {
+    "prompt": "pull text from https://www.anthropic.com/news",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "I need the readable content from https://blog.google/technology/developers/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you fetch https://www.apple.com/newsroom/ and just return the page text?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the website words from https://news.microsoft.com/source/topics/ai/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "please fetch https://blog.cloudflare.com/tag/security/ and dump the readable content",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Open https://www.figma.com/blog/ and cap the output to 1250 chars.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Fetch the page text from https://linear.app/changelog.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the contents of https://notion.so/releases as readable text.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Could you read https://www.atlassian.com/blog and return the page body?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "polite"
+  },
+  {
+    "prompt": "Pull text from https://blog.asana.com/ and remove the HTML tags.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Fetch https://zapier.com/blog/ and let me skim the text version.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Read the page at https://www.twilio.com/blog and keep only the first 1500 chars.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "parameterized"
+  },
+  {
+    "prompt": "Can you open https://blog.sentry.io/ and give me the readable words from it?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Get the text of https://fly.io/blog/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "Need raw content from https://supabase.com/blog but in plain text form.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "explicit"
+  },
+  {
+    "prompt": "Fetch the readable page content from https://planetscale.com/blog.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you retrieve https://redis.io/docs/latest/ and show only the text?",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Open https://kafka.apache.org/documentation/ and strip tags out.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "technical"
+  },
+  {
+    "prompt": "Read https://www.rabbitmq.com/documentation.html for me, plain text is enough.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "conversational"
+  },
+  {
+    "prompt": "Could u fetch https://www.elastic.co/guide/index.html and gimme the page text",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "typo"
+  },
+  {
+    "prompt": "Need the words from https://prometheus.io/docs/introduction/overview/.",
+    "labels": [
+      "web_fetch"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  }
+]

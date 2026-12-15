@@ -1,0 +1,17 @@
+appId: com.baymax.app
+---
+# Voice: Verify orb animates when tapped
+- launchApp
+- tapOn:
+    id: "dock-tab-voice"
+- assertVisible:
+    id: "voice-screen"
+- assertVisible:
+    id: "neural-swarm"
+# Tap the orb to trigger animation
+- tapOn:
+    id: "neural-swarm"
+- waitForAnimationToEnd
+# Orb should still be visible after animation
+- assertVisible:
+    id: "neural-swarm"

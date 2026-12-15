@@ -1,0 +1,19 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-005: Floating dock with 5 tabs visible
+- launchApp
+- assertVisible:
+    id: "floating-dock"
+- assertVisible:
+    id: "dock-tab-voice"
+- assertVisible:
+    id: "dock-tab-chat"
+- assertVisible:
+    id: "dock-tab-command"
+- assertVisible:
+    id: "dock-tab-swarm"
+- assertVisible:
+    id: "dock-tab-config"

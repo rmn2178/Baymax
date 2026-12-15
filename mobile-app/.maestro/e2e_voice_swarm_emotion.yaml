@@ -1,0 +1,47 @@
+appId: com.baymax.app
+---
+# Test: Neuroswarm reacts to emotional intent
+# User says "I love this" → SwarmDirector detects love → heart formation
+
+- launchApp:
+    appId: "com.baymax.app"
+    clearState: false
+
+# Navigate to voice
+- tapOn:
+    point: "12%,94%"
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 10000
+
+# Screenshot idle swarm state
+- takeScreenshot: /tmp/voice_emotion_01_idle
+
+# Say something emotional
+- runScript:
+    file: scripts/generate_and_play.py
+    args: ["I love this app so much"]
+
+# Wait for transcript
+- extendedWaitUntil:
+    visible: ".*love.*"
+    timeout: 15000
+- takeScreenshot: /tmp/voice_emotion_02_love
+
+# Wait for processing (SwarmDirector should detect "love" emotion)
+- extendedWaitUntil:
+    visible: "Thinking"
+    timeout: 10000
+- takeScreenshot: /tmp/voice_emotion_03_processing
+
+# Wait for response + speaking (swarm should change color/formation)
+- extendedWaitUntil:
+    visible: "Speaking"
+    timeout: 25000
+- takeScreenshot: /tmp/voice_emotion_04_speaking
+
+# Resume listening
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 30000
+- takeScreenshot: /tmp/voice_emotion_05_resumed

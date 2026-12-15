@@ -1,0 +1,38 @@
+appId: com.baymax.app
+name: "Voice: TTS → STT → Agent loop via BlackHole"
+tags:
+  - voice
+  - e2e
+---
+# Navigate to Voice screen
+- tapOn:
+    point: "12%,94%"
+
+# Wait for STT to initialize
+- extendedWaitUntil:
+    visible: "Listening"
+    timeout: 15000
+
+# Play speech through BlackHole virtual cable → emulator mic
+# Requires: System output = BlackHole 2ch, emulator with -allow-host-audio
+- runScript:
+    script: |
+      const { execSync } = require('child_process');
+      try {
+        execSync('python3 mobile-app/scripts/generate_and_play.py "Hello BAYMAX what is two plus two" --delay 1', {
+          timeout: 15000,
+          cwd: process.env.HOME + '/Work/mobileclaw'
+        });
+      } catch (e) {
+        console.log('TTS script error:', e.message);
+      }
+
+# Wait for transcription + agent processing + TTS response
+- waitForAnimationEnd:
+    timeout: 20000
+
+# Verify the voice loop produced a response
+# (Agent response text should appear on screen)
+- extendedWaitUntil:
+    visible: ".*four.*|.*4.*|.*Processing.*|.*response.*"
+    timeout: 25000

@@ -1,0 +1,19 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-029 to SMK-030: Command Center minimal
+- launchApp
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+# SMK-029: Summary bar counts
+- assertVisible: "Tasks"
+- assertVisible: "Scheduled"
+- assertVisible: "Triggers"
+- assertVisible: "Sessions"
+# SMK-030: Status pill visible
+- assertVisible: "Command Center"

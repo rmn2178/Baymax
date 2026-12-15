@@ -1,0 +1,33 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - swarm
+---
+# HP-079 to HP-098: Swarm & WWS happy path
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+
+# HP-079: Auto-generate identity on mount
+- assertVisible:
+    id: "swarm-identity-card"
+    optional: true
+
+# HP-083: Swarm hub URL input visible
+- assertVisible:
+    id: "swarm-connector-url"
+    optional: true
+
+# HP-084: Connect button visible
+- assertVisible:
+    id: "swarm-connect-btn"
+
+# HP-096: Connection status badge visible
+- assertVisible:
+    id: "swarm-status-badge"
+    optional: true

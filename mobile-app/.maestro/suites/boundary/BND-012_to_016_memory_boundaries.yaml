@@ -1,0 +1,22 @@
+appId: com.baymax.app
+tags:
+  - boundary
+  - P3
+  - memory
+---
+# BND-012 to BND-016: Memory boundaries
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Command → Memory Stats
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "memory-stats-panel"
+    optional: true

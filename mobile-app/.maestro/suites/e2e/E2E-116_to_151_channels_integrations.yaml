@@ -1,0 +1,38 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+  - integrations
+---
+# E2E-116 to E2E-151: Channels & Integrations E2E
+- launchApp
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# Navigate to How BAYMAX Connects
+- scrollUntilVisible:
+    element: "How BAYMAX Connects"
+    direction: DOWN
+- tapOn: "How BAYMAX Connects"
+- waitForAnimationToEnd
+
+# E2E-143: Verify channel tiles present
+- assertVisible: "Telegram"
+  optional: true
+- assertVisible: "Discord"
+  optional: true
+- assertVisible: "Slack"
+  optional: true
+- assertVisible: "Email"
+  optional: true
+
+# E2E-157: Expand Telegram tile
+- tapOn: "Telegram"
+  optional: true
+- waitForAnimationToEnd
+
+# E2E-170: Save button visible
+- assertVisible: "Save"
+  optional: true

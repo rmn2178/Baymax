@@ -1,0 +1,1802 @@
+[
+  {
+    "prompt": "My mom asked which phone I have and I blanked — can you check?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What model is this phone, and who makes it?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What Android version is installed on my phone?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you check what device this app is running on?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much RAM does this phone have total?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the CPU architecture on this handset?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the about phone summary.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the API level for this Android build.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "When was the last Android security patch applied here?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Apps keep reloading in the background — is the system reporting low memory?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm comparing this with my old phone; what specs does Android report here?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the exact model name the system reports for a return form.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Dump all system information for this device.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the phone brand, and what's the product string Android reports?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can I get all the brand, device, product, model, and hardware details Android exposes?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is this a 64-bit phone, and what ABIs does it support?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me a developer-friendly system report for this device.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What are the core specs on this phone?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much RAM and internal storage does Android say this phone has?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Someone at work asked what handset I'm carrying — what is it exactly?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the manufacturer, model, and brand in one shot.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you show the Android release, SDK level, and security patch date?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What device codename and product name does this build report?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much free RAM is left at the moment?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show used RAM versus total RAM.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much internal storage is free right now?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me total internal storage and remaining space.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the hardware field on this phone?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "List the supported CPU ABIs for this device.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I just need the basic about-this-phone details.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Before I install an APK, tell me the Android version and architecture.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Checking compatibility — is this device arm64 or something else?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "For bug reporting, grab my device model, OS version, and SDK.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you read out the manufacturer and exact model string?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the build reporting for brand, device, and product?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Do I have plenty of storage left or am I running low?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need current memory usage stats from the phone.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Show total RAM, available RAM, and used RAM in human terms.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me storage totals in bytes and also human-readable sizes.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Quick system snapshot please.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's this phone called, technically speaking?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the device info screen details without opening settings.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me the security patch level on this Android?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Which manufacturer made this handset?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What exact model is this, not just the nickname?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is my phone on an old Android release? Tell me the version first.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show all the Build-style fields this app can read, like brand, device, product, model, and hardware.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I need the brand/model because a support rep is asking.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Fetch the hardware + ABI info so I know which binary to download.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you summarize the device, Android, RAM, and storage in a neat report?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much space is used vs free on internal storage?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's my available memory right now?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to know if the phone is currently flagged as low memory.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does this device report for manufacturer/model/brand/device/product?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the full Android device summary for troubleshooting.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you collect phone model, OS release, and patch level for me?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I forgot what model this is — mind checking?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Which SDK integer is this build using?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "The camera app keeps closing and Chrome reloads every tab — is Android actually flagging the phone as low memory right now?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Give me raw system info as if I opened About phone and storage at once.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the internal hardware name on this thing?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please show CPU ABI list, hardware tag, and Android version.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need this device's specs for a resale listing.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you provide an about-device summary with RAM and storage?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Trying to file a bug: what's the phone model and Android release?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Supported ABIs?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "How much free space do I have on the internal drive?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Storage report, please — total and available.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Memory report, please — total, available, used.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the manufacturer and model in plain English.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "If I asked 'what phone is this,' what would you say?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need to know whether this device is running low on RAM right now.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the current Android security patch string?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you identify the phone hardware and product code?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "For app support, I need brand, device name, and SDK version.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show the system details this app can access about the phone.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What model/manufacturer should I tell the repair shop?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need my phone's internals at a glance: CPU, RAM, storage, Android.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Give me a quick summary of the device details.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you dump a concise but complete system summary?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much RAM is free vs already used?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much storage is available vs total?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please report model, brand, Android release, and security patch.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What processor architecture family does this Android support?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Would this count as a 64-bit Android phone? Check the supported ABIs.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want the exact system profile, not marketing fluff.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you read the system info off this device for me?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me what Android version and SDK I'm on before I sideload something.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the manufacturer/model and how much memory does it have?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need phone specs fast, battery not important, just system stuff.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me the product/device identifiers from Build info.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How full is my internal storage right now?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's the phone brand and what hardware tag does Android expose?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me a raw device report with bytes too, not only rounded GB.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me plainly whether Android currently considers memory low?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the Android release and patch date for compliance paperwork.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What does this handset expose for model, brand, device, and hardware?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Im sending logs to support; include model, sdk, patch, ram, storage.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Just curious, what are this phone's actual specs?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Check what device I'm on and how much free storage is left.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Do a quick about-phone lookup.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need developer-ish device metadata, including supported ABIs.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "How much total internal storage does the system see?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much total memory does Android report on this device?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is there a low-memory warning state at the moment?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What's my phone's manufacturer again lol",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "uh what model phone is this exactly",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "abt phone details pls",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "need android ver + sdk + sec patch",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "cpu abi on this thing?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "how much ram left rn",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "free storage?? internal not sd",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "is my device low mem rn or nah",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "what brand/model/product/device does it say",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "show full sys info no fluff",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I can't remember if this is a Samsung or something else — check the manufacturer and model.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Before I flash the right build, tell me the supported ABIs and Android version.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "My bank app wants OS version for troubleshooting; can you get it?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need the security patch level because work IT is asking.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you tell me whether this phone is short on storage and memory?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm comparing two phones — pull the specs from this one first.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What does the system call this device under the hood?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please grab the phone model plus the hardware field for diagnostics.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Support ticket asks for device manufacturer, model, SDK, and patch date.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I want to know the exact Android release and SDK number, not just 'latest'.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you inspect the device and report total/available RAM and storage?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need a machine-readable-ish system summary for this Android.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What handset is this app running on, including brand and product?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Would you show me the internal device identifiers from Build?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "For an APK split issue, I need the ABI list this phone supports.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much storage is free in human-readable form?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Free storage bytes?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "How much RAM is free in bytes?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much RAM is free in GB-ish terms?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Get me an about-device summary with memory pressure status.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you check whether Android thinks the system is in a low-memory state?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Pull together the basic phone details plus Android version, memory, storage, and ABI info.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the phone model and who made it?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Which brand is this under and what's the product string?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show me the hardware platform and CPU ABI information.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the Android security patch month on this device?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need all available system info before I report a bug to the app team.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you tell me the exact model so I stop guessing?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I'm choosing the right ROM zip — what device/product identifiers do I need?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Please give me a clear system profile for the phone.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me if this device has lots of RAM or not by showing the totals.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need storage numbers for an app install issue.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Is internal space almost gone? Give me totals and free space.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Show Android version, SDK level, and patch level together.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What phone hardware + software am I on right now?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the exact device profile this app can see.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need to answer 'what phone do you use' with the real model name.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Can you pull the manufacturer and model from the system, not from memory?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What does About Phone basically say for this device?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need current RAM usage because apps keep getting killed.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Storage keeps failing — how much free internal storage is left?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Is the phone currently under memory pressure?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What architecture(s) can this device run: armeabi-v7a, arm64-v8a, x86, what?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you list the supported ABIs exactly as Android reports them?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "For a dev check, show brand, device, product, hardware tag, release, and SDK.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Before I hand this phone to the repair kiosk, give me the exact model, manufacturer, Android version, security patch, RAM totals, and free internal storage.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "My cousin asked what Android I'm on; tell me version and phone model.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you identify this handset and its Android build details?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Grab the phone specs for me while I'm filling out a trade-in form.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What is the current device model, manufacturer, and brand?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Tell me the system-reported product and device names.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much of my internal storage is already used?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much of my RAM is already used?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I just need a short 'about this phone' answer.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "I need the long version though — full system dump please.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What security patch is installed and what Android version is paired with it?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Can you output the phone's hardware summary with CPU and memory?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need to verify if this device is arm64 before installing Termux packages.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "SDK level?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "easy",
+    "style": "short"
+  },
+  {
+    "prompt": "What's the release version string for Android on this phone?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "How much storage total/available does Android report from internal data dir?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What does the system say my manufacturer is?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What does the system say my model is?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "What does Android list in the hardware field on this device?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "what fone is this",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "ram total/avail/used pls",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "yo check if im low on memory",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "need phone specs 4 support ticket asap",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "android build details for this device?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "which abi's supported here",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "storage left on internal??",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "security patch lvl?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "typo"
+  },
+  {
+    "prompt": "Can you give me the same kind of info I'd read from Settings > About phone plus memory and storage?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "When I file this bug tonight, I need the real device identity from Android itself — brand, model, product, SDK, ABI list, and the current RAM and storage numbers.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Find out what phone this is and whether it's running a recent patch.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me a no-nonsense system information readout.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "What's the manufacturer/model plus available storage and available RAM?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Need all core system stats from the device itself.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Tell me the phone identity and resource situation right now.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Could you summarize this Android device for a non-technical friend?",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "indirect"
+  },
+  {
+    "prompt": "Give me the phone summary again, but include the ABI names and SDK level too.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "I'm about to send a support email — include model, Android version, security patch, RAM usage, and free storage.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "hard",
+    "style": "long"
+  },
+  {
+    "prompt": "Show me everything this tool knows about the phone's system info.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Check the model, manufacturer, and Android version before I call support.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  },
+  {
+    "prompt": "Need the phone's RAM, free storage, and ABI list all together.",
+    "labels": [
+      "system_info"
+    ],
+    "split": "single_tool",
+    "difficulty": "normal",
+    "style": "direct"
+  }
+]

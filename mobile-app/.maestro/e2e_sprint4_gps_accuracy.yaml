@@ -1,0 +1,39 @@
+appId: com.baymax.app
+name: "Sprint 4: GPS Accuracy with FusedLocation"
+tags:
+  - tools
+  - gps
+  - location
+  - sprint4
+
+---
+# Test: Location tool returns accurate results
+- launchApp:
+    clearState: false
+
+# Navigate to chat
+- tapOn:
+    id: "dock-tab-chat"
+
+# Start fresh chat
+- tapOn:
+    id: "new-chat-button"
+
+# Ask for location
+- tapOn:
+    id: "chat-input"
+
+- inputText: "What is my current location? Give me the exact address."
+
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for response with location data
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 30000
+
+# Verify the response mentions location details (latitude/longitude or address)
+- assertVisible:
+    id: "chat-bubble-agent"

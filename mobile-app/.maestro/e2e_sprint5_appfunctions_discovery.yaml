@@ -1,0 +1,38 @@
+appId: com.baymax.app
+name: "Sprint 5: AppFunctions Discovery Tool"
+tags:
+  - tools
+  - appfunctions
+  - sprint5
+
+---
+# Test: Agent can discover AppFunctions on device
+- launchApp:
+    clearState: false
+
+# Navigate to chat
+- tapOn:
+    id: "dock-tab-chat"
+
+# Start fresh chat
+- tapOn:
+    id: "new-chat-button"
+
+# Ask agent to discover available app functions
+- tapOn:
+    id: "chat-input"
+
+- inputText: "Discover what app functions are available on this device"
+
+- tapOn:
+    id: "chat-send-button"
+
+# Wait for response
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 30000
+
+# Verify response exists (may indicate API 36 required or list functions)
+- assertVisible:
+    id: "chat-bubble-agent"

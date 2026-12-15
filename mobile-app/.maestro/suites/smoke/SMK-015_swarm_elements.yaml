@@ -1,0 +1,14 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+---
+# SMK-015: Swarm screen elements - identity, connect, status
+- launchApp
+- tapOn:
+    id: "dock-tab-swarm"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "swarm-screen"
+- assertVisible:
+    id: "swarm-connect-btn"

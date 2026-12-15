@@ -1,0 +1,211 @@
+appId: com.baymax.app
+name: "Tool-by-tool — natural prompts, verify invocation + no garbage"
+---
+
+- launchApp:
+    clearState: false
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# ════════════════════════════════════════
+# 1. Calculator
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "Calculate 42 times 17"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+- assertVisible:
+    id: "chat-bubble-agent"
+
+# ════════════════════════════════════════
+# 2. Date / time
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What day is it today?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+- assertVisible:
+    id: "chat-bubble-agent"
+
+# ════════════════════════════════════════
+# 3. Battery
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "How much battery do I have left?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+- assertVisible:
+    id: "chat-bubble-agent"
+
+# ════════════════════════════════════════
+# 4. Timer
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "Set a 10-second timer"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+- assertNotVisible:
+    text: "No timer app found"
+- assertNotVisible:
+    text: "Invalid JSON parameters"
+
+# ════════════════════════════════════════
+# 5. System info
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "Tell me about this phone"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+- assertVisible:
+    id: "chat-bubble-agent"
+
+# ════════════════════════════════════════
+# 6. Vibrate
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "Make my phone vibrate for half a second"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# 7. Clipboard
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What do I have copied in my clipboard?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# 8. Files
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "List files in my Downloads folder"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# 9. Volume
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "What is my current volume level?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# 10. Brightness
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "How bright is my screen?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# 11. Storage
+# ════════════════════════════════════════
+- tapOn:
+    id: "new-chat-button"
+- waitForAnimationToEnd
+- tapOn:
+    id: "chat-input"
+- inputText: "How much free space do I have on my phone?"
+- tapOn:
+    id: "chat-send-button"
+- extendedWaitUntil:
+    visible:
+      id: "tool-group-toggle"
+    timeout: 120000
+
+# ════════════════════════════════════════
+# GLOBAL — no garbage anywhere on screen
+# ════════════════════════════════════════
+- assertNotVisible:
+    text: "<|tool_call_end|>"
+- assertNotVisible:
+    text: "<|tool_calls_section_end|>"
+- assertNotVisible:
+    text: "[{'type'"
+- assertNotVisible:
+    text: "</think>"
+- assertNotVisible:
+    text: "BadRequestError"

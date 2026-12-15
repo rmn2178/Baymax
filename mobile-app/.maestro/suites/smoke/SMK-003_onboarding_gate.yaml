@@ -1,0 +1,34 @@
+appId: com.baymax.app
+tags:
+  - smoke
+  - P0
+  - onboarding
+---
+# SMK-003: Fresh install shows onboarding with welcome screen
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd
+- assertVisible: "BAYMAX"
+- assertVisible: "Your AI companion"
+- assertVisible: "Get Started"
+- assertVisible: "Chat naturally with any AI model"
+- assertVisible: "Control your device with voice"
+- assertVisible: "Connect to the World Wide Swarm"
+# Restore: complete onboarding so subsequent tests work
+- tapOn: "Get Started"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Skip for now"
+    direction: DOWN
+- tapOn: "Skip for now"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Continue"
+    direction: DOWN
+- tapOn: "Continue"
+- waitForAnimationToEnd

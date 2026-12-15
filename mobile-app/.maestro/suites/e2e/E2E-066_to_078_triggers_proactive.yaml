@@ -1,0 +1,32 @@
+appId: com.baymax.app
+tags:
+  - e2e
+  - P2
+  - proactive
+---
+# E2E-066 to E2E-078: Triggers & Proactive E2E
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Command Center → Triggers section
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Triggers"
+    direction: DOWN
+- tapOn: "Triggers"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "triggers-empty-state"
+    optional: true
+
+# Navigate to Config → Acts on Her Own (proactive config)
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+- scrollUntilVisible:
+    element: "Acts on Her Own"
+    direction: DOWN
+- tapOn: "Acts on Her Own"
+- waitForAnimationToEnd

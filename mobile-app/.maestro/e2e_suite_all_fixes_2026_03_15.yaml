@@ -1,0 +1,121 @@
+appId: com.baymax.app
+name: "All Fixes Suite — 2026-03-15"
+tags:
+  - suite
+  - all-fixes
+
+---
+# Comprehensive E2E test covering all 17 issues from the bugfix plan
+
+# ── SECTION 1: Navigation smoke ──
+- launchApp:
+    clearState: false
+
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "chat-screen"
+
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+# ── SECTION 2: Chat — Send, Stop, Tool Params ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+# Start fresh
+- tapOn:
+    id: "new-chat-button"
+
+# Send message
+- tapOn:
+    id: "chat-input"
+- inputText: "What time is it right now?"
+- tapOn:
+    id: "chat-send-button"
+
+# During processing: stop button should be visible OR agent finishes quickly
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 30000
+
+# Verify agent response appeared
+- assertVisible:
+    id: "chat-bubble-agent"
+
+# ── SECTION 3: Copy message ──
+- longPressOn:
+    id: "chat-bubble-agent"
+
+# ── SECTION 4: Voice screen ──
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+# Switch to chat and back — mic should NOT auto-start during TTS
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+- tapOn:
+    id: "dock-tab-voice"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "voice-screen"
+
+# ── SECTION 5: Integrations — Google + Pairing ──
+- tapOn:
+    id: "dock-tab-config"
+- waitForAnimationToEnd
+
+- scrollUntilVisible:
+    element:
+      text: "Integrations"
+    direction: DOWN
+    optional: true
+
+- tapOn:
+    text: "Integrations"
+    optional: true
+
+# Verify Google tile exists
+- scrollUntilVisible:
+    element:
+      text: "Google"
+    direction: DOWN
+    optional: true
+
+# ── SECTION 6: New chat — verify blocked during processing ──
+- tapOn:
+    id: "dock-tab-chat"
+- waitForAnimationToEnd
+
+- tapOn:
+    id: "new-chat-button"
+
+- tapOn:
+    id: "chat-input"
+- inputText: "List all installed apps"
+- tapOn:
+    id: "chat-send-button"
+
+# Input should be disabled while thinking
+- extendedWaitUntil:
+    visible:
+      id: "chat-bubble-agent"
+    timeout: 60000
+
+# Final check: everything rendered
+- assertVisible:
+    id: "chat-screen"

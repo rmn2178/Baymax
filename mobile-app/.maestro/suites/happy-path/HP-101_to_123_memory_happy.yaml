@@ -1,0 +1,30 @@
+appId: com.baymax.app
+tags:
+  - happy-path
+  - P1
+  - memory
+---
+# HP-101 to HP-123: Memory system happy path
+- launchApp
+- waitForAnimationToEnd
+
+# Navigate to Command → Memory Stats
+- tapOn:
+    id: "dock-tab-command"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "command-screen"
+
+# HP-049: Memory Stats panel
+- scrollUntilVisible:
+    element: "Memory Stats"
+    direction: DOWN
+- tapOn: "Memory Stats"
+- waitForAnimationToEnd
+- assertVisible:
+    id: "memory-stats-panel"
+    optional: true
+
+# HP-051: Clear working memory button visible
+- assertVisible: "Clear Working Memory"
+  optional: true
