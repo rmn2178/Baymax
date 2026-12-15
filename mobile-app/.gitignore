@@ -32,7 +32,7 @@ scripts/check-automotive.sh
 # Android
 android/app/build/
 android/.gradle/
-android/app/src/main/res/drawable-*/
+# Keep android/app/src/main/res/drawable-*/ tracked (contains splashscreen_logo.png)
 # Ignore generated/build artefacts under assets/ but keep curated runtime data
 # (prompt examples for tool retrieval, BM25 reranker manifest & corpus, etc.).
 # These are version-controlled inputs the app loads via context.assets.open().
